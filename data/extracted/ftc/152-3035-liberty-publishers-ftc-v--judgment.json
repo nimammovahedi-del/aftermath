@@ -1,0 +1,37 @@
+{
+  "order_id": "ftc-152-3035-liberty-publishers-ftc-v--judgment",
+  "record_type": "order",
+  "agency": "FTC",
+  "title": "Liberty Publishers, FTC v.",
+  "source_url": "https://www.ftc.gov/system/files/documents/cases/liberty_publishers_final_judgment_6-20-19.pdf",
+  "source_sha256": "3ef5cbcf969bda255ed4f936a741a29f593bd6c136996ccd39118fc6dc589ec7",
+  "source_doc_id": "6388c1d578-final-judgment",
+  "text_path": "data/text/ftc/152-3035-liberty-publishers-ftc-v/6388c1d578-final-judgment.txt",
+  "catalog_timeline_date": "2019-06-20",
+  "forum": "federal_court",
+  "court": "United States District Court for the District of Oregon, Medford Division",
+  "docket_numbers": ["1:16-cv-00720-CL"],
+  "is_proposed_or_unsigned": false,
+  "covers_only_some_parties": false,
+  "anchor_dates": {"issuance": null, "entry": null, "signing": null, "filed": "2019-06-10"},
+  "term": null,
+  "respondents": [
+    {"name_as_written": "ADEPT MANAGEMENT INC., et al", "role": "defendant", "entity_type": "company", "state": null, "address": null, "identifiers": {}},
+    {"name_as_written": "Dennis Simpson", "role": "individual_defendant", "entity_type": "individual", "state": null, "address": null, "identifiers": {}},
+    {"name_as_written": "Jeffery Hoyal", "role": "individual_defendant", "entity_type": "individual", "state": null, "address": null, "identifiers": {}},
+    {"name_as_written": "Lori Hoyal", "role": "individual_defendant", "entity_type": "individual", "state": null, "address": null, "identifiers": {}}
+  ],
+  "obligations": [
+    {"clause": "Judgment-1", "summary": "All defendants are subject to the Permanent Injunction entered in the separate Order for Permanent Injunction and Monetary Judgment (#730), whose terms are not in this document.",
+     "category": "prohibition", "who": "Defendants",
+     "quote": "All defendants are subject to the Permanent Injunction.",
+     "deadline": null, "duration": null, "recurring": null, "reports_to": null, "amount_usd": null, "judgment_usd": null, "suspended": false,
+     "confidence": 0.8, "notes": "Injunction terms are in a separate document (#730) not included in this text."},
+    {"clause": "Judgment-2", "summary": "Defendants Dennis Simpson, Jeffery Hoyal, Lori Hoyal and all Corporate Defendants are jointly and severally liable for a monetary judgment of $8,942,774.02.",
+     "category": "payment", "who": "Dennis Simpson, Jeffery Hoyal, Lori Hoyal, and Corporate Defendants",
+     "quote": "Defendants Dennis Simpson, Jeffery Hoyal, and Lori Hoyal, along with all Corporate Defendants, are jointly and severally liable for the monetary judgment, in the amount of $8,942,774.02.",
+     "deadline": null, "duration": null, "recurring": null, "reports_to": null, "amount_usd": null, "judgment_usd": 8942774.02, "suspended": false,
+     "confidence": 0.9, "notes": "Payment terms not stated in this document."}
+  ],
+  "extraction": {"reader": "sonnet", "guide": "v2", "date": "2026-11-28", "notes": "Short Final Judgment page only; the caption lists ADEPT MANAGEMENT INC., et al. Judgment date line is garbled (June, 2019 with day missing); only the clerk's Filed 06/10/19 header is recorded. The injunction terms are in separate Order #730."}
+}

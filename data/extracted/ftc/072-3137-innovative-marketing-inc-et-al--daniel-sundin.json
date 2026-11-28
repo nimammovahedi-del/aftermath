@@ -1,0 +1,364 @@
+{
+ "order_id": "ftc-072-3137-innovative-marketing-inc-et-al--daniel-sundin",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Innovative Marketing, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/02/100224sundinjudgement.pdf",
+ "source_sha256": "24b8ce4d584d1bb921dc82d4273352d0802be8d5acf30d072eff89192147ad56",
+ "source_doc_id": "80d2acc345-default-judgment-and-order-for-permanent-injunct",
+ "text_path": "data/text/ftc/072-3137-innovative-marketing-inc-et-al/80d2acc345-default-judgment-and-order-for-permanent-injunct.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "08-CV-3233-RDB"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2010-02-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Daniel Sundin",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant Sundin and his Representatives are permanently barred from marketing, distributing, installing, supporting or selling any Computer Security Software.",
+   "category": "prohibition",
+   "who": "Defendant Sundin",
+   "quote": "the Defendant, as well as his Representatives, are hereby permanently restrained and enjoined from, directly or indirectly, engaging or participating in the marketing, distributing, installing, downloading, providing customer support for, offering for sale, or sale of any Computer Security Software.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant Sundin and his Representatives are permanently barred from marketing or selling software that interferes with consumers' computer use, such as changing homepages, adding toolbars or pop-ups, or altering security programs.",
+   "category": "prohibition",
+   "who": "Defendant Sundin",
+   "quote": "engaging or participating in the marketing, distributing, installing, downloading, providing customer support for, offering for sale, or sale of any Software that interferes with a consumer's computer use",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendant Sundin and his Representatives are permanently barred, in marketing any goods or services, from using falsely registered domain names, claiming unauthorized representation, misrepresenting cost, restrictions or refund terms, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Defendant Sundin",
+   "quote": "Defendant, as well as his Representatives, are hereby permanently restrained and enjoined from: A. Using any domain names that have been registered using false or incomplete information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $163,167,539.95 is entered against Defendant Sundin, jointly and severally with other defendants found liable; it is due immediately on entry, with interest accruing on the unpaid balance.",
+   "category": "payment",
+   "who": "Defendant Sundin",
+   "quote": "Judgment in the amount of $163, 167,539.95 is entered against Defendant, jointly and severally with any other defendants found liable in this matter.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Federal Trade Commission",
+   "amount_usd": 163167539.95,
+   "judgment_usd": 163167539.95,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Source text prints the figure as '$163, 167,539.95' in the operative clause (a stray space) and as $163,167,539.95 in the findings. Payment by certified check, guaranteed funds or wire to the FTC."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendant Sundin must furnish the Commission his taxpayer identification number(s) unless he has already done so.",
+   "category": "affirmative_act",
+   "who": "Defendant Sundin",
+   "quote": "Defendant is hereby required, unless he has done so already, to furnish to the Commission his taxpayer identification number(s)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 10 days of written notice from the Commission, Defendant Sundin must submit sworn reports, produce documents, appear for deposition and allow entry to inspect any business location he controls.",
+   "category": "cooperation",
+   "who": "Defendant Sundin",
+   "quote": "shall submit additional written reports, which are true and accurate and sworn to under penalty of perjury; produce documents for inspection and copying; appear for deposition",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendant Sundin must permit Commission representatives to interview any employer, consultant, contractor, agent or employee who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant Sundin",
+   "quote": "Defendant shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, or employee who has agreed to such an interview",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.1",
+   "summary": "For 5 years from entry, Defendant Sundin must notify the Commission within 10 days of changes in residence, addresses, telephone numbers, employment, business ownership, name or aliases.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "Defendant shall notify the Commission of the following: a. any changes in Defendant's residence, mailing addresses, and telephone numbers, within ten (10) days of the date of such change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "date of the change"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.2",
+   "summary": "For 5 years from entry, Defendant Sundin must notify the Commission at least 30 days before changes to any business entity he controls or owns that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "Defendant shall notify the Commission of any changes in any business entity that the Defendant directly or indirectly controls, or has an ownership interest in, that may affect compliance obligations arising under this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the change (as soon as practicable if learned later); the schema has no before-event offset, so the deadline is left null."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "180 days after entry and annually for five years, Defendant Sundin must give the FTC a sworn written report on how he has complied.",
+   "category": "reporting",
+   "who": "Defendant Sundin",
+   "quote": "One hundred eighty (180) days after the date of entry of this Order and annually thereafter for a period of five years, Defendant shall provide a written report to the FTC",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "First report 180 days after entry, then annually for five years."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendant Sundin must notify the Commission of any bankruptcy petition he files within 15 days of filing.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "The Defendant shall notify the Commission of the filing of a bankruptcy petition by the Defendant within fifteen (15) days of filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "filing of the bankruptcy petition"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 8 years from entry, Defendant Sundin must create and retain accounting, personnel, customer, complaint, distributor, training and compliance records for businesses he controls or majority owns.",
+   "category": "recordkeeping",
+   "who": "Defendant Sundin",
+   "quote": "for a period of eight (8) years from the date of entry of this Order, Defendant, for any business that Defendant directly or indirectly controls, or in which Defendant has a majority ownership interest, is hereby restrained and enjoined from failing to create and retain the following records",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "For 5 years from entry, Defendant Sundin must deliver a copy of the Order to principals, officers, directors, managers and relevant staff of businesses he controls: within 5 days of service for current personnel, before they start for new personnel.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and managers of that business",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline shown is for current personnel; new personnel before they assume responsibilities; successor entities at least 10 days before the change in structure."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 5 years from entry, where Defendant Sundin is not a controlling person but engages in conduct related to the Order, he must deliver a copy to all principals and managers of that business before engaging in the conduct.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "Defendant must deliver a copy of this Order to all principals and managers of such business before engaging in such conduct.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant Sundin must secure a signed and dated acknowledgment of receipt of the Order within 30 days of delivery from everyone to whom he delivers it.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "Defendant must secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Within 5 business days of receiving the entered Order, Defendant Sundin must submit a sworn statement to the Commission acknowledging receipt.",
+   "category": "notice",
+   "who": "Defendant Sundin",
+   "quote": "within five (5) business days of receipt of this Order as entered by the Court, must submit to the Commission a truthful sworn statement acknowledging receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of the Order as entered by the Court"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "catalog_timeline_date": "2010-02-24",
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Default judgment binding only Defendant Daniel Sundin; the other defendants in FTC v. Innovative Marketing, Inc., et al. are not bound by this document. The judge's date line is blank in the text ('Baltimore, Maryland. , 2010'); page headers read 'Document 161 Filed 02/24/10', recorded as filed, entry left null. Treated as an entered order (court-stamped document 161) rather than unsigned. No sunset clause; term null. Bans are permanent. Scanned text has OCR noise. Section VI.B and Commission rights not extracted as duties."
+ }
+}

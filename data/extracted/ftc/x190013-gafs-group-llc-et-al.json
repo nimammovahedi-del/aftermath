@@ -1,0 +1,379 @@
+{
+ "order_id": "ftc-x190013-gafs-group-llc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "GAFS Group, LLC, et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/gafs_stipulated_final_order_de_73-_ram.pdf",
+ "source_sha256": "56c76de442ef41fbe6227dbcf6ac838937b9aaec344a8b82b1dbc91d8410277b",
+ "source_doc_id": "0ec88124fe-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/x190013-gafs-group-llc-et-al/0ec88124fe-stipulated-final-order-for-permanent-injunction.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of North Carolina, Charlotte Division",
+ "docket_numbers": [
+  "3:19-CV-00055-GCM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2019-12-11",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2019-12-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Regional Asset Maintenance, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from debt collection activities and from advertising, selling or buying consumer or commercial debts or debt information.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, whether acting directly or through any other Person, is permanently restrained and enjoined from: A. Participating in Debt Collection Activities;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Permanently barred from misrepresenting material facts, including credit terms, credit repair, debt relief, legal representation and guaranteed outcomes, when promoting financial-related products or services.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from: A. Misrepresenting or assisting others in misrepresenting, expressly or by implication, any material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Permanently barred from misrepresenting attorney affiliation, debts owed, refund policies, or other material facts when promoting any product or service.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication: A. That any Person is an attorney or affiliated or associated with an attorney or law firm;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $3,100,000 entered in favor of the FTC as equitable monetary relief.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of THREE MILLION AND ONE HUNDRED THOUSAND DOLLARS ($3,100,000) is entered in favor of the FTC against Settling Defendant, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 3100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The order does not state a payment amount or date beyond transfer of account funds in IV.B as partial satisfaction."
+  },
+  {
+   "clause": "VI",
+   "summary": "Cooperate fully with the FTC, provide truthful and complete information, and appear for proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must fully cooperate with representatives of the FTC in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Provide customer information the FTC requests in writing for redress, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the FTC requests in writing any information related to redress, Settling Defendant must provide it, in the form prescribed by the FTC, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Not to disclose, use or benefit from customer information obtained before entry in connection with debt collection activities.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Exception in VII.D for disclosure requested by a government agency or required by law."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Destroy such customer information in all forms within 30 days after written direction from an FTC representative.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the FTC an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years deliver a copy of the Order to principals, officers, managers, personnel and successor entities; within 7 days for current personnel, before they start for others.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "For 5 years after entry of this Order, the Settling Defendant, must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each person who was given the Order, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact details, business descriptions, how the Order is complied with, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 10 years after entry of this Order, the Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Notify the FTC of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must submit to the FTC notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against the Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Create business records for 10 years after entry and retain each for 5 years: revenues, personnel, complaints and refunds, compliance records, and each materially different advertisement.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written FTC request, submit sworn additional compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the FTC, the Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit FTC representatives to interview any consenting employee or affiliated person, who may have counsel present.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "For matters concerning this Order, the FTC is authorized to communicate directly with Settling Defendant. Settling Defendant must permit representatives of the FTC",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Settling Defendant Regional Asset Maintenance, LLC; the other GAFS defendants are covered by separate orders. Judge's signature printed without a date, so entry is null; filed date from clerk header. No sunset clause. Receivership wind-up (V) is the Receiver's duty and the transfer of account funds (IV.B) binds financial institutions, so neither is recorded as a defendant duty."
+ }
+}
