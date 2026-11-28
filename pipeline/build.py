@@ -470,7 +470,7 @@ def prepare_out(out: Path):
     out.mkdir(parents=True)
 
 
-def build(out: Path, today: date, base_url: str = "https://aftermath.example", root: Path = ROOT,
+def build(out: Path, today: date, base_url: str = "https://aftermath-ledger.pages.dev", root: Path = ROOT,
           site_dir: Path | None = None, max_files: int = MAX_FILES, max_bytes: int = MAX_FILE_BYTES,
           generated_at: str | None = None) -> dict:
     site_dir = site_dir or (ROOT / "site")
@@ -596,7 +596,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="dist")
     ap.add_argument("--today", default=None, help="YYYY-MM-DD; defaults to the current date")
-    ap.add_argument("--base-url", default="https://aftermath.example")
+    ap.add_argument("--base-url", default="https://aftermath-ledger.pages.dev")
     ap.add_argument("--root", default=str(ROOT), help="repo root holding data/")
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.today) if args.today else date.today()
