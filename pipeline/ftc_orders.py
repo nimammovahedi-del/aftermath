@@ -21,7 +21,8 @@ How a case's order documents become rows
               federal: dated after the complaint (+1)
      text     a stamped "ISSUED: <date>" (+3) or a blank "ISSUED:" (-1); a
               filled "SO ORDERED this 27th day of September, 2024" (+3) or a
-              blank one (-2); a blank "Dated: ____" above the judge's line (-2) or a
+              blank one (-2); "SO ORDERED. Dated: March 30, 2022" (+3);
+              a handwritten day the text layer garbled ("SO ORDERED this j_ day of", +2); a blank "Dated: ____" above the judge's line (-2) or a
               dated one (+2); "/s/ <name>, District Judge" (+3); "[PROPOSED]" in the caption (-2); the court's ECF
               header shows an attachment ("Document 2-1": the copy lodged with
               another filing, -1) or a docket entry of its own ("Document 21",
@@ -75,12 +76,20 @@ DECISION_ORDER = re.compile(r"decision\s*and\s*order|\bfinal order\b|^order$|cea
 T_ISSUED_DATE = re.compile(r"ISSUED:?[ \t]*" + MONTHS + r"[ \t]+\d{1,2},?[ \t]*(19|20)\d\d")
 T_ISSUED_BLANK = re.compile(r"ISSUED:?[ \t_]*(\n|$)(?![ \t]*" + MONTHS + r")")
 # a filled court date line; "I certify that on this 17th day of April" (service) does not count
-T_DAY_FILLED = re.compile(r"(?:ORDERED|DATED|Dated|Entered|ENTERED|SIGNED|Signed)\b[^\n]{0,30}?\b(\d{1,2}(st|nd|rd|th)?|[^\s_]{1,8})"
-                          r"[ \t]*day[ \t]*of[ \t]*" + MONTHS + r"[ \t,]*(19|20)\d\d")
+# underscores around a filled-in value are the printed blank: "this ___23rd___day of ____August____, 2023"
+T_DAY_FILLED = re.compile(r"(?:ORDERED|DATED|Dated|Entered|ENTERED|SIGNED|Signed)\b[^\n]{0,30}?(?:\b|(?<=_))(\d{1,2}(st|nd|rd|th)?|[^\s_]{1,8})"
+                          r"[ \t_]*(?i:day)[ \t]*(?i:of)[ \t_]*" + MONTHS + r"[ \t_,]*(19|20)\d\d")
 # a day number is printed even if OCR garbled the month: "SO ORDERED this 17thday of __M_ay___,, 2023."
-T_DAY_NUMBER = re.compile(r"(?:ORDERED|DATED|Dated|ENTERED|Entered|SIGNED|Signed)\b[^\n]{0,30}?\b\d{1,2}(st|nd|rd|th)?[ \t]*day[ \t]*of\b[^\n]{0,30}?(19|20)\d\d")
+T_DAY_NUMBER = re.compile(r"(?:ORDERED|DATED|Dated|ENTERED|Entered|SIGNED|Signed)\b[^\n]{0,30}?(?:\b|(?<=_))\d{1,2}(st|nd|rd|th)?[ \t_]*(?i:day)[ \t]*(?i:of)\b[^\n]{0,30}?(19|20)\d\d")
+# "SO ORDERED. Dated: March 30, 2022" / "SO ORDERED. s/... Judge Date: 9/8/2022": a dated line after the court's
+# ordering words, not crossing into the parties' "SO STIPULATED AND AGREED" signature blocks
+T_SO_ORDERED_DATED = re.compile(r"SO ORDERED(?:(?!STIPULATED|AGREED|PLAINTIFF|DEFENDANT|COUNSEL|RESPECTFULLY)[\s\S]){0,300}?"
+                                r"\b(?:Dated|Date|Signed|Entered)(?: on)?:?[ \t]*(?:" + MONTHS
+                                + r"[ \t]+\d{1,2},?[ \t]*(19|20)\d\d|\d{1,2}/\d{1,2}/(19|20)?\d\d)\b", _I)
+# a handwritten day that the text layer garbled: "SO ORDERED this j_ day of", "this DcAday of", "this 3() day of A/blf~"
+T_DAY_HANDWRITTEN = re.compile(r"SO ORDERED,?[ \t]*this[ \t]*([^\n]{0,14}?)[ \t]*day[ \t]*of", _I)
 # an electronic signature: "/s/ I. Leo Glasser, U.S. District Judge"
-T_JUDGE_ESIGN = re.compile(r"/s/[^\n]{0,80}(\n[^\n]{0,80}){0,2}?\b(District|Magistrate|Circuit) Judge", _I)
+T_JUDGE_ESIGN = re.compile(r"(?:/s/|(?<![\w/])s/(?=[A-Z]))[^\n]{0,80}(\n[^\n]{0,80}){0,2}?\b(District|Magistrate|Circuit) Judge", _I)
 T_DAY_BLANK = re.compile(r"(?:SO ORDERED|IT IS SO ORDERED|ORDERED|DATED|Dated|ENTERED|Entered|DONE AND ORDERED)"
                          r"[^\n]{0,40}?day[ \t]*of[ \t_]*,?[ \t_]*(19|20)?[\d_]{0,2}[ \t]*\.?[ \t]*(\n|$)", _I)
 T_BLANK_DAY_SIMPLE = re.compile(r"\bthis[ \t_]*day[ \t]*of[ \t_]*,", _I)
@@ -115,8 +124,12 @@ def text_signals(text: str) -> list[tuple[str, int]]:
         out.append(("text_issued_date", 3))
     elif T_ISSUED_BLANK.search(text):
         out.append(("text_issued_blank", -1))
-    if T_DAY_FILLED.search(text) or T_DAY_NUMBER.search(text):
+    # the dated line under "SO ORDERED" counts once: here, or below as a dated judge signature
+    if T_DAY_FILLED.search(text) or T_DAY_NUMBER.search(text) \
+            or (T_SO_ORDERED_DATED.search(text) and not T_DATED_JUDGE.search(text)):
         out.append(("text_so_ordered_dated", 3))
+    elif any(re.sub(r"[_\s,.]", "", m.group(1)) for m in T_DAY_HANDWRITTEN.finditer(text)):
+        out.append(("text_so_ordered_handwritten_day", 2))
     elif T_DAY_BLANK.search(text) or T_BLANK_DAY_SIMPLE.search(text):
         out.append(("text_so_ordered_blank", -2))
     if T_DATED_JUDGE.search(text):
