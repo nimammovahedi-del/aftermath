@@ -1,0 +1,317 @@
+{
+ "order_id": "ftc-2023009-chargebacks-911",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Chargebacks 911",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Dkt47-2023-11-29-Final%20order.pdf",
+ "source_sha256": "189f361c21328e76b641f82abc347347c64b634264863dbba384bed7d54e0aa4",
+ "source_doc_id": "ccc282dac4-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2023009-chargebacks-911/ccc282dac4-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida, Tampa Division",
+ "docket_numbers": [
+  "8:23-cv-796-MSS-CPT",
+  "8:23-cv-00796-MSS-CPT"
+ ],
+ "catalog_timeline_date": "2023-11-30",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-11-29",
+  "signing": "2023-11-29",
+  "filed": "2023-11-29"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "GLOBAL E-TRADING, LLC, a limited liability company, also d/b/a CHARGEBACKS911",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GARY CARDONE",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MONICA EATON",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants are permanently barred from providing Chargeback Mitigation Services to any Covered Client.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and\nenjoined from:\nA. Providing Chargeback Mitigation Services to any Covered Client;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B-C",
+   "summary": "In providing Chargeback Mitigation Services, Defendants may not submit or assist in submitting documentation they know or should know is misleading, materially inaccurate, or omits relevant material information, including webpage screenshots materially different from what the consumer saw.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "In providing Chargeback Mitigation Services, whether on behalf of themselves or\nothers, submitting, or assisting others in submitting, directly or indirectly, any documentation that\nDefendants know or should know is misleading or materially inaccurate",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Defendants may not engage in or assist prohibited tactics to avoid card-system fraud and risk monitoring, including spreading volume across merchant accounts, splitting transactions, or causing sham transactions such as Microtransactions.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Engaging, or assisting others in engaging, directly or indirectly, in any prohibited\nor unlawful tactics to avoid fraud and risk monitoring programs established by any financial\ninstitution, Acquirer, or the operators of any payment system",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Judgment of $150,000 is entered against Defendants, jointly and severally ($100,000 civil penalty and $50,000 Florida Attorney General fees and costs), payable simultaneously upon Defendants' execution of the Order by wire or certified funds to the Department of Legal Affairs.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "the total final judgment amount consisting of the Penalty Amount and\nthe Fee Amount is $150,000 (the \u201cJudgment Amount\u201d). [...] pay the total Judgment Amount\nsimultaneously upon execution of this Judgment Order by Defendants.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "execution of this Judgment Order by Defendants"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Florida Attorney General",
+   "amount_usd": 150000,
+   "judgment_usd": 150000,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Penalty $100,000 plus attorney's fees and costs $50,000 recorded as one obligation to avoid counting the same sum twice. Payee is the Florida Department of Legal Affairs."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order to both Plaintiffs within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Judgment Order, must submit to\nboth Plaintiffs an acknowledgment of receipt of this Judgment Order sworn under penalty of\nperjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years Corporate Defendant, and each Individual Defendant for businesses they control, deliver a copy of the Order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days, others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendant; Individual Defendants",
+   "quote": "Delivery must occur\nwithin 7 days of entry of this Judgment Order for current personnel. For all others, delivery must\noccur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Each Defendant obtains a signed and dated acknowledgment of receipt of the Order from each person to whom it was delivered, within 30 days.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment\nof receipt of this Judgment Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry each Defendant submits a sworn compliance report to both Plaintiffs covering contact points, businesses, activities, how it complies with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Judgment Order, each Defendant must submit a\ncompliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years each Defendant submits a sworn compliance notice within 14 days of any change in contact point or in entity structure affecting compliance (and Individual Defendants of name, residence or business role).",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Judgment Order, each Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in contact point, entity structure, or Individual Defendant's name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Each Defendant notifies both Plaintiffs of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to both Plaintiffs notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Corporate Defendant (for Chargeback Mitigation Services) and each Individual Defendant (for businesses they control) create records for 5 years and retain each for 5 years: accounting, personnel, compliance records, and data submitted in chargeback disputes.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 5 years after\nentry of the Judgment Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from either Plaintiff, each Defendant submits sworn additional compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of either\nPlaintiff, each Defendant must: submit additional compliance reports or other requested\ninformation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of either Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendants permit Plaintiffs' representatives to communicate directly with each Defendant and to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of Plaintiffs\nto interview any employee or other person affiliated with any Defendant who has agreed to such\nan interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated final judgment in a case brought by the FTC and the Florida Attorney General; judge's dated line 'DONE and ORDERED ... this 29th day of November 2023'. Binds all three defendants. No sunset clause; recordkeeping 5 years. Payments go to the Florida Department of Legal Affairs."
+ }
+}

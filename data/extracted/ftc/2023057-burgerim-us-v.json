@@ -1,0 +1,311 @@
+{
+ "order_id": "ftc-2023057-burgerim-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "BurgerIM, U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/burgerim_default_judgment.pdf",
+ "source_sha256": "7a364d8730b26f8bbcf7fca4f7f2f237f3336175e2b74f86b06d64b94eb3a006",
+ "source_doc_id": "b6ba000d85-default-judgment-and-final-order-for-permanent-i",
+ "text_path": "data/text/ftc/2023057-burgerim-us-v/b6ba000d85-default-judgment-and-final-order-for-permanent-i.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:22-CV-00825-DMG"
+ ],
+ "catalog_timeline_date": "2024-01-19",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-01-19",
+  "signing": "2024-01-19",
+  "filed": "2024-01-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BURGERIM GROUP USA, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BURGERIM GROUP, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Entity Defendants are permanently barred from advertising, marketing, offering or selling any franchise in the United States, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Entity Defendants",
+   "quote": "Entity Defendants are permanently\nrestrained and enjoined from advertising, marketing, promoting, offering for sale, or\nselling, or assisting others in the advertising, marketing, promoting, offering for sale,\nor selling, of any franchise",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Entity Defendants are permanently barred from misrepresenting refund and cancellation terms and, for franchises and business opportunities, income, earnings, purchasers, training, assistance or other material facts.",
+   "category": "prohibition",
+   "who": "Entity Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or\nassisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $7,750,000 is entered against Entity Defendants, jointly and severally, as a civil penalty, payable to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Entity Defendants",
+   "quote": "Judgment in the amount of $7,750,000 is entered in favor of Plaintiff\nagainst Entity Defendants, jointly and severally, as a civil penalty.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 7750000,
+   "judgment_usd": 7750000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline comes from III.C, which covers both payments."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Judgment of $48,476,689 is entered against Entity Defendants, jointly and severally, for consumer redress, payable to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Entity Defendants",
+   "quote": "Judgment in the amount of $48,476,689 is entered in favor of Plaintiff\nagainst Entity Defendants, jointly and severally, for consumer redress.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 48476689,
+   "judgment_usd": 48476689,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline comes from III.C, which covers both payments."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Each Entity Defendant submits a sworn acknowledgment of receipt of the Order to the FTC within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Entity Defendant",
+   "quote": "Each Entity Defendant, within seven (7) days of entry of this Order,\nmust submit to the FTC an acknowledgment of receipt of this Order sworn under\npenalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 20 years Entity Defendants deliver a copy of the Order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days, others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Entity Defendants",
+   "quote": "Delivery must occur within seven (7) days of entry of this Order for\ncurrent personnel.  For all others, delivery must occur before they assume their\nresponsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Quote taken from the page after the 20-year sentence, which spans a page break."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Each Entity Defendant obtains a signed and dated acknowledgment of receipt of the Order from each recipient, within 30 days.",
+   "category": "notice",
+   "who": "Entity Defendants",
+   "quote": "that Entity Defendant must obtain, within 30 days, a signed and\ndated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry each Entity Defendant submits a sworn compliance report covering contact points, businesses, activities, how it complies with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Each Entity Defendant",
+   "quote": "One year after entry of this Order, each Entity Defendant must submit a\ncompliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 20 years each Entity Defendant submits a sworn compliance notice within 14 days of any change in its designated point of contact or in structure affecting compliance.",
+   "category": "notice",
+   "who": "Each Entity Defendant",
+   "quote": "For 20 years after entry of this Order, each Entity Defendant must\nsubmit a compliance notice, sworn under penalty of perjury, within 14 days of any\nchange in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Each Entity Defendant notifies the FTC of any bankruptcy, insolvency or similar proceeding within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Entity Defendant",
+   "quote": "Each Entity Defendant must submit to the FTC notice of the filing of\nany bankruptcy petition, insolvency proceeding, or similar proceeding by or against\nEntity Defendants within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Each Entity Defendant creates specified records for 20 years after entry and retains each for 5 years: accounting, personnel, complaints and refund requests, compliance records, advertisements.",
+   "category": "recordkeeping",
+   "who": "Entity Defendants",
+   "quote": "Entity Defendants must create certain\nrecords for 20 years after entry of the Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from the FTC or Plaintiff, each Entity Defendant submits sworn additional reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Each Entity Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe FTC or Plaintiff, each Entity Defendant must:  submit additional compliance\nreports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the FTC or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Entity Defendants permit FTC and Plaintiff representatives to communicate directly with them and to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Entity Defendants",
+   "quote": "Entity Defendants must permit\nrepresentatives of the FTC and Plaintiff to interview any employee or other person\naffiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Default judgment binding only the Entity Defendants (Burgerim Group USA, Inc. and Burgerim Group, Inc.); Oren Loni is covered by a separate earlier order (ftc-2023057-burgerim-us-v--oren-loni), so he is not listed as a respondent here. Judge's dated line 'DATED: January 19, 2024'. No sunset clause."
+ }
+}

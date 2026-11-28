@@ -1,0 +1,144 @@
+{
+ "order_id": "ftc-rhinelander-auto--rhinelander-auto-center-inc-and-rhinelan",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Rhinelander Auto",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/17-ConsentJudgmentEnteredastoRACandRMC.pdf",
+ "source_sha256": "9083c0765d867e2ff47ebc6bc39b6e2e4b367d54f89974176ce4396d71dc97ec",
+ "source_doc_id": "797c90e5c9-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/rhinelander-auto/797c90e5c9-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-11-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of Wisconsin",
+ "docket_numbers": [
+  "3:23-cv-00737-wmc"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-11-06",
+  "signing": null,
+  "filed": "2023-11-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RHINELANDER AUTO CENTER, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WI",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RHINELANDER MOTOR COMPANY",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WI",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Before submitting articles of dissolution to the State of Wisconsin, Settling Defendants must satisfy the monetary judgment in Section II.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Prior to submitting the articles of dissolution to the State of Wisconsin, Settling",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "The rest of Section I (dissolution terms and any proof-of-dissolution deadline) is on a page of the text file that is unreadable glyph codes, so only this readable sentence is extracted and no deadline is recorded."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Settling Defendants must pay $100,000 within 7 days of entry, from funds their counsel holds in escrow, against a $100,000 joint and several judgment.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Such payment must be made within seven (7) days of entry ofthis Order by electronic fund transfer in",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 100000,
+   "judgment_usd": 100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment is entered in II.A in favor of the Plaintiffs (FTC and State of Wisconsin); II.B orders the same sum paid; recorded once."
+  },
+  {
+   "clause": "IV",
+   "summary": "Settling Defendants must provide customer redress information the Plaintiffs request in writing within 14 days; the duty survives dissolution.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "information related to redress, Settling Defendants must provide it, in the form prescribed by",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a written request from a representative of Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "The start of Section IV is on an unreadable page of the text file; only the end of the clause is quoted."
+  },
+  {
+   "clause": "V",
+   "summary": "Settling Defendants must cooperate fully with the Plaintiffs and the Commission, give truthful information and testimony, and cause personnel to appear when requested on 5 days written notice or other reasonable notice; the duty survives dissolution.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 7 days of entry, each Settling Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "within seven (7) days of entry ofthis Order, Settling",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binding only Rhinelander Auto Center, Inc. and Rhinelander Motor Company (Settling Defendants; covers_only_some_parties true); the other defendants are covered by a separate order. Plaintiffs are the FTC and the State of Wisconsin. Entered: text prints 'Entered this 6th day of November, 2023'; header shows filed 11/06/23. Pages 2, 4 and 6 of the text file are unreadable glyph codes: the findings, the rest of Section I (dissolution), the start of Section IV (customer information) and Section III onward on page 6 could not be read, so obligations there are missing or partial; a reviewer should re-extract those from the PDF. The order provides for dissolution of the corporate entities, and says Sections IV and V survive dissolution. No sunset clause found in readable text."
+ }
+}

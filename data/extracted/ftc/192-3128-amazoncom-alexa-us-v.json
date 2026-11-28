@@ -1,0 +1,459 @@
+{
+ "order_id": "ftc-192-3128-amazoncom-alexa-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Amazon.com (Alexa), U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/1923128amazonalexaorderfiled.pdf",
+ "source_sha256": "0e17c6478564ec59a33bdcba766f5c1e56e2ec58e5bc6c2f20cb1c2b18ee4adf",
+ "source_doc_id": "779458508a-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/192-3128-amazoncom-alexa-us-v/779458508a-stipulated-order-for-permanent-injunction-civil.txt",
+ "catalog_timeline_date": "2023-07-19",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Washington",
+ "docket_numbers": [
+  "2:23-cv-00811-TL"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-07-19",
+  "signing": null,
+  "filed": "2023-07-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "AMAZON.COM, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AMAZON.COM SERVICES LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Within 6 months of entry, Defendants must implement a process to identify Inactive Alexa Child Profiles, consistent with COPPA retention and deletion requirements.",
+   "category": "affirmative_act",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "shall, within six (6) months ofentry ofthis Order, implement a process to identify Inactive Alexa Child Profiles; and",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "After identifying an Inactive Alexa Child Profile, Defendants must delete the child's Personal Information associated with it within 90 days, unless a Parent asks that it be retained or the profile becomes active again.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall delete any Personal Information collected from a Child associated with that Inactive Alexa Child Profile within 90 days, unless the Parent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "identification of an Inactive Alexa Child Profile"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those in active concert are permanently barred from misrepresenting how Alexa geolocation and voice information is retained, limited, accessed, deleted, or controlled by consumers and parents.",
+   "category": "prohibition",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Defendants must delete Alexa App Geolocation Information and Voice Information collected from a consumer when the consumer requests deletion through a mechanism Defendants provide.",
+   "category": "affirmative_act",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "Delete all Alexa App Geolocation Information and Voice Information collected from a consumer where the consumer has requested that any Defendant delete such information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants must delete Personal Information collected by Alexa from a Child when the Child's Parent requests deletion through a mechanism Defendants provide.",
+   "category": "affirmative_act",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "Delete all Personal Information collected by Alexa from a Child where the Child's Parent has requested that any Defendant delete such information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "After processing a deletion under Sections I, IV(A) and IV(B), Defendant may not use that information to create or improve any Data Product; use of Data Products created earlier is not limited.",
+   "category": "prohibition",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "Defendant shall not subsequently use such information for the creation or improvement of any Data Product.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 90 days of entry, document, adhere to, and publicly provide retention and deletion disclosures for geolocation information (linked at the permission prompt) and for voice information (in the Alexa FAQs).",
+   "category": "affirmative_act",
+   "who": "Defendants and those in active concert or participation with them",
+   "quote": "must, within ninety (90) days ofentry ofthis order, document, adhere to, and make publicly available:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "On or before 30 days after entry, Amazon must post links to the Exhibit A Notice in the Alexa FAQs and on the Amazon Parent Dashboard home page for six months after the effective date.",
+   "category": "affirmative_act",
+   "who": "Defendant Amazon",
+   "quote": "on or before thirty (30) days after the date ofthe entry ofthis Order, Defendant Amazon must:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "effective",
+    "amount": 6,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order refers to 'effective date' without defining it separately."
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 90 days of entry and for 20 years thereafter, establish, implement and maintain a comprehensive privacy program protecting Alexa App Geolocation Information, with written documentation, risk assessments, safeguards, training and annual evaluation.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "must, within ninety (90) days ofentry ofthis order and for a period oftwenty (20) years thereafter, establish, implement, and thereafter maintain",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Cross-references in the program text point to 'Provision VII.D' for what is Section VI.D; read as the Program's risk-assessment provision."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry and annually for 10 years, provide the Commission a certification from a Vice President that Defendants have implemented the Order and are aware of no uncorrected or undisclosed material noncompliance.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after the entry date ofthis Order, and each year thereafter for ten (10) years after the entry date ofthis Order, provide the Commission with a certification",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Source heading is 'VD. CERTIFICATIONS' (OCR for VII)."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Civil penalty judgment of $25,000,000 is entered against Defendants; they pay it to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within seven (7) days ofentry ofthis Order by electronic fund transfer in accordance with instructions provided by a representative ofPlaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 25000000,
+   "judgment_usd": 25000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 10 days after the effective date, Defendants must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants, within ten (10) days after the effective date ofthis Order, must submit to the Commission an acknowledgment ofreceipt ofthis Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order refers to 'effective date' without defining it separately."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, deliver a copy of the Order to principals and officers of the Alexa business, managers responsible for deletion, and successor entities: within 10 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "For ten (10) years after entry ofthis Order, Defendants must deliver a copy ofthis Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Ten-day deadline applies to current personnel."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact points, relevant businesses, activities, how Defendants comply with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry ofthis Order, Defendants must submit a compliance report, sworn under penalty ofperjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in designated points of contact or in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For ten (10) years after entry of this Order, Defendants must submit a compliance notice, sworn under penalty ofperjury, within fourteen ( 14) days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Defendants must notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against them.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants must submit to the Commission notice ofthe filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendants within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "For 10 years after entry, create and retain for 5 years records of personnel responsible for deletion, complaints, deletion requests and responses, compliance, and unique marketing materials.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for ten (10) years after entry ofthe Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 30 days of a written request, submit sworn compliance reports or information and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within thirty (30) days ofreceipt of a written request from a representative ofthe Commission or Plaintiff, Defendants must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Defendants must permit the Commission and Plaintiff to communicate directly with them and to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Commission and Plaintiff to interview any employee or other person affiliated with Defendants who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Plaintiff is the United States on FTC referral. Caption names Amazon.com, Inc. and Amazon.com Services LLC, but the Definitions define 'Defendants' as Amazon.com, Inc., 'Amazon Digital Services LLC' and 'A2Z Development Center, Inc.'; respondents follow the caption. Judge Tana Lin's 'SO ORDERED this 19th day of July, 2023' is printed; header shows Filed 07/19/23. Text is OCR with words run together ('ofentry'); quotes copied as in the text file. A second proposed-order file in the folder was not used. No sunset clause."
+ }
+}
