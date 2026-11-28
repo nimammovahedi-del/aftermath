@@ -60,7 +60,7 @@ _I = re.I
 
 # label signals ---------------------------------------------------------------
 L_PROPOSED = re.compile(r"[\[(]\s*proposed\s*[\])]|\bproposed\b", _I)
-L_STIPULATION = re.compile(r"^stipulation\b(?!\s+(signed|and final judgment))", _I)
+L_STIPULATION = re.compile(r"^(joint )?stipulation\b(?!\s+(signed|and final judgment))", _I)
 L_EXHIBIT = re.compile(r"\b(exhibit|attachment)\b", _I)
 L_ENTERED = re.compile(r"\(entered\)|\bas entered\b|\bentered\b(?! into)|as approved by|signed by (the )?(court|judge)"
                        r"|\bsigned\b", _I)
@@ -200,6 +200,16 @@ def same_instrument(a: str, b: str, threshold: float = 0.6) -> bool:
     return len(ca & cb) / len(ca | cb) >= threshold
 
 
+def same_parties(a: str, b: str, threshold: float = 0.7) -> bool:
+    """Party keys that name the same defendants ("Antonio Lia" / "Antonio “Tony” Lia")."""
+    if a == b:
+        return True
+    sa, sb = set(a.split()), set(b.split())
+    if not sa or not sb:
+        return False
+    return len(sa & sb) / len(sa | sb) >= threshold
+
+
 def short_slug(s: str, n: int = 40) -> str:
     s = re.sub(r"\b(defendants?|respondents?|relief)\b", " ", (s or "").lower())
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -304,9 +314,11 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
         pk = parties_key(parties_note(d["label"]))
         key = None
         for k, members in groups.items():
-            if k.split("|")[0] != pk:
+            if not same_parties(k.split("|")[0], pk):
                 continue
-            if forum == "administrative" or any(same_instrument(d["label"], m["label"]) for m in members):
+            pk = k.split("|")[0]
+            # a named party group is one instrument; whole-case labels also need a similar label
+            if forum == "administrative" or pk or any(same_instrument(d["label"], m["label"]) for m in members):
                 key = k
                 break
         if key is None:
@@ -372,7 +384,7 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
 
         def applies(x):
             k = parties_key(parties_note(x["label"]))
-            return not k or k == p["pk"] or len(picked) == 1
+            return not k or same_parties(k, p["pk"]) or len(picked) == 1
         my_mods = [m for m in mods if applies(m)]
         rows.append({
             "order_id": oid,

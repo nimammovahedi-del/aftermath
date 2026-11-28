@@ -55,7 +55,7 @@ MODIFICATION = _R(r"order (modifying|reopening|setting aside|vacating|granting (
                   r"|partially modifying")
 INTERIM = _R(r"order\s*to\s*(hold\s+separate|maintain\s+assets)|\bhold separate (order|agreement)\b"
              r"|\binterim order\b")
-STIPULATION_FOR_ENTRY = _R(r"^stipulation (as to|for|regarding|re:?) (the )?entry of\b")
+STIPULATION_FOR_ENTRY = _R(r"^(joint )?stipulation (as to|for|regarding|re:?|on|to) (the )?(entry of|enter|entry|order|final order|proposed)\b")
 PETITION = _R(r"\b(petition|request|application)\b.*\b(reopen|modif|set aside|vacate|terminat)")
 COMPLAINT = _R(r"\bcomplaint\b")
 ORDERISH = _R(r"\b(order|judgment|decree|injunction)\b")
@@ -64,7 +64,8 @@ PROPOSED = _R(r"agreement containing (a )?consent|\[proposed\]|\bproposed\b.*\b(
 ORDER = _R(r"decision\s*and\s*order|final order|\bstipulated\b.*\b(order|judgment)\b|consent decree"
            r"|final judgment|\bjudgment\b|permanent injunction|consent order|order to cease and desist"
            r"|cease and desist order|\border\b.*\b(for|of) (civil penalt|permanent|monetary|equitable|settlement)"
-           r"|modified decision and order|^order$|^decision$|settlement order|\border (approving|entering)\b")
+           r"|modified decision and order|^order$|^decision$|settlement order|\border (approving|entering)\b"
+           r"|stipulation signed by")
 
 
 LEADING_COMPLAINT = _R(r"^(\[proposed\] )?(plaintiff\S* (federal trade commission\S* )?)?"
