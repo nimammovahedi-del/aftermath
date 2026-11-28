@@ -47,6 +47,8 @@ def is_texty(ctype: str, body: bytes) -> bool:
 
 
 def run(fetcher: Fetcher, name: str, items: list[dict], out_root: str, log=print) -> dict:
+    """Items may set "save": false to keep only the summary (pages under someone else's
+    licence, read once in the Actions log or locally, should not be committed)."""
     robots = Robots(fetcher)
     out_dir = os.path.join(out_root, name)
     os.makedirs(out_dir, exist_ok=True)
@@ -80,7 +82,7 @@ def run(fetcher: Fetcher, name: str, items: list[dict], out_root: str, log=print
                    fetched_at=r.fetched_at,
                    headers={k.lower(): v for k, v in r.headers.items() if k.lower() in KEEP_HEADERS})
         bodies[it["name"]] = r.body
-        if is_texty(ctype, r.body):
+        if is_texty(ctype, r.body) and it.get("save", True):
             body = r.body[:MAX_BODY]
             rec["saved_bytes"] = len(body)
             with open(os.path.join(out_dir, it["name"] + ".body"), "wb") as f:
