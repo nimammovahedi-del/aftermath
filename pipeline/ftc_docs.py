@@ -183,8 +183,10 @@ def extract_pdf_text(data: bytes) -> tuple[list[str], str | None]:
 
 def extract_html_text(data: bytes) -> str:
     """Plain text of an HTML order page (older orders were posted as .htm). Scripts and styles dropped."""
-    from .ftc_common import soup
-    doc = soup(data)
+    from bs4 import BeautifulSoup, UnicodeDammit
+    # old ftc.gov pages are windows-1252 ("\xa7 228" must not become a replacement character)
+    ud = UnicodeDammit(data, ["utf-8", "windows-1252"], is_html=True)
+    doc = BeautifulSoup(ud.unicode_markup or data.decode("windows-1252", errors="replace"), "html.parser")
     for t in doc(["script", "style", "noscript", "head"]):
         t.decompose()
     for br in doc.find_all("br"):

@@ -402,3 +402,4 @@ def test_extract_html_text():
     assert t.startswith("STIPULATED FINAL JUDGMENT\n")
     assert "IT IS ORDERED that Defendants shall not\nmisrepresent." in t
     assert t.endswith("SO ORDERED this 5th day of October, 1999.\n")
+    assert "47 U.S.C. \u00a7 228(c)" in extract_html_text(b"<html><body><p>47 U.S.C. \xa7 228(c)</p></body></html>")
