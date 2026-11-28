@@ -1,0 +1,21 @@
+{
+ "slug":"122-3253-att-mobility-llc-mobile-data-service",
+ "answer_key_count":26,
+ "extracted_count":22,
+ "matched":22,
+ "missed":[
+  {"clause":"III.B.6","what":"Defendant must provide redress to each Eligible Consumer it cannot credit by bill credit, using the Section III.C procedures","severity":"minor"},
+  {"clause":"III.C.8","what":"Explanation of refund (Exhibit B) must be enclosed with each check","severity":"minor"},
+  {"clause":"III.C.9","what":"Uncashed redress checks expire after 90 days and funds go back to the Settlement Fund","severity":"minor"},
+  {"clause":"III.H.3","what":"Defendant must not share personally identifiable subscriber information with the FTC, aggregate form only (restriction on redress-report data)","severity":"minor"}
+ ],
+ "spurious":[],
+ "errors":[
+  {"clause":"III.G","field":"summary","problem":"Clause id is wrong. Sequence is A-F, then a garbled 'C.' (=G, payments by wire), then 'I.' (=H, Redress Reporting). The reporting duty is III.H.","should_be":"III.H","severity":"minor"},
+  {"clause":"II.B","field":"amount_usd","problem":"Same $60,000,000 is listed on II.A (judgment) and II.B (deposit); amount is counted twice. Also the 10-day proof-of-deposit is a separate deadline merged into the 7-day deposit duty. The deposit figure in the text is garbled ($lS0,000,0(l(l) and the reader inferred 60M from the redress shares, which is sound but unverifiable from the text.","should_be":"keep, but note it is the same money as II.A; arguably split proof (10 days)","severity":"minor"},
+  {"clause":"III.D","field":"duration","problem":"Duty lasts until 120 days after last redress check is sent; duration is null, only in summary","should_be":"duration with event anchor, or note","severity":"minor"}
+ ],
+ "tone_problems":[],
+ "order_level_notes":"Court order signed 3 Dec 2019 (judge line), file-stamped 12/04/19; is_proposed_or_unsigned=false is right; entry anchor from the page stamp is defensible. No sunset clause: term null correct. Single defendant AT&T Mobility LLC. Text is heavily garbled OCR; reader's lowered confidence is appropriate. Dollar splits ($7.5M+$29.7M+$6.3M+$16.5M=$60M) reconcile.",
+ "overall":"publishable_after_minor_fixes"
+}

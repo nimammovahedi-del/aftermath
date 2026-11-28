@@ -1,0 +1,33 @@
+{
+ "answer_key_count": 13,
+ "extracted_count": 12,
+ "matched": 12,
+ "missed": [
+  {
+   "clause": "VI.C",
+   "what": "Separate duty to obtain signed acknowledgments within 30 days was merged into VI.B (different deadline from VI.B)",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "VI.B-C",
+   "field": "deadline",
+   "problem": "two duties with different deadlines (7 days for current personnel; 30 days for signed acknowledgments) merged into one with only the 7-day deadline in the field",
+   "should_be": "Split VI.B and VI.C per rule 1",
+   "severity": "minor"
+  },
+  {
+   "clause": "order",
+   "field": "flags",
+   "problem": "forum is 'federal'; allowed value is 'federal_court'",
+   "should_be": "federal_court",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "Source is one word per line; all numbers checked against the text: 7 days, 3 years, 30 days, one year, 10 years, 14 days, 5 years, 14 days. No judge signature or SO ORDERED; entry 2019-07-15 comes from the Filed header (defensible). Defendant signed June 2, 2019 (could be signing date; left null, defensible). No sunset, correctly null. IV confidentiality-of-participant-data duty folded into the recordkeeping obligation; defensible. VIII duration (10 years create, 5 years retain) is accurate.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "132-3009-x150016-gerber-products-co-doing-business-nestle-nutrition-et-al"
+}

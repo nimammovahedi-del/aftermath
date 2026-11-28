@@ -44,7 +44,7 @@ def test_status_is_neutral_and_never_guesses():
 
 
 def test_schema_validator():
-    good = {"order_id": "ftc-c4842", "record_type": "order", "agency": "FTC", "title": "t",
+    good = {"order_id": "ftc-c4842", "record_type": "order", "forum": "administrative", "agency": "FTC", "title": "t",
             "source_url": "u", "source_sha256": "h", "respondents": [{"name_as_written": "X Inc."}],
             "obligations": [{"clause": "II.A", "summary": "s", "category": "affirmative_act",
                              "quote": "q", "who": "Respondent",
@@ -53,3 +53,14 @@ def test_schema_validator():
     bad = {**good, "obligations": [{**good["obligations"][0], "category": "nope",
                                     "deadline": {"anchor": "issuance", "unit": "days"}}]}
     assert len(schema.validate(bad)) == 2
+
+
+def test_schema_v2_rules():
+    base = {"order_id": "x", "record_type": "order", "forum": "federal", "agency": "FTC", "title": "t",
+            "source_url": "u", "source_sha256": "h", "respondents": [{"name_as_written": "X"}],
+            "obligations": [{"clause": "I", "summary": "s", "category": "payment", "quote": "q", "who": "D",
+                             "amount_usd": 594987.9,
+                             "duration": {"anchor": "event", "event": "Effective Date", "until_event": True}}]}
+    errs = schema.validate(base)
+    assert any("bad forum" in e for e in errs) and any("judgment_usd" in e for e in errs) and len(errs) == 2
+    assert clocks.resolve({"anchor": "event", "event": "x", "until_event": True}, {"event": "2020-01-01"}) is None

@@ -1,0 +1,19 @@
+{
+ "slug":"022-3171-ameridebt-inc",
+ "answer_key_count":24,
+ "extracted_count":23,
+ "matched":23,
+ "missed":[
+  {"clause":"III.F","what":"Defendants relinquish all dominion, control and title to Receivership Property and funds paid, and must make no claim for return of the funds","severity":"minor"},
+  {"clause":"III.C.3","what":"If the III.B conditions are not met, Pukke shall not oppose an FTC motion to appoint a trustee in his bankruptcy case (conditional duty)","severity":"minor"}
+ ],
+ "spurious":[],
+ "errors":[
+  {"clause":"III.A","field":"amount_usd","problem":"amount_usd=35,000,000 with suspended=true can read as if defendants owe $35M. Text: judgment $172M is suspended if III.B conditions are met (assign Receivership Property); the FTC accepts $35M from Receiver's Net Monies only as a ceiling; any excess goes to the bankruptcy estate. If conditions are not met, $172M is owed. The $35M is a cap on what the FTC takes from liquidation, not a sum defendants must pay. Summary does say 'capped', so defensible under rule 4.","should_be":"Defensible; consider making clear in summary that $35M is a cap on receivership proceeds, full $172M restored if conditions unmet","severity":"minor"},
+  {"clause":"XIV","field":"deadline","problem":"Distribution duty merges items with different deadlines: delivery within 5 days of service for current personnel (XIV.A, B), before start / 1 business day before start for new personnel, before engaging for XIV.C; signed acknowledgments within 30 days (XIV.D). Only the 30 days is in the summary; deadline field is null. Rule 1 says not to merge duties with different deadlines.","should_be":"deadline 5 days (service) for current personnel; 30 days for acknowledgments, or split XIV.D","severity":"minor"},
+  {"clause":"III.B.1.proviso","field":"deadline","problem":"Deadline is the earlier of 10 days before sale closing or 180 days after entry; the field carries only the 180 days (disclosed in notes). Also the clause id 'III.B.1.proviso' is nonstandard.","should_be":"keep 180 days entry with note; acceptable","severity":"minor"}
+ ],
+ "tone_problems":[],
+ "order_level_notes":"Dated: line blank and judge signature line blank, so is_proposed_or_unsigned=true and null anchor dates are correct per rule 6 (the per-clause 'entry' anchors will therefore not resolve to dates). covers_only_some_parties=true correct: settles only DebtWorks and Pukke; AmeriDebt and relief defendant Pamela Pukke not covered. No sunset clause; term null correct. Receiver duties (IX), third-party stays (XIX), FTC redress program omitted correctly. Respondent names correct (state/address null: none stated). Dir also contains two small separate docs (Pamela Pukke judgment, another) not in scope. Judgment of $172M, 10-day turnover, 3 business days, 180-day report, 5/8-year periods all verified against text.",
+ "overall":"publishable_after_minor_fixes"
+}

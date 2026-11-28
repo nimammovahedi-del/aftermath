@@ -1,0 +1,40 @@
+{
+ "answer_key_count": 5,
+ "extracted_count": 4,
+ "matched": 4,
+ "missed": [
+  {
+   "clause": "I.H",
+   "what": "Defendants acknowledge their taxpayer identification numbers may be used to collect/report delinquent amounts",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "order",
+   "field": "flags",
+   "problem": "forum is 'federal'; allowed value is 'federal_court'",
+   "should_be": "federal_court",
+   "severity": "minor"
+  },
+  {
+   "clause": "order",
+   "field": "flags",
+   "problem": "covers_only_some_parties false although the order resolves only 'remaining Defendants'; Persis and Edward Dantuma (and Persis not liable) are not bound, and Dries is both",
+   "should_be": "true, with explanation in extraction.notes (rule 13)",
+   "severity": "minor"
+  },
+  {
+   "clause": "I.E",
+   "field": "category",
+   "problem": "relinquishing rights in transferred assets classed affirmative_act",
+   "should_be": "prohibition or payment-related; borderline",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "Payment obligation I.A-D handled well: full $14,474,878 in notes, $191,219 already paid, remainder suspended, amount_usd 0 is defensible. Judge's SO ORDERED line is blank but the page header says Filed 05/25/22 and a '25th May' stamp appears; entry 2022-05-25 is defensible, though is_proposed false is a judgment call. Signature pages garbled OCR, not material. II.C and II.D (agency rights; consumer reporting agencies) correctly excluded. No sunset.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "082-3055-publishers-business-services-inc-et-al"
+}
