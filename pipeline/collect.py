@@ -19,6 +19,7 @@ Trigger file fields:
   kinds    for "docs": document kinds to download
   year_from, year_to, text_year_from  for "doj_decrees" (pipeline/fr_doj.py)
   texts    for "cpr": how many recent agreement files to download and extract
+  doj_only for "cpr": only the justice.gov press release cross-check
   stages   for stage "multi": a list of stage objects run one after another
   note     free text, ignored (change it to force a new run)
 """
@@ -88,7 +89,7 @@ def run_stage(p: dict, trigger_path: str) -> int:
             args.append("--refresh")
         return fr_doj.main(args)
     if stage == "cpr":
-        return cpr.main(["--minutes", minutes, "--texts", str(p.get("texts", 30))])
+        return cpr.main(["--minutes", minutes, "--texts", str(p.get("texts", 30))] + (["--doj-only"] if p.get("doj_only") else []))
     print(f"unknown stage {stage!r}")
     return 2
 

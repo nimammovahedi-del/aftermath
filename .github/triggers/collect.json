@@ -1,9 +1,6 @@
 {
- "stage": "probe",
- "name": "packs-2",
+ "stage": "cpr",
+ "doj_only": true,
  "minutes": 5,
- "note": "read justice.gov robots.txt: the cpr stage found the press release API disallowed",
- "urls": [
-  {"name": "doj_robots", "url": "https://www.justice.gov/robots.txt"}
- ]
+ "note": "DOJ press release API cross-check only, at the robots.txt crawl delay of 10 s"
 }

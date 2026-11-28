@@ -82,3 +82,15 @@ def test_run_end_to_end_with_fake_network(tmp_path, monkeypatch):
     xc = json.load(open(tmp_path / "sources/cpr/doj_press_crosscheck.json"))
     assert xc["match"]["found_in_titles"] == 1
     assert set(xc["queries"]) == set(cpr.DOJ_QUERIES)
+
+
+def test_doj_crosscheck_respects_unreadable_robots(tmp_path, monkeypatch):
+    monkeypatch.setattr(cpr, "DATA_DIR", str(tmp_path))
+    net = FakeNet({"https://www.justice.gov/robots.txt": (403, b"challenge", {})})
+    f = Fetcher(cache_dir=str(tmp_path / "c"), opener=net, sleep=lambda s: None, log=lambda *a: None)
+    from pipeline.fetch import Robots
+    res = cpr.run_doj(f, Robots(f), [], log=lambda *a: None)
+    assert all("api" not in c for c in net.calls)
+    xc = json.load(open(tmp_path / "sources/cpr/doj_press_crosscheck.json"))
+    assert xc["robots_status"] == 403 and "error" in xc["queries"]
+    assert res["found_in_titles"] == 0
