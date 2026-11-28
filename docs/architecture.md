@@ -9,6 +9,12 @@
 6. **Evidence.** Later agency pages, Federal Register notices and filings are matched to obligations.
 7. **Build.** A static site and the `/exports/v1/` snapshot are written to `dist/` and deployed to Cloudflare static assets.
 
+## FTC collection files
+- `data/sources/ftc/cases.jsonl` index of every case; `cases/<slug>.json` one parsed case page with its timeline.
+- `data/sources/ftc/docs.jsonl` downloaded documents (kinds order, order_modification, proposed_order, petition, interim_order) with sha256 and text path; PDFs are not committed.
+- `data/sources/ftc/orders.jsonl` (`python3 -m pipeline.ftc_orders`) one row per operative order instrument, with status `entered | proposed | unknown`, the scored signals behind it, and links to modifications, petitions and interim orders. See the module docstring for the rules.
+- `data/batches/ftc/batch-NNNN.json` (`python3 -m pipeline.make_batches`) reading batches for model readers.
+
 ## Objects
 `order`, `obligation`, `event`, `evidence`, plus respondents carried as written. Company matching belongs to the Priors lane.
 
