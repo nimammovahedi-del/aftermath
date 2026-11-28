@@ -1,0 +1,466 @@
+{
+ "order_id": "ftc-101-0006-cardinal-health-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cardinal Health, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/150415cardinalorder.pdf",
+ "source_sha256": "a4a5edafbfdb2879559f30086404da372ea3ee2a13608e916507f339c1840361",
+ "source_doc_id": "c0933a8836-final-order-and-stipulated-permanent-injunction",
+ "text_path": "data/text/ftc/101-0006-cardinal-health-inc/c0933a8836-final-order-and-stipulated-permanent-injunction.txt",
+ "forum": "federal_court",
+ "court": "United States District Court (S.D.N.Y.)",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "Unless this Court grants an extension, this Final Order shall expire ten (1 0) years from the date of its entry."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Defendant Cardinal Health, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "OH",
+   "address": "7000 Cardinal Place, Dublin, OH 43017",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "III.A",
+   "summary": "Cardinal may not be party to more than one exclusive distribution agreement for radiopharmaceuticals or inputs with common uses, imaging targets or chemical equivalence.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall not enter into, participate in, implement, or continue any Exclusive Agreement if, by so doing, Defendant Cardinal would simultaneously be a party to more than one Exclusive Agreement",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B.1",
+   "summary": "Within 60 days after entry, as part of its compliance report, Cardinal must give the Commission a copy or description of all existing exclusive agreements.",
+   "category": "reporting",
+   "who": "Defendant Cardinal",
+   "quote": "within sixty (60) days after entry of this Final Order as part of its compliance report, a copy or description of any and all Exclusive Agreements in existence",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B.2",
+   "summary": "Cardinal must give written notice 30 days before entering or renewing any exclusive agreement, and wait a further 30 days if the Commission requests more time.",
+   "category": "notice",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall not enter into or renew any Exclusive Agreement until thirty (30) days after such request is made.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due 30 days before entering into or renewing an Exclusive Agreement; notice contents listed in III.B.2.b."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Cardinal may not condition purchases on a manufacturer's sales to other distributors, coerce manufacturers, or retaliate against them for selling to other distributors.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall not directly or indirectly, or through any corporate or other device, in connection with the actual or potential purchase, sale, or distribution of any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 90 days after the order becomes final, Cardinal must terminate, waive or modify any manufacturer arrangement inconsistent with the order.",
+   "category": "affirmative_act",
+   "who": "Defendant Cardinal",
+   "quote": "Within ninety (90) days after the date this Final Order becomes final, Defendant Cardinal",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote taken from the start of the sentence because the OCR of the following words is garbled."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within ten days, Cardinal must notify each customer in the Contract Areas, using the Exhibit A form, of its right to terminate its customer contracts.",
+   "category": "notice",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall, within ten (1 0) days after the date of the Final Order, notify each Customer in the Contract Areas of such Customer's right to terminate",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Cardinal must terminate a customer's contract within 30 days of its request; the right to terminate lasts 36 months from entry and covers contracts in effect or entered into during the first 24 months.",
+   "category": "affirmative_act",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall terminate Customer Contract(s) within thirty (30) days of receiving a Customer's request to terminate.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 36,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of a customer's request to terminate."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Customers may terminate without penalty or early termination fee, and Cardinal may not treat a termination request as a basis for a breach claim.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "The Customer's right to terminate its Customer Contracts, or any portion thereof, shall be without penalty, charge or any form of early termination fee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 36,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "For 24 months after entry, Cardinal must waive and not enforce sole-source provisions in GPO contracts for members' facilities in the Contract Areas.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall waive enforcement of, and shall not enforce, any provision(s) in its contracts with group purchasing organizations",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 24,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Cardinal may not prevent, restrict or interfere with any distributor's ability to contract with a GPO to supply GPO members in the Contract Areas.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall take no action to prevent, restrict, limit, or interfere in any way with the ability of any Distributor",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "For ten years from entry, Cardinal must give the Plaintiff advance written notice (HSR-form based, at least 30 days before closing) before acquiring any interest in a Nuclear Pharmacy within 60 miles of one it operates.",
+   "category": "notice",
+   "who": "Defendant Cardinal",
+   "quote": "For a period commencing on the date of entry ofthis Final Order and continuing for ten (1 0) years, Defendant Cardinal shall not, without providing advance",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notification due at least 30 days prior to consummating the transaction."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 90 days of entry, Cardinal must establish an antitrust compliance program for its US Nuclear Pharmacy Services business.",
+   "category": "affirmative_act",
+   "who": "Defendant Cardinal",
+   "quote": "Within ninety (90) days of entry of this Final Order, establish an antitrust compliance program for its Nuclear Pharmacy Services business in the United States",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For the duration of the order, Cardinal must maintain the compliance program, with a compliance officer, annual and new-hire training, confidential reporting, discipline and records of compliance.",
+   "category": "affirmative_act",
+   "who": "Defendant Cardinal",
+   "quote": "For the duration of this Final Order, maintain an antitrust compliance program under this Paragraph VII",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Training at least annually for Covered Employees, first within 60 days after the program is established, and within 30 days after a person becomes a Covered Employee. Program records are required (VII.B.5)."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Within three days of entry, Cardinal must pay $26.8 million to the Plaintiff as disgorgement and redress.",
+   "category": "payment",
+   "who": "Defendant Cardinal",
+   "quote": "Not later than three (3) days after entry of this Final Order, Defendant Cardinal shall pay to the Plaintiff a sum equal to $26,800,000",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 26800000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Within one day of the Monitor's appointment, Cardinal must sign an agreement conferring on the Monitor the rights and powers needed to monitor compliance with Paragraph V.",
+   "category": "cooperation",
+   "who": "Defendant Cardinal",
+   "quote": "Not later than one (1) day after appointment of the Monitor, Defendant Cardinal shall execute an agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: appointment of the Monitor, which the Commission is to appoint within ten days after entry."
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Cardinal must give the Monitor full access to personnel, records and facilities, cooperate, not impede the Monitor, and bear the Monitor's costs; the Monitor serves 36 months from entry.",
+   "category": "cooperation",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall cooperate with any reasonable request of the Monitor and shall take no action to interfere with or impede the Monitor's ability",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 36,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For five years from signing, Cardinal may not file objections or negative comments with regulators about an application to establish or acquire a Nuclear Pharmacy in the Contract Areas.",
+   "category": "prohibition",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall not file, formally or informally, directly or indirectly, with any local, state, or federal regulatory or licensing entity any objections to, or negative comments about",
+   "deadline": null,
+   "duration": {
+    "anchor": "signing",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.i-ii",
+   "summary": "Cardinal must send the Commission any regulator request for comments within ten days of receipt and its response within five days of submission.",
+   "category": "reporting",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall submit to the Commission (i) the request for comments from the local, state, or federal regulatory or licensing entity within (10) days of its receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of a regulator's request for comments; the response copy is due within 5 days of its submission."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 60 days after the order becomes final, and 60 days thereafter, Cardinal must file a verified compliance report with specified contents.",
+   "category": "reporting",
+   "who": "Defendant Cardinal",
+   "quote": "Within sixty (60) days after the date this Final Order becomes final, and sixty (60) days thereafter, Defendant Cardinal shall submit to the Commission a verified written report",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Two reports: at 60 days and a further 60 days thereafter."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "One year after the order becomes final, annually for the next nine years, and when the Commission requires, Cardinal must file a verified compliance report.",
+   "category": "reporting",
+   "who": "Defendant Cardinal",
+   "quote": "One (1) year after the date this Final Order becomes final, and annually for the following nine (9) years on the anniversary of the date this Final Order becomes final",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Cardinal must notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Defendant Cardinal",
+   "quote": "Defendant Cardinal shall notify the Commission at least thirty (30) days prior to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due 30 days before the proposed change."
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request, Cardinal must permit the Plaintiff access to facilities and records and, on five days' notice, interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Defendant Cardinal",
+   "quote": "Access, during office hours and in the presence of counsel, to all facilities and access to inspect and copy, at Defendant's expense, all non-privileged books",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The final order expires ten years from its entry unless the Court extends it.",
+   "category": "term",
+   "who": "Defendant Cardinal",
+   "quote": "Unless this Court grants an extension, this Final Order shall expire ten (1 0) years from the date of its entry.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Civil action 15-cv-3031 (ER). The text carries a docket stamp (Document 9, filed 04/23/15) but the judge's SO ORDERED date line is blank/garbled and unsigned, and the first page (caption and opening recitals) is missing from the text, so no entry date is shown; flagged unsigned. 'Becomes final' treated as entry. OCR errors in the source are present in some quotes."
+ }
+}

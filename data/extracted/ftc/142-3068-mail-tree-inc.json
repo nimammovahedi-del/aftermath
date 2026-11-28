@@ -1,0 +1,257 @@
+{
+ "order_id": "ftc-142-3068-mail-tree-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Mail Tree Inc",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Dkt143-0-FinalOrder-VictorRamirez.pdf",
+ "source_sha256": "ba39430ee45b0a9fcf6699de262b5888485865f728cac9bc2c682f972240e7f3",
+ "source_doc_id": "d648051aa5-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/142-3068-mail-tree-inc/d648051aa5-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "forum": "federal",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "15-61034-CIV-COHN/STRAUSS",
+  "0:15-cv-61034-JIC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-08-06",
+  "signing": "2024-08-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Victor Ramirez",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from advertising, marketing, promoting, offering for sale or selling, or assisting in those activities for, any Prize Promotion.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant, whether acting directly or indirectly, is permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the advertising, marketing, promoting, offering for sale, or selling, of any Prize Promotion.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Do not misrepresent, or assist others in misrepresenting, any material fact about any good or service, such as total costs, material restrictions, or performance.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication, any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not disclose, use or benefit from customer information obtained earlier in connection with Prize Promotions, and destroy it within 30 days of the Commission's written direction.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Part III.B requires destruction within 30 days after receipt of written direction from the Commission (event-based)."
+  },
+  {
+   "clause": "IV",
+   "summary": "Fully cooperate with the Commission in this case and related investigations, provide truthful information and testimony, and appear on 5 days' written notice without subpoena.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 7 days of entry, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.B-C",
+   "summary": "For 3 years after entry, deliver the Order to principals, managers, responsible employees and agents of businesses he owns or controls (current personnel within 7 days) and obtain signed acknowledgments within 30 days.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "For 3 years after entry of this Order, Stipulating Defendant for any business that Stipulating Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Current personnel within 7 days of entry; others before they assume responsibilities; acknowledgments within 30 days of delivery."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after entry, submit a sworn compliance report identifying addresses, businesses, roles, contact points, and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Stipulating Defendant",
+   "quote": "One year after entry of this Order, Stipulating Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in name, residence, business roles, contact points, or entity structure that may affect compliance.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "For 10 years after entry of this Order, Stipulating Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: a change in the listed information."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against him.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Stipulating Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: filing of a bankruptcy or similar proceeding."
+  },
+  {
+   "clause": "VII",
+   "summary": "For 10 years after entry, create, and retain for 5 years, accounting, personnel, complaint and refund, compliance and advertising records for businesses he owns or controls.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Stipulating Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of a written request from the Commission."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Stipulating Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Covers only defendant Victor Ramirez (the 'Stipulating Defendant'); the other individual and corporate defendants are not bound by this document. Judge's date 'DONE AND ORDERED ... 6th day of August, 2024' and docket header 'Entered on FLSD Docket 08/06/2024' printed. No sunset clause; retention of jurisdiction only."
+ }
+}

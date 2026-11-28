@@ -1,0 +1,437 @@
+{
+ "order_id": "ftc-122-3253-att-mobility-llc-mobile-data-service",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "AT&T Mobility LLC (Mobile Data Service)",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/att_mobility_llc_doc_201_2019-12-04_permanent_injunction_monetary_judgment_003.pdf",
+ "source_sha256": "aaeb72a15b488366b2b2439f9fa57256b865a7b7581146872d87671e2bb96d25",
+ "source_doc_id": "672b8b3b12-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/122-3253-att-mobility-llc-mobile-data-service/672b8b3b12-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of California",
+ "docket_numbers": [
+  "3:14-cv-04785-EMC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2019-12-04",
+  "signing": "2019-12-03"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "AT&T Mobility LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendant must not represent that mobile data is unlimited, or otherwise state its amount or speed, without clearly disclosing all material restrictions close to the representation.",
+   "category": "prohibition",
+   "who": "AT&T Mobility LLC",
+   "quote": "Making :in)l \u00b7~ptesentation \u00b7abou.t the umollnt or speed of mobile data. mcluding tlfat.the, 25 ,nobile data\u2022 i~ unl imitetl, \u2022With~ut d1s1:losi11g, Clearly 1111d <.::on6('lkuou~ly -and in Close. Pro.,;imity",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendant must not misrepresent the performance or central characteristics of a Mobile Data Plan.",
+   "category": "prohibition",
+   "who": "AT&T Mobility LLC",
+   "quote": "24 B. Mii;reprt<senting lhe performani::e or een1ral charaeteristlt~ of the Mobile Data f'Ja11.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "II.A",
+   "summary": "Judgment of $60,000,000 is entered for the Commission as equitable monetary relief.",
+   "category": "payment",
+   "who": "AT&T Mobility LLC",
+   "quote": "'17 A. l0dgme111 in the i'lmoUnf of $60,000,000 is.entt:red in favor ofthe CQn1,nis;;ion ag;iinst 28 Defendant A:r &T Mobility LLC \u00b7m, equituble monetary .reiief",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 60000000,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Funds are paid into a settlement fund used for consumer redress (II.B, III)."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendant must deposit the judgment into an interest-bearing Settlement Fund within 7 days of entry and give the Commission proof within 10 days.",
+   "category": "payment",
+   "who": "AT&T Mobility LLC",
+   "quote": "2 beilliJJg'illlC&llld (\"the Se1tlemenrFund'\"). within 7 day~ afteFemry of this Otdef'Mtl submit",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 60000000,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Deposit figure is damaged ('$lS0,000,0(l(l'); read as $60,000,000 from II.A. Proof due within 10 days of entry."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Defendant must submit its Taxpayer Identification Number to the Commission.",
+   "category": "affirmative_act",
+   "who": "AT&T Mobility LLC",
+   "quote": "2J. E, Deferidant ;icknowkdge.s fhal ils Taicpayer ldeJ1tifyi1)_g Number (En1ployer Identification 2~ N1J ITlber), which Defel)danc m11.~t submit io the Commi~SJOn, may b.e used \u00b7for colleding ;1nd",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days of entry, Defendant must identify each Eligible Consumer.",
+   "category": "affirmative_act",
+   "who": "AT&T Mobility LLC",
+   "quote": "27 A. Within :30 days ;ifler entry of th.is QrdtJ-; Defondant must identlfy\u00b7each Eligible :zg. CoosQDl~r.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendant must compensate Eligible Consumers who are current customers through a bill credit within 90 days of entry, without requiring a claim.",
+   "category": "payment",
+   "who": "AT&T Mobility LLC",
+   "quote": "4- I. Compen,\u00b7lllion mu.s1 be made lhrougb a bill credi1 on the C11rrent Cus.1tim.ers\" 5 a~oounts \u00b7iVilhio 90 day~\u00b7 afler encfy ef thls Otder.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.65,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Pro rata shares: about $7,500,000 (128 kbps) and $29,700,000 (256 or 512 kbps) of the Settlement Fund, per damaged figures in III.B.3-4."
+  },
+  {
+   "clause": "III.B.5",
+   "summary": "Defendant must notify current customers of the bill credit by text message, bill insert and website and app notices.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "J6 5. Defend,il.nr mi:M notify'C11rrent Customers ot: the: l.lill cr1-.dit, incJudi ng by ( he JJ fol ,lowil)g mfl,lns;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Text and website or app notices are due on or within 10 days before the credit date."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Defendant must promptly provide redress to Eligible Consumers who are former customers by mailing checks within 90 days of entry.",
+   "category": "payment",
+   "who": "AT&T Mobility LLC",
+   "quote": "18 C .. Defendant mu$tpro.vli:le pron1P1 redress to all Eligible Cunsumern who ,do,not have an 19 A-1:&T Mobility Mobile Data. ,Plan accoUI1t.a~ oftlie ditte-\\>l\"En(ry of this Order {\"Former",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.65,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Pro rata shares: about $6,300,000 (128 kbps) and $16,500,000 (256 or 512 kbps) of the Settlement Fund, per damaged figures in III.C.1-2. Checks expire 90 days after the check date."
+  },
+  {
+   "clause": "III.C.6",
+   "summary": "Defendant must identify former customers whose checks were not cashed within 90 days, run an address trace, and reissue checks.",
+   "category": "affirmative_act",
+   "who": "AT&T Mobility LLC",
+   "quote": "15, 6. Oefeoda11t mu.st identify; Fonner Customers \u00b7ivhose redress checks w-ere no1.. (6. cashcll M <lep0si1ed.~ ltt\\in 90 day,;. after Defendant m.1iled the,checks pur.,,uunt 17 ,a Secnon l ll.C.4 -0fth1s Order. Defendant musr. l!Ort<:luct lln addt'<'\".-ss trace for",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "III.D",
+   "summary": "Defendant must maintain a telephone number and email address for consumer redress questions until 120 days after sending all redress checks.",
+   "category": "affirmative_act",
+   "who": "AT&T Mobility LLC",
+   "quote": "7 D. Corn,nen()in_g a~ !li:e tilJl,; Defenc(iu1t first ~i'11s providing consumer redress pursuani ro 8 :Seations llLB\u00b7and JJI.C of Ibis Order ,rnd continuing vnl:il 121) d~ys ,ifterDefendant ha~ ~em-all 9. .re.:tress clfecks 10 Eligible Go,11sum1:rs ptirSuant to Section lll,C.71 Def\u00a211ilant must maintairi a",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "III.E",
+   "summary": "Any money left in the Settlement Fund not received by consumers 120 days after redress is complete must be remitted to the Commission within 10 days.",
+   "category": "payment",
+   "who": "AT&T Mobility LLC",
+   "quote": "l4 E. Any fu nds remain fog in the Settlement F11J1.d that are-n'Ot received by cotislimecs, thrQugJi 15 the deposir or cashing, oJ redress \u00b7checks .. ! '20 daY,S-after Defendant complete$ its red,rcss lo oblig111ion, under Section Ill./.:.7 of this Order rnim b'e r,:;mitted 10,the Commi!i.~lon within 10.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Event: 120 days after Defendant completes its redress obligations."
+  },
+  {
+   "clause": "III.G",
+   "summary": "Defendant must report on the redress program to the Commission quarterly and at its conclusion, and give additional information within 10 days of request.",
+   "category": "reporting",
+   "who": "AT&T Mobility LLC",
+   "quote": "7 I. Unles~ otherwise directed by a representative of thtt Comm1ssipn\u2022 in\u00b7writi11g, Oerertdw,t t musi .submit u report of the redreS$ program quatrt!lrly and .n the ctindu~ion of the protram.",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 14 days of entry, Defendant must submit a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "4- A, Defenda11l withht 14 days\u2022affer-e11try of this Order. must.submit to\u2022the Commission an 5 :icknowledgme11t of receipt of th,:, Order S:.wom under penalty of pe~jl!ry.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For five years after entry, Defendant must deliver the Order to principals, managers and certain employees and agents, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "6. l:1. F.o, S years :after emr,y of thifr0rder. Defendant must deliver a copy of this Order to: fl)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Seven days applies to current personnel; others within 7 days of assuming responsibilities."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each recipient.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "15 C. Ftom each foi:livitlual or en1lry l (} ,t/lii'ch Dilfendant d~livereJ a c:opy pf this Order, [6 Defonlh111t mustobuun, within 30 d,izys, ~signed andcdated acknx,wledgment 0Preceiptof1h1.s",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Event: delivery of the Order to each individual or entity."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contacts, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "AT&T Mobility LLC",
+   "quote": "20 .A. One year after entry of this Order. DeJendal)t must submi( a C6((\\plia;rqe rep.Ort, ::;worn 2 1 tmiitr:penalty ofJlerjur,y. Defendant must1 ('a):identify the primary,phy,sfcn), p.ostal,,n11d e.malJ",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.65,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  },
+  {
+   "clause": "V.B",
+   "summary": "For ten years, Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "F.or. !Oyear~llfter entr-1 ,of'this Order, Defendunt must .~ubmi1 a eomplianee,notice, 3 -sworn\u00b71,utd~ pertal!Y \u2022Dfperjury, within 14 d11yi; ofany cllange in 1hc following: (a) any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Event: the change."
+  },
+  {
+   "clause": "V.C",
+   "summary": "For ten years, Defendant must notify the Commission of any bankruptcy or insolvency filing within 14 days.",
+   "category": "notice",
+   "who": "AT&T Mobility LLC",
+   "quote": "9 c, fior IO years after. cnu,y .of thfa Order, Th:lfendnm must s,ubniit ro the Commis.sion notice 10 ofthe filing of any b~nkn1pttl)' petition,, insolvenc.y proceeding; or similar proceedirtg by pt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Event: the filing."
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendant must create accounting, personnel, compliance and advertising records for ten years after entry and retain each for five years.",
+   "category": "recordkeeping",
+   "who": "AT&T Mobility LLC",
+   "quote": "23 JT IS FURTHER ORDERED that Defendant must create certai11 records for 1 Q years 24 .afler.-eoir,v of rhe Order.110iil re1ainem:h such record for 5 yeal\"S pra~ided, liawe\\ler, thilt with",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Create for 10 years; retain each record for 5 years. Section VIII advertising records: create 5 years, retain 3 years (damaged text)."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request, Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "AT&T Mobility LLC",
+   "quote": "20 A. Within 14 da_ys-of recei'pt of ~ writte11 n;gu~st fr-0m \u00b7a repre.~eu1a;iwe,of Urn\u00b7Commis1,ior1,. 2 f Defendant must submit' uddjti'on,il; comp!fonce reports.or 01 her, n:qut:sted inforrnar(on, which",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. Event: receipt of written request from a Commission representative."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendant must permit Commission representatives to interview any employee or other person affiliated with it who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "AT&T Mobility LLC",
+   "quote": "27 ,;lir~tly wj(h Defondant. Deren4ant must pem1it n::prese111;UiVes-G1f Ure- Commission to inten:iew 2~ any empl'oyee or 0.rh<:qlcFS011 affiliated ,1\u2022ith Defe11dn11t-who h;1s ,wceed (o .~uct, an intervfew.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "Text is heavily garbled OCR; quote copied verbatim from the damaged text. "
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Text file is badly garbled OCR of a scanned court order; many words and figures are damaged, so quotes are verbatim damaged text and confidence is lowered. Signing date 2019-12-03 is from the judge's 'this 3rd day of December 2019' line; entry date 2019-12-04 is from the 'Filed 12/04/19' stamp. No sunset clause found; injunction is permanent. Redress dollar splits in III.B-C are partly damaged but sum to $60,000,000."
+ }
+}

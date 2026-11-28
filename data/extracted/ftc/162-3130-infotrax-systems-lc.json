@@ -1,0 +1,344 @@
+{
+ "order_id": "ftc-162-3130-infotrax-systems-lc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "InfoTrax Systems, L.C.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/c-4696_162_3130_infotrax_order_clean.pdf",
+ "source_sha256": "0785384edaccfd6e6969d5b6ce581a76c95286bc185d17230ab674e3e188cb26",
+ "source_doc_id": "4c594ed38c-decision-and-order",
+ "text_path": "data/text/ftc/162-3130-infotrax-systems-lc/4c594ed38c-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4696"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2019-12-30",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "INFOTRAX SYSTEMS, L.C.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "UT",
+   "address": "1875 South State Street, Suite 3000, Orem, Utah 84097",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MARK RAWLINS",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": "UT",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Each Covered Business must establish, implement and maintain a written comprehensive information security program as a condition of handling Personal Information, with specified risk assessment, safeguards, testing, service provider and board reporting elements.",
+   "category": "affirmative_act",
+   "who": "Each Covered Business",
+   "quote": "each Covered Business shall not transfer, sell, share, collect, maintain, or store Personal Information unless it establishes and implements, and thereafter maintains, a comprehensive information security program",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order text does not state a separate duration; the Order terminates 20 years from issuance."
+  },
+  {
+   "clause": "II",
+   "summary": "Respondents must obtain an initial and then biennial independent third-party assessments of the security program for twenty years, covering the first 180 days and each 2-year period after.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Respondents must obtain initial and biennial assessments (\u201cAssessments\u201d):",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each Assessment must be completed within 60 days after the end of its reporting period; the initial Assessment is submitted to the Commission within 10 days after completion. Event: end of the relevant reporting period."
+  },
+  {
+   "clause": "III",
+   "summary": "Respondents must disclose all material facts to the third-party Assessor and make relevant non-privileged information available.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor\u2019s",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "One year after issuance and annually after, provide the Commission a certification from a senior manager or officer on compliance with the Order.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 10 days after first notifying any government entity of a Covered Incident, submit a report on the incident to the Commission.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "no later than ten (10) days after the date the Covered Business, or any of the Covered Business\u2019s clients, first notifies any U.S. federal, state, or local government entity of the Covered Incident, must submit a report to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: first notification of a government entity about a Covered Incident."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Respondent must submit a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within ten (10) days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchored to issuance per the guide; the Order becomes effective upon publication on ftc.gov."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years, deliver the Order to principals, managers, relevant employees and agents and successor entities, within 10 days for current personnel.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Ten days applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it was delivered.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "From each individual or entity to which a Respondent delivered a copy of this Order, that Respondent must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: delivery of the Order to the individual or entity."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after issuance, each Respondent must submit a sworn compliance report; the Individual Respondent adds personal contact and business details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in point of contact or in corporate structure; the Individual Respondent also reports name, address and role changes.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the change."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of any bankruptcy, insolvency or similar proceeding filed by or against a Respondent.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the filing."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create accounting, personnel, complaint, assessment, law-enforcement communication and compliance records for 20 years, retaining each for five years.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for twenty (20) years after the issuance date of the Order, and retain each such record for five (5) years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 10 days of a written request, each Respondent must submit sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "each Respondent must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury, and produce records for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of a written request from a Commission representative."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with a Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Order text shows ISSUED: December 30, 2019 (the index lists 2020-01-06, likely the publication date); the Order is effective on publication on ftc.gov. Clocks stated as running from 'effective date' are anchored to issuance per the guide. Mark Rawlins' state is from his principal place of business in Orem, Utah. Termination can be extended by a later federal complaint."
+ }
+}

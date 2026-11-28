@@ -1,0 +1,252 @@
+{
+ "order_id": "ftc-101-0107-coca-cola-company-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Coca-Cola Company, The, In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/11/101105cocacolado.pdf",
+ "source_sha256": "f47ab481f370c74032cc15d91ef3bae5813fba8553fb1993ae9d9f9ff7824f8c",
+ "source_doc_id": "0fe5bfa5bc-decision-and-order",
+ "text_path": "data/text/ftc/101-0107-coca-cola-company-matter/0fe5bfa5bc-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4305"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2010-11-03",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2030-11-03",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 3, 2030."
+ },
+ "respondents": [
+  {
+   "name_as_written": "The Coca-Cola Company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One Coca-Cola Plaza, Atlanta, GA 30313",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Use DPSG commercially sensitive information only for bottler functions or legal duties, only by firewalled personnel, only in the Territories, and keep it confidential for up to 5 years.",
+   "category": "prohibition",
+   "who": "TCCC",
+   "quote": "TCCC shall use DPSG Commercially Sensitive Information only under the following conditions: 1. the DPSG Commercially Sensitive Information consists only of DPSG Information Relating to Bottler Functions;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditions 1-9 are treated as one use-restriction duty. Condition 4 sets NDA and attestation deadlines (20 days after consent agreement execution for Appendix A persons; 10 days for replacements) and condition 8 a 5-year confidentiality period."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Change firewalled bottling personnel only under the stated procedures, including prior notice to the Monitor and FTC staff for new functions or positions.",
+   "category": "notice",
+   "who": "TCCC",
+   "quote": "TCCC shall change the TCCC Bottling Operations Personnel only pursuant to the following procedures:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Monitor and Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Disclose DPSG information to additional personnel only after DPSG, the Monitor and FTC staff review the proposed individuals, and obtain NDAs and attestations.",
+   "category": "affirmative_act",
+   "who": "TCCC",
+   "quote": "TCCC shall disclose DPSG Commercially Sensitive Information to Additional Firewalled TCCC Personnel only under the following conditions:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "DPSG, Monitor and Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Develop and implement procedures, with the Monitor's advice, to ensure DPSG information is limited, confidential and monitored, including annual distribution of the procedures to relevant employees.",
+   "category": "affirmative_act",
+   "who": "TCCC",
+   "quote": "TCCC shall develop and implement procedures with respect to DPSG Commercially Sensitive Information, with the advice and assistance of the Monitor, to comply with the requirements of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Annual distribution of procedures to employees is in II.D.2.c."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 10 days after a Monitor is appointed, execute an agreement giving the Monitor the rights and powers needed to monitor compliance.",
+   "category": "assessment",
+   "who": "TCCC",
+   "quote": "Not later than ten (10) days after the appointment of the Monitor, TCCC shall execute an agreement that, subject to the prior approval of the Commission, confers upon the Monitor all the rights and powers necessary",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clock runs from the appointment of the Monitor, which the Commission may make at any time after TCCC signs the Consent Agreement."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Give the Monitor full access to personnel, records and facilities, cooperate with reasonable requests, and do not impede monitoring; serve at TCCC's expense for 5 years after the License Transaction.",
+   "category": "cooperation",
+   "who": "TCCC",
+   "quote": "TCCC shall cooperate with any reasonable request of the Monitor and shall take no action to interfere with or impede the Monitor's ability to monitor TCCC’s compliance with this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor serves until 5 years after the License Transaction is effective (extendable by the Commission). Monitor expenses and indemnification are borne by TCCC (III.D.5-6)."
+  },
+  {
+   "clause": "IV",
+   "summary": "Before acquiring a bottler licensed for DPSG outside the Territories, comply with firewall rules, HSR requirements, or give 45 days' advance notice to FTC staff with specified information.",
+   "category": "notice",
+   "who": "TCCC",
+   "quote": "TCCC shall provide at least forty-five (45) days' advance written notification of the acquisition to the staff of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2030-11-03"
+   },
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies for the term of the Order. 45-day notice applies to acquisitions not subject to HSR; HSR-covered acquisitions follow HSR filing and waiting rules."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 30 days after the order becomes final, file a verified compliance report, including a list of bottlers of TCCC beverages that also bottle DPSG beverages.",
+   "category": "reporting",
+   "who": "TCCC",
+   "quote": "Within thirty (30) days after this Order becomes final, TCCC shall submit to the Commission a verified written report setting forth in detail the manner and form in which it intends to comply, is complying, and has complied with this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "One year after the order becomes final and annually for the next 19 years, file a verified compliance report, including bottler list changes and acquisitions.",
+   "category": "reporting",
+   "who": "TCCC",
+   "quote": "One (1) year after this Order becomes final, annually for the next nineteen (19) years on the anniversary of that date, and at other times as the Commission may require: 1. TCCC shall file a verified written report with the Commission",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order becomes final on issuance for this purpose; text says 'becomes final'."
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or other change that may affect compliance.",
+   "category": "notice",
+   "who": "TCCC",
+   "quote": "TCCC shall notify the Commission at least thirty (30) days prior to: A. Any proposed dissolution of TCCC;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, allow Commission representatives to inspect facilities and records and interview personnel.",
+   "category": "cooperation",
+   "who": "TCCC",
+   "quote": "TCCC shall, without restraint or interference, permit any duly authorized representative of the Commission: A. Access, during business office hours of TCCC and in the presence of counsel, to all facilities",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The order terminates on November 3, 2030.",
+   "category": "term",
+   "who": "TCCC",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 3, 2030.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2030-11-03"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Firewall and information-use order tied to Coca-Cola's acquisition of CCE's North American bottling business and the DPSG license. Issued date stamped November 3, 2010 (batch lists 2010-11-05). Order paragraph V.B refers to a list 'under Paragraph IV.A' which is apparently a cross-reference error (the list is in V.A.1). Appendix A/B not in text."
+ }
+}

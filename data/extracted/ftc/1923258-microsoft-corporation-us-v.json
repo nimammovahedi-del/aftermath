@@ -1,0 +1,447 @@
+{
+ "order_id": "ftc-1923258-microsoft-corporation-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Microsoft Corporation, U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ordered_entered_6.09.2023.pdf",
+ "source_sha256": "30ddbbbc1c3ca4465b797a50cfe177768bf128aaffe3a2296162de9e2a7738b8",
+ "source_doc_id": "3286da01d9-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/1923258-microsoft-corporation-us-v/3286da01d9-stipulated-order-for-permanent-injunction-civil.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Washington",
+ "docket_numbers": [
+  "2:23-cv-00836-RAJ"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-06-09",
+  "signing": "2023-06-09"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Microsoft Corp.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WA",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "In operating Xbox Live or similar services, Microsoft may not fail to give parents COPPA direct notice, post a children's privacy notice link, obtain verifiable parental consent before collecting children's data, retain it longer than necessary, or violate the COPPA Rule.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are hereby permanently restrained and enjoined from: A. Failing to make reasonable efforts, taking into account available technology, to ensure that a Parent of a Child receives direct notice as required by Section 312.4(b)-(c) of the Rule",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Within 45 days of entry, send the Xbox Platform Notice and the Xbox Parental Controls and Family Settings email to every adult Microsoft account not linked to a child account; 180 days for non-US accounts.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "within forty-five (45) days of entry of this Order, Defendant must send through the Xbox Live Service the Xbox Platform Notice and email the notice entitled “Microsoft’s Xbox Parental Controls and Family Settings”",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notices to non-US-based accounts are due within 180 days of entry."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 60 days of entry, seek verifiable parental consent to collect, use, disclose and retain personal information from covered child Microsoft accounts.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within sixty (60) days of entry of this Order, seek to Obtain Verifiable Parental Consent to Collect, use, Disclose, and retain Personal Information Collected from such Child Microsoft Account;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only to child accounts created before May 2021 for users who are children 30 days after entry."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 180 days of entry (the Account Suspension Date), if consent is not obtained, stop collecting, disclosing or using personal information from child accounts via Xbox Live, except persistent identifiers for internal operations.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Within one hundred and eighty (180) days of entry of this Order (the “Account Suspension Date”), if Defendant has not Obtained Verifiable Parental Consent, refrain from Collecting Personal Information from Child Microsoft Accounts via the Xbox Live Service",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within one year of the Account Suspension Date, delete all personal information collected from children through child accounts for which parental consent has not been obtained.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within one (1) year of the Account Suspension Date, Delete all Personal Information Defendant Collected from Children through Child Microsoft Accounts for which",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the Account Suspension Date (180 days after entry)."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Within one year and one month of the Account Suspension Date, give the Commission a sworn written statement describing the consent process, account counts by outcome, and confirming deletion.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Within one (1) year and one month of the Account Suspension Date, provide a written statement to the Commission, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 13,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the Account Suspension Date (180 days after entry)."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 30 days of entry, set up and maintain a system to delete, within two weeks of collection, personal information collected from children to seek parental consent unless consent is given.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within thirty (30) days of entry of this Order, establish and implement, and thereafter maintain, a system to Delete, within two (2) weeks from the date of Collection",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "From entry, maintain and follow a retention schedule for child account personal information stating purpose, business need and deletion timeframe, and publish it on Microsoft's websites and in the direct notice.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "As of the date of entry of this Order, maintain and adhere to a retention schedule for Personal Information Collected through Child Microsoft Accounts",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 120 days of entry, when disclosing a child account's personal information to a video game publisher on a covered service, indicate that the user is under 13.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "within one hundred and twenty (120) days of entry of this Order, in connection with operating a Covered Service, must, at each instance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Operative clause continues across a page break; quote taken from the lead-in."
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 90 days of issuance, document internally the decision to collect, use, disclose or retain each personal information data field from child accounts, with purpose, segmentation, retention limit, safeguards and access controls.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "must, within ninety (90) days of issuance of this Order, document internally the decision to Collect, use, Disclose, provide access to, or maintain each data field of Personal Information",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'issuance of this Order'; this is a court order, so anchored to entry."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "During account set-up for a covered service, obtain the user's age.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "During the account set-up or registration process for a Covered Service, Defendant must obtain the age of the user.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "From entry, give users specified child-account information during registration and clearly and conspicuously notify them of the steps to set up a child account; 180 days for non-US accounts.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must provide Clear and Conspicuous notice of the steps to set up a Child Microsoft Account during the registration process.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Non-US-based accounts: within 180 days of entry."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Pay a $20,000,000 civil penalty to the Treasurer of the United States within seven days of entry.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within seven (7) days of entry of this Order by electronic fund transfer in accordance with instructions provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 20000000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Judgment of $20,000,000 entered as a civil penalty; also must submit its taxpayer identification number to the Commission (VIII.E)."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within seven days of entry, submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B-C",
+   "summary": "For five years, deliver the order to principals, managers, relevant staff and successor entities (within seven days for current personnel, before starting for others) and obtain signed acknowledgments within 30 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For five (5) years after entry of this Order, Defendant for any business that Defendant controls, directly or indirectly, or for which Defendant is the majority owner, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Signed acknowledgments within 30 days of delivery (IX.C)."
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact details, covered service descriptions, privacy notices, parental consent methods and a detailed account of compliance with each section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For ten years, within 14 days of any change in point of contact or in the structure of Defendant or controlled entities that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For ten (10) years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the change."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within fourteen",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the filing."
+  },
+  {
+   "clause": "XI",
+   "summary": "For ten years after entry, create and retain for five years accounting, personnel, children's data complaint, compliance, and form and representation records for each covered service.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for ten (10) years after entry of the Order and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, submit sworn additional reports, appear for depositions and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission or Plaintiff, Defendant must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is receipt of the written request."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit the Commission and Plaintiff to interview any employee or other person affiliated with Defendant who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other Person affiliated with any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at a line break; the clause continues 'Defendant who has agreed to such an interview'."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Entered by the court: 'DATED this 9th day of June, 2023' above Judge Jones's signature line, header stamped Filed 06/09/23. No sunset clause; injunction terms are permanent, while reporting runs 10 years and recordkeeping 10 years. State WA from the definition of Defendant as a Washington corporation. Appendices A and B not in this file. Order is stipulated by the United States on behalf of the FTC; Directory also holds a proposed-order exhibit not in this batch."
+ }
+}

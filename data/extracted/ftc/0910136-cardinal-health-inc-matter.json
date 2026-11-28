@@ -1,0 +1,412 @@
+{
+ "order_id": "ftc-0910136-cardinal-health-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cardinal Health, Inc, In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2011/10/111021cardinalhealthdo.pdf",
+ "source_sha256": "1f2ed083d394d3cec93ea584b610307f0a1e177e0001534f49a7cca7c297a3d5",
+ "source_doc_id": "7f004346ab-decision-and-order",
+ "text_path": "data/text/ftc/0910136-cardinal-health-inc-matter/7f004346ab-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4339"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2011-10-18",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2021-10-18",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on October 18, 2021."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Cardinal Health, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "OH",
+   "address": "7000 Cardinal Health Place, Dublin, OH 43017",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A.1-2",
+   "summary": "Within six months of the order being accepted for public comment, reconstitute each former Cardinal nuclear pharmacy as a stand-alone pharmacy and divest the reconstituted pharmacies and Biotech intellectual property to Commission-approved acquirers at no minimum price.",
+   "category": "divestiture",
+   "who": "Cardinal Health",
+   "quote": "Reconstitute, in conjunction with each proposed Acquirer, each of the Former Cardinal Health Nuclear Pharmacies. [...] Divest the Reconstituted Pharmacies and the Biotech Intellectual Property, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the date the order was accepted for public comment, which precedes issuance; not stated in the text. Acquirer needs a Tech-99 supply contract and heart perfusion agent distribution rights."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Cardinal Health may not prevent, restrict or interfere with an acquirer's ability to procure or distribute any radiopharmaceutical product or input.",
+   "category": "prohibition",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall not prevent restrict, limit, or interfere in any way with the ability of an Acquirer to procure or distribute any Radiopharmaceutical product or Radiopharmaceutical input",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Before each closing date, obtain or maintain transferable regulatory approvals, licenses and permits for each reconstituted pharmacy and transfer them to the acquirer.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "obtain or maintain all regulatory approvals, licenses, qualifications, permits or clearances that are capable of being transferred to the Acquirer and necessary for any aspect of the operations of such Reconstituted Pharmacy",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due before the Closing Date for each Reconstituted Pharmacy."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Cardinal Health may not prevent, restrict or interfere with an acquirer's ability to contract with any group purchasing organization.",
+   "category": "prohibition",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall take no action to prevent, restrict, limit, or interfere in any way with the ability of each Acquirer to contract with any group purchasing organization.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "At the acquirer's option, supply F-18 fluorodeoxyglucose and other cyclotron-produced radioisotopes to the acquirers of the Las Vegas and Albuquerque pharmacies for one year after closing on prices similar to prior Biotech contracts.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "enter into an agreement to supply F-18 fluorodeoxyglucose and other cyclotron-produced radioisotopes from Cardinal Health to the Acquirer for a period of one (1) year after the Closing Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "closing",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within five days after each closing date, notify each relevant customer of its right to terminate its existing customer contract.",
+   "category": "notice",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall, within five (5) days after each Closing Date, notify each relevant Customer of its right to terminate its Existing Customer Contract with Cardinal Health.",
+   "deadline": {
+    "anchor": "closing",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Terminate an existing customer contract without penalty within 30 days of the customer's request; the right lasts 24 months from the relevant closing date.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall terminate the Existing Customer Contract within thirty (30) days of receiving a Customer’s request to terminate.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "closing",
+    "amount": 24,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is receipt of the customer's termination request."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Comply with each Commission-approved divestiture agreement, which is incorporated into the order; a breach is a violation of the order.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall comply with the terms of each Divestiture Agreement, and a breach by Cardinal Health of any term of a Divestiture Agreement shall constitute a violation of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Include in each divestiture agreement a specific reference to the order, its remedial purposes, and provisions reflecting the full scope of Cardinal Health's obligations to the acquirer.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall include in each Divestiture Agreement a specific reference to this Order, the remedial purposes thereof, and provisions to reflect the full scope and breadth of",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "For 90 days from each closing date, facilitate employment interviews between designated employees and the acquirer, not interfere with their hiring, and remove restrictions that would prevent them from joining the acquirer.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "facilitate employment interviews between each Designated Employee and the Acquirer of each Reconstituted Pharmacy, including providing the names and contact information for such employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "closing",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For two years after each closing date, do not solicit or induce acquirer employees at the reconstituted pharmacy to leave; general advertisements and hiring of applicants are permitted.",
+   "category": "prohibition",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall not, for a period of two (2) years following each relevant Closing Date, directly or indirectly, solicit, induce, or attempt to solicit or induce any Person employed by the relevant Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "closing",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B-C",
+   "summary": "No later than one day after the order is accepted for public comment, transfer to the Monitor all rights, powers and authorities needed to perform her duties.",
+   "category": "affirmative_act",
+   "who": "Cardinal Health",
+   "quote": "No later than one (1) day after this Order is accepted for public comment, Cardinal Health shall, pursuant to the Monitor Agreement, transfer to the Monitor all rights, powers, and authorities necessary to permit the Monitor to perform her duties",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the date the order was accepted for public comment. Monitor is Katherine L. Seifert of Seifert and Associates, Inc."
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Give the Monitor full access to personnel, books, records and facilities, cooperate with her requests, pay her expenses and indemnify her; the Monitor reports to the Commission within one month and every 60 days.",
+   "category": "cooperation",
+   "who": "Cardinal Health",
+   "quote": "the Monitor shall have full and complete access to Cardinal Health’s personnel, books, documents, records kept in the normal course of business, facilities and technical information",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Monitor's written reports to the Commission are every 60 days after the first, due within one month of appointment (VII.D.6). Text has 'the Monitor shall have' preceded by 'Subject to any demonstrated legally recognized privilege'."
+  },
+  {
+   "clause": "VIII.B-E",
+   "summary": "Consent to appointment of a divestiture trustee if the order is not complied with, and sign a trust agreement within ten days of the trustee's appointment; trustee has one year to divest and reports every 60 days.",
+   "category": "divestiture",
+   "who": "Cardinal Health",
+   "quote": "Not later than ten (10) days after the appointment of a Divestiture Trustee, Cardinal Health shall execute a trust agreement that, subject to the prior approval of the Commission, transfers to the Divestiture Trustee all rights and powers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is appointment of a Divestiture Trustee. Cardinal Health must also cooperate with the trustee, bear its costs and indemnify it (VIII.E)."
+  },
+  {
+   "clause": "IX",
+   "summary": "For ten years from the date the order becomes final, give the Commission advance written notice before acquiring divested assets or any interest in, or assets of, nuclear pharmacies in the relevant areas.",
+   "category": "notice",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall not, without providing advance written notice to the Commission, acquire, directly or indirectly, any assets divested pursuant to this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Period runs from the date the order becomes final; anchored here to issuance. Exemptions apply for HSR-reported deals and holdings of 1 percent or less."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 30 days after the order is accepted for public comment, and every 60 days until the divestiture and related duties are complete, file a verified report on compliance.",
+   "category": "reporting",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall submit to the Commission a verified written report setting forth in detail the manner and form in which it intends to comply, is complying, and has complied with this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the date the order was accepted for public comment. Reports continue until compliance with II.A, II.B, II.C, IV.A and VI.A is complete."
+  },
+  {
+   "clause": "X.B",
+   "summary": "Beginning 12 months after the order becomes final and annually for nine more years, file a verified compliance report, including notifiable acquisitions.",
+   "category": "reporting",
+   "who": "Cardinal Health",
+   "quote": "Beginning twelve (12) months after the date this Order becomes final, and annually thereafter on the anniversary of the date this Order becomes final, for the next nine (9) years, Cardinal Health shall submit to the Commission a verified written report",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchored to issuance as date order becomes final."
+  },
+  {
+   "clause": "XI",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation of Cardinal Health, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Cardinal Health",
+   "quote": "Cardinal Health shall notify the Commission at least thirty (30) days prior to any proposed:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due 30 days before the proposed change."
+  },
+  {
+   "clause": "XII",
+   "summary": "On written request and five days' notice, allow Commission representatives to inspect facilities and records and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Cardinal Health",
+   "quote": "upon written request and upon five (5) days notice to Cardinal Health, Cardinal Health shall, without restraint or interference, permit any duly authorized representative(s) of the Commission:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the Commission's written request."
+  },
+  {
+   "clause": "XIII",
+   "summary": "The order terminates on October 18, 2021.",
+   "category": "term",
+   "who": "Cardinal Health",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on October 18, 2021.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2021-10-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Redacted public version; Confidential Exhibits A and B are not in the text. Several clocks run from the date the order was accepted for public comment, which the text does not state; recorded as event. Printed ISSUED date is October 18, 2011 (catalog order_date 2011-10-21). Directory holds two other order files not part of this batch."
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "order_id": "ftc-141-0095-berkshire-hathaway-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Berkshire Hathaway Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/140820berkshirejdgmt.pdf",
+ "source_sha256": "c99ef0d7bf25fd596b9797df1162ee76e27e709822c2e586a1f5f9d22cfb5c84",
+ "source_doc_id": "9a8665ea62-final-judgment",
+ "text_path": "data/text/ftc/141-0095-berkshire-hathaway-inc/9a8665ea62-final-judgment.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:14-cv-01420"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BERKSHIRE HATHAWAY INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": "3555 Farnam Street, Omaha, NE 68131",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Berkshire Hathaway must pay a civil penalty of $896,000 for the Hart-Scott-Rodino Act violation, by wire transfer or cashier's check, within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant shall pay the full amount of the civil penalty within thirty (30) days of entry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Department of Justice, Antitrust Division",
+   "amount_usd": 896000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Interest at 18 percent per annum accrues from default or delay to payment."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Proposed final judgment attached as Document 1-3 to the complaint (filed 08/20/14); the judge's date and signature lines are blank. Civil Action No. blank in caption; 1:14-cv-01420 appears in the filing stamp. State of incorporation not stated (Omaha NE address only). No term clause."
+ }
+}

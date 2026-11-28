@@ -1,0 +1,256 @@
+{
+ "order_id": "ftc-132-3009-x150016-gerber-products-co-doing-business-nestle-nutrition-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Gerber Products Co., doing business as Nestl\u00e9 Nutrition, et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/132_3009_gerber_stipulated_final_judgment_and_order_7-15-19.pdf",
+ "source_sha256": "95cdcc674827b81c3c35ae2cb03aa90fda13a2f2afb72a00fde0de55468fba97",
+ "source_doc_id": "7892a7c30a-stipulated-final-judgment-and-order-for-permanen",
+ "text_path": "data/text/ftc/132-3009-x150016-gerber-products-co-doing-business-nestle-nutrition-et-al/7892a7c30a-stipulated-final-judgment-and-order-for-permanen.txt",
+ "forum": "federal",
+ "court": "United States District Court for the District of New Jersey",
+ "docket_numbers": [
+  "2:14-cv-06771-SRC-CLW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2019-07-15",
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Gerber Products Co.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not claim that any infant formula prevents or reduces the risk of allergies, or cures, mitigates or treats disease, unless non-misleading and backed by randomized, double-blind, placebo-controlled human clinical testing.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from making, expressly or by implication, Including through the use of a product name, endorsement, depiction, or illustration, any representation that the Covered Product; A. prevents or reduces the risk of developing allergies, or B. is effective in the cure, mitigation, or treatment of any disease;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Do not use the FDA-approval badge in Exhibit A in advertising or misrepresent that the FDA or another governmental entity approved or authorized a Covered Product or any claim for it.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from (1) using in any advertising the \"badge\" reflected on Exhibit A attached hereto, or (2) misrepresenting, expressly or by implication, that the Food and Drug Administration (\"FDA\") or any other governmental entity approved or authorized a Covered Product or any claim for a Covered Product.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not make other health-benefit, performance or efficacy claims for a Covered Product unless non-misleading and supported by competent and reliable scientific evidence.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "any representation, other than representations covered under Sections I and II of this Order, about the health benefits , performance, or efficacy of any Covered Product, unless the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Secure and preserve the underlying data and documents for any human clinical test relied on to substantiate a claim, and keep written procedures protecting participants' personal information for tests it sponsors.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "shall secure and preserve all underlying or supporting data and documents generally accepted",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Source text has a word-order error ('generally accepted experts in the field'). No retention period stated in this Section."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 7 days of entry, submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.B-C",
+   "summary": "For 3 years after entry, deliver the Order to principals, managers, responsible employees and agents (current personnel within 7 days) and obtain signed acknowledgments within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 3 years after entry of this Order, Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Current personnel within 7 days of entry; others before they assume responsibilities; signed acknowledgments within 30 days of delivery."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, activities, how Defendant complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in designated contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: a change in designated point of contact or in structure that may affect compliance."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: filing of a bankruptcy or similar proceeding."
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, create, and retain for 5 years, accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of a written request from the Commission."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other Person affiliated with any Defendant",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Text is extracted one word per line, so quotes rely on whitespace normalization. No judge's signature or SO ORDERED date appears; entry date taken from the page header 'Filed 07/15/19'. Defendant named as 'Gerber Products Co., a corporation, d/b/a Nestle Nutrition, Nestle Infant Nutrition, and Nestle Nutrition North America'. No sunset clause (permanent injunction); retention of jurisdiction only."
+ }
+}

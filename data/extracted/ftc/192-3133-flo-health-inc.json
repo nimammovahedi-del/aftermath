@@ -1,0 +1,368 @@
+{
+ "order_id": "ftc-192-3133-flo-health-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Flo Health, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/192_3133_flo_health_decision_and_order.pdf",
+ "source_sha256": "19e5ec88e184b1e9d96fa6bb03e6710942c2fe65ff56cb54aff77c6efc9a3311",
+ "source_doc_id": "f2e3e1e551-decision-and-order",
+ "text_path": "data/text/ftc/192-3133-flo-health-inc/f2e3e1e551-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4747"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2021-06-17",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or twenty (20) years from the most recent date"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Flo Health, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1013 Centre Road, Suite 403-B, Wilmington, Delaware 19805",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent may not misrepresent the purposes for which Covered Information is collected, used or disclosed, consumers' control over it, its participation in privacy programs such as Privacy Shield, or how it collects, protects or discloses Covered Information.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. the purposes for which Respondent or any entity to whom it discloses Covered Information collects, maintains, uses, or discloses Covered Information;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration follows the order term (20 years)."
+  },
+  {
+   "clause": "II",
+   "summary": "On or before 30 days after the filing of the order, instruct every third party that received health information of covered app users from Respondent to destroy it.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must instruct any Third Party that has received Health Information from Respondent belonging to any Covered App User to destroy such information.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the date of the filing of the order, which the text does not otherwise define; the printed issuance date is June 17, 2021."
+  },
+  {
+   "clause": "III",
+   "summary": "On or before 14 days after the filing of the order, post the Exhibit A notice clearly and conspicuously on flo.health and email it to all covered app users (or use the app's usual channel), with nothing added.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "on or before fourteen (14) days after the date of the filing of this Order, Respondent must post Clearly and Conspicuously on Respondent’s website, https://flo.health/, an exact copy of the notice attached hereto as Exhibit A",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the date of the filing of the order, not otherwise defined in the text."
+  },
+  {
+   "clause": "IV",
+   "summary": "Before disclosing any consumer's health information to a third party, clearly disclose the categories, the third parties and the purposes, separately from the privacy policy, and obtain the consumer's affirmative express consent.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "prior to disclosing any consumer’s Health Information to any Third Party, must: A. Clearly and Conspicuously disclose to the consumer, separate and apart from any “privacy policy,”",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 180 days of issuance, obtain an independent third-party review of compliance with the EU-U.S. Privacy Shield Principles covering the first 180 days, and submit it to the Commission within ten days of completion.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "within 180 days after the issuance date of this Order, Respondent must obtain an outside review of certain of its practices (the “Compliance Review”):",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Reviewer name, affiliation and resume go to the Associate Director for approval (V.B); review submitted within ten days after completion (V.E)."
+  },
+  {
+   "clause": "VI",
+   "summary": "In connection with the Compliance Review, disclose all material facts to the reviewer and do not misrepresent any fact material to the reviewer's determinations.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "to the individual(s) conducting the Compliance Review (the “Reviewer”), and must not misrepresent in any manner, expressly or by implication, any fact material to the Reviewer’s determination whether Respondent",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 180 days of issuance, provide the Commission a certification from a senior corporate manager or officer that the order's requirements are established and maintained and no uncorrected or undisclosed material noncompliance is known.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within 180 days after the issuance date of this Order, provide the Commission with a certification from a senior corporate manager, or, if no such senior corporate manager exists, a senior officer of Respondent",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Within 30 days after discovering a Covered Incident (a disclosure of health information to a third party without affirmative express consent), submit a report to the Commission with its facts, scope, remediation and notices.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within thirty (30) days after that Respondent’s discovery of a Covered Incident, must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is discovery of the Covered Incident."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within ten days after the order's effective date, submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent, within ten (10) days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Effective date is publication on ftc.gov as a final order; anchored to issuance per guide."
+  },
+  {
+   "clause": "IX.B-C",
+   "summary": "For five years, deliver the order to principals, managers, relevant staff and successor entities (within ten days for current personnel, before starting for others) and obtain signed acknowledgments within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "For five (5) years after the issuance date of this Order, Respondent, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Ten-day deadline for current personnel runs from the effective date. Signed acknowledgments within 30 days (IX.C)."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Sixty days after issuance and annually for five more years, submit a sworn compliance report with contact details, business descriptions, data practices and a detailed account of compliance with each provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Sixty (60) days after the issuance date of this Order, and annually thereafter for five (5) more years, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Within 14 days of any change in point of contact or in the structure of Respondent or entities it controls that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the change."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Respondent.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is the filing."
+  },
+  {
+   "clause": "XI",
+   "summary": "For 20 years after issuance, create and retain for five years accounting, personnel, complaint, compliance, advertising, privacy-representation and compliance-review records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for twenty (20) years after the issuance date of the Order, and retain each such records for five (5) years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within ten days of a written Commission request, submit additional sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within ten (10) days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event is receipt of the written request."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "The order terminates 20 years from issuance, or 20 years from the most recent federal complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or twenty (20) years from the most recent date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Docket C-4747 taken from the text (catalog had none). Printed ISSUED date June 17, 2021 (catalog 2021-06-22). Order is effective on ftc.gov publication; effective-date clocks anchored to issuance. Clocks for Provisions II and III run from 'the filing of this Order', not otherwise defined, recorded as event. Exhibit B (Privacy Shield Principles, majority of the file) is reference material and not read for duties. Directory holds the consent agreement as a separate file."
+ }
+}

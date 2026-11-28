@@ -1,0 +1,263 @@
+{
+ "order_id": "ftc-151-0048-drug-testing-compliance-group-llc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Drug Testing Compliance Group, LLC, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/160129drugtestingdo.pdf",
+ "source_sha256": "57e7cb4dc0ef64380a316ec5e7559ef484b01c43d2337114429665e29bb38f7e",
+ "source_doc_id": "3a5ace3b0f-decision-and-order",
+ "text_path": "data/text/ftc/151-0048-drug-testing-compliance-group-llc-matter/3a5ace3b0f-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4565"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2016-01-21",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2036-01-21",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on January 21, 2036."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Drug Testing Compliance Group, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "ID",
+   "address": "217 East Pine Avenue, Suite 102, Meridian, Idaho 83642",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Do not communicate with competitors about customers, prospective customers, or actual or prospective prices or rates, except public advertising.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Communicating with any Competitor regarding customers or prospective customers, prices or rates, or prospective prices or rates, of Respondent or any Competitor",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2036-01-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Do not enter or attempt to enter agreements with competitors to allocate markets or customers, fix prices, or set or limit service terms.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Entering into, attempting to enter into, adhering to, participating in, maintaining, organizing, implementing, enforcing, inviting, encouraging, offering or soliciting any agreement or understanding, express or implied, between or among Respondent and any Competitor",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2036-01-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Do not urge or suggest that competitors allocate markets or customers, fix prices, or set or limit service terms.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Exhorting, requesting, suggesting, urging, advocating, encouraging, advising, or recommending to any Competitor, either publicly or privately, that such Competitor:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2036-01-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days after the order becomes final, give a copy of the order and complaint to each officer, director and employee.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within thirty (30) days after the date on which this Order becomes final, provide to each of Respondent’s officers, directors and employees a copy of this Order and the Complaint.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order becomes final upon service; anchor chosen as service."
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 4 years, give the order and complaint to each new director, officer or employee within 30 days of starting.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For a period of four (4) years from the date this Order becomes final, provide a copy of this Order and the Complaint to any person who becomes a director, officer, or employee of Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "service",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30-day clock runs from the start of the person's employment or term."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Require each recipient to sign and return a statement within 30 days that they have read and understand the order.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Require each person to whom a copy of this Order is furnished pursuant to Paragraph III.A. and III.B. above to sign and submit to Respondent within thirty (30) days of the receipt thereof a statement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from the person's receipt of the order."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Retain documents and records sufficient to show compliance with the order's distribution and acknowledgment duties.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Retain documents and records sufficient to record Respondent’s compliance with its obligations under Paragraph III of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "File a verified compliance report 60 days after the order becomes final, annually for 4 years, and when the Commission requires.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall file a verified written report within sixty (60) days from the date this Order becomes final, annually thereafter for four (4) years on the anniversary of the date this Order becomes final",
+   "deadline": {
+    "anchor": "service",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Notify the Commission within 20 days of any change in principal address or place of business.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Of any change in its principal address or place of business within twenty (20) days of such change in address",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "At least thirty (30) days prior to: [...] Any proposed dissolution of Respondent;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is from V.B, introduced by 'Respondent shall notify the Commission'."
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and 5 days' notice, allow Commission representatives to inspect facilities and records and interview personnel.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission: A. Access, during office hours and in the presence of counsel, to all facilities",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The order terminates on January 21, 2036.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on January 21, 2036.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2036-01-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Issued date stamped January 21, 2016 (batch lists 2016-01-29). Anchor for 'becomes final' set to service."
+ }
+}

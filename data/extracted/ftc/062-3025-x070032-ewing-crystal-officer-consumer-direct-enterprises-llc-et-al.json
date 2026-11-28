@@ -1,0 +1,343 @@
+{
+ "order_id": "ftc-062-3025-x070032-ewing-crystal-officer-consumer-direct-enterprises-llc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ewing, Crystal A. as an officer of Consumer Direct Enterprises, LLC, et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2007/04/070405consumerdirectstipfnlord.pdf",
+ "source_sha256": "6c081611dcdec91d196c32192a6d55a3892cdb0cd59964a4f051849ee1940fa8",
+ "source_doc_id": "6a477b790c-stipulated-final-judgment-and-order-for-permanen",
+ "text_path": "data/text/ftc/062-3025-x070032-ewing-crystal-officer-consumer-direct-enterprises-llc-et-al/6a477b790c-stipulated-final-judgment-and-order-for-permanen.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "CRYSTAL A. EWING",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "DAVID F. EWING",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "CONSUMER DIRECT ENTERPRISES, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "TOP CHOICE, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "CLASSIC PRODUCTIONS, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RESPONSE PROCESSING, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from advertising, promoting, telemarketing, selling or distributing prize promotions, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "defendants are hereby permanently restrained and [...] enjoined from engaging, participating or assisting others in the advertising, promoting,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not misrepresent, or assist others in misrepresenting, any fact material to a consumer's decision to purchase their goods or services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "misrepresenting, or assisting others in misrepresenting, expressly or by implication, any fact material to a consumer's decision to purchase the defendants' goods or",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not sell, rent, transfer or disclose identifying information of consumers contacted in prize promotions before entry, except to law enforcement or as legally required.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from selling, [...] renting, leasing, transferring, or otherwise disclosing the name, address, telephone number, Social Security number, credit card number, bank account number, e-mail address or other",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants must pay the FTC $1,375,000 in two installments: $1,000,000 within five days of entry and $375,000 within twelve months, rising to $500,000 if proof of a $125,000 USPS payment is not provided.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay to the FTC a total of $1,375,000 in two installments. The first installment of $1,000,000 shall be paid no later than five (5) days after the date of entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1375000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Full judgment $10,219,664 is suspended on condition of payment (IV.A). First installment $1,000,000 due 5 days after entry; second $375,000 due 12 months after entry (or $500,000 if USPS settlement documents are not provided 10 days before). Judgment becomes due on default (IV.G)."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendants grant the Commission a lien on described real property and must not transfer or encumber it without FTC counsel's written permission; individuals waive homestead exemption.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "defendants hereby grant to the Commission a lien on and security interest in that certain real property as described in Attachment A to this Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Defendants must cooperate in perfecting the lien and deliver mortgages or deeds of trust to the Commission within five days after the Commission authorizes staff to sign the Order.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "No later than five (5) days after the date on which the Commission authorizes staff to sign this Order, defendants shall prepare, execute and deliver (at their expense) to the Commission mortgages or deeds of trust",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: date the Commission authorizes staff to sign the Order."
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants attest to the truth of their financial statements; the court may enter the full $10,219,664 judgment if a material asset was undisclosed or misrepresented.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "by agreeing to this Order, defendants reaffirm and attest to the truthfulness, accuracy, and completeness of the financial disclosure forms",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  },
+  {
+   "clause": "VI.A.1",
+   "summary": "For three years each individual defendant must notify the Commission within ten days of changes in residence, employment, business ownership, or name.",
+   "category": "notice",
+   "who": "Individual Defendants (Crystal Ewing and David Ewing)",
+   "quote": "Defendants Crystal Ewing and David Ewing each shall notify the Commission of the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the change."
+  },
+  {
+   "clause": "VI.A.2",
+   "summary": "For three years Defendants must notify the Commission of corporate structure changes at least 30 days beforehand, or as soon as practicable if learned later.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall notify the Commission of any changes in the corporate structure of the corporate defendants or any business entity that either defendant Crystal Ewing or David Ewing directly or indirectly controls",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "180 days after entry, Defendants must give the FTC a sworn written compliance report.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One hundred eighty (1 80) days after the date of entry of this Order, defendants shall provide a written report to the FTC, sworn to under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within ten days of written notice, each defendant must provide sworn reports, documents, depositions, and site access to the Commission.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Commission, each defendant shall submit additional written reports, sworn to under penalty of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of written notice from the Commission."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendants must permit Commission representatives to interview any consenting employer, consultant, contractor, agent or employee.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent or employee who has agreed to such an interview",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For six years, defendants running mail-based businesses must create and retain accounting, personnel, customer, complaint, marketing and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "for a period of six (6) years from the date of entry of this Order, defendants, in connection with any business where (1) any defendant is the majority owner",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For three years Defendants must deliver the Order to principals, personnel and certain businesses and secure signed acknowledgments within 30 days of delivery.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "for a period of three (3) years from the date of entry of this Order, defendants shall deliver copies of this Order as directed below:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Each defendant must submit a sworn statement acknowledging receipt of the Order within five business days of receiving it as entered.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "each defendant, within five (5) business days of receipt of this Order as enteredby the Court, must submit to the Commission a truthful sworn statement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of the Order as entered by the Court."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Judge signature and date line is blank ('SO ORDERED, this day of ,2007'), so treated as unsigned. Case number blank. No sunset clause; injunctions are permanent. Text is OCR with some garbling."
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "order_id": "ftc-121-0004-tecnica-group-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Tecnica Group, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/140708tecnicado.pdf",
+ "source_sha256": "028a9f06be801a752245f4ef529cbad01a4288d81b41d0526c75a2d9ddb1a88d",
+ "source_doc_id": "7c68658161-decision-and-order",
+ "text_path": "data/text/ftc/121-0004-tecnica-group-matter/7c68658161-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4475"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2014-07-03",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2034-07-03",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on July 3, 2034."
+ },
+ "respondents": [
+  {
+   "name_as_written": "TECNICA GROUP SpA",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "Via Fante d'Italia, 56 - 31040 - Giavera del Montello (TV), Italy",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Do not agree with other ski companies to refrain from competing for U.S. skier endorsement agreements, except for narrow lawful joint venture, merger or sale agreements.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall cease and desist from, directly or indirectly, or through any corporate or other device: A. Inviting, entering into or attempting to enter into, organizing or attempting to organize,",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2034-07-03"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Do not agree with other ski companies to refrain from soliciting or hiring each other's U.S. employees, except for narrow lawful joint venture, merger, sale, dispute-settlement or due-diligence agreements.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "B. Inviting, entering into or attempting to enter into, organizing or attempting to organize, implementing or attempting to implement, continuing or attempting to continue, soliciting, or otherwise facilitating any Agreement, either express or implied, with any Ski Company or Ski Companies (other than Respondent) to forbear from soliciting, cold calling, recruiting, hiring, contracting with, or otherwise competing for any U.S. Employee of a Ski Company.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2034-07-03"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 60 days after the order is issued, file a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within sixty (60) days after the date the Order is issued, Respondent shall submit to the Commission a verified written report setting forth in detail the manner and form in which the Respondent has complied, is complying, and will comply with this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "One year after issuance, annually for the next 2 years, and at other times the Commission requires, file a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One (1) year after the date the Order is issued, annually for the next two (2) years on the anniversary of the date the Order is issued, and at other times as the Commission may require, Respondent shall file a verified written report with the Commission",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least thirty (30) days prior to: A. Any proposed dissolution of the Respondent;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "On written request, allow Commission representatives to inspect facilities and records and, on 5 days' notice, interview personnel.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall permit any duly authorized representative of the Commission: A. Access, during office hours and in the presence of counsel, to all facilities and access to inspect and copy all books, ledgers, accounts",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "The order terminates on July 3, 2034.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on July 3, 2034.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2034-07-03"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "State is null because the respondent is an Italian corporation. Issued date stamped July 3, 2014 (batch lists 2014-07-09). No recordkeeping clause in this order."
+ }
+}

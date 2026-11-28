@@ -1,0 +1,144 @@
+{
+ "order_id": "ftc-082-3055-publishers-business-services-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Publishers Business Services, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/356%20Stipulated%20Order%20for%20Monetary%20Judgment.pdf",
+ "source_sha256": "ede452434abbbfa7ee8a6eba61c50df7373afd363bc89824a3ce87ef92691bd9",
+ "source_doc_id": "33d8b087ca-stipulated-order-for-monetary-judgment",
+ "text_path": "data/text/ftc/082-3055-publishers-business-services-inc-et-al/33d8b087ca-stipulated-order-for-monetary-judgment.txt",
+ "forum": "federal",
+ "court": "United States District Court for the District of Nevada",
+ "docket_numbers": [
+  "2:08-cv-00620-APG-GWF"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2022-05-25",
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Publishers Business Services, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ed Dantuma Enterprises, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Brenda Dantuma Schang",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dries Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dirk Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jeffrey Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A-D",
+   "summary": "Judgment of $14,474,878 is entered jointly and severally; $191,219 already paid counts toward it and the remainder is suspended, to become due with interest if the court finds material misstatements in the financial representations.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Fourteen Million Four Hundred Seventy-Four Thousand Eight Hundred Seventy-Eight Dollars ($14,474,878) is entered in favor of the Commission against Defendant Publishers Business",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Full judgment $14,474,878 entered jointly and severally against the two corporate defendants and four individual defendants. $191,219 previously paid is deemed paid toward it; the remainder is suspended, so no further sum is payable unless the suspension is lifted on the Commission's motion (I.C-D)."
+  },
+  {
+   "clause": "I.E",
+   "summary": "Defendants give up all right, title and interest in assets transferred under the order and may not seek their return.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants relinquish dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies to assets transferred under the order; the text transfers none in the suspended structure."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of a written request from the Commission."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Stipulated monetary-judgment order only; the underlying 2010 permanent injunction (dkt. 152) is a separate document and is not covered here. 'SO ORDERED this day of ___, 2022' is blank in the text, but each page header reads 'Filed 05/25/22' and a stamp reads '25th May', so entry date taken from the header. Persis Dantuma, Edward Dantuma not bound by this order (not remaining defendants). Signature blocks garbled by OCR. No sunset clause; retention of jurisdiction only."
+ }
+}

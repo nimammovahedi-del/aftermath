@@ -1,0 +1,398 @@
+{
+  "order_id": "ftc-081-0245-aea-investors-2006-fund-lp-et-al",
+  "record_type": "order",
+  "agency": "FTC",
+  "title": "AEA Investors 2006 Fund L.P., et al.",
+  "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/08/100831houghtondo.pdf",
+  "source_sha256": "da2961324f83ce8682d99f799c4abff6586053e8c95afda5fb98d87ce6ad457a",
+  "source_doc_id": "2fb6200c13-decision-and-order",
+  "text_path": "data/text/ftc/081-0245-aea-investors-2006-fund-lp-et-al/2fb6200c13-decision-and-order.txt",
+  "forum": "administrative",
+  "court": null,
+  "docket_numbers": [
+    "C-4297"
+  ],
+  "is_proposed_or_unsigned": false,
+  "covers_only_some_parties": false,
+  "anchor_dates": {
+    "issuance": "2010-08-26",
+    "entry": null,
+    "signing": null
+  },
+  "term": {
+    "anchor": "fixed_date",
+    "date": "2020-08-26",
+    "quote": "IT IS FURTHER ORDERED that this Order shall terminate on August 26, 2020."
+  },
+  "respondents": [
+    {
+      "name_as_written": "AEA Investors 2006 Fund, L.P.",
+      "role": "respondent",
+      "entity_type": "company",
+      "state": "DE",
+      "address": "55 East 52nd Street, New York, New York 10055",
+      "identifiers": {}
+    },
+    {
+      "name_as_written": "HII Holding Corporation",
+      "role": "respondent",
+      "entity_type": "company",
+      "state": "DE",
+      "address": "Madison and Van Buren Avenues, Valley Forge, Pennsylvania 19482-0930",
+      "identifiers": {}
+    },
+    {
+      "name_as_written": "Houghton International, Inc.",
+      "role": "respondent",
+      "entity_type": "company",
+      "state": "PA",
+      "address": "Madison and Van Buren Avenues, Valley Forge, Pennsylvania 19482-0930",
+      "identifiers": {}
+    }
+  ],
+  "obligations": [
+    {
+      "clause": "II.A",
+      "summary": "Respondents must divest the Divestiture Assets (D.A. Stuart aluminum hot rolling oil business and related IP) to Quaker within ten days after the order becomes final, or to another approved acquirer within six months if Quaker is rejected.",
+      "category": "divestiture",
+      "who": "Respondents",
+      "quote": "Not later than ten (10) days after the date this Order becomes final, Respondents shall divest the  Divestiture Assets, absolutely and in good faith to Quaker",
+      "deadline": {
+        "anchor": "issuance",
+        "amount": 10,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": "Order becomes final is treated as issuance. If Quaker is not acceptable, divestiture to a Commission-approved acquirer is due no later than six months from the date the Order becomes final."
+    },
+    {
+      "clause": "II.B",
+      "summary": "Respondents must give Quaker all Confidential Business Information relating to the divested business promptly, completely and accurately.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "Respondents shall submit all Confidential Business Information relating to the D.A. Stuart AHRO Business to Quaker in good faith, in a timely manner",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "II.C",
+      "summary": "Before the closing date, Respondents must secure all third-party consents and waivers needed to divest the assets or license them to the approved acquirer.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "Prior to the Closing Date, Respondents shall secure all consents and waivers from all Third Parties that are necessary for Respondents to divest the Divestiture Assets",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Due before the Closing Date; no amount of time stated. Due before the Closing Date."
+    },
+    {
+      "clause": "II.D",
+      "summary": "Until divestiture, Respondents must keep the D.A. Stuart aluminum business separate and independent and preserve its viability, marketability and competitiveness.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "Until the divestiture of the Divestiture Assets and pursuant to the Agreement to Hold Separate, Respondents shall continue to hold D.A. Stuart’s AHRO Business separate, apart, and independent of Houghton",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": "Lasts until divestiture is completed. Lasts until divestiture is completed."
+    },
+    {
+      "clause": "II.E",
+      "summary": "If the Quaker transition services agreement applies, Respondents may not provide transition services beyond two years after closing without approval, must notify the Commission of the Termination Date, and must transfer and remove all divested IP within 30 days of it with a sworn report.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "shall not be extended and shall not otherwise continue beyond a total period of two (2) years after the Closing Date without the prior approval of the Commission",
+      "deadline": {
+        "anchor": "closing",
+        "amount": 2,
+        "unit": "years"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Includes II.E.3.b transfer within 30 days of the Termination Date and II.E.3.c sworn report within 10 days after completing the transfer."
+    },
+    {
+      "clause": "II.F",
+      "summary": "If the approved acquirer is not Quaker, Respondents must enter transition services agreements at no more than actual cost for no longer than two years after closing, then transfer and certify removal of divested information.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "at the option of the Commission-approved Acquirer Respondents shall enter into appropriate Transition Services Agreement(s) to provide Transition Services to the Commission-approved Acquirer",
+      "deadline": null,
+      "duration": {
+        "anchor": "closing",
+        "amount": 2,
+        "unit": "years"
+      },
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Conditional on acquirer other than Quaker."
+    },
+    {
+      "clause": "III.A-D",
+      "summary": "Respondents must let the acquirer meet and make offers to relevant employees within 15 days of signing the remedial agreement, not interfere with hiring, remove deterrents, and provide retention incentives to the closing date.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "Not later than fifteen (15) days after signing the Remedial Agreement, provide an opportunity for the Commission-approved Acquirer",
+      "deadline": {
+        "anchor": "event",
+        "amount": 15,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Event: signing of the Remedial Agreement."
+    },
+    {
+      "clause": "III.E",
+      "summary": "For one year after closing, Respondents must not solicit relevant employees to leave the acquirer, subject to general advertising and other exceptions.",
+      "category": "prohibition",
+      "who": "Respondents",
+      "quote": "Not, for a period of one (1) year following the Closing Date, directly or indirectly, solicit or otherwise attempt to induce any of the Relevant Employees to terminate his or her employment",
+      "deadline": null,
+      "duration": {
+        "anchor": "closing",
+        "amount": 1,
+        "unit": "years"
+      },
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "IV.A-B",
+      "summary": "Respondents must not use, access or disclose the divested IP and confidential business information (except as needed for transition services), nor replicate or reverse engineer the Intermediate Components.",
+      "category": "prohibition",
+      "who": "Respondents",
+      "quote": "Respondents shall not use, solicit, or access, directly or indirectly, any DAS AHRO Intellectual Property or Confidential Business Information",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "IV.C",
+      "summary": "Before the closing date, Respondents must notify relevant personnel in writing of the confidentiality restrictions, keep receipts, and provide an officer's certification to the Commission.",
+      "category": "notice",
+      "who": "Respondents",
+      "quote": "Prior to the Closing Date, Respondents shall provide written notification of the restrictions, prohibitions and requirements of Paragraphs IV.A. and B. of this Order to all of Respondents’ personnel",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Receipts are kept for one year after the Closing Date. Due before the Closing Date."
+    },
+    {
+      "clause": "IV.D",
+      "summary": "Within 30 days after the Termination Date, Respondents must require employees with access to divested information to sign confidentiality agreements and institute procedures to protect it.",
+      "category": "affirmative_act",
+      "who": "Respondents",
+      "quote": "Within thirty (30) days after the Termination Date, Respondents shall:",
+      "deadline": {
+        "anchor": "event",
+        "amount": 30,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": "Event: the Termination Date (end of transition services)."
+    },
+    {
+      "clause": "V",
+      "summary": "If the Commission appoints an Interim Monitor, Respondents must sign a monitor agreement within ten days, give the monitor full access and cooperation, and pay the monitor's costs.",
+      "category": "cooperation",
+      "who": "Respondents",
+      "quote": "Not later than ten (10) days after the appointment of the Interim Monitor, Respondents shall execute an agreement that, subject to the prior approval of the Commission, confers on the Interim Monitor all the rights and powers",
+      "deadline": {
+        "anchor": "event",
+        "amount": 10,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Interim Monitor",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Event: appointment of the Interim Monitor. Applies only if one is appointed."
+    },
+    {
+      "clause": "VI",
+      "summary": "If a Divestiture Trustee is appointed, Respondents must sign a trust agreement within ten days, cooperate fully with the trustee and not impede the divestiture, and bear trustee costs.",
+      "category": "cooperation",
+      "who": "Respondents",
+      "quote": "Not later than ten (10) days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+      "deadline": {
+        "anchor": "event",
+        "amount": 10,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Event: appointment of the Divestiture Trustee. Applies only if one is appointed."
+    },
+    {
+      "clause": "VII",
+      "summary": "Respondents must comply with each Remedial Agreement, may not modify it without Commission approval, and must notify the Commission within five days of any modification or unmet closing condition.",
+      "category": "notice",
+      "who": "Respondents",
+      "quote": "Respondents shall not modify or amend any material term of any Remedial Agreement without the prior approval of the Commission.",
+      "deadline": {
+        "anchor": "event",
+        "amount": 5,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.85,
+      "notes": "Event: any modification of the Remedial Agreement or failure of a closing condition."
+    },
+    {
+      "clause": "VIII.A",
+      "summary": "Within 30 days after the order becomes final and every 60 days after, until divestiture and transition services end, Respondents must file verified compliance reports.",
+      "category": "reporting",
+      "who": "Respondents",
+      "quote": "Within thirty (30) days after the date this Order becomes final, and every sixty (60) days thereafter until Respondents have divested the Divestiture Assets",
+      "deadline": {
+        "anchor": "issuance",
+        "amount": 30,
+        "unit": "days"
+      },
+      "duration": null,
+      "recurring": {
+        "amount": 60,
+        "unit": "days"
+      },
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "VIII.B",
+      "summary": "One year after the order becomes final, then annually for nine more years and when required, Respondents must file verified compliance reports.",
+      "category": "reporting",
+      "who": "Respondents",
+      "quote": "One (1) year after the Order becomes final, annually for the next nine years on the anniversary of the Order date, and at other times as the Commission may require",
+      "deadline": {
+        "anchor": "issuance",
+        "amount": 1,
+        "unit": "years"
+      },
+      "duration": null,
+      "recurring": {
+        "amount": 1,
+        "unit": "years"
+      },
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "IX",
+      "summary": "Respondents must notify the Commission at least 30 days before any dissolution, acquisition, merger or other change that may affect compliance.",
+      "category": "notice",
+      "who": "Respondents",
+      "quote": "Respondents shall notify the Commission at least thirty (30) days prior to any proposed (1) dissolution of the Respondents",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": "Notice due 30 days before the proposed change."
+    },
+    {
+      "clause": "X",
+      "summary": "On written request and five days' notice, Respondents must permit Commission representatives to inspect and copy records and facilities and to interview officers, directors or employees.",
+      "category": "cooperation",
+      "who": "Respondents",
+      "quote": "upon written request and upon five (5) days’ notice to Respondents, Respondents shall, without restraint or interference, permit any duly authorized representative(s) of the Commission",
+      "deadline": null,
+      "duration": null,
+      "recurring": null,
+      "reports_to": "Commission",
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "clause": "XI",
+      "summary": "The order terminates on August 26, 2020.",
+      "category": "term",
+      "who": "Respondents",
+      "quote": "IT IS FURTHER ORDERED that this Order shall terminate on August 26, 2020.",
+      "deadline": null,
+      "duration": {
+        "anchor": "fixed_date",
+        "date": "2020-08-26"
+      },
+      "recurring": null,
+      "reports_to": null,
+      "amount_usd": null,
+      "suspended": false,
+      "confidence": 0.95,
+      "notes": null
+    }
+  ],
+  "extraction": {
+    "reader": "sonnet",
+    "date": "2026-11-27",
+    "notes": "Redacted public version; appendices A-D redacted. Issuance date taken from the printed ISSUED line (August 26, 2010). The 'closing' anchor has no amount where the text says 'prior to' or 'until'."
+  }
+}
