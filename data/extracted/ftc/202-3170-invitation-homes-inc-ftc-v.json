@@ -7,6 +7,7 @@
  "source_sha256": "dbf962e8a387c0408f513afd976580a73e0516d018744703f5f80ed7fb9082dd",
  "source_doc_id": "0ae736cd65-stipulated-order-for-permanent-injunction-moneta",
  "text_path": "data/text/ftc/202-3170-invitation-homes-inc-ftc-v/0ae736cd65-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-09-27",
  "forum": "federal_court",
  "court": "United States District Court, Northern District of Georgia, Atlanta Division",
  "docket_numbers": [
@@ -17,7 +18,8 @@
  "anchor_dates": {
   "issuance": null,
   "entry": "2024-09-27",
-  "signing": "2024-09-27"
+  "signing": "2024-09-27",
+  "filed": "2024-09-27"
  },
  "term": null,
  "respondents": [
@@ -33,133 +35,183 @@
  "obligations": [
   {
    "clause": "I.A",
-   "summary": "Do not misrepresent the total monthly leasing price, fees (existence, amount, whether optional), inspection, property condition, maintenance, security deposit deductions, amounts owed, or other material aspects of home rental services.",
+   "summary": "Invitation Homes and those acting with it are permanently barred from misrepresenting the total monthly leasing price, fees, inspections, property condition, emergency maintenance, security deposit deductions, or other material aspects of home rental services.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "are permanently restrained and enjoined from: A. Misrepresenting, expressly or by implication: 1. the Total Monthly Leasing Price;",
+   "quote": "A. Misrepresenting, expressly or by implication: 1. the Total Monthly Leasing Price;",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.B",
-   "summary": "Do not make representations about the quality, nature, availability or safety of properties or services unless non-misleading and supported by a reasonable basis and substantiation.",
+   "summary": "Defendant may not make representations about the quality, nature, availability or safety of its properties or services unless non-misleading and supported by a reasonable basis and retained substantiation.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "Making any representation, expressly or by implication, about the quality, nature, availability, or safety of its Properties or services, unless the representation is non-misleading",
+   "quote": "Making any representation, expressly or by implication, about the quality, nature, availability, or safety of its Properties or services, unless the",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.C",
-   "summary": "Display the Total Monthly Leasing Price more prominently than other pricing information.",
-   "category": "affirmative_act",
+   "summary": "Defendant must display the Total Monthly Leasing Price more prominently than any other Pricing Information, except when responding to a resident's inquiry about a specific or itemized fee.",
+   "category": "prohibition",
    "who": "Defendant",
    "quote": "Failing to display the Total Monthly Leasing Price more prominently than any other Pricing Information",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.D",
-   "summary": "Each time a fee or charge is displayed, clearly disclose its nature, purpose, amount and whether it is mandatory.",
-   "category": "affirmative_act",
+   "summary": "Each time Defendant displays or discloses a fee or charge, it must clearly and conspicuously disclose the fee's nature and purpose, its amount, and whether it is mandatory, except in answers to inquiries about a specific fee.",
+   "category": "prohibition",
    "who": "Defendant",
-   "quote": "Failing to disclose, Clearly and Conspicuously, each and every time Defendant displays or discloses any fee or charge, the nature and purpose of the fee or [...] charge, the amount of the fee, and whether the fee, charge, or service is mandatory",
+   "quote": "Failing to disclose, Clearly and Conspicuously, each and every time Defendant displays or discloses any fee or charge, the nature and purpose of the fee or",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Quote spans a page break. Exception for responses to resident inquiries about a specific fee."
+   "notes": null
   },
   {
    "clause": "I.E",
-   "summary": "Each time a total monthly leasing price is displayed, clearly disclose all additional fees and other material facts.",
-   "category": "affirmative_act",
+   "summary": "Each time Defendant displays or discloses a Total Monthly Leasing Price, it must clearly and conspicuously disclose all additional fees and other material facts about the good or service.",
+   "category": "prohibition",
    "who": "Defendant",
-   "quote": "Failing to disclose, Clearly and Conspicuously, each and every time Defendant displays or discloses that consumers using Defendant’s Home Rental Services will pay a Total Monthly Leasing Price",
+   "quote": "Failing to disclose, Clearly and Conspicuously, each and every time Defendant displays or discloses that consumers using Defendant’s Home Rental Services will pay a Total Monthly Leasing Price:",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "II.A",
-   "summary": "Do not withhold security deposit money or charge for damages unless the consumer caused damage beyond normal wear and tear, the amount equals actual damages, and the amount is actually used for repair.",
+   "summary": "Defendant may not withhold security deposit money or charge for damages unless the consumer caused damage beyond normal wear and tear, the amount equals actual damages, and Defendant actually uses it to repair the damage.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "withholding any money from a consumer’s security deposit or otherwise charging a consumer for damages to the Property, unless: (i) the consumer caused damage to the Property beyond normal wear and tear",
+   "quote": "withholding any money from a consumer’s security deposit or otherwise charging a consumer for damages to the Property, unless: (i) the consumer caused",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "II.B",
-   "summary": "Do not withhold from deposits or charge consumers for pre-existing conditions, normal wear and tear, condition checks, or capital improvements and upgrades.",
+   "summary": "Defendant may not withhold from a security deposit or charge consumers for pre-existing conditions, ordinary wear and tear, inspection costs, or capital improvements and upgrades, except as the Order allows.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "withholding any amount from a consumer’s security deposit or otherwise charging a consumer for any costs or expenses, including for materials or labor, under the following circumstances:",
+   "quote": "withholding any amount from a consumer’s security deposit or otherwise charging a consumer for any costs or expenses, including for materials or",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "II.C",
-   "summary": "Give the consumer an itemized statement of each charge and deduction and its basis no later than when a security deposit refund is issued or denied.",
-   "category": "notice",
+   "summary": "No later than when Defendant issues or denies a security deposit refund, it must give the consumer an itemized statement explaining each charge or deduction and the basis for the consumer's responsibility.",
+   "category": "prohibition",
    "who": "Defendant",
-   "quote": "failing to provide the consumer, no later than when Defendant issues or denies a security deposit refund (whether in whole or in part), with an itemized statement",
-   "deadline": null,
-   "duration": null,
+   "quote": "failing to provide the consumer, no later than when Defendant issues or denies a security deposit refund (whether in whole or in part), with an itemized",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "issuing or denying a security deposit refund"
+   },
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "III.A",
-   "summary": "Establish and enforce security deposit withholding standards: annual training of decision-makers, and provide training materials to the FTC annually for 5 years.",
+   "clause": "III.A(1)",
+   "summary": "Defendant must ensure that every person who decides on security deposit withholdings or charges is trained annually on applicable state and local security deposit laws and the Order's injunctive terms.",
    "category": "affirmative_act",
    "who": "Defendant",
-   "quote": "Defendant must ensure that any employee, contractor, agent, or [...] person authorized to decide whether to withhold any amount from a consumer’s security deposit",
+   "quote": "Defendant must ensure that any employee, contractor, agent, or",
    "deadline": null,
    "duration": {
-    "anchor": "entry",
+    "anchor": "none"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(2)",
+   "summary": "For five years from the Effective Date, Defendant must annually give the FTC the written training or educational materials provided to those persons.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "For five years from the Effective Date, Defendant must annually provide the FTC with any written training or educational materials or similar",
+   "deadline": null,
+   "duration": {
+    "anchor": "effective",
     "amount": 5,
     "unit": "years"
    },
@@ -169,167 +221,229 @@
    },
    "reports_to": "FTC",
    "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.85,
-   "notes": "Annual training has no stated end; the 5-year duration is for providing training materials to the FTC, measured from the 'Effective Date', which the text does not define (entry assumed)."
-  },
-  {
-   "clause": "III.B",
-   "summary": "Keep records and photographs of property inspections for at least 3 years and give them to residents on request.",
-   "category": "recordkeeping",
-   "who": "Defendant",
-   "quote": "Defendant must maintain all records and photographs from any Property inspection",
-   "deadline": null,
-   "duration": {
-    "anchor": "entry",
-    "amount": 3,
-    "unit": "years"
-   },
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Retention is measured from the end of the tenancy or inspection, whichever is longer."
+   "notes": "The Order uses 'Effective Date' but does not define it in the text."
   },
   {
-   "clause": "III.C",
-   "summary": "Keep records and photographs of work done after a tenant leaves that may be charged to the tenant, for at least 3 years, and provide them on request.",
+   "clause": "III.B(1)",
+   "summary": "Defendant must keep all records and photographs of property inspections for at least three years after the end of the tenancy (or two years in specified cases) or three years after the inspection, whichever is longer.",
    "category": "recordkeeping",
    "who": "Defendant",
-   "quote": "Defendant must maintain all records of the work performed and photographs showing the conditions prior to the next consumer’s move-in.",
+   "quote": "Defendant must maintain all records and photographs from any",
    "deadline": null,
    "duration": {
     "anchor": "event",
+    "event": "end of the tenancy during which the inspection occurred",
     "amount": 3,
     "unit": "years"
    },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "3 years run from the work or the withholding, whichever is later."
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "Defendant must deliver, at a current or former resident's request, copies of the inspection records and photographs for that resident's tenancy.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "identified in the previous paragraph pertaining to a resident’s specific tenancy",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(1-2)",
+   "summary": "When Defendant does post-tenancy work whose cost may be charged to the consumer, it must keep records and photographs of the conditions before the next move-in for at least three years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must maintain all records of the work performed and photographs showing the",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "date the work occurs or the costs are withheld or charged, whichever is longer",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(3)",
+   "summary": "Defendant must deliver, at a current or former resident's request, copies of those condition records and photographs for that resident's tenancy.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "identified in this subsection pertaining to a resident’s specific tenancy to a current or former resident at the consumer’s request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "IV",
-   "summary": "Within 30 days of learning of an erroneous reported charge, ask credit reporting agencies to delete it and, for sold debts, reacquire them and stop collection.",
+   "summary": "Within 30 days of notice or awareness of a potentially erroneous charge reported to a consumer reporting agency, Defendant must ask it to delete the amount and, for sold debts, tell the buyer or collector the debt was illegitimate and reacquire it, unless it holds written verification.",
    "category": "affirmative_act",
    "who": "Defendant",
-   "quote": "Defendant must, within 30 days of receiving [...] notice from a consumer at either of the email or physical addresses specified by Defendant",
+   "quote": "IT IS FURTHER ORDERED that Defendant must, within 30 days of receiving",
    "deadline": {
     "anchor": "event",
     "amount": 30,
-    "unit": "days"
+    "unit": "days",
+    "event": "receiving notice from a consumer or otherwise becoming aware of a potentially erroneous charge reported to a consumer reporting agency"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.85,
-   "notes": "Clock runs from consumer notice or from Defendant otherwise becoming aware of the erroneous charge; exception where Defendant has written verification of the debt."
+   "notes": "Quote is the opening of the clause, which continues on the next page."
   },
   {
    "clause": "V.A",
-   "summary": "Notify consumers directly of rent-, renter-, or rental-related assistance reasonably applicable to them.",
-   "category": "affirmative_act",
+   "summary": "Defendant must notify consumers by direct means of any reasonably identifiable rent-related assistance or resources under federal, state or local law that may reasonably apply to them.",
+   "category": "prohibition",
    "who": "Defendant",
-   "quote": "failing to notify consumers via a direct means of communication (such as phone call, text message, email, or other means requested by the consumer) of any reasonably identifiable form of rent-, renter-, or rental-related assistance",
+   "quote": "failing to notify consumers via a direct means of communication (such",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "V.B",
-   "summary": "Do not pursue eviction against a consumer who has vacated after giving notice, except where required by law and limited to specified purposes.",
+   "summary": "Defendant may not pursue an eviction against a consumer who has vacated after giving notice, except as required by law and limited to recovering unpaid amounts, disposing of personal property, or confirming vacancy.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "pursuing an eviction against any consumer after the consumer has vacated the Property after providing notice to Defendant",
+   "quote": "pursuing an eviction against any consumer after the consumer has",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "VI.A",
-   "summary": "Do not obtain customer financial account information from consumers or institutions by false or fraudulent representations.",
+   "clause": "VI",
+   "summary": "Defendant and those acting with it are permanently barred from obtaining customer financial institution information through false or fraudulent representations, and from violating the Gramm-Leach-Bliley Act.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "Obtaining or attempting to obtain customer information of a financial institution (including bank account routing number, account number, log-in credentials, private keys, or cryptocurrency wallet information) from a consumer by making false, fictitious, or fraudulent representations",
+   "quote": "Obtaining or attempting to obtain customer information of a financial",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": null
-  },
-  {
-   "clause": "VI.B",
-   "summary": "Do not violate the Gramm-Leach-Bliley Act's privacy and pretexting provisions.",
-   "category": "prohibition",
-   "who": "Defendant",
-   "quote": "Violating the Gramm-Leach-Bliley Act, 15 U.S.C. §§ 6801-6809,",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.85,
    "notes": null
   },
   {
    "clause": "VII.A",
-   "summary": "Do not disclose, use or benefit from customer financial account information obtained before entry, except as needed to provide services or with express recorded consent.",
+   "summary": "Defendant may not disclose, use or benefit from customer financial account information obtained before entry, unless needed to provide Home Rental Services or with the customer's express recorded consent.",
    "category": "prohibition",
    "who": "Defendant",
-   "quote": "Disclosing, using, or benefitting from customer information that enables access to a customer’s account at a financial institution",
+   "quote": "Disclosing, using, or benefitting from customer information that enables",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "VII.B",
-   "summary": "Destroy such customer financial account information within 45 days after written direction from the Commission, and report whether any was retained.",
+   "summary": "Defendant must destroy that customer information within 45 days after written direction from a Commission representative, subject to stated exceptions, and tell the Commission whether information is retained or destroyed.",
    "category": "affirmative_act",
    "who": "Defendant",
-   "quote": "Failing to destroy such customer information in all forms in its possession, custody, or control within 45 days after receipt of written direction to do so",
+   "quote": "Failing to destroy such customer information in all forms in its",
    "deadline": {
     "anchor": "event",
     "amount": 45,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Clock runs from receipt of the Commission's written direction."
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Judgment of $48,000,000.00 is entered in favor of the Commission against Invitation Homes as monetary relief.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Forty-Eight Million Dollars ($48,000,000.00)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 48000000.0,
+   "judgment_usd": 48000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "VIII.B",
-   "summary": "Pay the Commission $48,000,000 by electronic funds transfer within 7 days of entry.",
+   "summary": "Invitation Homes must pay the Commission $48,000,000.00 by electronic fund transfer within 7 days of entry of the Order.",
    "category": "payment",
    "who": "Defendant",
-   "quote": "Defendant is ordered to pay to the Commission Forty-Eight Million Dollars ($48,000,000.00), which, as Defendant stipulates, its undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "quote": "Dollars ($48,000,000.00), which, as Defendant stipulates, its undersigned counsel",
    "deadline": {
     "anchor": "entry",
     "amount": 7,
@@ -338,36 +452,41 @@
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
-   "amount_usd": 48000000,
+   "amount_usd": 48000000.0,
+   "judgment_usd": 48000000.0,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "X",
-   "summary": "Provide customer information needed for redress administration, and any information the Commission requests in writing within 14 days.",
+   "summary": "Defendant must provide customer information the Commission requests in writing for consumer redress within 14 days.",
    "category": "cooperation",
    "who": "Defendant",
-   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "quote": "the Commission requests in writing any information related to redress, Defendant",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Clock runs from the written request."
+   "notes": null
   },
   {
    "clause": "XI.A",
-   "summary": "Within 7 days of entry, submit a sworn acknowledgment of receipt of the order.",
+   "summary": "Within 7 days of entry, Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
    "category": "notice",
    "who": "Defendant",
-   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the",
    "deadline": {
     "anchor": "entry",
     "amount": 7,
@@ -377,16 +496,17 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XI.B",
-   "summary": "For 10 years, deliver the order to principals, managers, relevant employees and agents, within 7 days for current personnel.",
+   "summary": "For 10 years, Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 7 days for current personnel and before others assume responsibilities.",
    "category": "notice",
    "who": "Defendant",
-   "quote": "For 10 years after entry of this Order, Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "quote": "For 10 years after entry of this Order, Defendant must deliver a copy of",
    "deadline": {
     "anchor": "entry",
     "amount": 7,
@@ -400,35 +520,42 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "7 days for current personnel; others before they assume responsibilities."
+   "notes": null
   },
   {
    "clause": "XI.C",
-   "summary": "Obtain a signed, dated acknowledgment of the order within 30 days from each person given a copy.",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
    "category": "recordkeeping",
    "who": "Defendant",
-   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "quote": "this Order, that Defendant must obtain, within 30 days, a signed and dated",
    "deadline": {
     "anchor": "event",
     "amount": 30,
-    "unit": "days"
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Clock runs from delivery of the order to each recipient."
+   "notes": null
   },
   {
    "clause": "XII.A",
-   "summary": "One year after entry, submit a sworn compliance report with contact, business and compliance details.",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and copies of acknowledgments.",
    "category": "reporting",
    "who": "Defendant",
-   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance",
    "deadline": {
     "anchor": "entry",
     "amount": 1,
@@ -438,20 +565,22 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XII.B",
-   "summary": "For 10 years, submit a sworn compliance notice within 14 days of changes in contact point or corporate structure that may affect compliance.",
+   "summary": "For 10 years, Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or in its structure that may affect compliance.",
    "category": "notice",
    "who": "Defendant",
-   "quote": "For 10 years after entry of this Order, Defendant must submit a [...] compliance notice, sworn under penalty of perjury, within 14 days of any change in",
+   "quote": "compliance notice, sworn under penalty of perjury, within 14 days of any change in",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "any change in a designated point of contact or in structure"
    },
    "duration": {
     "anchor": "entry",
@@ -461,35 +590,40 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Quote spans a page break. Clock runs from each change."
+   "notes": null
   },
   {
    "clause": "XII.C",
-   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Defendant.",
+   "summary": "Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
    "category": "notice",
    "who": "Defendant",
-   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "quote": "bankruptcy petition, insolvency proceeding, or similar proceeding by or against such",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XIII",
-   "summary": "Create records for 10 years after entry and keep each for 5 years: accounting, personnel, complaints, advertisements, compliance and contractor records.",
+   "summary": "Defendant must create specified records for 10 years after entry (revenues, personnel, complaints, compliance records, advertisements, maintenance and inspection vendor agreements) and retain each for 5 years.",
    "category": "recordkeeping",
    "who": "Defendant",
-   "quote": "Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "quote": "Defendant must create certain records for 10",
    "deadline": null,
    "duration": {
     "anchor": "entry",
@@ -499,40 +633,48 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XIV.A",
-   "summary": "Within 14 days of a written Commission request, submit sworn reports, appear for depositions and produce documents.",
+   "summary": "Within 14 days of a written request, Defendant must submit additional sworn compliance reports, appear for depositions and produce documents.",
    "category": "cooperation",
    "who": "Defendant",
-   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions",
+   "quote": "Within 14 days of receipt of a written request from a representative of",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Clock runs from receipt of the request."
+   "notes": null
   },
   {
    "clause": "XIV.B",
-   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "summary": "Defendant must permit Commission representatives to interview any affiliated employee or person who has agreed to be interviewed.",
    "category": "cooperation",
    "who": "Defendant",
-   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "quote": "Defendant must permit representatives of the",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
-   "reports_to": "Commission",
+   "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
@@ -540,7 +682,8 @@
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Permanent injunction with no sunset clause, so term is null and no term obligation is recorded. Entry date taken from 'SO ORDERED this 27th day of September, 2024' and 'Filed 09/27/24'. The 'Effective Date' referenced in III.A.2 is not defined in the text. The order attaches the Gramm-Leach-Bliley Act text, which is not in the text file. The security deposit refund obligations (Section III) are phrased as policies to establish and enforce."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line dated 27 September 2024 ('SO ORDERED this 27th day of September, 2024'). No sunset clause: permanent injunction with 10-year acknowledgment, reporting and recordkeeping periods. The order uses 'Effective Date' in III.A(2) without defining it. Several quotes are short stretches ending at a line or page break, chosen to stay within one page."
  }
 }

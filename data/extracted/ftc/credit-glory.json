@@ -1,0 +1,661 @@
+{
+ "order_id": "ftc-credit-glory",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Credit Glory",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/CreditGlory-Order.pdf",
+ "source_sha256": "61f4757ed8119a9c349c674f415124b8fa04586774811c1065e9d0b2928b142e",
+ "source_doc_id": "6e470c8146-order",
+ "text_path": "data/text/ftc/credit-glory/6e470c8146-order.txt",
+ "catalog_timeline_date": "2026-08-10",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "2:26-cv-05387-SPL"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-08-04",
+  "signing": "2026-08-04",
+  "filed": "2026-08-04"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 14,
+  "unit": "days",
+  "quote": "this Order shall expire fourteen (14) days from the date of entry noted below, unless within such time, the Order is extended"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Credit Glory LLC (a Delaware limited liability company)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Glory LLC (a Wyoming limited liability company)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WY",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Glory LLC (a Nevada limited liability company)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Glory Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Sage LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Joy Credit Software LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Clerk Credit Systems LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Clerk Credit Software LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Standard Scores LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Collection Payments LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Collections Dispute LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Collections Expert LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Collections Support LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Cop LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dispute Collection LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Glorious Credit LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Joyful Credit LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Alexander N. Brola",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Liam Pavel Tame Te Amorangi Tira Emery",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Marko Petkovic",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Joshua Curtis",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "David Naylor",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "While the order is in force, Defendants are temporarily barred from misrepresenting credit repair results or affiliations, taking advance fees, filing false identity theft reports, omitting required contract terms and negative-option disclosures, charging without consent, and making false statements to obtain financial information.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are temporarily restrained and enjoined from: A. Misrepresenting or assisting others in misrepresenting, directly or indirectly, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants are temporarily barred from selling, disclosing, using or benefiting from consumers' personal and financial identifying information obtained through the activity at issue, with exceptions for law enforcement, counsel, legal requirements and court filings.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Selling, renting, leasing, transferring, or otherwise disclosing the name, address, birth date, telephone number, email address, credit card number, bank account number, Social Security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants are temporarily barred from transferring, spending or otherwise disposing of assets they own, control or hold for their benefit, from opening safe deposit boxes or storage, from incurring charges on company cards, and from cashing consumer checks.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Transferring, liquidating, converting, encumbering, pledging, loaning, selling, concealing, dissipating, disbursing, assigning, relinquishing, spending, withdrawing, granting a lien or security interest or other interest in",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "IV",
+   "summary": "Financial institutions, payment processors, data hosts and others who receive notice must hold and preserve Defendants' assets and documents, deny access to safe deposit boxes and storage, and provide FTC counsel and the Receiver with sworn account statements within 3 days.",
+   "category": "affirmative_act",
+   "who": "Asset holders and other third parties with actual notice (financial institutions, processors, Electronic Data Hosts and similar)",
+   "quote": "Hold, preserve, and retain within its control and prohibit the withdrawal, removal, alteration, assignment, transfer, pledge, encumbrance, disbursement,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "receipt of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2). The 3-day clock applies to the sworn statement in IV.C; holding duties apply on notice. Binds non-party asset holders, not the named Defendants."
+  },
+  {
+   "clause": "V",
+   "summary": "Within 5 days of service, each Defendant prepares and delivers to FTC counsel and the Receiver completed financial statements (Attachments A and B) and an IRS Form 4506 (Attachment C).",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "each Defendant, within five (5) days of service of this Order upon them, shall prepare and deliver to FTC counsel and the Receiver:",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC counsel and the Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 5 days of service, each Defendant gives FTC counsel a sworn full accounting of all assets, documents and accounts located outside the United States.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "A. Provided FTC counsel with a full accounting, verified under oath and accurate as of the date ofthis Order, of all Assets, Documents, and accounts outside of the United States",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC counsel",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clock is stated in the VI lead-in: within five days of service. Source text reads 'Provided' for 'Provide'."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Within 5 days of service, each Defendant takes all steps needed to give FTC counsel and the Receiver access to records held by third parties outside the United States, including signing the Consent to Release of Financial Records.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Take all steps necessary to provide FTC counsel and Receiver access to all Documents and records that may be held by third parties located outside of the territorial United States of America",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clock is stated in the VI lead-in: within five days of service."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Within 5 days of service, each Defendant transfers to the United States all documents and assets located in foreign countries that are titled to, held for the benefit of, or controlled by any Defendant.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Transfer to the territory of the United States all Documents and Assets located in foreign countries which are:",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clock is stated in the VI lead-in: within five days of service."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "On the same business day as any repatriation, each Defendant notifies the Receiver and FTC counsel of the recipient institution's name and location and serves the order on it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "The same business day as any repatriation, (1) notify the Receiver and FTC counsel of the name and location ofthe financial institution or other entity that",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "business_days",
+    "event": "repatriation of Documents or Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver and FTC counsel",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants are temporarily barred from acting in ways that encumber or dissipate foreign assets or hinder their repatriation, including triggering a trust 'duress' event or notifying foreign trustees of the order.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "temporarily restrained and enjoined from taking any action, directly or indirectly, which may result in the encumbrance or dissipation offoreign Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendants are temporarily barred from destroying or altering documents about their business or finances and must create and keep accurate records of income, disbursements and transactions.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Destroying, erasing, falsifying, writing over, mutilating, concealing, altering, transferring, or otherwise disposing of, in any manner, directly or indirectly,",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants may not create, operate or control any business entity without first giving FTC counsel and the Receiver a written statement of its name, address, officers and intended activities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "without first providing FTC counsel and the Receiver with a written statement disclosing: (1) the name ofthe business entity;",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": "FTC counsel and the Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Defendants and others holding Receivership Entity property or records must, on notice of the order, cooperate with the Receiver and immediately transfer to the Receiver assets, documents, devices, and access credentials.",
+   "category": "affirmative_act",
+   "who": "Defendants and any other Person with possession of Receivership Entity property or records",
+   "quote": "shall, upon notice of this Order by personal service or otherwise, fully cooperate with and assist the Receiver in taking and maintaining possession, custody, or control",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "notice of this Order by personal service or otherwise"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The text says 'immediately transfer or deliver' on notice."
+  },
+  {
+   "clause": "XIV",
+   "summary": "Defendants immediately give the Receiver lists of assets held in other names, of persons associated with the Receivership Entities, and a description of privileged documents.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants shall immediately provide to the Receiver:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'immediately'; anchored to entry with zero days."
+  },
+  {
+   "clause": "XV",
+   "summary": "Defendants, Receivership Entities and others with relevant property or records fully cooperate with the Receiver, including giving information, credentials, domain names (creditglory.com and others), debt-payment redirection and fund transfers at the Receiver's direction.",
+   "category": "cooperation",
+   "who": "Defendants, Receivership Entities, and other persons with actual notice",
+   "quote": "shall fully cooperate with and assist the Receiver. This cooperation and assistance shall include, but is not limited to;",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "XVI",
+   "summary": "Defendants and others with notice must not interfere with the Receiver's custody of assets and documents, transact the Receivership Entities' business, or dispose of their assets.",
+   "category": "prohibition",
+   "who": "Defendants, Receivership Entities, and persons with actual notice",
+   "quote": "Interfering with the Receiver's efforts to manage, or take custody, control, or possession of, the Assets or Documents subject to the receivership;",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2)."
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "During the receivership, Defendants and those acting with them are enjoined from filing bankruptcy for the Receivership Entities, starting or continuing actions against them, or enforcing liens on their assets without leave of court.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby enjoined from taking action that would interfere with the exclusive jurisdiction ofthis Court over the Assets or Documents ofthe",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Temporary restraining order; expires 14 days from entry unless extended under Rule 65(b)(2). The stay also binds creditors, investors and other persons seeking to enforce claims."
+  },
+  {
+   "clause": "XXII(1)",
+   "summary": "Defendants immediately provide a copy of the order to each affiliate, marketer, successor, officer, employee, agent, attorney, spouse and representative.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall immediately provide a copy ofthis Order to each affiliate, telemarketer, marketer, sales entity, successor, assign, member, officer, director, employee, agent, independent contractor, client, attorney, spouse,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'immediately'; anchored to entry with zero days."
+  },
+  {
+   "clause": "XXII(2)",
+   "summary": "Within 10 days of entry, Defendants give the FTC and the Receiver a sworn statement that the order was distributed, listing names, addresses, phone numbers and emails of recipients.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "within ten ( 10) days from the date of entry of this Order, and provide the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and the Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote ends at page break; the sentence continues on the next page ('FTC and the Receiver with a sworn statement...')."
+  },
+  {
+   "clause": "XXVI",
+   "summary": "Defendants appear before the court at 9:00 A.M. on August 12, 2026, in Phoenix, Arizona, to show cause why a preliminary injunction should not be entered.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall appear before this Court at 9:00 A.M. on August 12, 2026 at the",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-08-12"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XXVII.B",
+   "summary": "Defendants file and serve any answering papers, affidavits, motions, expert reports or declarations on the preliminary injunction by August 7, 2026.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall file with the Court and serve on the FTC' s counsel any answering pleadings, affidavits, motions, expert reports or declarations, or legal memoranda no later than August 7, 2026.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-08-07"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XXVIII",
+   "summary": "The order expires 14 days from the date of entry unless extended under Rule 65(b)(2).",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "this Order shall expire fourteen (14) days from the date of entry noted below, unless within such time, the Order is extended",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "NOT A FINAL ORDER: this is an ex parte temporary restraining order (asset freeze, temporary receiver, expedited discovery) captioned 'SEALED ORDER', entered 4 August 2026 and expiring 14 days after entry unless extended. Corporate defendants are those listed in Definition C; Individual Defendants per Definition H. The wording of the caption is 'Credit Glory LLC, et al.'. Several provisions (IV, XIII, XVII, XXI) also bind non-party asset holders, creditors, landlords and data hosts; only IV and XIII are extracted for them. Receiver duties (XII, XVIII, XX), FTC rights, credit reporting agency duty (VIII), landlord and data host duties (XXI.B, XXI.F), mail agency duty (XIII.G) and FTC service duties were skipped. Quotes keep OCR spacing glitches (for example 'ofthe'). Individual defendants' roles as 'individual_defendant' follow Definition H."
+ }
+}

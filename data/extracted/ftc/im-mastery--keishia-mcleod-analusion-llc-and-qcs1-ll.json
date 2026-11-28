@@ -1,0 +1,189 @@
+{
+ "order_id": "ftc-im-mastery--keishia-mcleod-analusion-llc-and-qcs1-ll",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "IM Mastery",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/IMMasteryOrderAnalusionQCS1.pdf",
+ "source_sha256": "096024c263a23402a87a347c01010d39cc9bac5b0722d4028030d7ed8327403c",
+ "source_doc_id": "66b1020691-stipulated-order-for-monetary-judgment-as-to-rel",
+ "text_path": "data/text/ftc/im-mastery/66b1020691-stipulated-order-for-monetary-judgment-as-to-rel.txt",
+ "catalog_timeline_date": "2026-07-16",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "2:25-cv-00760-CDS-EJY"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-07-16",
+  "signing": "2026-07-16",
+  "filed": "2026-07-16"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Keishia McLeod, aka Anastasiia",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Analusion, LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "QCS1, LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Judgment of $5,580,616.00 is entered in favor of the FTC and the State of Nevada against Relief Defendants, jointly and severally, as monetary relief.",
+   "category": "payment",
+   "who": "Relief Defendants",
+   "quote": "Judgment in the amount of Five Million, Five Hundred Eighty Thousand, Six Hundred Sixteen Dollars ($5,580,616.00) is entered in favor of Plaintiffs against Relief Defendants, jointly and severally, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 5580616.0,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The order states no cash payment date; it is satisfied through surrender of the Settlement Assets (I.B) and receiver liquidation, with net proceeds remitted to the Commission (III.B, a Receiver duty). amount_usd left null because the text does not state a cash amount payable now."
+  },
+  {
+   "clause": "I.B",
+   "summary": "Within 10 days of entry, Relief Defendants surrender and convey to the Receiver all title and interest in the Settlement Assets (Attachment A) and cooperate fully with the Receiver's sale or transfer.",
+   "category": "affirmative_act",
+   "who": "Relief Defendants",
+   "quote": "Within ten (10) days of the date of entry of this Order, Relief Defendants shall surrender, transfer, assign, and convey to the Receiver all control, title, possession, legal and equitable title, dominion, and interest in all the Settlement Assets.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "If more documents are needed to transfer or liquidate the Settlement Assets, Relief Defendants sign them within 5 days of a written request from the Receiver or either Plaintiff.",
+   "category": "affirmative_act",
+   "who": "Relief Defendants",
+   "quote": "Relief Defendants shall execute such documents within five (5) days of a written request from the Receiver or either Plaintiff.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request from the Receiver or either Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Relief Defendants and persons served with the order fully cooperate with and assist the Receiver in taking and keeping control of the surrendered assets, including providing information the Receiver deems necessary.",
+   "category": "cooperation",
+   "who": "Relief Defendants",
+   "quote": "shall fully cooperate with and assist the Receiver in taking and maintaining possession, custody, or control of the assets that Relief Defendants are surrendering pursuant to Subsection I.B of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Each Relief Defendant submits a sworn acknowledgment of receipt of the order to both Plaintiffs within 7 days of entry.",
+   "category": "reporting",
+   "who": "Relief Defendants",
+   "quote": "Each Relief Defendant, within 7 days of entry of this Order, must submit to both Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and State of Nevada",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 14 days of a written request from either Plaintiff, each Relief Defendant submits sworn compliance reports or information, appears for depositions and produces documents.",
+   "category": "cooperation",
+   "who": "Relief Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of either Plaintiff, each Relief Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of either Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and State of Nevada",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Relief Defendants permit Plaintiffs' representatives to interview any person affiliated with a Relief Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Relief Defendants",
+   "quote": "Relief Defendants must permit representatives of Plaintiffs to interview any employee or other Person affiliated with any Relief Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order for monetary judgment against Relief Defendants Keishia McLeod, Analusion, LLC and QCS1, LLC only, in FTC and State of Nevada v. International Markets Live, Inc., et al. It does not bind the main defendants (International Markets Live, Inc., IM Mastery Academy Ltd., Assiduous, Inc., Christopher Terry, Isis Terry) or other relief defendants (Auspicious Irrevocable Trust, Afflatus Holdings, Dominant Consulting Group series, Reverie State, Terra Firma Development, Felicitous Charm, Harmonic Waves Holding). Plaintiffs are the FTC and the State of Nevada. Dated July 16, 2026 above the name of Judge Cristina D. Silva (signature line blank in the text); the Filed header reads 07/16/26. No injunction and no sunset clause. Section numbering in the text places IV after V on the page; clause ids follow the printed headings. Receiver (Thomas W. McNamara) duties in III and consumer reporting agency duties in VI.D were skipped as not respondent duties."
+ }
+}

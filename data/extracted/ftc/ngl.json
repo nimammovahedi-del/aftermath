@@ -1,0 +1,608 @@
+{
+ "order_id": "ftc-ngl",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "NGL",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DN008StipulatedOrderforPermanentInjunction.pdf",
+ "source_sha256": "02c2281e6b7ccbc40f0b23ad5b4a62c78d70fd339533fe85b7619a40373a2533",
+ "source_doc_id": "d5ae87e6c8-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/ngl/d5ae87e6c8-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-10-17",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:24-cv-05753-JLS-PVC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-07-14",
+  "signing": "2024-07-14",
+  "filed": "2024-07-14"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "NGL LABS, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAJ VIR",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "JOAO FIGUEIREDO",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A-B",
+   "summary": "Defendants must use a neutral age screen to limit an anonymous messaging app to users 18 or older, and make existing account holders pass it before further use.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to employ a Neutral Age Screen to restrict access to or use of the Anonymous Messaging App to persons 18 years old or older;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Defendants must bar users who indicate they are under 18 from further access to or use of the anonymous messaging app.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to bar users who indicate that they are under the age of 18 from further access to or use of the Anonymous Messaging App",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Defendants may not market or advertise an anonymous messaging app to Children or Teens, including by promoting it to elementary, middle or high school students.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Engaging in any marketing or advertising activities that are directed to Children or Teens, including efforts to promote or advertise the Anonymous Messaging App to students at elementary, middle, or high schools.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting that messages come from real people, that senders' identities will be revealed, that cyberbullying will be filtered out, AI capabilities, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "misrepresenting or assisting others in misrepresenting, expressly or by implication: A. That messages that a user will receive through a Messaging App will be from friends, social media contacts, or other live persons;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For offers with a Negative Option Feature, Defendants are permanently barred from misrepresenting the nature of the offer, free-trial or fixed-cost terms, charge dates, or any other material fact.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "The nature, quality, or effectiveness of the good or service that is offered in connection with the Negative Option Feature;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Before offering a Negative Option Feature, Defendants must clearly disclose, next to the consent, the charge, deadlines, amounts and dates, and separately how to cancel; must send an order confirmation after agreement; and must not add undermining content.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Offering any good or service with a Negative Option Feature, without first disclosing Clearly and Conspicuously, and immediately adjacent to the means of recording the consumer’s consent for the Negative Option Feature:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants may not charge consumers through a Negative Option Feature without express informed consent obtained separately, in a clear form, with verification of consent kept for at least 5 years after the contract ends.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Charging or assisting others in Charging a consumer without express informed consent.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants must provide a simple mechanism to cancel a Negative Option Feature and stop recurring charges that is at least as easy to find and use as the sign-up method and available through the same medium, and must cancel immediately on request.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to provide or require that a simple mechanism be provided to the consumer to cancel to avoid being Charged, or Charged an increased amount,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants must give consumers charged under a Negative Option Feature a reminder identifying the charges and how to cancel, at least annually and 3 days before the deadline to stop each charge, through the same medium used to sign up.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "At least annually and 3 days before the deadline to stop each charge for a Negative Option Feature;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Operators of child-directed services, or services with actual knowledge of collecting a Child's personal information, must give parents direct notice, post a notice link, obtain verifiable parental consent, delete on parental request, limit retention, and comply with the COPPA Rule.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to Obtain Verifiable Parental Consent before any Collection, use, or Disclosure of Personal Information from Children",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Defendants must delete all Personal Information associated with any Messaging App user unless the user identified as 13 or older through a neutral age gate or parental consent was obtained after direct notice.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Delete all Personal Information that is associated with any Messaging App user, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must give the Commission a written statement, sworn under penalty of perjury, describing consent processes, account counts, retained information, and confirming required deletion.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Provide a written statement to the Commission, sworn under penalty of perjury, that:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No deadline is stated for this duty in the text."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Judgment of $4,500,000.00 is entered in favor of Plaintiffs against the Individual Defendants and the Corporate Defendant, jointly and severally, as monetary relief.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Four Million, Five Hundred Thousand Dollars ($4,500,000.00) is entered in favor of Plaintiffs against Individual Defendants and the Corporate Defendant, jointly and severally, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 4500000.0,
+   "judgment_usd": 4500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants must pay $4,500,000.00 to the FTC by electronic fund transfer within 7 days of entry of the Order.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Federal Trade Commission",
+   "amount_usd": 4500000.0,
+   "judgment_usd": 4500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Judgment of $500,000.00 is entered in favor of the People of the State of California, through the Los Angeles County District Attorney, against the Individual Defendants and the Corporate Defendant, jointly and severally, as a civil penalty.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Five Hundred Thousand Dollars ($500,000.00) is entered in favor of Plaintiff the People of the State of California",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 500000.0,
+   "judgment_usd": 500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "Defendants must pay $500,000.00 by check payable to the Los Angeles County District Attorney's Office within 7 days of entry of the Order.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by check payable to the Los Angeles County District Attorney’s Office.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Los Angeles County District Attorney's Office",
+   "amount_usd": 500000.0,
+   "judgment_usd": 500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Defendants must provide customer information the Commission requests in writing for consumer redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "If the Commission requests in writing, Defendants must ask any third-party billing service such as an App Store to refund an identified group of customers within 14 days of the request.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must do so within 14 days of receiving the Commission’s request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receiving the Commission's written request to contact a third-party service or App Store"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Defendants are permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with the NGL App or NGL Pro, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 10 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 10 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 5 years, the Individual Defendants (for businesses they majority-own or control) and the Corporate Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 10 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and copies of acknowledgments, with added personal details for the Individual Defendants.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "1 year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For 10 years, each Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact, structure, or (for Individual Defendants) name, residence or business role.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact, structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The Corporate Defendant and each Individual Defendant (for businesses they majority-own or control) must create specified records for 10 years after entry and retain each for 5 years, including negative-option screens and consumer-behavior research.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Within 14 days of a written request from either Plaintiff, each Defendant must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of either of the Plaintiffs, each Defendant must: submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of either of the Plaintiffs"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Defendants must permit Plaintiffs' representatives to interview any affiliated employee or person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of Plaintiffs to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line dated 14 July 2024 ('SO ORDERED this 14th day of July, 2024'); the FTC catalog timeline date (2024-10-17) is later than the order date. Plaintiffs are the FTC and the People of the State of California through the Los Angeles County District Attorney. No sunset clause: permanent injunction. Judgments: $4,500,000.00 to the FTC plus $500,000.00 civil penalty to California (total $5,000,000.00), both joint and several. Clause ids I.A-B and X-level splits group sub-items. Page-number line blocks in the source were avoided in quotes."
+ }
+}

@@ -1,0 +1,538 @@
+{
+ "order_id": "ftc-2323032-lindsay-chevrolet-et-al-ftc-state-maryland-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lindsay Chevrolet, et al, FTC and State of Maryland v",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/LindsayAuto-Order.pdf",
+ "source_sha256": "a556da68e179f4486a334f0bd14ef1a0d74f8d449473b61d104952d1095e2f71",
+ "source_doc_id": "749adb207b-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2323032-lindsay-chevrolet-et-al-ftc-state-maryland-v/749adb207b-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-04-02",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Virginia",
+ "docket_numbers": [
+  "1:24-cv-02362"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-04-02"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Lindsay Chevrolet, L.L.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lindsay Ford, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lindsay Motors, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lindsay Management Company, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Michael Lindsay",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "John Smallwood",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Paul Smyth",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from misrepresenting costs, terms, availability, optional or required charges, financing, or other material facts when advertising or selling, leasing or financing motor vehicles.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; the order has no sunset clause."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not state any amount a consumer may pay for a vehicle without disclosing the Total Price clearly and conspicuously as the most prominent item.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "any information relating to any amount a consumer may pay to purchase, finance, or lease a motor vehicle without disclosing the Total Price, Clearly and Conspicuously, as the most prominently displayed item in any visual disclosure.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not charge a consumer without first obtaining the consumer's Express, Informed Consent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from charging a consumer without having obtained the consumer's Express, Informed Consent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants must pay restitution to consumers for prices above advertised prices and for add-on products not agreed to, determined through a claims process, and must pay the claims process costs.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay a restitution amount that is equal to: ( l) the amounts consumers paid for the purchase or lease price of their vehicles that was higher than a price advertised by Defendants",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Total restitution amount is not stated; it is set through the claims process."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 90 days of entry, Defendants must hire a Claims Administrator, approved by the Maryland Attorney General, to run the consumer claims process.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within 90 days of entry of this Order, Defendants shall hire a company that shall administer the Consumer Fund Distribution Process set forth herein",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Maryland Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants must cooperate with the Maryland Attorney General and the Claims Administrator, including giving the Administrator access to requested data.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants shall cooperate with the Maryland Attorney General and the Claims Administrator throughout the claims procedure",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "conclusion of the claims procedure",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Within 120 days of the effective date, the Claims Administrator must mail the claim notice and form to Lindsay Ford consumers who may be eligible.",
+   "category": "notice",
+   "who": "Claims Administrator",
+   "quote": "Within one hundred and twenty days (120) of the effective date, the Claims Administrator shall mail the Claim Notice and Claim Form attached hereto as Attachment A",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The order does not separately define 'effective date'; anchor taken as written."
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Within 120 days of the effective date, the Claims Administrator must mail the claim notice and form to eligible Lindsay Chevrolet and Lindsay CDJR consumers.",
+   "category": "notice",
+   "who": "Claims Administrator",
+   "quote": "Within one hundred and twenty days (120) of the effective date, the Claims Administrator shall mail the Claim Notice and Claim Form attached hereto as Attachment B",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The order does not separately define 'effective date'; anchor taken as written."
+  },
+  {
+   "clause": "IV.L",
+   "summary": "Within 30 days of receiving a timely returned claim form, the Claims Administrator must mail the restitution payment the consumer is entitled to.",
+   "category": "payment",
+   "who": "Claims Administrator",
+   "quote": "Within 30 days of receiving a timely returned claim form, the Claims Administrator shall mail the restitution payment to the consumer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a timely returned claim form"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.N",
+   "summary": "Amounts of uncashed or undeliverable restitution checks must be paid to the Maryland Attorney General.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "then the total amount of all such unpaid restitution checks shall be paid to the Maryland Attorney General",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Maryland Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.O",
+   "summary": "At the end of the claims procedure, the Claims Administrator must give the Parties a spreadsheet report on each consumer mailed a restitution payment.",
+   "category": "reporting",
+   "who": "Claims Administrator",
+   "quote": "the Claims Administrator shall provide the Parties with a report identifying each consumer who was mailed a restitution payment",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "conclusion of the claims procedure"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "the Parties",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.P",
+   "summary": "Defendants must preserve all data on their offers and sales or leases of vehicles and add-on products after April 1, 2020 up to the effective date.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants shall preserve all data concerning their offer and sale or lease of vehicles and Add-on Products or Services to consumers after April 1, 2020 and up to the effective date of this Final Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Judgment of $3,100,000 is entered against Defendants jointly and severally, payable within 60 days of entry by electronic transfer for Maryland Attorney General use.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Three Million One Hundred Thousand Dollars ($3,100,000), is entered against Defendants, jointly and severally",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Maryland Attorney General",
+   "amount_usd": 3100000,
+   "judgment_usd": 3100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants must give the Plaintiffs, within 21 days of a written request, any customer information needed to administer consumer redress.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission or Maryland Attorney General requests in writing any information related to redress, Defendants must provide it, in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 21,
+    "unit": "days",
+    "event": "written request from the Commission or Maryland Attorney General"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Plaintiffs a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, Defendants must deliver a copy of the order to principals, managers, employees, agents and certain third parties, within 7 days of entry for current personnel and before new personnel assume duties.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members; (2) all employees having managerial responsibilities",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendants must obtain a signed and dated acknowledgment of the order within 30 days from each person or entity they delivered it to.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 5 years, each Defendant must submit a sworn notice within 14 days of any change in contact point or in corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 5 years after entry of this Order, each Defendant must submit a compliance notice to the Plaintiffs, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant must notify the Plaintiffs within 14 days of filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 5 years, Defendants must create and retain accounting, personnel, deal, consumer communication, complaint, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 5 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 21 days of a written request, each Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 21 days of receipt of a written request from a representative of the Commission or Maryland Attorney General, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 21,
+    "unit": "days",
+    "event": "receipt of a written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants must permit Plaintiffs to communicate with them directly and to interview any employee or affiliated person who agrees.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Plaintiffs to interview any employee or other person affiliated with any Defendant who has agreed to such an",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Plaintiffs are the FTC and the Maryland Attorney General; all named defendants are bound. Judge's signature date is garbled in the text, so entry is null and only the clerk's filed date is recorded. No sunset clause; prohibitions are permanent. Total restitution amount not stated."
+ }
+}

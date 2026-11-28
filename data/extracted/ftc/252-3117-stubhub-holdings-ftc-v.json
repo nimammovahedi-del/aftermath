@@ -1,0 +1,515 @@
+{
+ "order_id": "ftc-252-3117-stubhub-holdings-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "StubHub Holdings, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/stubhuborderentered.pdf",
+ "source_sha256": "3e8e1c191f705119e81d98751fbeae9217b5417a27bbe228d5f411a50f053f8c",
+ "source_doc_id": "b4bde97614-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/252-3117-stubhub-holdings-ftc-v/b4bde97614-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-04-10",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of New York",
+ "docket_numbers": [
+  "26 Civ. 2924 (KPF)",
+  "1:26-cv-02924"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-04-10",
+  "signing": null,
+  "filed": "2026-04-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "StubHub Holdings, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred from misrepresenting, or helping others misrepresent, the Total Price, any fee or charge, the final payment amount, or other material facts about any good or service.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no sunset clause."
+  },
+  {
+   "clause": "II",
+   "summary": "For tickets and short-term lodging, Defendant must not advertise a price without clearly disclosing the Total Price, must show it most prominently, must disclose excluded fees and final amount before consent, and must comply with the Fees Rule.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Offering, displaying, or advertising any price of any Covered Good or Service without Clearly and Conspicuously disclosing the Total Price;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Covers sub-items II.A to II.E as one injunction."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 14 days of entry, Defendant must establish and deposit $10,000,000 into the Consumer Fund. Judgment of $10,000,000 is entered in favor of the Commission.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Within 14 days of the entry of this Order, Defendant must establish and deposit Ten Million Dollars ($10,000,000) into the Consumer Fund as required by the Section of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 10000000,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The same $10,000,000 is also referred to in clause V.A; recorded once here."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 190 days of entry, Defendant must pay to the Commission any funds remaining in the Consumer Fund by electronic fund transfer.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Within 190 days of the entry of this Order, Defendant must pay to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 190,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Remaining amount depends on redress distributed; judgment figure shown for reference."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendant must pay all costs of operating the Settlement Program for its duration; these must not be taken from the Consumer Fund.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Pay for all costs, fees, and expenses relating to the operation of the Settlement Program for its entire duration.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Settlement Program",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Defendant must not try to dissuade Eligible Consumers from taking part in the Settlement Program.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Refrain from engaging in any effort to dissuade Eligible Consumers from participating in the Settlement Program;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Settlement Program",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Within 30 days of entry, every 30 days after, and at completion, Defendant must report to the Commission on the Settlement Program.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Within 30 days of the entry of this Order, every 30 days thereafter, and at the completion of the Settlement Program, submit a report to the Commission describing in detail",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.F",
+   "summary": "Within 10 days of a Commission request, Defendant must submit additional information on the Settlement Program and redress distribution.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Submit additional information regarding the Settlement Program and Consumer Redress Distribution Process if requested by a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request by the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.G",
+   "summary": "Within 6 months of entry, Defendant must complete all Settlement Program and redress distribution requirements.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 6 months of the entry of this Order, complete all requirements for the Sections of this Order titled Settlement Program and Consumer Redress Distribution Process.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A.1",
+   "summary": "Within 14 days of entry, Defendant must email the Attachment B notice to all Eligible Consumers.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Send an email notification attached as Attachment B to this Order to all Eligible Consumers using the last known email address",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A.2",
+   "summary": "Within 14 days of entry, Defendant must set up a web page, phone number and email address for Eligible Consumers, and maintain them until 120 days after all redress is issued.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Establish and maintain a web page, a telephone number, and an email address that Eligible Consumers can use to obtain information",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "issuance of all redress payments to Eligible Consumers"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Within 90 days of entry, Defendant must issue redress to Eligible Consumers without a claim, by refund to the original payment method then PayPal, in the amount of fulfillment and service fees paid.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Within 90 days of the entry of this Order, Defendant must provide redress to Eligible Consumers as follows:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Paid from the Consumer Fund; pro rata if funds are insufficient."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Redress payments not successfully made must be returned to the Consumer Fund within 90 days of the last attempted payment.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "must be returned to the Consumer Fund within 90 days of the last attempted payment made by Defendant.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "last attempted payment by Defendant"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 14 days of a written request, Defendant must give the Commission customer information needed to administer redress.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must provide it, in the form prescribed by the Commission, within 14 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request by the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 10 days of entry, Defendant must submit a sworn acknowledgment of receipt of the order to the Commission.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 10 days of the entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, Defendant must deliver the order to principals, managers and agents, within 10 days of entry for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 5 years after the entry of this Order, Defendant must deliver a copy of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment within 30 days from each person or entity it delivered the order to.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "120 days after entry, Defendant must submit a sworn compliance report to the Commission.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One Hundred Twenty days after the entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, Defendant must submit a sworn notice within 14 days of any change in point of contact or corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after the entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years, Defendant must create the listed records, including accounting, personnel, complaints, ads, third-party pricing contracts and app/website versions, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after the entry of this Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendant must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Single defendant. Judge's dated signature printed (April 10, 2026). No sunset clause. Fees Rule text in Attachment A is not extracted."
+ }
+}

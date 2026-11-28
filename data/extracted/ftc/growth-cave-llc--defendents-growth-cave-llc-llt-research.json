@@ -1,0 +1,499 @@
+{
+ "order_id": "ftc-growth-cave-llc--defendents-growth-cave-llc-llt-research",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Growth Cave, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/GrowthCave-FinalOrder.pdf",
+ "source_sha256": "94c29306990953ac850e75cd56622a24a70980d178880a8b6e40f4b245f6f1c8",
+ "source_doc_id": "f3d939edd4-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/growth-cave-llc/f3d939edd4-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:25-cv-01115-DOC-RAO"
+ ],
+ "catalog_timeline_date": "2026-01-27",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-01-23",
+  "signing": null,
+  "filed": "2026-01-23"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Growth Cave, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "LLT Research Limited Liability Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lucas Lee-Tyson",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Stipulating Defendants are permanently barred from advertising, marketing or selling any Business Opportunity, assisting others in doing so, or holding an interest in a business that does.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants are permanently restrained and enjoined from: A. Advertising, marketing, distributing, promoting, or offering for sale, or Assisting Others in advertising, marketing, distributing, promoting, or offering for sale, any Business Opportunity",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Stipulating Defendants are permanently barred from advertising, marketing or selling any Credit Repair Service, assisting others, or holding an interest in a business that does.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants are permanently restrained and enjoined from: A. Advertising, marketing, distributing, promoting, or offering for sale, or Assisting Others in the advertising, marketing, distributing, promoting, or offering for sale, any Credit Repair Service",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Stipulating Defendants are permanently barred from making unsubstantiated Earnings Claims, false testimonials, undisclosed-relationship endorsements and misrepresentations about income, AI use, time or other material facts.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Making any Earnings Claims, or Assisting Others in making any Earnings Claims, to a prospective purchaser",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(2)",
+   "summary": "Within 3 days of entry, Stipulating Defendants must take all necessary steps to liquidate the listed Vanguard accounts of Lee-Tyson and transfer the proceeds to the Commission, subject to listed retentions for taxes, in partial satisfaction of the $48,597,538 judgment (remainder suspended).",
+   "category": "payment",
+   "who": "Stipulating Defendants",
+   "quote": "Within three (3) days of entry of this Order, Stipulating Defendants, to the extent they have not already done so",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Amount payable depends on account value, not stated. Lee-Tyson may retain $100,000 from one account and funds for taxes (IV.B.2.a-b). Judgment of $48,597,538 in IV.A; remainder suspended per IV.D subject to IV.F-G."
+  },
+  {
+   "clause": "IV.B(2)(c)",
+   "summary": "By April 15, 2026, Lee-Tyson must pay applicable penalties and taxes from the Vanguard liquidation; remaining funds are then transferred to the Commission, and documentation is given to FTC counsel within 3 days of payment.",
+   "category": "payment",
+   "who": "Lucas Lee-Tyson",
+   "quote": "By April 15, 2026, Lee-Tyson shall pay all applicable penalties and federal and state income taxes owed by Lee-Tyson as a result of the liquidation of the Vanguard accounts",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-04-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "This is payment of Lee-Tyson's own tax liabilities, followed by transfer of remaining funds to the Commission; amount not stated."
+  },
+  {
+   "clause": "IV.B(3)",
+   "summary": "Lee-Tyson must list the Woodland Hills Property for sale within 3 days of entry (with FTC approval of terms) and sell or auction it, transferring net proceeds to the Commission except listed retained amounts.",
+   "category": "divestiture",
+   "who": "Individual Defendant Lucas Lee-Tyson",
+   "quote": "Lee-Tyson shall within three (3) days of entry of this Order list the Property for sale, provided that Lee-Tyson",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "If not sold within 3 months of entry of the Amended Stipulated Preliminary Injunction (Dkt. 107), auction (IV.B.3.d); may be extended up to 3 months by written agreement. Lee-Tyson may retain $722,151 of net proceeds plus up to $100,000 depending on sale price (IV.B.3.g). $500,000 lien granted to FTC (IV.B.3.h)."
+  },
+  {
+   "clause": "IV.B(3)(i)",
+   "summary": "Lee-Tyson must deliver to the FTC copies of the lien recording documents within ten days of FTC counsel's request.",
+   "category": "affirmative_act",
+   "who": "Individual Defendant Lucas Lee-Tyson",
+   "quote": "Lee-Tyson shall deliver to the FTC copies of all recording documents",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request of FTC counsel"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(4)",
+   "summary": "Stipulating Defendants must sell the 2023 Mercedes Sprinter Van at fair market value (by auction or broker if unsold within 60 days of entry) and transfer net proceeds to the Commission within 3 business days of receipt.",
+   "category": "payment",
+   "who": "Stipulating Defendants",
+   "quote": "Within three (3) business days of receipt of the net proceeds from the sale of the Vehicle, Stipulating",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "business_days",
+    "event": "receipt of net sale proceeds"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "If not sold within 60 days of entry, sale by online auction or broker (IV.B.4.b). Net proceeds amount depends on sale."
+  },
+  {
+   "clause": "V.F",
+   "summary": "Stipulating Defendants must cooperate with the asset freeze and execute documents to liquidate, transfer or assign frozen assets within 3 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "the Stipulating Defendants must execute such documents within 3 days of a written request from a representative of the Commission or any entity holding Stipulating Defendants’ assets.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "written request from the Commission or an entity holding assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Stipulating Defendants must provide customer information the Commission requests in writing for redress, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Stipulating Defendants must provide it, in the form prescribed by the Commission, within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Stipulating Defendants are permanently barred from disclosing, using or benefitting from customer information they obtained before entry, subject to a carve-out for government or legal requirements.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Stipulating Defendants must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Stipulating Defendants must cooperate fully with the Commission, provide truthful and complete information and testimony, and appear when requested on 5 days written notice.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Amended Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Stipulating Defendants must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years Stipulating Defendants must deliver a copy of the Order to principals, officers, managers and others in businesses they control; current personnel within 7 days, others before assuming responsibilities.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Stipulating Defendants must obtain a signed, dated acknowledgment of the Order within 30 days from each person to whom they delivered a copy.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchor not explicit; 30 days runs from delivery."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Stipulating Defendant must submit a sworn compliance report with contacts, business activities and a description of compliance with each Section.",
+   "category": "reporting",
+   "who": "Each Stipulating Defendant",
+   "quote": "One year after entry of this Order, each Stipulating Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years each Stipulating Defendant must submit a sworn compliance notice within 14 days of changes in name, address, business role, contact point or entity structure.",
+   "category": "notice",
+   "who": "Each Stipulating Defendant",
+   "quote": "For 10 years after entry of this Order, each Stipulating Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in name, address, role, contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Stipulating Defendants must notify the Commission of any bankruptcy or similar filing by or against any of them within 14 days of its filing.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against any Stipulating Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years Stipulating Defendants must create, and retain each record for 5 years, accounting, personnel, complaint, compliance and advertising records for businesses they control.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must create certain records for 10 years after entry of this Order, and retain such record for 5",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Records retained 5 years."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, Stipulating Defendants must submit sworn compliance reports or information, appear for depositions or testimony and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Stipulating Defendants must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Stipulating Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "covers_only_some_parties: binds only Stipulating Defendants Growth Cave, LLC, LLT Research LLC and Lucas Lee-Tyson; Apex Mind, LLC, Osmany Batte, Jordan Marksberry and Relief Defendant Friendly Solar, Inc. are not covered by this document. No sunset clause. Judge David O. Carter, dated January 23, 2026 (Dkt. 112). Amounts payable under IV.B depend on liquidation and sale proceeds not stated, so amount_usd is null. IV.B.1 (BlueVine transfer, a third-party duty) and IV.C receiver consent not recorded."
+ }
+}
