@@ -1,0 +1,802 @@
+{
+ "order_id": "ftc-2023190-rite-aid-corporation-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Rite Aid Corporation, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DE019-StipulatedOrderforPermanentInjunctionandOtherRelief.pdf",
+ "source_sha256": "9d69c1b989723f94ae283878ae36e79ea8efdfedecdd3f275c68aec8a11357e7",
+ "source_doc_id": "9fbf22011a-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/2023190-rite-aid-corporation-ftc-v/9fbf22011a-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Pennsylvania",
+ "docket_numbers": [
+  "2:23-cv-5023",
+  "C-4308"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2024-03-08",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-02-23",
+  "signing": "2024-02-23",
+  "filed": "2024-02-26"
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or twenty (20) years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Rite Aid Corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1200 Intrepid Avenue, 2nd Floor, Philadelphia, PA 17011",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Rite Aid Hdqtrs. Corp.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1200 Intrepid Avenue, 2nd Floor, Philadelphia, PA 17011",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondents are prohibited for five years from the effective date from deploying or using, or assisting in deploying or using, any Facial Recognition or Analysis System in any retail store, retail pharmacy or online retail platform.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "are prohibited for five (5) years from the effective date of this Order from deploying or using, or assisting in the deployment or use of, any Facial Recognition or Analysis System, whether directly or through an intermediary, in any retail store or retail pharmacy or on any online retail platform.",
+   "deadline": null,
+   "duration": {
+    "anchor": "effective",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 45 days after the effective date, delete or destroy photos, videos and derived data, models or algorithms from facial recognition operation, and give the Commission a sworn written statement confirming deletion (unless prohibited by law).",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within forty-five (45) days after the effective date of this Order, delete or destroy all photos and videos of consumers used or collected in connection with the operation of a Facial Recognition or Analysis System prior to the effective date of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)",
+   "summary": "Within 60 days after the effective date, identify third parties that received the facial recognition photos, videos and derived data, send them the complaint and order, notify them in writing, and instruct and demand written confirmation of deletion.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Identify all third parties, other than government entities, that received photos and videos of consumers used or collected in connection with the operation of a Facial Recognition or Analysis System prior to the effective date of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.B(2)",
+   "summary": "Provide the Commission all receipts of confirmation and third-party responses within ten days of receiving them.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Provide all receipts of confirmation and any responses from third parties within ten (10) days of receipt to: DEbrief@ftc.gov or sent by overnight courier",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of confirmation or response from an identified third party"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Respondents must not use any Automated Biometric Security or Surveillance System in retail stores, pharmacies or online platforms unless they first establish and maintain a written monitoring Program with risk assessment, safeguards, training, testing, and evaluation.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Respondents first establish and implement, and thereafter maintain, a comprehensive Automated Biometric Security or Surveillance System Monitoring Program (the “Program”).",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Program contents (III.A-G) treated as one duty; System Assessment timing and annual board reporting are split into III.C and III.F. Duration taken as the order term."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Before implementing each system (or within 90 days of the effective date for systems already in use) and at least every 12 months, conduct a written System Assessment of risks to consumers from Inaccurate Outputs.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "within ninety (90) days of the effective date of this Order) and, thereafter, at least once every twelve (12) months, conduct a written assessment (“System Assessment”) of potential risks to consumers from the use of the Automated Biometric Security or Surveillance System",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "90-day deadline applies to systems in use as of the effective date; others before implementation."
+  },
+  {
+   "clause": "III.F",
+   "summary": "At least every 12 months, provide the written System Assessment and Program and any evaluations or updates to the board of directors or governing body, or a responsible senior officer.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Provide the written System Assessment and Program, and any evaluations thereof or updates thereto, to Respondents’ board of directors or governing body or, if no such board or equivalent governing body exists, to a senior officer of Respondents responsible for the Program at least once every twelve (12) months",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Respondents must not use an Automated Biometric Security or Surveillance System unless, before implementing it, they establish procedures giving consumers notice of gallery enrollment and of actions taken on Outputs, and a means to submit and have complaints investigated.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "establish and implement, and thereafter maintain, procedures to provide consumers with notice and a means of submitting complaints related to Outputs of the Automated Biometric Security or Surveillance System.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D(1)",
+   "summary": "Within seven days of receiving a consumer complaint about the system, provide written confirmation of receipt stating that a conclusion will follow within 30 days.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within seven (7) days of receiving the complaint, providing written confirmation of receipt to the consumer who submitted the complaint.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "receipt of a consumer complaint"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D(2)",
+   "summary": "Within 30 days of the written confirmation, provide the complaining consumer a written response stating whether the Output was inaccurate and the basis, and actions taken.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within thirty (30) days of providing the written confirmation, providing a written response to the consumer who submitted the complaint.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "providing written confirmation of receipt of a complaint"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Before implementing any such system, develop and implement a written retention schedule for each type of biometric information, with a deletion timeframe no greater than five years (subject to exceptions).",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must, prior to implementing any Automated Biometric Security or Surveillance System, develop and implement, for each type of Biometric Information from or about consumers of such physical retail location or online retail platform",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 30 days after the effective date, post clear and conspicuous notices in each store and on each website or app disclosing use of any Automated Biometric Security or Surveillance System, the types of information and Outputs, purposes and deletion timeframe.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "must, within thirty (30) days after the effective date of this Order, post Clear and Conspicuous notices disclosing the Covered Business’s use of any Automated Biometric Security or Surveillance System",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Respondents and those in active concert with them must not misrepresent the extent to which they maintain and protect the privacy, security, confidentiality or integrity of Covered Information.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not misrepresent in any manner, expressly or by implication, the extent to which Respondents maintain and protect the privacy, security, confidentiality, or integrity of Covered Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Within 90 days of the effective date, establish, implement and maintain a comprehensive written Information Security Program protecting Covered Information, with specified assessments, safeguards, training, testing and vendor oversight.",
+   "category": "affirmative_act",
+   "who": "Respondents (each Covered Business)",
+   "quote": "must each, within 90 days of the effective date of this Order, establish and implement, and thereafter maintain, a comprehensive information security program",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Sub-items A-I and L-O treated as the contents of one program; J, K and N have their own deadlines and are separate."
+  },
+  {
+   "clause": "VIII.J",
+   "summary": "Require each Vendor by contract, on renewal or new engagement and in any event within 180 days of the effective date, to maintain incident-response procedures and notify the Covered Business within 72 hours of unauthorized access.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Require each Vendor agree by contract (upon renewal or new engagement or, in any event, within 180 days of the effective date of this Order) to:",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.K",
+   "summary": "Within 180 days of the effective date, obtain or possess for each Vendor documentation of its information security program, including a cybersecurity risk assessment from the last 12 months, before giving it access to Covered Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Obtain or possess for each Vendor, within 180 days of the effective date of this Order, documentation regarding the Vendor’s information security program that is material to the security of Covered Information",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.N",
+   "summary": "At least every 24 months, and promptly after certain Covered Incidents or Vendor changes, conduct written reassessments of each Vendor's safeguards.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "At least once every twenty-four (24) months, and promptly following a Covered Incident affecting 100 or more consumers involving a Vendor",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 24,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Obtain initial and biennial assessments of the Information Security Program from a qualified, independent third-party Assessor approved by the Commission, covering each two-year period for 20 years after issuance.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Respondents must obtain initial and biennial assessments (“Assessments”):",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Initial assessment covers the first 180 days after the program is in place."
+  },
+  {
+   "clause": "IX.E(1)",
+   "summary": "Each Assessment must be completed within 60 days after the end of the reporting period to which it applies.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Each Assessment must be completed within 60 days after the end of the reporting period to which the Assessment applies.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period to which the Assessment applies"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.E(2)",
+   "summary": "Submit an unredacted initial Assessment and a proposed redacted public copy to the Commission within 10 days after it is completed; retain later biennial Assessments and provide them within 10 days of request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit an unredacted copy of the initial Assessment and a proposed redacted copy suitable for public disclosure of the initial Assessment to the Commission within 10 days after the Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completion of the initial Assessment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Biennial Assessments provided within ten days of request."
+  },
+  {
+   "clause": "X",
+   "summary": "In connection with any Assessment, provide the Assessor all relevant information and network and asset information, and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Provide or otherwise make available to the Assessor all information and material in their possession, custody, or control that is relevant to the Assessment for which there is no reasonable claim of privilege;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Assessor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "One year after issuance and each year thereafter, provide the Commission a certification from the CEO or other senior officer that each Covered Business has established and maintained the order's requirements and that disclosed incidents are described.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from Corporate Respondents’ Chief Executive Officer",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "CEO name left blank in the text."
+  },
+  {
+   "clause": "XII",
+   "summary": "Within 10 days of notifying a government entity of a Covered Incident affecting 500 or more consumers, submit a report to the Commission with the incident details and remediation.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "within 10 days of any notification to a United States federal, state, or local entity of a Covered Incident affecting 500 or more consumers, Respondents, for any Covered Business, must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "notification to a government entity of a Covered Incident affecting 500 or more consumers"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Each Respondent must submit an acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within ten (10) days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 20 years after issuance, deliver a copy of the Order to principals, officers, directors, managers, relevant subsidiaries, employees and agents; within 10 days after the effective date for current personnel, before they start for others.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Delivery must occur within ten (10) days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Ten-day deadline applies to current personnel."
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "From each person to whom the Order was delivered, obtain a signed and dated acknowledgment of receipt within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "One year after issuance, each Respondent must submit a sworn compliance report with contact points, businesses, activities, how it complies with each Provision, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "Each Respondent must submit a sworn compliance notice within 14 days of any change in point of contact or structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in (a) any designated point of contact",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Each Respondent must notify the Commission of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within fourteen (14) days of its filing;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "For 20 years after issuance, create and retain for five years accounting, personnel, complaint, compliance, System Assessment, Assessor, representation, law enforcement and non-compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for twenty (20) years after the issuance date of the Order, and retain each such record for five (5) years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Within 14 days of a written request from the Commission, each Respondent must submit sworn additional compliance reports or information, appear for depositions, and produce records.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission, each Respondent must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce records for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with any Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "The order terminates 20 years from its issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later, subject to stated exceptions.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or twenty (20) years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "District court order (Judge Hodge, signed 2024-02-23, stamped filed 2024-02-26) entering a stipulated order that attaches (Attachment A) and substitutes a Commission Decision and Order in C-4308 replacing the 2010 order; all duties are taken from Attachment A, which defines effective date as publication on ftc.gov, so clocks use effective or issuance; the ISSUED date in Attachment A is blank so issuance is null. Court sections I-III (bankruptcy carve-out, consent to modify 2010 order, retained jurisdiction) not extracted as duties. The file also contains the bankruptcy court approval order, a duplicate unsigned proposed copy of the order, the complaint and the 2010 order, none extracted separately. Termination also runs from later federal complaints."
+ }
+}

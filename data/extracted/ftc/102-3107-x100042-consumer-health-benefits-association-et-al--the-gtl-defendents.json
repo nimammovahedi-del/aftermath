@@ -1,0 +1,418 @@
+{
+ "order_id": "ftc-102-3107-x100042-consumer-health-benefits-association-et-al--the-gtl-defendents",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Consumer Health Benefits Association, et al.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/GTLDefsEndorsedOrder.pdf",
+ "source_sha256": "2ecb07c5c5164bd2280df1329a550e709b5fc99b6c82c3769cc399af6c96de56",
+ "source_doc_id": "bc96812716-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/102-3107-x100042-consumer-health-benefits-association-et-al/bc96812716-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2023-11-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of New York",
+ "docket_numbers": [
+  "1:10-cv-03551-ILG-RLM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-12-08",
+  "signing": null,
+  "filed": "2021-12-09"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Guarantee Trust Life Insurance Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Vantage America Solutions, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Century Senior Services",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "FL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jeffrey Burman",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Barbara Taube",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Richard Holson, III",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The GTL Defendants are permanently banned from advertising, marketing or selling any discount medical plan, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "GTL Defendants",
+   "quote": "the GTL Defendants are permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the advertising,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "For activities that are not the business of insurance regulated by state law, the GTL Defendants must not violate the Telemarketing Sales Rule, including its refund-policy, misrepresentation and call-identification provisions.",
+   "category": "prohibition",
+   "who": "GTL Defendants",
+   "quote": "IT IS FURTHER ORDERED that the GTL Defendants, their officers, agents, and employees",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "The GTL Defendants must pay the Commission $5,750,000 within 7 days of entry, from funds their counsel holds in escrow.",
+   "category": "payment",
+   "who": "GTL Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5750000,
+   "judgment_usd": 5750000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $5,750,000 is entered in III.A and III.B orders the same sum paid; recorded once."
+  },
+  {
+   "clause": "III.G",
+   "summary": "If the amount due is not paid in full when due, the GTL Defendants must cooperate in collection, provide tax returns for 2 years and complete a financial disclosure form within 10 business days of a request.",
+   "category": "cooperation",
+   "who": "GTL Defendants",
+   "quote": "the GTL Defendants must cooperate fully with the Commission and their representatives in all attempts to collect the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of a request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Unlettered paragraph following III.F. Duty applies only if payment is not made in full when due. Text prints the period as 'IO business days' (OCR for 10)."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "The GTL Defendants must provide customer information sufficient for consumer redress, and any redress information the Commission requests in writing within 14 days.",
+   "category": "affirmative_act",
+   "who": "GTL Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, the GTL Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "The GTL Defendants must not disclose, use or benefit from customer information obtained before entry in connection with discount medical plans sold through the CHBA entities.",
+   "category": "prohibition",
+   "who": "GTL Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "The GTL Defendants must destroy such customer information within 30 days after receiving written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "GTL Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction to do so from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "The GTL Defendants must cooperate fully with the Commission, give truthful information and testimony, and appear when requested on 7 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "GTL Defendants",
+   "quote": "the GTL Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 7 days of entry, each GTL Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "GTL Defendants",
+   "quote": "Each GTL Defendant, within 7 days of entry of this Order, must submit to the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 3 years, controlling individual GTL Defendants and each corporate GTL Defendant must deliver a copy of the order to principals, officers, managers and relevant personnel, within 7 days for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "GTL Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each GTL Defendant must obtain, within 30 days, a signed and dated acknowledgment of the order from each person to whom it was delivered.",
+   "category": "notice",
+   "who": "GTL Defendants",
+   "quote": "that GTL Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each GTL Defendant must submit a sworn compliance report covering contact points, businesses and activities, and how it complies with each Section.",
+   "category": "reporting",
+   "who": "GTL Defendants",
+   "quote": "One year after entry of this Order, each GTL Defendant must submit a compliance report,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, each GTL Defendant must submit a sworn compliance notice within 14 days of any change in point of contact, name, residence, role or entity structure.",
+   "category": "notice",
+   "who": "GTL Defendants",
+   "quote": "For 5 years after entry of this Order, each GTL Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the matters listed in VII.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each GTL Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "GTL Defendants",
+   "quote": "Each GTL Defendant must submit to the Commission notice of the filing of any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Each GTL Defendant must create and retain accounting, personnel, complaint, compliance and advertising records for 5 years after entry.",
+   "category": "recordkeeping",
+   "who": "GTL Defendants",
+   "quote": "the GTL Defendants must create certain records for 5",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at a line break; the sentence continues 'years after entry of the Order, and retain each such record for 5 years.'"
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 30 days of a written Commission request, each GTL Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "GTL Defendants",
+   "quote": "Within 30 days of receipt of a written request from a representative of the Commission, each GTL Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "The GTL Defendants must permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "GTL Defendants",
+   "quote": "The GTL Defendants must permit representatives of the Commission",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binding only the GTL Defendants: Guarantee Trust Life Insurance Company, Vantage America Solutions, Inc., Century Senior Services, Jeffrey Burman, Barbara Taube and Richard Holson, III (covers_only_some_parties true); other defendants have separate orders. Judge's printed date 'SO ORDERED this 8th day of December, 2021'; header shows filed 12/09/21. Order text is OCR-noisy in places (e.g. 'IO business days'). The TSR prohibition applies only to activities not constituting the business of insurance regulated by state law. Attachment A (TSR) is not in the text file. No sunset clause. The batch label spells the party 'GTL Defendents'; the document says 'GTL Defendants'."
+ }
+}

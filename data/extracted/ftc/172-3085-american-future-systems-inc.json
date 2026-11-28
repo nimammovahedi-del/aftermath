@@ -1,0 +1,279 @@
+{
+ "order_id": "ftc-172-3085-american-future-systems-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "American Future Systems, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/afs-inc-stipulated-order-for-perm-injunction.pdf",
+ "source_sha256": "dcad0de2bc28959ca6af0b828ce11fe52cdc701fe1ad635bed5685ef138763c2",
+ "source_doc_id": "37933a5b8a-stipulated-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/172-3085-american-future-systems-inc/37933a5b8a-stipulated-order-for-permanent-injunction.txt",
+ "catalog_timeline_date": "2023-04-26",
+ "forum": "federal_court",
+ "court": "United States District Court, Eastern District of Pennsylvania",
+ "docket_numbers": [
+  "20-cv-2266-JHS"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-03-23",
+  "signing": "2023-03-23",
+  "filed": "2023-03-23"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "INTERNATIONAL CREDIT RECOVERY, INC., also d/b/a ICR",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RICHARD DIORIO, JR.",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "CYNTHIA POWELL",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Stipulating Defendants are permanently barred from engaging or participating in Debt Collection Activities, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "the Stipulating Defendants are permanently restrained and enjoined from engaging in or participating in Debt Collection Activities, whether directly or through an intermediary.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Stipulating Defendants must fully cooperate with the Plaintiffs in this case and related investigations, providing truthful and complete information, evidence and testimony.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must fully cooperate with representatives of each Plaintiff in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Each Stipulating Defendant must submit to each Plaintiff a sworn acknowledgment of receipt of the order within seven days of entry.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Each Stipulating Defendant, within seven days of entry of this Order, must submit to each Plaintiff an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For five years after entry, individual defendants (for businesses they control) and the corporate defendant must deliver a copy of the order to principals, managers, employees and agents: within seven days for current personnel, before they assume responsibilities for others.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members; (2) all employees having managerial responsibilities for conduct related to the subject matter of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day delivery applies to current personnel; for all others delivery is before they assume responsibilities."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Each Stipulating Defendant must obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "that Stipulating Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, each Stipulating Defendant must submit a sworn compliance report to each Plaintiff covering contacts, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Stipulating Defendants",
+   "quote": "One year after entry of this Order, each Stipulating Defendant must submit to each Plaintiff a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years after entry, each Stipulating Defendant must submit a sworn compliance notice within 14 days of any change in contact points, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "For 10 years after entry of this Order, each Stipulating Defendant must submit to each Plaintiff a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the reported information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Each Stipulating Defendant must notify each Plaintiff of any bankruptcy or insolvency filing by or against them within 14 days of its filing.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Each Stipulating Defendant must submit to each Plaintiff notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Stipulating",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "For 10 years after entry, individual defendants must create specified records (revenues, personnel, complaints, compliance) for businesses they control and retain each for five years.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must create certain records for 10 years after entry of this Order, and retain each such record for five years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from either Plaintiff, each Stipulating Defendant must submit additional reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of either Plaintiff, each Stipulating Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Stipulating Defendants must permit Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendant must permit representatives of each Plaintiff to interview any employee or other Person affiliated with any Stipulating Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only the Stipulating Defendants (International Credit Recovery, Inc., Richard Diorio Jr., Cynthia Powell); the AFS Defendants (American Future Systems, Progressive Business Publications of New Jersey, Edward M. Satell) are not bound. A separate 29 March 2024 judgment document for the AFS Defendants exists in the same case folder; it is not part of this order and was not extracted. No sunset clause; term null. Ban is permanent. Judge signature dated 23 March 2023. Plaintiffs are the FTC and the Commonwealth of Pennsylvania."
+ }
+}

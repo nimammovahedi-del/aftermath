@@ -1,0 +1,249 @@
+{
+ "order_id": "ftc-102-3107-x100042-consumer-health-benefits-association-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Consumer Health Benefits Association, et al.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/518-defaultjudgmentorder%28endorsed%29.pdf",
+ "source_sha256": "9d796a85c5d55e7769db03dfd47ab83a297f7728739763752aea3364b0a838bf",
+ "source_doc_id": "1c0e8ac71e-final-default-judgment-and-permanent-injunction",
+ "text_path": "data/text/ftc/102-3107-x100042-consumer-health-benefits-association-et-al/1c0e8ac71e-final-default-judgment-and-permanent-injunction.txt",
+ "catalog_timeline_date": "2023-11-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of New York",
+ "docket_numbers": [
+  "1:10-cv-03551-ILG-CLP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-05-17",
+  "signing": null,
+  "filed": "2023-05-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Consumer Health Benefits Association",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "MO",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "National Association for Americans",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "MO",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "National Benefits Consultants, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "FL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "National Benefits Solutions, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "FL",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The CHBA Corporate Defendants are permanently banned from advertising, marketing or selling healthcare-related benefits or discount programs, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "CHBA Corporate Defendants",
+   "quote": "the CHBA Corporate Defendants are permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "The CHBA Corporate Defendants must not violate the Telemarketing Sales Rule, including its refund-policy disclosure, misrepresentation and call-identification provisions.",
+   "category": "prohibition",
+   "who": "CHBA Corporate Defendants",
+   "quote": "are permanently restrained and enjoined from violating any provision ofthe Telemarketing Sales Rule, 16 C.F.R.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Section heading is printed as 'D.' in the text; it follows Section I."
+  },
+  {
+   "clause": "III",
+   "summary": "For any other good or service, the CHBA Corporate Defendants must not misrepresent savings, refund terms or other material facts.",
+   "category": "prohibition",
+   "who": "CHBA Corporate Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "The Escrow Agent must transfer to the Commission all funds held for the CHBA Corporate Defendants within 60 days of entry, in satisfaction of a $75,000.00 joint and several judgment.",
+   "category": "payment",
+   "who": "Escrow Agent",
+   "quote": "the Escrow Agent shall, within 60 days of entry ofthis Order by electronic fund transfer in accordance with instructions previously provided by a representative ofthe Commission, transfer to the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 75000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $75,000.00 is entered in IV.A; payable amount is whatever the escrow account holds, which the text does not state, so amount_usd is null."
+  },
+  {
+   "clause": "V.A",
+   "summary": "The CHBA Corporate Defendants must not disclose, use or benefit from customer information obtained before entry of the order in connection with healthcare-related benefit or discount programs.",
+   "category": "prohibition",
+   "who": "CHBA Corporate Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "The CHBA Corporate Defendants must destroy such customer information within 30 days after receiving written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "CHBA Corporate Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt ofwritten direction to do so from a representative ofthe Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "The Escrow Agent must complete all duties, including submitting a fee request, within 60 days after entry of the order, unless the Court extends the term.",
+   "category": "affirmative_act",
+   "who": "Escrow Agent",
+   "quote": "the Escrow Agent must complete all duties, including submitting a reasonable fee request for performing those duties, within 60 days after entry ofthis Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Each CHBA Corporate Defendant must create and retain accounting, personnel, complaint, compliance and advertising records for 5 years after entry.",
+   "category": "recordkeeping",
+   "who": "CHBA Corporate Defendants",
+   "quote": "must create certain records for 5 years after entry ofthe Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 30 days of a written Commission request, each CHBA Corporate Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "CHBA Corporate Defendants",
+   "quote": "Within 30 days ofreceipt of a written request from a representative ofthe Commission, each CHBA Corporate Defendant must: submit compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "The CHBA Corporate Defendants must permit Commission representatives to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "CHBA Corporate Defendants",
+   "quote": "The CHBA Corporate Defendants must permit representatives ofthe Commission to interview any employee or other person affiliated with any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final default judgment against the CHBA Corporate Defendants only (covers_only_some_parties true); other defendants are covered by separate orders. Judge's printed date 'SO ORDERED this 17th day of May, 2023'; page headers show Filed 05/19/23. Sections are numbered I, 'D.' (II), III-IX in the text. Attachment A (the TSR text, 16 C.F.R. Part 310) is not extracted. No sunset clause. The Escrow Agent duties bind a court-appointed agent, not a defendant."
+ }
+}
