@@ -7,6 +7,7 @@
  "source_sha256": "a25fa1606940dcb50345175f29a25c564bbb1205e806503ba1d070bf5ce55713",
  "source_doc_id": "90c258ec02-decision-and-order",
  "text_path": "data/text/ftc/172-3092-tapjoy-inc-matter/90c258ec02-decision-and-order.txt",
+ "catalog_timeline_date": "2021-03-10",
  "forum": "administrative",
  "court": null,
  "docket_numbers": [
@@ -17,17 +18,18 @@
  "anchor_dates": {
   "issuance": "2021-03-09",
   "entry": null,
-  "signing": null
+  "signing": null,
+  "filed": null
  },
  "term": {
   "anchor": "issuance",
   "amount": 20,
   "unit": "years",
-  "quote": "This Order will terminate 20 years from the date of its issuance"
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
  },
  "respondents": [
   {
-   "name_as_written": "TAPJOY, INC.",
+   "name_as_written": "Tapjoy, Inc.",
    "role": "respondent",
    "entity_type": "company",
    "state": "DE",
@@ -38,102 +40,132 @@
  "obligations": [
   {
    "clause": "I.A",
-   "summary": "Respondent must not misrepresent whether, when or on what conditions consumers will receive a Reward.",
+   "summary": "In promoting a Reward offer, do not misrepresent that consumers will receive a Reward, its requirements, timing, or other material facts.",
    "category": "prohibition",
    "who": "Respondent",
-   "quote": "in connection with the promotion or display of any offer of a Reward, must not: A. misrepresent expressly or by implication: 1. That consumers will receive a Reward",
+   "quote": "must not: A. misrepresent expressly or by implication: 1. That consumers will receive a Reward;",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.B",
-   "summary": "Respondent must disclose, clearly and conspicuously near any Reward offer (other than Video Rewards), that an advertiser decides whether a Reward issues and when consumers are likely to receive it.",
+   "summary": "Clearly and conspicuously disclose, near any Reward offer (other than a Video Reward), that an Advertiser determines whether a Reward issues and when it is likely to be received.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "fail to disclose, Clearly and Conspicuously, and in close proximity to such promotion or display of any offer of a Reward (other than a Video Reward)",
+   "quote": "fail to disclose, Clearly and Conspicuously, and in close proximity to such promotion or display of any offer of a Reward (other than a Video Reward):",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.C",
-   "summary": "Before first promoting any Reward with an advertiser, Respondent must obtain the advertiser's written agreement to disclose material terms, notify Respondent of changes, not misrepresent terms and comply with law.",
+   "summary": "Before first offering a Reward with an Advertiser, obtain the Advertiser's written agreement to disclose terms, report changes, not misrepresent terms and comply with law.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "before the initial promotion or offer of any Reward (other than a Video Reward) in conjunction with any Advertiser, fail to obtain the Advertiser’s express written agreement",
+   "quote": "fail to obtain the Advertiser’s express written agreement that it will prominently disclose all material terms and conditions",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.D",
-   "summary": "Before first promoting a Reward and on material changes, Respondent must collect the offer materials, attempt to obtain the Reward, and validate that terms are clearly disclosed and the Reward is delivered as stated.",
+   "summary": "Before offering a Reward and on material changes, obtain the offer materials, attempt to obtain the Reward, and validate that terms are clearly disclosed and the Reward is delivered as promised.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "before the initial promotion or offer of any Reward (other than a Video Reward), and upon notice of any material change to any of the items listed in Paragraph D(1) of this Provision for such Reward, fail to:",
+   "quote": "fail to: 1. obtain (i) all materials to be used in connection with the promotion or offer of the Reward, including text, graphic, video, audio, and photographs;",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.85,
    "notes": null
   },
   {
    "clause": "I.E",
-   "summary": "Respondent must provide a prominently disclosed, easy-to-use method for consumers to submit support requests.",
+   "summary": "Provide a prominently disclosed, easy-to-use method for consumers to submit support requests.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "fail to provide a prominently disclosed and easy-to-use method by which consumers may submit support requests to Respondent",
+   "quote": "fail to provide a prominently disclosed and easy-to-use method by which consumers may submit support requests to Respondent;",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "I.F",
-   "summary": "Respondent must promptly investigate, in writing, patterns of support requests or conversion data suggesting non-compliant offers, stop non-compliant offers, and permanently cease dealing with advertisers who commit fraud or repeatedly violate requirements.",
+   "summary": "Promptly investigate patterns of support requests or conversion data indicating Reward offers do not meet validation requirements; document it, cease noncompliant offers, and cease business with Advertisers found to have committed fraud or a pattern of violations.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "fail to promptly investigate any pattern of consumer support requests, offer-conversion data, or other information indicating that, for a particular promotion or offer of a Reward",
+   "quote": "fail to promptly investigate any pattern of consumer support requests, offer-conversion data, or other information indicating that, for a particular promotion or offer of a Reward,",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.85,
    "notes": null
   },
   {
    "clause": "II.A",
-   "summary": "Within 10 days of the effective date, Respondent must submit a sworn acknowledgment of receipt of the order to the Commission.",
+   "summary": "Each Respondent submits an acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "quote": "within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -141,18 +173,19 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "II.B-C",
-   "summary": "For 5 years Respondent must deliver the order to principals, managers, relevant employees and agents (within 10 days for current personnel) and obtain signed acknowledgments within 30 days.",
-   "category": "notice",
+   "clause": "II.B",
+   "summary": "Deliver a copy of the Order to principals, officers, managers and relevant employees and successor entities; current personnel within 10 days of the effective date, others before they assume duties.",
+   "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "For 5 years after the issuance date of this Order, Respondent must deliver a copy of this Order to:",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -164,16 +197,38 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "10-day delivery deadline applies to current personnel; signed acknowledgments due within 30 days of delivery."
+   "confidence": 0.85,
+   "notes": "10-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person who was delivered a copy.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
   },
   {
    "clause": "III.A",
-   "summary": "One year after issuance, Respondent must submit a sworn compliance report describing contacts, businesses and how it complies with each provision.",
+   "summary": "Submit a sworn compliance report one year after issuance covering contacts, businesses, activities, compliance and acknowledgments.",
    "category": "reporting",
    "who": "Respondent",
-   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury,",
    "deadline": {
     "anchor": "issuance",
     "amount": 1,
@@ -183,20 +238,22 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "III.B",
-   "summary": "For 10 years Respondent must submit a sworn compliance notice within 14 days of any change in its point of contact or corporate structure that may affect compliance.",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure affecting compliance.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "For 10 years after the issuance date of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "quote": "must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "change in point of contact or structure"
    },
    "duration": {
     "anchor": "issuance",
@@ -206,35 +263,38 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Event: any reportable change."
+   "notes": null
   },
   {
    "clause": "III.C",
-   "summary": "Respondent must notify the Commission within 14 days of filing of any bankruptcy, insolvency or similar proceeding by or against it.",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against a Respondent within 14 days of the filing.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "quote": "must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Event: filing of the proceeding."
+   "notes": null
   },
   {
    "clause": "IV",
-   "summary": "Respondent must create records for 10 years after issuance and retain each for 5 years: accounting, personnel, Reward complaints and support requests, investigation records, compliance records and advertisements.",
+   "summary": "For 10 years create, and retain each record for 5 years, accounting, personnel, complaint, compliance and advertising records.",
    "category": "recordkeeping",
    "who": "Respondent",
-   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "quote": "must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years.",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -244,50 +304,38 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "V.A",
-   "summary": "Within 10 days of a written Commission request, Respondent must submit sworn compliance reports or information and produce records for inspection and copying.",
+   "summary": "Within 10 days of a written Commission request, submit additional compliance reports or information and produce records.",
    "category": "cooperation",
    "who": "Respondent",
-   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:",
    "deadline": {
     "anchor": "event",
     "amount": 10,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: receipt of a written request."
-  },
-  {
-   "clause": "V.B",
-   "summary": "Respondent must permit Commission representatives to communicate with it directly and to interview anyone affiliated with it who agrees.",
-   "category": "cooperation",
-   "who": "Respondent",
-   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": "Commission",
-   "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "VI",
-   "summary": "The order terminates 20 years from issuance (or 20 years from the latest federal complaint alleging a violation, if later), subject to stated exceptions.",
-   "category": "term",
+   "clause": "V.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondents and to interview affiliated persons who agree to be interviewed.",
+   "category": "cooperation",
    "who": "Respondent",
-   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "quote": "Respondent must permit representatives of the Commission to interview",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -297,14 +345,36 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal-court complaint alleging an Order violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
    "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Order is effective on publication on ftc.gov as a final order; effective-date deadlines are anchored to issuance (ISSUED March 9, 2021 as printed). Term may extend by 20 years from a later federal complaint."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Effective date is publication on ftc.gov. Section I lists prohibited practices phrased as 'must not ... fail to', recorded as affirmative acts."
  }
 }

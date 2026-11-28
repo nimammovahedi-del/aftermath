@@ -1,0 +1,763 @@
+{
+ "order_id": "ftc-1923209-cafepress-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "CafePress, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/192%203209%20-%20CafePress%20combined%20package%20without%20signatures.pdf",
+ "source_sha256": "496dc7296e814d2728d608826803f433aaa8c78096aab8e6ef4fb4d096019559",
+ "source_doc_id": "c9bb8e2153-decision-and-orders-as-to-residual-pumpkin-entit",
+ "text_path": "data/text/ftc/1923209-cafepress-matter/c9bb8e2153-decision-and-orders-as-to-residual-pumpkin-entit.txt",
+ "catalog_timeline_date": "2022-06-24",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4768",
+  "C-4769"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-06-23",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Residual Pumpkin Entity, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "11909 Shelbyville Road, Louisville, Kentucky 40243",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PlanetArt, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "23801 Calabasas Road, Suite 2005, Calabasas California 91302",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "4768:I",
+   "summary": "Must not misrepresent privacy and security measures, program participation, privacy choices, deletion and retention practices, or protection of Personal Information.",
+   "category": "prohibition",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "must not misrepresent in any manner, expressly or by implication: [...] A. Respondent’s privacy and security measures to prevent unauthorized access to Personal Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:II",
+   "summary": "Within 60 days of issuance, establish, implement and maintain a comprehensive information security program with the listed minimum components.",
+   "category": "affirmative_act",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "within sixty (60) days of issuance of this order, establish and implement, and thereafter maintain, a comprehensive information security program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:III",
+   "summary": "Obtain initial and biennial independent third-party assessments of the information security program from approved assessors; each completed within 60 days after its reporting period.",
+   "category": "assessment",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "must obtain initial and biennial assessments (“Assessments”)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Initial assessment covers first 180 days after issuance; biennial thereafter for 20 years; each completed within 60 days after reporting period ends (III.E)."
+  },
+  {
+   "clause": "4768:IV",
+   "summary": "Give the assessor all relevant information and network access, and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor’s",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:V.A",
+   "summary": "One year after issuance and yearly thereafter, provide a certification from a senior corporate manager or officer about compliance and Covered Incidents.",
+   "category": "reporting",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:VI",
+   "summary": "Within 30 days after discovering a Covered Incident, submit a report to the Commission describing it.",
+   "category": "reporting",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "within thirty (30) days after Respondent’s discovery of a Covered Incident, must submit a report to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "discovery of a Covered Incident"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:VII.A-B",
+   "summary": "Pay $500,000 to the Commission by electronic funds transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must pay to the Commission $500,000 which Respondent stipulates their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 500000
+  },
+  {
+   "clause": "4768:IX",
+   "summary": "Provide customer information to enable redress to shopkeepers; provide requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondent must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:X.A",
+   "summary": "Within 10 days after the effective date, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:X.B",
+   "summary": "For 10 years after issuance, deliver a copy of the Order to principals, officers, directors, managers and relevant personnel; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "For 10 years after the issuance date of this Order, Respondent must deliver a copy of this",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "10-day delivery deadline applies to current personnel; others before they assume responsibilities. Quote shortened to stay within one page."
+  },
+  {
+   "clause": "4768:X.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XI.A",
+   "summary": "One year after issuance, submit a sworn compliance report with contact points, business descriptions, compliance description and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XI.B",
+   "summary": "Within 14 days of any change in point of contact or corporate structure that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or corporate structure"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XI.C",
+   "summary": "Within 14 days of filing, notify the Commission of any bankruptcy or insolvency petition or proceeding.",
+   "category": "notice",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XII",
+   "summary": "Create certain records for 20 years after issuance and retain each for 5 years: accounting, personnel, complaints, advertisements, privacy representations, assessment materials, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XIII.A",
+   "summary": "Within 10 days of a written request, submit sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XIII.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and to interview anyone affiliated who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4768:XIV",
+   "summary": "Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent Residual Pumpkin Entity",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:I",
+   "summary": "Must not misrepresent privacy and security measures, program participation, privacy choices, deletion and retention practices, or protection of Personal Information.",
+   "category": "prohibition",
+   "who": "Respondent PlanetArt",
+   "quote": "must not misrepresent in any manner, expressly or by implication: [...] A. Respondent’s privacy and security measures to prevent unauthorized access to Personal Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:II",
+   "summary": "Within 60 days of issuance, establish, implement and maintain a comprehensive information security program with the listed minimum components.",
+   "category": "affirmative_act",
+   "who": "Respondent PlanetArt",
+   "quote": "within sixty (60) days of issuance of this order, establish and implement, and thereafter maintain, a comprehensive information security program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:III",
+   "summary": "Obtain initial and biennial independent third-party assessments of the information security program from approved assessors; each completed within 60 days after its reporting period.",
+   "category": "assessment",
+   "who": "Respondent PlanetArt",
+   "quote": "must obtain initial and biennial assessments (“Assessments”)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Initial assessment covers first 180 days after issuance; biennial thereafter for 20 years; each completed within 60 days after reporting period ends (III.E)."
+  },
+  {
+   "clause": "4769:IV",
+   "summary": "Give the assessor all relevant information and network access, and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondent PlanetArt",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor’s",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:V.A",
+   "summary": "One year after issuance and yearly thereafter, provide a certification from a senior corporate manager or officer about compliance and Covered Incidents.",
+   "category": "reporting",
+   "who": "Respondent PlanetArt",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:VI",
+   "summary": "Within 30 days after discovering a Covered Incident, submit a report to the Commission describing it.",
+   "category": "reporting",
+   "who": "Respondent PlanetArt",
+   "quote": "within thirty (30) days after Respondent’s discovery of a Covered Incident, must submit a report to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "discovery of a Covered Incident"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:VII",
+   "summary": "On or before 14 days after the date of filing of the Order, email the Exhibit A notice to consumers whose information was in the 2019 breached data, with nothing added.",
+   "category": "notice",
+   "who": "Respondent PlanetArt",
+   "quote": "on or before fourteen (14) days after the date of the filing of this Order, Respondent must email an exact copy of the notice attached hereto as Exhibit A",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "date of the filing of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Anchor is 'date of the filing of this Order' (not defined; text shows ISSUED June 23, 2022)."
+  },
+  {
+   "clause": "4769:VIII.A",
+   "summary": "Within 10 days after the effective date, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:VIII.B",
+   "summary": "For 10 years after issuance, deliver a copy of the Order to principals, officers, directors, managers and relevant personnel; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent PlanetArt",
+   "quote": "For 10 years after the issuance date of this Order, Respondent must deliver a copy of this",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "10-day delivery deadline applies to current personnel; others before they assume responsibilities. Quote shortened to stay within one page."
+  },
+  {
+   "clause": "4769:VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:IX.A",
+   "summary": "One year after issuance, submit a sworn compliance report with contact points, business descriptions, compliance description and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Respondent PlanetArt",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:IX.B",
+   "summary": "Within 14 days of any change in point of contact or corporate structure that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or corporate structure"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:IX.C",
+   "summary": "Within 14 days of filing, notify the Commission of any bankruptcy or insolvency petition or proceeding.",
+   "category": "notice",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:X",
+   "summary": "Create certain records for 20 years after issuance and retain each for 5 years: accounting, personnel, complaints, advertisements, privacy representations, assessment materials, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:XI.A",
+   "summary": "Within 10 days of a written request, submit sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent PlanetArt",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:XI.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and to interview anyone affiliated who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondent PlanetArt",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "4769:XII",
+   "summary": "Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent PlanetArt",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "File holds two separate decision and orders issued the same day (C-4768 against Residual Pumpkin Entity, LLC; C-4769 against PlanetArt, LLC); clause ids are prefixed 4768: or 4769:. Sub-items of the information security program (II.A-J) are one obligation each order. Order effective on publication on ftc.gov as final order (effective-anchored deadlines). Exhibit A notice text not separately extracted."
+ }
+}

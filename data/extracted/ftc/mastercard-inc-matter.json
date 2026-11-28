@@ -1,0 +1,299 @@
+{
+ "order_id": "ftc-mastercard-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Mastercard Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2010011C4795MastercardDurbinOrder.pdf",
+ "source_sha256": "f1fdc50e55cf1d14f91702d656b08f082ee3c55af4cc96f4b4dfe3cd0c4f9567",
+ "source_doc_id": "226026f063-decision-and-order",
+ "text_path": "data/text/ftc/mastercard-inc-matter/226026f063-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4795"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-05-30",
+ "anchor_dates": {
+  "issuance": "2023-05-30",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued;"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Mastercard Incorporated, a corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "2000 Purchase Street, Purchase, NY 10577",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "On request from an Authorized Merchant, Acquirer, competing network or other Authorized Person holding a Mastercard Token, make available the PAN for routing to any network the Issuer has enabled, without charge for e-commerce transactions.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall make available a PAN for the purposes of routing to any Payment Card Network that is enabled by the Issuer on the Debit Card corresponding to that PAN.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Take no action that prohibits or inhibits any Person's efforts to serve as a Token Service Provider or provision Payment Tokens on Mastercard-branded Debit Cards.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall take no action that prohibits or inhibits any Person’s efforts to serve as a Token Service Provider or provision Payment Tokens on Mastercard-branded Debit Cards;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Comply with 12 C.F.R. 235.7(b), which bars inhibiting a merchant's ability to direct routing of Electronic Debit Transactions over any available Payment Card Network.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall comply with the requirements of 12 C.F.R. § 235.7(b) and its official commentary",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 60 days of issuance, publicize the Order through an ad hoc Mastercard bulletin to Competing Payment Card Networks, Acquirers and Issuers using the Appendix A language.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall, no later than 60 days from the date this Order is issued, publicize this Order by means of an ad hoc Mastercard bulletin to Competing Payment Card Networks, Acquirers, and Issuers",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "For 5 years from issuance, give the Commission 60 days' advance written notice, with product details, before commercially launching a New Debit Product that requires Merchants to Route only to Mastercard.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall not, directly or indirectly, through subsidiaries or otherwise, without providing 60-days advance written notice to the Commission, commercially launch",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "commercial launch of a New Debit Product"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 60 days before the launch."
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "File a verified interim compliance report 60 days after issuance and every 90 days thereafter for one year.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "An interim compliance report 60 days after the date this Order is issued, and every 90 days thereafter for a period of one year;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 14,
+    "unit": "months"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Recurring clock has no separate anchor; duration is approximate."
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "File annual verified compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Annual compliance reports one year after the date this Order is issued and annually for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "File additional compliance reports as the Commission or its staff may request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Additional compliance reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 5 years after filing a compliance report, retain communications and non-privileged internal documents about Paragraph II.A obligations and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a compliance report, Respondent shall retain (1) all material written communications with each party identified in the compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each compliance report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of Mastercard Incorporated or any other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "dissolution, acquisition, merger, consolidation or other change in Respondent"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the event."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to access facilities, inspect and copy compliance records, and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 10 years from issuance, or 10 years from a complaint alleging an Order violation, subject to the stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "this Order shall terminate 10 years from the date it is issued;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "No separate effective-date clause; clocks run from issuance. Compliance report contents and verification (V.B, V.D) folded into V.A."
+ }
+}

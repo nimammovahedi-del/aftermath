@@ -1,0 +1,493 @@
+{
+ "order_id": "ftc-222-3012-westinghouse-outdoor-power-equipment-mwe-investments-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Westinghouse Outdoor Power Equipment (MWE Investments, LLC)",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/222%203012%20-%20Westinghouse%20Decision%20and%20Order.pdf",
+ "source_sha256": "37ed32af92745958df3621e0b2747b37be2512ae82f308c6e3e41f4d796f1f99",
+ "source_doc_id": "4d178050bc-decision-and-order",
+ "text_path": "data/text/ftc/222-3012-westinghouse-outdoor-power-equipment-mwe-investments-llc/4d178050bc-decision-and-order.txt",
+ "catalog_timeline_date": "2022-10-27",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4774"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-08-11",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "MWE Investments, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "OH",
+   "address": "777 Manor Park Drive, Columbus, Ohio 43228",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Respondent is permanently enjoined from conditioning a warranty for a Consumer Product costing more than five dollars on the consumer's use of a branded article or service, unless provided free under the warranty or waived by the Commission.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Expressly or by implication conditioning a warranty for a Consumer Product that costs more than five dollars, on a consumer’s using, in connection with such product, any article or service which is identified by brand, trade, or corporate name",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Respondent is permanently enjoined from violating the Magnuson-Moss Warranty Act or the Commission's rules under it (16 C.F.R. parts 701, 702, 703).",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Violating any provision of the Magnuson-Moss Warranty Act (15 U.S.C. §§ 2301-2312) or the rules promulgated by the Commission under the Magnuson-Moss Warranty Act",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.1",
+   "summary": "Respondent must not represent that a warranty will or may be void because of third-party parts or services or consumer modifications, or that consumers should use only genuine parts or authorized service, with a carve-out for generator modifications that raise carbon monoxide emissions or remove safety parts.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "A warranty will or may be void if a consumer uses unauthorized or third-party parts or services in connection with the Consumer Product;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.2",
+   "summary": "Respondent must Clearly and Conspicuously include in any warranty a statement that using a non-affiliated repair shop or third-party parts will not void the warranty.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Fail to disclose, Clearly and Conspicuously, in any warranty the following statement (“Required Disclosure”)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.3",
+   "summary": "Respondent must not misrepresent any fact material to consumers about any warranty or maintenance requirement.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Misrepresent, expressly or by implication, any fact material to consumers concerning any warranty or maintenance requirement of any good or service.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Respondent must review its records to identify all known purchasers of a Westinghouse generator in the three years before the effective date, with contact information it holds.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must review its internal records, including warranty registration records and other communications with consumers, such as ordinary customer service records, to identify, all known consumers who purchased a Westinghouse generator",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No separate deadline stated for identification; notice deadline is in III.C."
+  },
+  {
+   "clause": "III.B-C",
+   "summary": "Respondent must mail or email the Attachment A notice to all identified Eligible Customers within 45 days after issuance, and to later-identified customers within 45 days of identification.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must notify all Eligible Customers within 45 days after the issuance date of this Order and any Eligible Customers identified thereafter within 45 days of their identification.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Respondent must post the Attachment A notice and its current warranty terms Clearly and Conspicuously on its website.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must post Clearly and Conspicuously on Respondent’s website, www.westinghouseoutdoorpower.com, an exact copy of the notice attached hereto as Attachment A, as well as the terms of the current warranty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated for initial posting."
+  },
+  {
+   "clause": "III.E",
+   "summary": "The notice and current warranty terms must remain posted on the website for at least 3 years after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall ensure that the exact copy of the notice attached hereto as Attachment A and the terms of its current warranty remain posted Clearly and Conspicuously on its website for at least 3 years after the effective date of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "effective",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F(1)",
+   "summary": "Respondent must submit a sworn annual report on its notification program summarizing compliance, including the total number of Eligible Customers identified.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must submit a report annually that summarizes its compliance to date, including the total number of Eligible Customers identified.",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Start date of the annual cycle and end of the reporting duty are not stated."
+  },
+  {
+   "clause": "III.F(2)",
+   "summary": "If the Commission requests information about the notification program, including underlying customer data, Respondent must submit it within 10 days.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "If a representative of the Commission requests any information regarding the program, including any of the underlying customer data, Respondent must submit it to the Commission within 10 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Commission request for information about the notification program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 45 days of the effective date, Respondent must send each authorized dealer and service provider the Attachment B notification letter with a copy of the Order, by a trackable delivery method.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "within 45 days of the effective date of this Order, Respondent must notify all of its authorized dealers and authorized service providers",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Respondent must submit a sworn acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years Respondent must deliver a copy of the Order to principals, officers, directors, managers, warranty-related employees and agents, and successor entities; current personnel within 10 days of the effective date, others before assuming duties.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 5-year period has no stated start point in the text."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Respondent must obtain a signed and dated acknowledgment of receipt of the Order from each person it delivered it to, within 45 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "that Respondent must obtain, within 45 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "45 days runs from delivery; anchor recorded as event."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after issuance, Respondent must submit a sworn compliance report describing contacts, businesses and how it complies with each provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after issuance, Respondent must submit a sworn compliance notice within 14 days of any change in its point of contact or structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after the issuance date of the Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Respondent must notify the Commission of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "For 5 years Respondent must create, and retain for 5 years, accounting, personnel, warranty complaint and claim, warranty document and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 5 years after the issuance date of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 10 days of a written Commission request, Respondent must submit additional sworn compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondent must permit Commission representatives to interview anyone affiliated with it who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Only the Decision and Order body (about the first 300 lines of the text) was read for duties; the rest of the file is Attachments A (customer notice), B (dealer notice) and C (Magnuson-Moss rules, 16 C.F.R. 701-703), partly unreadable glyph codes. Effective date is publication on ftc.gov, not printed. Respondent is a manufacturer and licensor of the Westinghouse brand for outdoor power equipment."
+ }
+}

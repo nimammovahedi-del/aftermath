@@ -1,0 +1,710 @@
+{
+ "order_id": "ftc-2123012-global-tel-link-corporation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Global Tel Link Corporation",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/D%26OGlobalTelLink.pdf",
+ "source_sha256": "30170535f2f1ece7f9c5228d0592bdd3f8a7a022c10f25fd13163d6a7dbbc7ca",
+ "source_doc_id": "27254c3e0b-decision-and-order",
+ "text_path": "data/text/ftc/2123012-global-tel-link-corporation/27254c3e0b-decision-and-order.txt",
+ "catalog_timeline_date": "2024-02-23",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4801"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2024-02-23",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Global Tel*Link Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "ID",
+   "address": "3120 Fairview Park Drive, Suite 300, Falls Church, Virginia, 22042",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Telmate, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3120 Fairview Park Drive, Suite 300, Falls Church, Virginia, 22042",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "TouchPay Holdings, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "10005 Technology Boulevard West, Suite 130, Dallas, Texas, 75220",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Within 60 days of the effective date, establish, implement and maintain a comprehensive information security program protecting personal information, with listed minimum elements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must, within sixty (60) days of the effective date of this Order, establish and implement, and thereafter maintain, a comprehensive information security program",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Obtain an initial third-party information security assessment covering the first 180 days after issuance, then biennial assessments for 20 years.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "The reporting period for the Assessments must cover (1) the first 180 days after the issuance date of the Order for the initial Assessment; and (2) each two-year period thereafter for twenty (20) years after issuance of the Order for the biennial",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Initial Assessment must be completed within 60 days after the end of its reporting period (II.E)."
+  },
+  {
+   "clause": "II.E(1)",
+   "summary": "Submit an unredacted and a proposed redacted copy of the initial Assessment to the Commission within 10 days after it is completed.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit an unredacted copy of the initial Assessment and a proposed redacted copy suitable for public disclosure to the Commission within ten (10) days after the Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Assessment has been completed"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E(2)",
+   "summary": "Retain unredacted and redacted copies of each biennial Assessment until the order terminates and provide each to the FTC within 10 days of request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "for public disclosure until the order is terminated and must provide each such Assessment to the Associate Director for Enforcement within ten (10) days of request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Cooperate with the third-party assessor: provide information and network access and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor’s",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after issuance and each year after, provide the Commission a senior-officer certification about the order requirements and covered incidents.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Telmate must provide the name and qualifications of an independent third party for the credit monitoring product within 14 days of the effective date.",
+   "category": "notice",
+   "who": "Telmate and its successors and assigns",
+   "quote": "Within 14 days of the effective date of this Order, Telmate and its successors and assigns must provide the name and qualifications of the Third Party",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Within 120 days of FTC approval of the third party, Telmate must cause the third party to give affected consumers the means to register for the product and give it consumer information.",
+   "category": "affirmative_act",
+   "who": "Telmate and its successors and assigns",
+   "quote": "Within one hundred and twenty (120) days of receiving approval of the Third Party from the Associate Director for Enforcement for the Bureau of Consumer Protection, Telmate and its successors and assigns must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "receiving approval of the Third Party"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 30 days of learning of an additional Affected Consumer or a reason to believe one has not received the means to register, Telmate must cause the third party to provide them.",
+   "category": "affirmative_act",
+   "who": "Telmate and its successors and assigns",
+   "quote": "must, within thirty (30) days of learning the identity of an additional Affected Consumer, learning of any reason to believe that an Affected Consumer has not received the means to register for or access the Product",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "learning the identity of an additional Affected Consumer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.F",
+   "summary": "Affected consumers must be eligible to enroll for at least 90 days, and Telmate must cause the third party to provide two years of enrollment from registration.",
+   "category": "affirmative_act",
+   "who": "Telmate and its successors and assigns",
+   "quote": "Affected Consumers must be eligible to enroll in the Product for a period of at least ninety (90) days following receipt of information from the Third Party about how to register for or access the Product.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "V.D, V.E, V.G and V.H set further product features and conduct rules without separate deadlines; summarized here."
+  },
+  {
+   "clause": "V.H",
+   "summary": "Respondents must not receive or retain any monetary benefit from the credit monitoring product.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents must not receive or retain any monetary benefit from the Product.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 30 days of notifying a government entity of a future Covered Incident, provide a notice with specified contents to each Future Affected Consumer.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within thirty (30) days of any notification to a United States federal, state, or local entity of a Covered Incident, Respondents must provide, to each Future Affected Consumer, a notice including:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "notification to a United States federal, state, or local entity of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Within 30 days of notifying a government entity of a future Covered Incident, provide a notice with specified contents to each affected Facility.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within thirty (30) days of any notification to a United States federal, state, or local entity of a Covered Incident, Respondents must provide to (1) each Facility that is associated with the Personal Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "notification to a United States federal, state, or local entity of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "If an additional Future Affected Consumer is identified later, provide the notices within 30 days of identification.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "If Respondents identify an additional Future Affected Consumer more than thirty (30) days following the Covered Incident, Respondents must provide to the Future Affected",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "identification of an additional Future Affected Consumer"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 10 days of notifying a government entity of a Covered Incident, submit a report to the Commission with specified contents.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "within ten (10) days of any notification to a United States federal, state, or local entity of a Covered Incident, Respondents must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "notification to a United States federal, state, or local entity of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Respondents must not misrepresent their privacy and security measures, covered incidents, notification, industry-standard practices or protection of personal information.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not misrepresent in any manner, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 120 days of FTC approval of the third party, post a banner notice and website notice on websites and apps, and leave them in place for one year.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents must post Clearly and Conspicuously on the home page of each of Respondents’ websites and the home screen of each of Respondents’ mobile applications",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "Telmate receiving approval of the Third Party"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "posting of the notices"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Within 120 days of FTC approval of the third party, Telmate must send a direct notice to each Affected Consumer who did not receive written notice in May 2021.",
+   "category": "notice",
+   "who": "Telmate and its successors and assigns",
+   "quote": "Telmate and its successors and assigns must provide a notice to each Affected Consumer to whom Respondents did not send written notice of the Identified Breach in May of 2021.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "Telmate receiving approval of the Third Party"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Within 120 days of approval of the third party, Telmate must send a notice to Facilities with a known relationship to incarcerated Affected Consumers.",
+   "category": "notice",
+   "who": "Telmate and its successors and assigns",
+   "quote": "within one hundred and twenty (120) days of approval of the Third Party offering, providing, and maintaining the Product pursuant to the Provision of this Order entitled “Credit Monitoring and Identity Protection Product,” Telmate and its successors and assigns must provide a notice to all Facilities",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "approval of the Third Party"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Each Respondent must submit a sworn acknowledgment of receipt of the order within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within ten (10) days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Deliver a copy of the order to principals, officers, directors, managers, relevant employees and controlled businesses within 10 days of the effective date; others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Each Respondent must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person to whom it was delivered.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within thirty (30) days, a signed and dated acknowledgment of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "One year after issuance, each Respondent must submit a sworn compliance report with contact details, business description and compliance description.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One (1) year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in point of contact or in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Create and retain for five years accounting, personnel, consumer complaint, advertising, representation, assessment and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records and retain each such record for five (5) years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within ten (10) days of receipt of a written request from a representative of the Commission, each Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "Permit Commission representatives to communicate directly with each Respondent and to interview anyone affiliated who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The order terminates 20 years from issuance or 20 years from the latest federal complaint alleging an order violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final order effective on ftc.gov publication (effective anchor). Order text says it may terminate later on a federal complaint; term shown is the base 20 years from issuance. Definitions-heavy sub-items of I and V folded into single obligations."
+ }
+}

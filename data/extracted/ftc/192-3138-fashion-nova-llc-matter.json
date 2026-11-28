@@ -7,6 +7,7 @@
  "source_sha256": "3d0dcd6d20dd637db5cc20e57176b74b75f04293dd64bda34b170b268d848d99",
  "source_doc_id": "a422661627-decision-and-order",
  "text_path": "data/text/ftc/192-3138-fashion-nova-llc-matter/a422661627-decision-and-order.txt",
+ "catalog_timeline_date": "2022-03-21",
  "forum": "administrative",
  "court": null,
  "docket_numbers": [
@@ -17,7 +18,8 @@
  "anchor_dates": {
   "issuance": "2022-03-18",
   "entry": null,
-  "signing": null
+  "signing": null,
+  "filed": null
  },
  "term": {
   "anchor": "issuance",
@@ -27,7 +29,7 @@
  },
  "respondents": [
   {
-   "name_as_written": "FASHION NOVA, LLC",
+   "name_as_written": "FASHION NOV A, LLC",
    "role": "respondent",
    "entity_type": "company",
    "state": "CA",
@@ -38,42 +40,50 @@
  "obligations": [
   {
    "clause": "I",
-   "summary": "Respondent must not misrepresent product reviews or endorsements, including that reviews reflect all purchasers' views, are unedited, are shown regardless of rating, or how reviews factor into overall ratings.",
+   "summary": "Must not misrepresent product reviews or endorsements, including that reviews reflect all purchasers' views, are unedited, are presented regardless of rating, or how reviews factor into overall ratings.",
    "category": "prohibition",
    "who": "Respondent",
-   "quote": "must not make any misrepresentation, expressly or by implication, about product reviews or endorsements ofthe product",
+   "quote": "must not make any misrepresentation, expressly or by implication, about product reviews or endorsements",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": null
+   "confidence": 0.85,
+   "notes": "Source text is OCR with run-together words; quote copied as printed."
   },
   {
    "clause": "II",
-   "summary": "Respondent must display on each of its review-displaying websites all submitted reviews for products currently on sale, including previously withheld reviews, subject to stated exceptions.",
+   "summary": "Display on each website showing reviews all consumer-submitted reviews for products currently offered, including those previously withheld, subject to stated exceptions.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "Respondent must display, on each ofits websites",
+   "quote": "Respondent must display, on each ofits websites disp1aying product reviews, all reviews for products currently offered for sale",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": null
+   "confidence": 0.85,
+   "notes": "OCR glitch in quote ('ofits'). Exceptions for unrelated, unlawful or inappropriate reviews apply."
   },
   {
    "clause": "III",
-   "summary": "Respondent must pay $4,200,000 to the Commission within 8 days of the effective date.",
+   "summary": "Pay $4,200,000 to the Commission as monetary relief by electronic funds transfer within 8 days of the effective date.",
    "category": "payment",
    "who": "Respondent",
    "quote": "Respondent must pay to the Commission $4,200,000 as monetary relief.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 8,
     "unit": "days"
    },
@@ -83,16 +93,17 @@
    "amount_usd": 4200000,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Due within 8 days of the effective date (publication on ftc.gov); anchored to issuance."
+   "notes": null,
+   "judgment_usd": 4200000
   },
   {
    "clause": "V.A",
-   "summary": "Within 10 days of the effective date, Respondent must submit a sworn acknowledgment of receipt of the order to the Commission.",
-   "category": "notice",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
+   "category": "affirmative_act",
    "who": "Respondent",
    "quote": "Respondent, within 10 days after the effective date ofthis Order, must submit to the Commission an acknowledgment ofreceipt ofthis Order sworn under penalty ofperjury.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -101,17 +112,17 @@
    "reports_to": "Commission",
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": null
+   "confidence": 0.85,
+   "notes": "OCR glitch in quote."
   },
   {
-   "clause": "V.B-C",
-   "summary": "Respondent must deliver the order to principals, managers, relevant employees and agents (within 10 days for current personnel) and obtain signed acknowledgments within 30 days.",
-   "category": "notice",
+   "clause": "V.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "Respondent must deliver a copy ofthis Order to:",
+   "quote": "Delivery must occur within 10 days after the effective date ofthis Order for current personnel.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -120,12 +131,32 @@
    "reports_to": null,
    "amount_usd": null,
    "suspended": false,
+   "confidence": 0.85,
+   "notes": "No stated period for delivery duty; OCR glitch in the following words."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each recipient of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment ofreceipt ofthis Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
    "confidence": 0.9,
-   "notes": "10-day delivery deadline applies to current personnel; others before they assume responsibilities; signed acknowledgments due within 30 days."
+   "notes": null
   },
   {
    "clause": "VI.A",
-   "summary": "Ninety days after issuance, Respondent must submit a sworn compliance report describing contact points, businesses, and how it complies with each provision.",
+   "summary": "Ninety days after issuance, submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments.",
    "category": "reporting",
    "who": "Respondent",
    "quote": "Ninety days after the issuance date ofthis Order, Respondent must submit a compliance report, sworn under penalty ofperjury",
@@ -139,50 +170,52 @@
    "reports_to": "Commission",
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": null
+   "confidence": 0.85,
+   "notes": "OCR glitch in quote."
   },
   {
    "clause": "VI.B",
-   "summary": "Respondent must submit a sworn compliance notice within 14 days of any change in its point of contact or corporate structure that may affect compliance.",
+   "summary": "Within 14 days of any change in point of contact or corporate structure that may affect compliance, submit a sworn compliance notice.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "Respondent must submit a compliance notice, sworn under penalty ofperjury, within 14",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty ofperjury, within 14 days ofany change in the following",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "change in designated contact or corporate structure"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: any reportable change."
+   "confidence": 0.85,
+   "notes": "OCR glitch in quote ('ofperjury')."
   },
   {
    "clause": "VI.C",
-   "summary": "Respondent must notify the Commission within 14 days of filing of any bankruptcy, insolvency or similar proceeding by or against it.",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Respondent.",
    "category": "notice",
    "who": "Respondent",
    "quote": "Respondent must submit notice ofthe filing ofany bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days ofits filing.",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: filing of the proceeding."
+   "confidence": 0.85,
+   "notes": "OCR glitch in quote ('ofany')."
   },
   {
    "clause": "VII",
-   "summary": "Respondent must create records for 10 years after issuance and retain each for 5 years: accounting, personnel, review-related complaints, compliance records, advertisements and reviews, and records showing non-compliance.",
+   "summary": "Create records for 10 years after issuance and retain each for 5 years: accounting, personnel, complaints about reviews, advertisements and reviews, and compliance records.",
    "category": "recordkeeping",
    "who": "Respondent",
    "quote": "Respondent must create certain records for 10 years after the issuance date ofthe Order, and retain each such record for 5 years",
@@ -201,41 +234,46 @@
   },
   {
    "clause": "VIII.A",
-   "summary": "Within 10 days of a written Commission request, Respondent must submit sworn compliance reports or information and produce records for inspection and copying.",
+   "summary": "Within 10 days of a written request, submit sworn compliance reports and produce records for inspection and copying.",
    "category": "cooperation",
    "who": "Respondent",
    "quote": "Within 10 days ofreceipt ofa written request from a representative ofthe Commission, Respondent must: submit additional compliance reports or other requested information",
    "deadline": {
     "anchor": "event",
     "amount": 10,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: receipt of a written request."
+   "confidence": 0.85,
+   "notes": "OCR glitches in quote."
   },
   {
    "clause": "VIII.B",
-   "summary": "Respondent must permit Commission representatives to communicate directly with it and to interview anyone affiliated with it who agrees.",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and to interview anyone affiliated who has agreed to an interview.",
    "category": "cooperation",
    "who": "Respondent",
    "quote": "Respondent must pe1mit representatives ofthe Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
-   "reports_to": "Commission",
+   "reports_to": null,
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.85,
-   "notes": "Source text has an OCR error ('pe1mit')."
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "IX",
-   "summary": "The order terminates 20 years from issuance (or 20 years from the latest federal complaint alleging a violation, if later), subject to stated exceptions.",
+   "summary": "Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
    "category": "term",
    "who": "Respondent",
    "quote": "This Order will terminate 20 years from the date ofits issuance",
@@ -249,13 +287,14 @@
    "reports_to": null,
    "amount_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.85,
    "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Printed ISSUED date is March 18, 2022 (batch metadata says 2022-03-21). Docket C-4759 appears in the caption. OCR dropped many spaces in the source; quotes copied as they appear. Effective upon publication on ftc.gov; effective-date clocks anchored to issuance."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Source text is a poor OCR (words run together, e.g. 'ofthis'; caption name reads 'FASHION NOV A, LLC' but Findings say Fashion Nova, LLC). Quotes copied as printed. Effective on ftc.gov publication."
  }
 }

@@ -1,0 +1,606 @@
+{
+ "order_id": "ftc-2023033-avast",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Avast",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/D%26O-Avast.pdf",
+ "source_sha256": "2a06e65955859796d0dc308153810dbd8118f06055b08a462625706d9af692b7",
+ "source_doc_id": "ac1146b7b3-decision-and-order",
+ "text_path": "data/text/ftc/2023033-avast/ac1146b7b3-decision-and-order.txt",
+ "catalog_timeline_date": "2024-02-22",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "AVAST Limited",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "100 New Bridge Street, London EC4V 6JA, England",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AVAST SOFTWARE S.R.O.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "Enterprise Office Center, Pikrtova 1737/1A, 140 00 Prague 4, Czech Republic",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "JUMPSHOT, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "Suite 450, 9300 Harris Corners Parkway, NC 28269",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Respondents must not sell, license, transfer, share or disclose to a Third Party, for Advertising Purposes, Browsing Information from any Avast Product or products or models derived from it.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Sell, license, transfer, share, or otherwise disclose to or with a Third Party, for Advertising Purposes: (1) Browsing Information from any Avast Product;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B-C",
+   "summary": "Respondents must not use Browsing Information for Advertising Purposes, or disclose non-Avast Product Browsing Information to Third Parties for Advertising Purposes, without Affirmative Express Consent.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Use Browsing Information for Advertising Purposes without first obtaining Affirmative Express Consent;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "I.B and I.C are both consent-gated prohibitions; grouped."
+  },
+  {
+   "clause": "II",
+   "summary": "Respondents must not misrepresent the purpose of collecting Covered Information, the extent it is aggregated or anonymized, or how they collect, use, disclose or protect it.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not misrepresent in any manner, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 20 days of the effective date, delete the Jumpshot Data and models, algorithms and software developed from it, and give the Commission a sworn written statement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within twenty (20) days of the effective date of this Order, delete: the Jumpshot Data and any models, algorithms, or software developed by Jumpshot based on the Jumpshot Data.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 20 days of the effective date, instruct Third Parties that received Jumpshot browsing information to delete it and related models, and give the Commission a sworn statement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within twenty (20) days of the effective date of this Order, instruct any Third Party that has received Browsing Information from Jumpshot to delete or destroy such information",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A-B",
+   "summary": "On or before 28 days after the effective date, post a link to the Exhibit A notice on avast.com and avg.com and a notification in certain Avast Products, each for 180 days after issuance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Post Clearly and Conspicuously on Respondents' websites https://www.avast.com/ and https://www.avg.com a link to an exact copy of the notice attached hereto as Exhibit A",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 28,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "IV.A and IV.B share the same deadline and period; grouped."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "On or before 28 days after the effective date, email the Exhibit A notice to certain users for whom Respondents hold email addresses.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Send the Exhibit A Notice to users who purchased or downloaded any Avast Products that collected Browsing Information prior to January 30, 2020",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 28,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 60 days of the effective date, establish, implement and maintain a comprehensive privacy program protecting Covered Information, with listed minimum elements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must, within sixty (60) days of the effective date of this Order, establish and implement, and thereafter maintain, a comprehensive privacy program",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain an initial third-party privacy assessment covering the first 180 days after issuance, then biennial assessments for 20 years.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "The reporting period for the Assessments must cover: (1) the first 180 days after the issuance date of the Order for the initial Assessment; and (2) each two-year period",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each Assessment is to be completed within 60 days after its reporting period ends (VI.E)."
+  },
+  {
+   "clause": "VI.E(1)",
+   "summary": "Submit the initial Assessment to the Commission within 10 days after it is completed.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit the initial Assessment to the Commission within 10 days after the Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Assessment has been completed"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.E(2)",
+   "summary": "Retain each biennial Assessment until the order terminates and provide it to the Associate Director for Enforcement within 10 days of request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "All subsequent biennial Assessments must be retained by Respondents until the Order is terminated and provided to the Associate Director for Enforcement within 10 days of request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Cooperate with the third-party assessor: provide information and network access and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Disclose all material facts to the Assessor(s), and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor's",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after issuance and each year after, provide the Commission a senior-officer certification of the privacy program.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior officer of each Respondent",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Publish all annual certifications on a separate page in the investors section of Respondents' website.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must publish all annual certifications Clearly and Conspicuously on a separate page in the \"investors\" section of Respondents' website",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Pay the Commission $16,500,000, held in escrow by counsel, within 9 days of the effective date by electronic fund transfer.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $16,500,000, which Respondents stipulate their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 9,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 16500000,
+   "judgment_usd": 16500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Each Respondent must submit a sworn acknowledgment of receipt of the order within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For three years after issuance, deliver a copy of the order to principals, officers, directors, managers and relevant employees and agents within 10 days of the effective date; others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person to whom it was delivered.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "One year after issuance, each Respondent must submit a sworn compliance report with contact details, business description and compliance description.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For ten years after issuance, submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For ten (10) years after the issuance date of this Order, each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Create records for 10 years after issuance and retain each for 5 years: accounting, personnel, advertising, representations, assessment materials and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "Permit Commission representatives to communicate directly with each Respondent and to interview anyone affiliated who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The order terminates 20 years from issuance or 20 years from the latest federal complaint alleging an order violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text has blank ISSUED line and blank docket number; the attached e-signature audit report (dated 2024-01-19) concerns respondents' signature of the order document, so no signing/issuance date was recorded and is_proposed_or_unsigned is true. Clause references in sections are as printed. Final order effective on ftc.gov publication. Quotes avoid OCR-garbled 'A vast' spellings."
+ }
+}

@@ -1,0 +1,746 @@
+{
+ "order_id": "ftc-2110013-davita-inc-total-renal-care-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "DaVita Inc. and Total Renal Care, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/211_0056_c4752_davita_utah_health_order.pdf",
+ "source_sha256": "601732c8ffc0e736810123fa4a8c9ce4734dae8344ba9810da9e6d6f57ae65db",
+ "source_doc_id": "040bf5540c-final-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/2110013-davita-inc-total-renal-care-inc-matter/040bf5540c-final-decision-and-order-redacted-public-version.txt",
+ "catalog_timeline_date": "2022-01-12",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4752"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-01-12",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2032-01-10",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on January 10, 2032."
+ },
+ "respondents": [
+  {
+   "name_as_written": "DaVita Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "2000 16th Street, Denver, Colorado 80202",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Total Renal Care, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "CA",
+   "address": "601 Hawaii Street, Segundo, California 90245",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "No later than 10 days after the Acquisition Date, divest the Divestiture Clinic Assets (three Utah dialysis clinics) as an ongoing business to Sanderling, absolutely and in good faith.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest the Divestiture Clinic Assets, absolutely and in good faith, as an ongoing business, to Sanderling.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B.1",
+   "summary": "If the Commission notifies that Sanderling is not acceptable, immediately rescind the Divestiture Agreement and divest no later than 120 days from issuance to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall immediately rescind the Divestiture Agreement, and shall divest the Divestiture Clinic Assets no later than 120 days from the date this",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on the Commission's notification."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Assist the Acquirer's due diligence investigation, including access to personnel, assets, contracts and Business Information.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist the Acquirer to conduct a due diligence investigation of the Divestiture Clinic Assets that the Acquirer seeks to purchase",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "completion of the divestiture",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Grant the Acquirer a royalty-free, perpetual, irrevocable license to use all Policies and Procedures, including University of Utah Medical Protocols, for the Divestiture Clinics.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall grant to Acquirer, absolutely and in good faith, a royalty-free, fully paid-up, perpetual, irrevocable, transferable, and sub-licensable license",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Do not consummate the Acquisition until lease assignment approvals, Clinic Physician Contract assignment approvals, and all Governmental Permits are obtained for all Divestiture Clinics.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not consummate the Acquisition until they have obtained for all the Divestiture Clinics:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date (approvals due before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Condition precedent to the Acquisition Date."
+  },
+  {
+   "clause": "II.F.1",
+   "summary": "Place no restrictions on, and do not interfere with, the Acquirer's use of the Divestiture Clinic Assets, including by seeking governmental restrictions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Place no restrictions on the use by the Acquirer of any of the Divestiture Clinic Assets to be divested to such Acquirer, or interfere with or otherwise attempt to",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration not separately stated; recorded as the order term."
+  },
+  {
+   "clause": "II.F.2",
+   "summary": "Assign to the Acquirer all Clinic Physician Contracts for each Divestiture Clinic, unless the Acquirer has entered into its own and certified it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Assign to the Acquirer all of the Clinic Physician Contracts related to each Divestiture Clinic.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No deadline stated; assignment accompanies the divestiture."
+  },
+  {
+   "clause": "II.F.3",
+   "summary": "At the Acquirer's option and on each Divestiture Date, assign other contracts, or assist in obtaining third-party approval or a new contract.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "With respect to all contracts included in the Divestiture Clinic Assets other than Clinic Physician Contracts, at the Acquirer’s option and on the Divestiture Date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "For 2 years following the Divestiture Date, do not solicit the business of patients who received services from the Divestiture Clinics between September 1, 2020 and the Divestiture Date.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For 2 years following the Divestiture Date, Respondents shall not solicit the business of any patient who received any goods or services from the Divestiture Clinics",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not modify or amend the Divestiture Agreement after issuance without the Commission's prior approval, except as Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreement after the Commission issues the Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A-B",
+   "summary": "At the Acquirer's option, provide Transition Assistance at the Divestiture Agreement price or Direct Cost, for up to one year after the Divestiture Date or until the Acquirer has its own CMS billing numbers, whichever is later.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall provide the Acquirer with Transition Assistance sufficient to (1) efficiently transfer the Divestiture Clinic Assets and the related Dialysis Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Period is the later of up to one year after the Divestiture Date or the date the Acquirer has its own CMS billing numbers; on the Acquirer's request Respondents must file a written request to extend with the Commission."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Allow the Acquirer to terminate any Transition Assistance, in whole or part, on commercially reasonable notice and without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirer to terminate, in whole or part, any Transition Assistance provisions of the Divestiture Agreement upon commercially reasonable notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Do not cease Transition Assistance because of an Acquirer breach, and do not limit damages the Acquirer may receive for Respondents' breach.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transition Assistance due to a breach by the Acquirer of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until 6 months after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to Divestiture Clinic Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until 6 months after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer of the Divestiture Clinic Assets to evaluate independently and offer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B.1",
+   "summary": "No later than 10 days after the Acquirer's request, provide a list of all Divestiture Clinic Employees with Employee Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide to the Acquirer a list of all Divestiture Clinic Employees and provide Employee Information for",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B.2",
+   "summary": "No later than 10 days after the Acquirer's request, give the Acquirer an opportunity to meet Divestiture Clinic Employees privately and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide the Acquirer an opportunity to meet outside the presence or hearing of any employee",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B.3-6",
+   "summary": "Until 90 days after the Divestiture Date, remove impediments to employees joining the Acquirer, keep their compensation and benefits, provide retention incentives, and not interfere with the Acquirer's hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Divestiture Clinic Employees from accepting employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 180 days following the Divestiture Date, do not solicit Divestiture Clinic Employees who accepted Acquirer offers to leave, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of 180 days following the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any of the Divestiture Clinic",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "For 180 days, do not offer incentives to Contract Physicians or their practice groups to decline to serve a divested clinic, and eliminate confidentiality restrictions that prevent them from sharing clinic information with the Acquirer.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of 180 days, offer any incentive to the Contract Physician, the Contract Physician’s practice group",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "180-day period; the text does not name its start, assumed to run from the Divestiture Date."
+  },
+  {
+   "clause": "V.E.1",
+   "summary": "Do not enforce or enter new non-competes with University of Utah physicians that limit serving as medical director at a non-Respondent Utah clinic, except a limited exception for nephrologists under a Respondent's Clinic Physician Contract.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Shall not enforce, directly or indirectly, any non-compete provision or agreement, and not enter into any new non-compete provision or agreement, with any",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.E.2",
+   "summary": "Give each affected Physician written notice of the V.E.1 restriction, including that Respondents cannot enforce such a non-compete.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Shall give each Physician affected by Paragraph V.E.1 written notice of Paragraph V.E.1.",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "V.F",
+   "summary": "Do not enter into any agreement with the Acquirer that restricts the Acquirer from soliciting Respondents' employees.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not enter into any agreement with the Acquirer that restricts the Acquirer from soliciting Respondents’ employees for employment at the Acquirer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until the Divestiture Clinic Assets are fully transferred, operate and maintain the clinics in the ordinary course and preserve their viability, marketability and competitiveness.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall, subject to their obligations under the Order to Maintain Assets, ensure that the Divestiture Clinic Assets and Divestiture Clinics are operated",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "full transfer of the Divestiture Clinic Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Do not disclose or use Confidential Business Information except as permitted; disclose only to persons who have signed confidentiality agreements; enforce these limits.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall (x) not disclose (including as to Respondents’ employees), and (y) not use, for any reason or purpose, any Confidential Business Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Cooperate with the appointed Monitor (Richard Shermer of R. Shermer & Co.), give access to personnel, information and facilities, pay the Monitor's fees and expenses, and indemnify the Monitor.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Monitor's final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor appointed in VIII.A; serves until staff determines Sections II, IV and VI are satisfied."
+  },
+  {
+   "clause": "IX.D",
+   "summary": "No later than 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring the rights and powers needed to divest.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X",
+   "summary": "Do not, without prior Commission approval, acquire an interest in a Utah facility that operated as a Clinic in the prior 6 months, acquire an interest in an entity owning or operating a Utah Clinic, or enter a contract to manage a Utah Clinic.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, without the prior approval of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A.1",
+   "summary": "Notify Commission staff of the Acquisition Date and each Divestiture Date no later than 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and each Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date and each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A.2",
+   "summary": "Submit the complete Divestiture Agreement to the Commission no later than 30 days after the relevant Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the complete Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the relevant Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B.1.a",
+   "summary": "Submit verified interim compliance reports 30 days after issuance and every 60 days until Sections II, IV and VI are fully complied with.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim compliance reports 30 days after the Order is issued, and every 60 days thereafter until Respondents have fully complied",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B.1.b",
+   "summary": "Submit annual compliance reports one year after issuance and annually for the next 9 years, and additional reports on request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual compliance reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B.3",
+   "summary": "For 5 years after filing a Compliance Report, retain material communications and non-privileged internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, each Respondent shall retain all material written communications",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "5 years runs from filing of each report."
+  },
+  {
+   "clause": "XII",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution, acquisition, merger, consolidation, or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "each Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, merger, or other change in a Respondent (notice due before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due at least 30 days before the event."
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to access facilities and records, copy them, and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and upon 5 days’ notice to Respondents, Respondents shall, without restraint or interference, permit any duly authorized representative",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "This Order terminates on January 10, 2032.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on January 10, 2032.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-01-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Merger divestiture order (DaVita acquisition of University of Utah dialysis clinics; three clinics divested to Sanderling). Redacted public version; Divestiture Agreement is a nonpublic appendix. The text prints a fixed termination date of January 10, 2032, which is two days short of ten years from the printed ISSUED date of January 12, 2022; recorded as printed. Monitor named: Richard Shermer of R. Shermer & Co. Deadlines keyed to Acquisition Date or Divestiture Date use anchor event. Respondent address for Total Renal Care reads 'Segundo, California' as printed."
+ }
+}

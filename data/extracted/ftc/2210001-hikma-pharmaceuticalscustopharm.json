@@ -1,0 +1,424 @@
+{
+ "order_id": "ftc-2210001-hikma-pharmaceuticalscustopharm",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Hikma Pharmaceuticals/Custopharm",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/221%200002%20C4771%20Hikma%20Custopharm%20Final%20Order%20.pdf",
+ "source_sha256": "2f934a128824f3ab24a8ac9a01e460d9d0dc6580134399a6fa96f179031bdc2e",
+ "source_doc_id": "66b6de311c-decision-and-order",
+ "text_path": "data/text/ftc/2210001-hikma-pharmaceuticalscustopharm/66b6de311c-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4771"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2022-07-14",
+ "anchor_dates": {
+  "issuance": "2022-07-13",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2032-07-13",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate July 13, 2032."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Hikma Pharmaceuticals PLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "1 New Burlington Place, London, W1S 2HR, United Kingdom",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Custopharm, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "2325 Camino Vida Roble, Carlsbad, California, 92011",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Water Street Healthcare Partners, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "444 West Lake Street, Suite 1800, Chicago, Illinois, 60606",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Water Street Healthcare Partners III, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "444 West Lake Street, Suite 1800, Chicago, Illinois, 60606",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Water Street Healthcare Partners IV, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "444 West Lake Street, Suite 1800, Chicago, Illinois, 60606",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Long Grove Pharmaceuticals, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "9450 W. Bryn Mawr Avenue, Suite 200, Rosemont, Illinois, 60018",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Hikma must not acquire any rights or interests in the TCA Products, TCA Assets or TCA Business, or their Therapeutic Equivalents or Biosimilars, without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent Hikma",
+   "quote": "Respondent Hikma shall not acquire, directly or indirectly, through subsidiaries, partnerships, or otherwise, any rights or interests in the TCA Products, TCA Assets, or TCA Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "For 4 years after the Order Date, Water Street Healthcare Partners must not sell, transfer or convey any interest in the TCA Assets or TCA Business without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent Water Street Healthcare Partners",
+   "quote": "For a period lasting until 4 years after the Order Date, Respondent Water Street Healthcare Partners shall not sell, transfer, or otherwise convey, directly or indirectly, any interest in the TCA Assets or TCA Business to any Person",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Order Date",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order Date is the date the final Decision and Order is issued."
+  },
+  {
+   "clause": "II.C",
+   "summary": "For 4 years after the Order Date, Water Street Healthcare Partners, Fund IV and Long Grove must not terminate the TCA Business operations and must maintain the viability, marketability and competitiveness of the TCA Assets and Business.",
+   "category": "affirmative_act",
+   "who": "Respondents Water Street Healthcare Partners, Fund IV, and Long Grove",
+   "quote": "neither Respondent Water Street Healthcare Partners, Fund IV, nor Long Grove shall terminate the operations of the TCA Business and shall take all actions necessary to maintain the full economic viability, marketability and competitiveness of the TCA Assets and TCA Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Order Date",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order Date is the date the final Decision and Order is issued."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Hikma must not disclose or use Confidential Business Information, except for listed permitted purposes.",
+   "category": "prohibition",
+   "who": "Respondent Hikma",
+   "quote": "Respondent Hikma shall not disclose (including to Respondent Hikma's employees), and not use, for any reason or purpose, any Confidential Business Information received or maintained by Respondent Hikma",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Hikma may disclose Confidential Business Information to an employee or other Person only if permitted by III.A and the recipient has signed a confidentiality agreement.",
+   "category": "prohibition",
+   "who": "Respondent Hikma",
+   "quote": "Respondent Hikma shall only disclose Confidential Business Information to an employee or any other Person if disclosure is permitted in Paragraph III.A and the employee or other Person has signed an agreement to maintain the confidentiality of such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Hikma must enforce the confidentiality section and take steps such as access and data controls and employee training.",
+   "category": "affirmative_act",
+   "who": "Respondent Hikma",
+   "quote": "Respondent Hikma shall enforce the terms of this Section III and take necessary actions to ensure that its employees and other Persons receiving Confidential Information comply with its terms",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D(1)",
+   "summary": "Respondents must cooperate with and assist the Monitor, giving full access to personnel, information and facilities.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents' compliance with their obligations under the Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "IV.D(2)",
+   "summary": "Respondents must not interfere with the Monitor's ability to perform the Monitor's duties.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not interfere with the ability of the Monitor to perform his or her duties pursuant to the Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "IV.D(3)",
+   "summary": "Respondents must pay the Monitor's fees and expenses as set in a Commission-approved agreement, or customary fees if none is approved.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor's fees and expenses as set forth in an agreement approved by the Commission",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "IV.D(5)",
+   "summary": "Respondents must indemnify and hold the Monitor harmless against losses and claims from the Monitor's duties, except gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Indemnify and hold the Monitor harmless against any loss, claim, damage, liability, and expense",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Hikma must email Commission staff the Acquisition Date no later than 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondent Hikma",
+   "quote": "Respondent Hikma shall notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date no later than 5 days after the occurrence",
+   "deadline": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Long Grove must submit verified compliance reports every 180 days for the next 4 years, annually after that, and additional reports as the Commission or its staff may request.",
+   "category": "reporting",
+   "who": "Respondent Long Grove",
+   "quote": "Submit compliance reports every 180 days for the next 4 years; and annually thereafter; and additional compliance reports as the Commission or its staff may request",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": {
+    "amount": 180,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Reports every 180 days for the next 4 years, then annually; start date not stated."
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Each Long Grove compliance report must show compliance in detail, including TCA market information and TCA Business financials.",
+   "category": "reporting",
+   "who": "Respondent Long Grove",
+   "quote": "Each compliance report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondent Long Grove is in compliance with the Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)",
+   "summary": "For 5 years after filing a compliance report, each Respondent must retain material written communications and non-privileged internal documents about fulfilling the Order and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a compliance report, each Respondent shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Five years run from each filing of a compliance report."
+  },
+  {
+   "clause": "V.B(4)",
+   "summary": "Compliance reports must be verified under 28 U.S.C. 1746 by the CEO or an authorized officer or employee, filed with the Secretary and Compliance Division, and copied to the Monitor.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each Respondent shall verify its compliance reports in the manner set forth in 28 U.S.C. § 1746 by the Chief Executive Officer or another officer or employee specifically authorized to perform this function",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondents must each notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation, or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall each notify the Commission at least 30 days prior to: A. The proposed dissolution of Hikma Pharmaceuticals PLC, Custopharm, Inc.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due at least 30 days before each proposed change."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, each notified Respondent must permit Commission representatives to access facilities and inspect and copy records, and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "the notified Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The order terminates on July 13, 2032.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate July 13, 2032.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-07-13"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Decision and Order in a pharmaceutical merger remedy (TCA product retained and maintained, no divestiture). The PDF text lost the roman-numeral headings; clause ids are inferred from section order and the order's own cross-references (Sections II-IV, Paragraph III.A, IV.B). Monitor and Commission's own powers omitted; Monitor duties apply only if a Monitor is appointed. Interim 'Order Date' means date of issuance and is treated as an event anchor."
+ }
+}

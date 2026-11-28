@@ -1,0 +1,393 @@
+{
+ "order_id": "ftc-181-0205-broadcom-incorporated-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Broadcom Incorporated, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/1810205c4750broadcomfinalorder.pdf",
+ "source_sha256": "fc4aaab1d4fc6816e9350e86cbbb6c9b87526a4d8c342a49035584d127144476",
+ "source_doc_id": "069df4869c-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/181-0205-broadcom-incorporated-matter/069df4869c-decision-and-order-redacted-public-version.txt",
+ "catalog_timeline_date": "2021-11-04",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4750"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2021-11-04",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate on November 4, 2031."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Broadcom Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1320 Ridder Park Drive, San Jose, California 95131",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Broadcom must not enter into, maintain or enforce any agreement or policy that imposes a Majority Share Requirement on a Customer for a Primary Product or Primary Product Grouping, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Entering into, maintaining, or enforcing an agreement, contract, understanding, term, condition, or policy that imposes upon a Customer or commits a Customer to a Majority Share Requirement for a Primary Product or Primary Product Grouping",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Broadcom must not condition sale of a Primary Product, or advantages for it, on a Majority Share Requirement for a different product, and must not breach or threaten to breach a Past Award For Streaming SOCs to induce a new Majority Share Requirement.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Conditioning the sale of a Primary Product, or any Price Advantage or Non-Price Advantage for a Primary Product, on a Majority Share Requirement for a different Primary Product, a Secondary Product",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Broadcom must not threaten or take action to terminate, delay or withdraw supply or advantages, offer less favorable terms, or refuse to deal with a Customer for the Prohibited Reasons.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Threatening to, or taking any action to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote is the opening of II.C; the duty is completed by the later 'for the reason' clause (Prohibited Reasons)."
+  },
+  {
+   "clause": "II.D(1)",
+   "summary": "To rely on the Legacy Service Provider Contract exception, within 5 days of issuance Broadcom must notify each Customer with such a contract of its right to terminate, by providing a copy of the Order and Exhibit C.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within 5 days of issuance of this Order, Respondent notifies each Customer with a Legacy Service Provider Contract of the Customer’s right to terminate its Legacy Service Provider Contract",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Condition for the safe harbor in II.D rather than an unconditional duty."
+  },
+  {
+   "clause": "III.A(1)",
+   "summary": "No later than 30 days from issuance Respondent must appoint or retain an Antitrust Compliance Officer to supervise its antitrust compliance program.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "No later than 30 days from the date this Order is issued, appoint or retain an Antitrust Compliance Officer to supervise Respondent’s antitrust compliance program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(2)",
+   "summary": "Respondent must provide order and antitrust law training to Executive and Sales and Marketing Staff within 30 days after issuance, within 30 days after an employee joins that staff, and at least annually.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "provide in-person or online training concerning Respondent’s obligations under this Order and an overview of the Antitrust Laws as they apply to Respondent’s activities to Respondent’s Executive and Sales and Marketing Staff:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Initial training within 30 days of issuance; new staff within 30 days of joining; at least annually. Deadlines differ but are parts of one training duty."
+  },
+  {
+   "clause": "III.A(3)",
+   "summary": "Respondent must maintain policies for confidential questions and reports, discipline for non-compliance, and retention of compliance and training records for the preceding two years.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Maintain policies and procedures for:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "Within 10 days of issuance Respondent must deliver an Exhibit A letter and a copy of the Order to each Customer with a current contract for a Product.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Deliver a letter in the form of Exhibit A and a copy of this Order to each Customer that has a current contract for a Product with Respondent within 10 days of the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "Respondent must deliver an Exhibit B letter to each new OEM or U.S. Service Provider no later than 10 days after the Customer completes Respondent's onboarding process.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Deliver a letter in the form of Exhibit B to each OEM that bids to supply or supplies Customer Devices to a U.S. Service Provider and each U.S. Service Provider",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Customer completes Respondent's onboarding process"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(3)",
+   "summary": "Respondent must permit a Customer receiving an Exhibit B letter to terminate an agreement it believes violates the Order, without penalty, if written notice is delivered within 60 days after the letter.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Permit any Customer to whom Respondent is required to provide a letter under Paragraph III.B.2. and who wishes to terminate an agreement with Broadcom because the Customer believes it violates this Order, to terminate such agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "Broadcom delivers the Exhibit B letter"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A(1)",
+   "summary": "Respondent must submit an interim verified Compliance Report 60 days after issuance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall submit an interim Compliance Report 60 days after the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.A(2)",
+   "summary": "Respondent must submit annual Compliance Reports one year after issuance and annually for the next nine years, and additional reports on request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "an annual Compliance Report one year after the date this Order is issued and annually for the next nine years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For 5 years after filing each Compliance Report Respondent must retain specified communications and non-privileged memoranda held by Retention Custodians and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondent shall retain the following documents that are within the custody or control of Respondent’s Retention Custodians",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Respondent must notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Advance notice of 30 days."
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and 10 business days' notice, Respondent must permit Commission representatives access to facilities and records and interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "upon written request and 10 business days’ notice to Respondent, made to its principal place of business as identified in this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The order terminates on November 4, 2031.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "this Order shall terminate on November 4, 2031.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Redacted public version; nonpublic Appendix C (Retention Custodians) not shown. Term is a fixed date, Nov 4, 2031, expressed as 10 years from issuance. Order has many provisos and exceptions, summarized only at the headline level."
+ }
+}

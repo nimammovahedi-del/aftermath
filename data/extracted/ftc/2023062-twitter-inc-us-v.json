@@ -1,0 +1,408 @@
+{
+ "order_id": "ftc-2023062-twitter-inc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Twitter, Inc., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023062C4316TwitterModifiedOrder.pdf",
+ "source_sha256": "abfe28fec8735b2b9e5fdce61a98cbc41359da0743df97c3ba22d485f1190dd1",
+ "source_doc_id": "53eb5ca6a3-modified-decision-and-order",
+ "text_path": "data/text/ftc/2023062-twitter-inc-us-v/53eb5ca6a3-modified-decision-and-order.txt",
+ "catalog_timeline_date": "2022-05-26",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4316"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-05-26",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "TWITTER, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1355 Market Street, Suite 900, San Francisco, CA 94103",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Must not misrepresent the extent to which it maintains and protects the privacy, security, confidentiality or integrity of Covered Information.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent, in any manner, expressly or by implication, the extent to which Respondent maintains and protects the privacy, security, confidentiality, or integrity of Covered Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Must not use, provide access to, or disclose for advertising any phone number or email address obtained before the effective date to enable an account security feature.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not use, provide access to, or disclose, for the purpose of serving advertisements, any telephone number or email address obtained from a User before the effective date of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 14 days after the effective date, place the Timeline Notice with the stated text and options button to all current U.S. Users who joined before September 17, 2019.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "within fourteen (14) days after the effective date of this Order, Respondent must provide a Timeline Notice to all current U.S. Users who joined Twitter prior to September 17, 2019",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "As of the effective date, allow Users to use multi-factor authentication without providing a telephone number, or an approved equivalent option.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "as of the effective date of this Order, Respondent must allow Users to utilize multi-factor authentication without providing a telephone number to access their Twitter accounts",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 180 days of issuance, establish, implement and maintain a comprehensive privacy and information security program with the listed minimum components.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "within one hundred eighty (180) days of issuance of this Order, establish and implement, and thereafter maintain a comprehensive privacy and information security program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Obtain initial and biennial independent third-party assessments of the Program; each completed within 60 days after its reporting period.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent must obtain initial and biennial assessments (“Assessments”)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Initial assessment covers first 365 days after issuance; biennial thereafter for 20 years; each completed within 60 days after reporting period (VI.E)."
+  },
+  {
+   "clause": "VII",
+   "summary": "Give the Assessor all relevant information and access to Resources and IT assets, and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Disclose all material facts to the Assessor(s), and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor’s",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "One year after issuance and each year thereafter, provide the Commission a certification from a senior corporate manager or officer on compliance and Covered Incidents.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Within 30 days after discovering a Covered Incident, submit a report to the Commission describing it.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "within thirty (30) days after Respondent’s discovery of a Covered Incident, must submit a report to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Respondent's discovery of a Covered Incident"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 10 days after the effective date, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within ten (10) days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 5 years after issuance, deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within ten (10) days after the effective date of this Order for current personnel.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt, which may be electronic, within 30 days from each recipient of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order, which can be obtained electronically.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "240 days after issuance, submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Two-hundred and forty (240) days after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 240,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Within 14 days of a change in point of contact, corporate structure, or the filing of a bankruptcy or insolvency proceeding, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated contact, corporate structure, or bankruptcy filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Create records for 20 years after issuance and retain each for 5 years: accounting, personnel, complaints, advertising, privacy representations, assessment materials and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for twenty (20) years after the issuance date of the Order and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request, submit sworn compliance reports, appear for depositions, and produce records; the Commission may use specified discovery procedures.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and to interview anyone affiliated who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Modified Decision and Order in an administrative docket (C-4316), replacing the 2011 order; the text enters no money judgment. Document is a Commission order with ISSUED date, so forum administrative although the catalog title names a U.S. v. case. Effective upon ftc.gov publication. Provision IV 'as of the effective date' recorded as a 0-day effective deadline."
+ }
+}
