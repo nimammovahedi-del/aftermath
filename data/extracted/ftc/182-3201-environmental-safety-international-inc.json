@@ -1,0 +1,428 @@
+{
+ "order_id": "ftc-182-3201-environmental-safety-international-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Environmental Safety International, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/signed_order_-_esi_jc_sc_doc._no._7.pdf",
+ "source_sha256": "2b2b59d820ca8d32ef7acdea59e37016accc457e97f42a5972cd0881d5b8147e",
+ "source_doc_id": "b78f47d87a-stipulated-order-for-permanent-injunction-and-ci",
+ "text_path": "data/text/ftc/182-3201-environmental-safety-international-inc/b78f47d87a-stipulated-order-for-permanent-injunction-and-ci.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of New Jersey",
+ "docket_numbers": [
+  "2:21-cv-13350-MCA-LDW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2021-07-16",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-07-15",
+  "signing": null,
+  "filed": "2021-07-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "ENVIRONMENTAL SAFETY INTERNATIONAL, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "JOSEPH CARNEY",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "SEAN CARNEY",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The Settling Defendants are permanently barred from telemarketing, from calls about septic products or to numbers on the National Do Not Call Registry, from prerecorded calls, from calls to persons who asked not to be called, and from owning a business that does so.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Engaging in, assisting others, or causing others to engage in Telemarketing, which includes, without limitation, using or providing others with access to automated dialing systems,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "The Settling Defendants may not misrepresent that a consumer may be referred to an attorney or collection agency, or any other material fact about goods or services.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "The Settling Defendants may not charge, bill, or attempt to collect payment from any consumer for the septic tank cleaning products, including the Corporate Defendant's accounts receivable.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from charging, billing, or attempting to collect payment from any consumer in connection with Defendants’ septic tank cleaning products",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 14 days of entry, the Settling Defendants send each customer with an unpaid balance a notice in the exact form of Attachment A, by email or by postal mail.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants shall, within 14 days of entry of this Order, provide adequate and timely notice of this Order by email (if any email address was",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at a line break; the sentence continues 'provided) or United States Postal Service'."
+  },
+  {
+   "clause": "V",
+   "summary": "The Settling Defendants apply to dissolve the Corporate Defendant within 30 days of entry and may not reinstate it or conduct activities in its name except to wind it up.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants shall apply to dissolve Corporate Defendant within 30 days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Judgment of $10,203,784.30 is entered jointly and severally as a civil penalty; the Settling Defendants pay $1,646,210.00 to the Treasurer of the United States within 7 days of entry, and the remainder is suspended subject to the conditions in Section VI.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 1646210.0,
+   "judgment_usd": 10203784.3,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Joseph Carney cooperates with the Liquidating Receiver to transfer possession and title to the property at 20 Appletree Lane, Hillsdale, New Jersey, within 7 days of entry, vacating it and delivering keys and information.",
+   "category": "divestiture",
+   "who": "Defendant Joseph Carney",
+   "quote": "cause the transfer to the Liquidating Receiver, or to his qualified settlement fund, within 7 days of entry of this Order, of possession and legal and equitable title to the real property",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Liquidating Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The order also binds Athanasia Carney (Joseph Carney's spouse, not a defendant) to cooperate and waive rights."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "The Settling Defendants may not disclose, use, or benefit from customer information obtained before entry, except as a government agency or law requires.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security Number, other identifying information,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "The Settling Defendants must destroy customer information in all forms within 30 days after written direction from the Commission, unless an agency or law requires otherwise.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Joseph Carney (and his spouse Athanasia Carney) fully cooperate with and assist the Liquidating Receiver, including by providing information reasonably necessary for the Receiver's work.",
+   "category": "cooperation",
+   "who": "Defendant Joseph Carney and Athanasia Carney",
+   "quote": "Joseph Carney and Athanasia Carney shall fully cooperate with and assist the Liquidating Receiver.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Liquidating Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Athanasia Carney is not a defendant."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 7 days of entry, each Settling Defendant submits a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 5 years after entry, the Individual Settling Defendants (for businesses they majority-own or control) and the Corporate Defendant deliver the order to principals, managers, relevant staff, and telephone service providers; current personnel within 7 days, others before they assume duties.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "XI.C",
+   "summary": "From each person given a copy of the order, the Settling Defendant obtains a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30 days appears to run from delivery."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "One year after entry, each Settling Defendant submits a sworn compliance report with contact details, business descriptions, and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 10 years after entry, each Settling Defendant submits a sworn compliance notice within 14 days of any change in contact points, entity structure, name, residence, or business role.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For 10 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in a designated point of contact, entity structure, name, residence address, or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Each Settling Defendant notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "For 10 years after entry, the Corporate Defendant and each Individual Settling Defendant create specified records (revenues, personnel, complaints, telephone call records, compliance, advertisements, invoices) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Settling Defendant submits additional sworn compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "The Settling Defendants permit representatives of the Commission and Plaintiff to interview any employee or affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "must permit representatives of the Commission and Plaintiff to interview any employee or other person",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only the Settling Defendants (Environmental Safety International, Inc., Joseph Carney and Sean Carney); Raymond Carney is a defendant in the caption but is covered by a separate order. Plaintiff is the United States acting on FTC authorization; payment is to the Treasurer of the United States. Entry date from 'SO ORDERED this 15th day of July, 2021'. No sunset clause. Liquidating Receiver duties (IX) are not recorded as defendant obligations. Spouse Athanasia Carney (non-party) is bound to cooperate in VI.C and X."
+ }
+}

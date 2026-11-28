@@ -1,0 +1,263 @@
+{
+ "order_id": "ftc-141-0004-impax-laboratories-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Impax Laboratories, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/d09373_impax_laboratories_final_order_0.pdf",
+ "source_sha256": "544d37bbd0ec93c1acc4975d77f053089358c572524bfe43f1a89aac257183a7",
+ "source_doc_id": "6de4e32552-final-order",
+ "text_path": "data/text/ftc/141-0004-impax-laboratories-inc-matter/6de4e32552-final-order.txt",
+ "catalog_timeline_date": "2019-04-03",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "Docket No. 9373"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2019-03-28",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2039-03-28",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate March 28, 2039."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Impax Laboratories, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Barred from entering a brand/generic patent settlement that combines a no-authorized-generic commitment or a payment from the brand holder with an agreement by the generic filer not to research, develop or sell the product.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent is prohibited from entering into any Brand/Generic Settlement that includes: 1. (i) a No-AG Commitment and (ii) an agreement by the Generic Filer not to research, develop, manufacture, distribute, Market, or sell the Subject Drug Product for any period of time",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2039-03-28"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration runs until the termination date in Paragraph VII. Quote covers II.A.1; II.A.2 is the payment-based alternative."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Barred from entering any agreement with another Oxymorphone ER manufacturer or applicant that prevents or restricts competition between Oxymorphone ER Products.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not enter any agreement with another Oxymorphone ER Manufacturer or Applicant that prevents or restricts competition between Oxymorphone ER Products.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2039-03-28"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Design, maintain and operate an Antitrust Compliance Program including a compliance officer, training, certifications, confidential reporting, discipline policies and records.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall design, maintain, and operate an Antitrust Compliance Program that sets forth the policies and procedures Respondent has implemented to comply with this Order and with the antitrust laws.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2039-03-28"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Train Executive and General Counsel Staff on the order and antitrust laws within 30 days after the order becomes final, and at least annually thereafter.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Training regarding Respondent’s obligations under this Order and the antitrust laws for Executive and General Counsel Staff within 30 days after this Order becomes final and at least annually thereafter;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "this Order becomes final"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Order does not define when it 'becomes final'; recorded as an event anchor. Training is one item of the III compliance program list, recorded separately because it has its own deadline and recurrence."
+  },
+  {
+   "clause": "IV.A.1",
+   "summary": "File a verified compliance report with the Commission 90 days after the order is issued.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall file a verified written report to the Commission (“compliance report”): 1. 90 days after the date this Order is issued;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.2",
+   "summary": "File a verified compliance report one year after issuance and annually on that anniversary for the next 19 years.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the date this Order is issued, and annually for the next 19 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.3",
+   "summary": "File compliance reports at other times when the Commission requires.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "At such other times as the Commission may require.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline set by Commission requirement; no fixed timing."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Each compliance report must describe how Respondent intends to comply, is complying and has complied, and include listed settlement agreements, Oxymorphone ER agreements, training certifications and policies.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "In each compliance report, Respondent shall describe the manner and form in which Respondent intends to comply, is complying, and has complied with this Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Notify the Commission at least 30 days before any dissolution, acquisition, merger, consolidation, or other change in Respondent that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to: 1. Any proposed dissolution of Impax Laboratories LLC;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due at least 30 days before the proposed change."
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and five days' notice, permit Commission representatives to access facilities and inspect and copy records, and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "the notified Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission: A. Access, during business office hours of the Respondent and in the presence of counsel, to all facilities",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Order terminates March 28, 2039.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate March 28, 2039.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2039-03-28"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "FTC administrative Final Order, Docket 9373, stamped ISSUED March 28, 2019 by the Acting Secretary. Definitions name 'Impax Laboratories LLC (formerly Impax Laboratories, Inc.)'; caption respondent recorded as written. Order has a fixed termination date (March 28, 2039). Deadlines in IV run from 'the date this Order is issued'. Compliance program items III.A, C-F are covered by the III obligation; III.B recorded separately for its own deadline."
+ }
+}
