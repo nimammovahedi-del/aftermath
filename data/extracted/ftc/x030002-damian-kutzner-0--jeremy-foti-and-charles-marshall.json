@@ -1,0 +1,393 @@
+{
+ "order_id": "ftc-x030002-damian-kutzner-0--jeremy-foti-and-charles-marshall",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Damian Kutzner",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/kutzner_360_-_final_judgment_and_order_foti_marshall_9-21-17.pdf",
+ "source_sha256": "f57bfcaa80f394a7b67313c771c51ebdd2824e8f83637a3bb3c52f23faa5deeb",
+ "source_doc_id": "710a654ca7-final-judgment-and-order-for-permanent-injunctio",
+ "text_path": "data/text/ftc/x030002-damian-kutzner-0/710a654ca7-final-judgment-and-order-for-permanent-injunctio.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "8:16-cv-00999-BRO-AFM",
+  "SACV16-00999-BRO (AFMx)"
+ ],
+ "catalog_timeline_date": "2017-09-21",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2017-09-21",
+  "signing": "2017-09-21",
+  "filed": "2017-09-21"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Jeremy Foti",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Charles Marshall",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Foti and Marshall are permanently barred from advertising, marketing, offering or selling any secured or unsecured debt relief product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Foti and Marshall",
+   "quote": "Jeremy Foti and Charles Marshall are permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in the advertising, marketing, promoting, offering for sale, or selling, of any secured or unsecured debt relief product or service.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no stated length."
+  },
+  {
+   "clause": "II",
+   "summary": "In marketing any financial product or service, Foti and Marshall must not misrepresent loan terms, credit-improvement ability, legal representation, or other material facts.",
+   "category": "prohibition",
+   "who": "Foti and Marshall",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no stated length."
+  },
+  {
+   "clause": "III",
+   "summary": "In marketing any product or service, Foti and Marshall must not misrepresent likelihood of relief, lawsuit participation, refund policies, affiliations, testimonials, or other material facts.",
+   "category": "prohibition",
+   "who": "Foti and Marshall",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:\nA. the likelihood of obtaining any relief for consumers;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no stated length."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $18,146,866.34 is entered against Jeremy Foti as equitable monetary relief, payable immediately on entry.",
+   "category": "payment",
+   "who": "Jeremy Foti",
+   "quote": "Thirty Four Cents ($18,146,866.34), is entered, in favor of the Commission against Jeremy Foti, jointly and severally, as equitable monetary relief.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 18146866.34,
+   "judgment_usd": 18146866.34,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Judgment of $1,784,022.61 is entered against Charles Marshall as equitable monetary relief, payable immediately on entry.",
+   "category": "payment",
+   "who": "Charles Marshall",
+   "quote": "($1,784,022.61), is entered in favor of the Commission against Charles Marshall, jointly and severally, as equitable monetary relief.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 1784022.61,
+   "judgment_usd": 1784022.61,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Foti and Marshall must give the Commission customer information needed for redress, in the form prescribed, within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Foti and Marshall",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Jeremy Foti and Charles Marshall must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Foti and Marshall must not disclose, use, or benefit from customer information obtained before entry in connection with mortgage-related products or services, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Foti and Marshall",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no stated length."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Foti and Marshall must destroy that customer information in all forms within 30 days after entry, unless requested by a government agency or required by law.",
+   "category": "affirmative_act",
+   "who": "Foti and Marshall",
+   "quote": "failing to destroy  such customer information in all forms in their possession, custody, or control within 30 days after entry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each of Foti and Marshall must submit to the Commission a sworn acknowledgment of receipt of the judgment within 7 days of entry.",
+   "category": "reporting",
+   "who": "Foti and Marshall",
+   "quote": "Within 7 days of entry of this Final Judgment, submit to the\n\nCommission an acknowledgment of receipt of this Final Judgment sworn under\npenalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, Foti and Marshall must deliver a copy of the judgment to principals, officers, managers, relevant employees and successor entities of businesses they own or control; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Foti and Marshall",
+   "quote": "Delivery must occur within 7 days of entry of this Final Judgment for current personnel. For all others, delivery must occur before they assume their\nresponsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; later personnel before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Foti and Marshall must obtain a signed, dated acknowledgment of receipt within 30 days from each person to whom they delivered the judgment.",
+   "category": "affirmative_act",
+   "who": "Foti and Marshall",
+   "quote": "he must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Final Judgment.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Final Judgment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each of Foti and Marshall must submit a sworn compliance report covering contacts, businesses, activities, compliance by section and acknowledgments.",
+   "category": "reporting",
+   "who": "Foti and Marshall",
+   "quote": "They each shall, one year after entry of this Final Judgment, submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 15 years, each of Foti and Marshall must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, address, or business role.",
+   "category": "notice",
+   "who": "Foti and Marshall",
+   "quote": "For 15 years after entry of this Final Judgment, Jeremy Foti and\n\nCharles Marshall each must submit a compliance notice, sworn under penalty of\nperjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated contact, entity structure, name, address, or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Foti and Marshall must notify the Commission within 14 days of any bankruptcy, insolvency or similar proceeding filed by or against them.",
+   "category": "notice",
+   "who": "Foti and Marshall",
+   "quote": "must each submit to the\nCommission notice of the filing of any bankruptcy petition, insolvency proceeding,\nor similar proceeding by or against him within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 15 years, Foti and Marshall must create accounting, personnel, complaint, compliance and advertising records for businesses they control, and retain each record for 5 years.",
+   "category": "recordkeeping",
+   "who": "Foti and Marshall",
+   "quote": "each\nmust create certain records for 15 years after entry of the Final Judgment, and\nretain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, each of Foti and Marshall must submit additional sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Foti and Marshall",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Commission, Jeremy Foti and Charles Marshall each must:  submit additional\ncompliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Foti and Marshall must permit Commission representatives to interview any affiliated employee or person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Foti and Marshall",
+   "quote": "Jeremy Foti and Charles Marshall each must permit representatives of the\nCommission to interview any employee or other person affiliated with him who\nhas agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "FTC v. Damian Kutzner et al. Judgment binds only Jeremy Foti and Charles Marshall (other Individual Defendants and Corporate Defendants are not covered by this order). Judge's signature block dated September 21, 2017 treated as entry. No sunset clause; injunctions permanent; compliance duties run 15 years. Receivership termination (VI) is a duty of the Receiver and was not extracted. XI.C/D are Commission rights and were skipped. Section IV amounts are stated 'jointly and severally' in the text."
+ }
+}

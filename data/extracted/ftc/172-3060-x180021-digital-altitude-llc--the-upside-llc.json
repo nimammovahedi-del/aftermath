@@ -1,0 +1,435 @@
+{
+ "order_id": "ftc-172-3060-x180021-digital-altitude-llc--the-upside-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Digital Altitude LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/digital_altitude_190_-_the_upside_final_order.pdf",
+ "source_sha256": "17fb131e565267f47a5948f0a98412981a44edfcc15db7285f6c482a1afab6c5",
+ "source_doc_id": "441d0085b2-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/172-3060-x180021-digital-altitude-llc/441d0085b2-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "2:18-cv-00729 JAK (MRWx)"
+ ],
+ "catalog_timeline_date": "2018-07-09",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2018-07-05",
+  "signing": "2018-07-05",
+  "filed": "2018-07-05"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "The Upside, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Upside is permanently barred from creating, advertising or selling any business coaching program or investment opportunity, or assisting others.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Creating, advertising, marketing, promoting, offering for sale, or selling, or assisting others in creating, advertising, marketing, promoting, offering for sale, or selling any Business Coaching Program or any Investment Opportunity;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Upside is barred from holding any ownership or financial interest in a business that sells or assists others in selling business coaching programs or investment opportunities.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Holding, directly or through a third-Person, any ownership or other financial interest in any business entity that is creating, advertising, marketing,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Upside is permanently barred from credit card laundering.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "IT IS FURTHER ORDERED that Settling Defendant is permanently restrained and enjoined from: A. Credit Card Laundering;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote runs across the lead-in and paragraph A."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Upside must not make false or misleading statements to obtain payment processing services, or assist others in doing so.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Making, or assisting others in making, directly or by implication, any false or misleading statement in order to obtain Payment Processing services;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Upside must not use tactics to avoid fraud and risk monitoring programs, such as spreading transactions across merchant accounts or using shell companies.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Engaging in any tactics to avoid fraud and risk monitoring programs established by any Financial Institution, Acquiring Bank, or the operators of any",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Upside, and those in active concert with it who receive notice, must not misrepresent material facts, including earnings, coaching and costs, in selling goods or services.",
+   "category": "prohibition",
+   "who": "Settling Defendant and persons in active concert",
+   "quote": "are permanently restrained and enjoined from misrepresenting",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is split by a page break after 'misrepresenting'."
+  },
+  {
+   "clause": "IV.A-C",
+   "summary": "Judgment of $140,983.03 is entered against Upside; funds of approximately $1,000 in one named account are to be transferred to the Commission within 7 days and Upside must cooperate; the remainder is then suspended.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of $140,983.03 dollars is entered in favor of the Commission against Settling Defendant as equitable monetary relief.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 140983.03,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Order says the account holds 'approximately $1,000', so amount_usd is left null. Suspension lifts on a court finding of material misstatement in the financial representations (IV.E-F). Transfer is ordered of the bank; Upside must cooperate (IV.C)."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Upside must provide customer information needed for redress and, on written request, provide redress information within 14 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendant must provide it, in the form prescribed by the Commission, within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request of a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Upside must not disclose, use or benefit from customer information obtained before entry in connection with money-making opportunities or coaching products.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, birth date, telephone number, email address, credit card number,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Upside must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Upside must cooperate fully with the Commission, provide truthful information and testimony, and appear on request on 5 days' written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must provide truthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Upside must submit a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, Upside must deliver a copy of the order to principals, managers and payment-processing personnel, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 5 years after entry of this Order, Settling Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline is for current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Upside must obtain a signed, dated acknowledgment from each person who received the order within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Upside must submit a sworn compliance report with contact details, business activities and a description of compliance.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years, Upside must submit a sworn compliance notice within 14 days of any change in contact point or entity structure.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 20 years after entry of this Order, Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any listed change"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Upside must notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 20 years, Upside must create specified payment-processing records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, Upside must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must:  submit additional compliance reports or other requested information,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Upside must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Settling Defendant The Upside, LLC; other named defendants are not covered. Entry date from the judge's printed 'Dated: July 5, 2018'. No sunset clause. Receivership termination (VII) is a Receiver duty and not recorded. Some quotes are shortened to stay within one page."
+ }
+}

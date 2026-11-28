@@ -1,0 +1,450 @@
+{
+ "order_id": "ftc-112-3136-x120014-x150052-ftc-v-hope-services--chad-caldaronello",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "FTC v HOPE Services",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/151215household_caldaronellostip.pdf",
+ "source_sha256": "0473ea644b4c3bae9ac16d299f039674b2509fe5de4c0d1ceae1eae9c62a2bf6",
+ "source_doc_id": "831d2bf42e-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/112-3136-x120014-x150052-ftc-v-hope-services/831d2bf42e-stipulated-final-order-for-permanent-injunction.txt",
+ "catalog_timeline_date": "2015-12-15",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "SACV 15-00585-CJC (JPRx)",
+  "8:15-cv-00585-CJC-JPR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2015-11-03",
+  "signing": null,
+  "filed": "2015-11-03"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Chad Caldaronello (a/k/a Chad Carlson and Chad Johnson)",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from advertising, marketing, offering or selling any secured or unsecured debt relief product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in the advertising, marketing, promoting, offering for sale, or selling, of any secured or unsecured debt relief product or service",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Permanently barred from advertising, marketing, offering or selling any credit-related financial product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "is permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in the advertising, marketing, promoting, offering for sale, or selling, of any credit-related financial product or service.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Permanently barred from engaging or participating in telemarketing, directly or through an intermediary, including consulting, brokering, planning, investing, marketing, customer service, billing or payment services.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from engaging or participating in telemarketing, directly or through an intermediary",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Permanently barred from using an alias in connection with advertising, marketing or selling any product or service.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "is hereby permanently restrained and enjoined from using an alias.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Barred from misrepresenting refund policies, affiliations, personnel, testimonials, legal representation, lender connections or other material facts about any product or service.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Transfer frozen assets (listed bank accounts and safe deposit box contents) to the Receiver within 7 days of entry, then the balance goes to the Commission; judgment is $2,742,396.00.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "must transfer those assets to the Receiver in accordance with the Receiver\u2019s instructions, within seven days of the entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 2742396.0,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "VI.A enters the judgment of $2,742,396.00; the order does not state a dollar amount payable from the frozen assets and contains no suspension, so amount_usd is null."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Take all steps needed to help transfer frozen assets and sign any needed transfer documents within 3 days of a Commission request.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "shall execute such documents within three days of a request from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.J",
+   "summary": "Within 14 days of a written request, take steps (such as IRS Form 4506 or 8821) so tax authorities provide tax information directly to the Commission.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must take all necessary steps (such as filing a completed IRS Form 4506 or 8821)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry in connection with mortgage assistance or debt relief marketing.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Destroy such customer information within 10 days after entry, except where a government agency or law requires retention or disclosure.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 10 days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Cooperate fully with the Commission in related investigations, give truthful information and testimony, and appear on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years, deliver a copy of the Order to principals, officers, directors, managers and relevant personnel of businesses Defendant owns or controls; current personnel within 7 days of entry, others before taking up duties.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members; (2) all employees, agents, and representatives whose work relates to financial products;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline applies to current personnel; for others delivery is before they assume their responsibilities."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "For 20 years, deliver a copy of the Order to a principal of any business that employs Defendant and sells financial products (where Defendant does not own or control it); current employment within 7 days of entry, otherwise before starting.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must deliver a copy of this Order to at least one principal, officer, director, LLC manager, or LLC member of the business.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline applies to current employment; for others delivery is before Defendant assumes employment."
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Obtain a signed and dated acknowledgment, with contact information, within 30 days from each recipient of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name or residence, or business role.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 20 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the reported information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Create specified business records for 20 years after entry and retain each for 5 years: accounting, personnel, complaints and refunds, compliance, advertisements.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written request, submit further sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must:  submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with him who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binds only Defendant Chad Caldaronello (a/k/a Chad Carlson and Chad Johnson); the case FTC v. Denny Lake et al. has other defendants not covered. Judgment of $2,742,396.00 with no suspension stated; assets frozen are transferred to the Receiver. No sunset clause. Entry date from the printed 'this 3rd day of November, 2015'. Catalog timeline date (2015-12-15) differs from the order date."
+ }
+}

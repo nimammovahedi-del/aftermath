@@ -1,0 +1,363 @@
+{
+ "order_id": "ftc-072-3137-innovative-marketing-inc-et-al--innovative-marketing-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Innovative Marketing, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/02/100224innovativejudgement.pdf",
+ "source_sha256": "971c2ff89cfb02f477b5a4d6d17e17cf058785e757d5e76e4737af79356b7c39",
+ "source_doc_id": "67791ffa38-default-judgment-and-order-for-permanent-injunct",
+ "text_path": "data/text/ftc/072-3137-innovative-marketing-inc-et-al/67791ffa38-default-judgment-and-order-for-permanent-injunct.txt",
+ "catalog_timeline_date": "2010-02-24",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "08-CV-3233-RDB"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2010-02-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Innovative Marketing, Inc., also d/b/a Billingnow, BillPlanet PTE Ltd., Globedat, Innovative Marketing Ukraine, Revenue Response, Sunwell, Synergy Software BV, Winpayment Consultancy SPC, Winsecure Solutions, and Winsolutions FZ-LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and its representatives are permanently banned from marketing, distributing, installing, supporting or selling any computer security software.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are hereby permanently restrained and enjoined from, directly or indirectly, engaging or participating in the marketing, distributing, installing, downloading, providing customer support",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant and its representatives are permanently banned from marketing or selling software that interferes with consumers' computer use, such as changing homepages, adding toolbars or popups, or altering security programs.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from, directly or indirectly, engaging or participating in the marketing, distributing, installing, downloading, providing customer support for, offering for",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A-B",
+   "summary": "Defendant and its representatives are permanently barred from using domain names registered with false or incomplete information and from claiming to represent others without written authorization.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Claiming that they place advertisements on behalf of, or otherwise represent,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Items A and B are one clause group; quote taken from item B because OCR renders the first word of item A as 'U sing'."
+  },
+  {
+   "clause": "III.C-D",
+   "summary": "In selling any goods or services, Defendant and its representatives are permanently barred from misrepresenting material facts such as total cost or refund and cancellation terms, and from substantially assisting others to do so.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Misrepresenting, directly or by implication, to any potential purchaser of any goods or services, any material fact, including, but not limited to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $163,167,539.95 is entered against Defendant, jointly and severally with other liable defendants, due and payable on entry, with post-judgment interest.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "This monetary judgment shall become immediately due and payable by Defendant upon entry of this Order, and interest computed at the rate prescribed under 28",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 163167539.95,
+   "judgment_usd": 163167539.95,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amount appears as '$163, 167,539.95' in source text."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Unless already done, Defendant must furnish the Commission its taxpayer identification number(s).",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant is hereby required, unless it has done so already, to furnish to the Commission its taxpayer identification number(s)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 10 days of written notice from the Commission, Defendant must submit sworn reports, produce documents, appear for deposition, and allow entry to business locations.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within ten (l0) days of receipt of written notice from a representative of the Commission, Defendant shall submit additional written reports",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of written notice from a representative of the Commission",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source reads '(l0)'."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendant must permit Commission representatives to interview any employer, consultant, contractor, agent or employee who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, or employee",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "For five years from entry, Defendant must notify the Commission at least 30 days before changes in structure of Defendant or controlled entities that may affect compliance, or as soon as practicable if learned later.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall notify the Commission of any changes in structure of the Defendant or any business entity that the Defendant directly or indirectly controls",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice due at least 30 days before the change."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "180 days after entry, and annually for five years, Defendant must give the FTC a sworn written compliance report including copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One hundred eighty (180) days after the date of entry of this Order and annually thereafter for a period of five years, Defendant shall provide a written report to",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendant must notify the Commission of the filing of a bankruptcy petition within 15 days of filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "The Defendant shall notify the Commission of the filing of a bankruptcy petition by the Defendant within fifteen (15) days of filing.",
+   "deadline": {
+    "anchor": "event",
+    "event": "filing of a bankruptcy petition",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For eight years from entry, Defendant must create and retain accounting, personnel, customer, complaint, distributor payment, training and compliance records for businesses it controls.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "for a period of eight (8) years from the date of entry of this Order, Defendant, for any business that Defendant directly or indirectly controls",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "For five years from entry, Defendant must deliver the Order to principals, officers, directors, managers and relevant staff: within 5 days of service for current personnel, before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "The Defendant must deliver a copy of this Order to (1) all of its principals, officers, directors, and managers",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(3)",
+   "summary": "For any business entity resulting from a change in structure, Defendant must deliver the Order at least 10 days before the change.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "delivery shall be at least ten (10) days prior to the change in structure.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Due at least 10 days before the change in structure (a deadline measured backward from an event), so no deadline clock is recorded."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendant must secure a signed, dated acknowledgment of receipt within 30 days of delivery from each person receiving the Order.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery",
+   "deadline": {
+    "anchor": "event",
+    "event": "delivery of a copy of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendant must submit a truthful sworn acknowledgment of receipt of the Order to the Commission within five business days of receipt.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "the Defendant, within five (5) business days of receipt of this Order as entered by the Court, must submit to the Commission a truthful sworn",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of this Order as entered by the Court",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Default judgment binding only Innovative Marketing, Inc. (IMI); other defendants and relief defendant Maurice D'Souza are covered by other orders. The judge's dated signature is garbled in the text, so entry is null; the header shows 'Filed 02/24/10'. No sunset clause: permanent injunction with five- and eight-year reporting and recordkeeping periods. Judgment is joint and several with other defendants found liable."
+ }
+}
