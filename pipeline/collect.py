@@ -5,7 +5,7 @@ Used by .github/workflows/collect.yml:
     python3 -m pipeline.collect .github/triggers/collect.json
 
 Trigger file fields:
-  stage    "index" | "cases" | "docs"            (required)
+  stage    "index" | "cases" | "docs" | "probe" | "doj_decrees" | "cpr"   (required)
   minutes  time budget for the stage (default 40)
   limit    max cases for "cases" (0 = no limit)
   slugs    list of case slugs for "cases" / "docs"
@@ -24,7 +24,7 @@ from __future__ import annotations
 import json
 import sys
 
-from . import ftc_case, ftc_docs, ftc_index
+from . import ftc_case, ftc_docs, ftc_index, probe
 
 
 def main(argv=None) -> int:
@@ -62,6 +62,8 @@ def main(argv=None) -> int:
         if p.get("kinds"):
             args += ["--kinds", ",".join(p["kinds"])]
         return ftc_docs.main(args)
+    if stage == "probe":
+        return probe.main([argv[0]])
     print(f"unknown stage {stage!r}")
     return 2
 

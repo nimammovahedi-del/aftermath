@@ -189,3 +189,49 @@ class Fetcher:
             self.log(f"  retry {attempt + 1}/{self.retries} for {url} after {last_err}; waiting {wait:.0f}s")
             self._sleep(wait)
         raise FetchError(f"{url}: gave up after {self.retries + 1} attempts ({last_err})")
+
+
+class Robots:
+    """robots.txt rules per host, fetched once through a Fetcher.
+
+    A robots.txt that answers 401 or 403 disallows everything (urllib.robotparser's
+    rule, the cautious reading); other 4xx allow everything; a network failure or 5xx
+    disallows everything until a later run.
+    """
+
+    def __init__(self, fetcher: "Fetcher", user_agent: str = USER_AGENT):
+        self.fetcher = fetcher
+        self.agent = user_agent.split("/")[0]
+        self._parsers: dict[str, object] = {}
+        self.status: dict[str, object] = {}
+
+    def parser(self, url: str):
+        import urllib.robotparser
+        parts = urlsplit(url)
+        host = f"{parts.scheme}://{parts.netloc}"
+        if host in self._parsers:
+            return self._parsers[host]
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            r = self.fetcher.get(host + "/robots.txt", use_cache=False)
+            self.status[host] = r.status
+            if r.status in (401, 403):
+                rp.disallow_all = True
+            elif 400 <= r.status < 500:
+                rp.allow_all = True
+            elif r.ok:
+                rp.parse(r.text().splitlines())
+            else:
+                rp.disallow_all = True
+        except FetchError as e:
+            self.status[host] = f"error: {e}"[:200]
+            rp.disallow_all = True
+        self._parsers[host] = rp
+        return rp
+
+    def allowed(self, url: str) -> bool:
+        return self.parser(url).can_fetch(self.agent, url)
+
+    def crawl_delay(self, url: str) -> float | None:
+        d = self.parser(url).crawl_delay(self.agent)
+        return float(d) if d is not None else None
