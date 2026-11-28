@@ -1,0 +1,412 @@
+{
+ "order_id": "ftc-2323092-content-scale-ai",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Content at Scale AI",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ContentatScaleAI-DecisionandOrder.pdf",
+ "source_sha256": "864ccc9e2831e3dff4d06359f43ec259b8323ed642cf662c787329c384659341",
+ "source_doc_id": "08781d4f76-decision-and-order",
+ "text_path": "data/text/ftc/2323092-content-scale-ai/08781d4f76-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4822"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-08-28",
+ "anchor_dates": {
+  "issuance": "2025-08-21",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Workado, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "AZ",
+   "address": "15333 N. Pima Road, Suite 260, Scottsdale, Arizona 85260",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not make claims about how well a product detects AI-generated content unless the claim is non-misleading and backed by competent and reliable evidence held when the claim is made.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any representation expressly or by implication, about such product\u2019s effectiveness at detecting content generated or altered by artificial intelligence",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must secure and preserve the underlying data and documents on which it relies to substantiate claims covered by the Order, including testing protocols, test data and statistical analyses.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must secure and preserve all underlying or supporting data and documents generally accepted by experts in the field as relevant to an assessment of such evidence",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A-C(1)",
+   "summary": "Identify subscribers to Respondent's AI detection products during the eligibility period and email each the Attachment A notice within 180 days after issuance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must notify all eligible customers within 180 days after the issuance date of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(2)",
+   "summary": "Notify any eligible customer identified after the initial notice within 30 days of identification; the eligibility period runs 1 year after issuance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "any eligible customers identified thereafter within 30 days of their identification",
+   "deadline": {
+    "anchor": "event",
+    "event": "identification of the eligible customer",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D(1)",
+   "summary": "Submit, under penalty of perjury, an annual report and a final report on the customer notification program, with counts of customers identified and notified.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must submit a report annually and at the conclusion of the program summarizing its compliance to date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Annual reporting period during the program is not stated beyond the eligibility period."
+  },
+  {
+   "clause": "III.D(2)",
+   "summary": "Within 10 days of a Commission representative's request, submit any requested information about the notification program, including customer data.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "including any of the underlying customer data, Respondent must submit it within 10 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "event": "request by a Commission representative",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 10 days after the effective date, submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents within 10 days after the effective date; others before they take up responsibilities.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "For later personnel, delivery is due before they assume their responsibilities."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person who was given the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "event": "delivery of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after issuance and annually for 3 more years, submit a sworn compliance report with contact details, business descriptions, a description of compliance with each Provision, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, and annually thereafter for 3 years, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Within 14 days of any change in designated contact or in structure that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14",
+   "deadline": {
+    "anchor": "event",
+    "event": "change in designated point of contact or structure",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 14 days of filing, submit notice of any bankruptcy, insolvency or similar proceeding by or against Respondent.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency",
+   "deadline": {
+    "anchor": "event",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Create records for 10 years after issuance and retain each for 5 years, including accounting, personnel, advertisements, supporting and contradicting evidence, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Advertisement-related materials in VI.D are kept 5 years from last dissemination."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 10 days of a written request from a Commission representative, submit additional sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of a written request from a Commission representative",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who has agreed to be interviewed, with counsel present if the interviewee wishes.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal-court complaint alleging an Order violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Respondent is Workado, LLC, f/k/a Content At Scale AI. Order is effective on publication on ftc.gov; that date is not printed. Term may extend 20 years from a later federal complaint alleging a violation. The file also includes Commission response letters to commenters, which carry no obligations."
+ }
+}

@@ -1,0 +1,910 @@
+{
+ "order_id": "ftc-252-3161-pep-viiicantaloupe-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "PEP VIII/Cantaloupe, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/PEPCantaloupe-FinalOrder.pdf",
+ "source_sha256": "4b43aa7ab8ff85eac7a55cf866862be3c606700b632c618f3fcee1ebc787560a",
+ "source_doc_id": "1f13d171a5-final-order",
+ "text_path": "data/text/ftc/252-3161-pep-viiicantaloupe-matter/1f13d171a5-final-order.txt",
+ "catalog_timeline_date": "2026-06-17",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4831"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-06-15",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Garage Topco LP",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "c/o Providence Equity Partners L.L.C., 50 Kennedy Plaza, 18th Floor, Providence, RI 02903",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PEP VIII Intermediate 7 L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "c/o Providence Equity Partners L.L.C., 50 Kennedy Plaza, 18th Floor, Providence, RI 02903",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "365 Retail Markets, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1743 Maplelawn Drive, Troy, MI 48084",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Cantaloupe, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "PA",
+   "address": "101 Lindenwood Drive, Suite 405, Malvern, PA 19355",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Divest the Three Square Market Assets as an ongoing business, absolutely and in good faith, to Seaga within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest the Three Square Market Assets as an ongoing Three Square Market Business, absolutely, in good faith, to Seaga.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)-rescind",
+   "summary": "If the Commission notifies Respondents at finalization that the Acquirer is not acceptable, rescind the divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "The Acquirer is not an acceptable purchaser of the relevant Three Square Market Assets, then Respondents shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that the Acquirer is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.B(1)-divest",
+   "summary": "In that event, divest the relevant assets no later than 180 days from issuance of the Order, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall divest the relevant Three Square Market Assets no later than 180 days from the date this Order is issued, absolutely and in good faith, at no minimum price, to a Person that receives the prior approval of the Commission",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Obtain, at Respondents' expense, all third-party Consents and Governmental Authorizations needed for the divestiture no later than the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at its sole expense, all Consents from third parties and all Governmental Authorizations that are necessary to affect the complete transfer and divestiture",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Assist the Acquirer's due diligence by giving timely access to information, personnel, assets, Contracts and Business Information.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist the Acquirer to conduct a due diligence investigation of the Three Square Market Assets, including by providing sufficient and timely access to all information customarily provided as part of a due diligence process",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Do not discriminate among third-party or customer integration requests; offer integrations on the same or similar terms and reasonable fees.",
+   "category": "prohibition",
+   "who": "Respondent 365",
+   "quote": "Respondent 365 shall not discriminate against any third-party or customer integration request, and shall offer, maintain, and establish integrations on the same or similar terms regardless of the identity of the third party or customer",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not downgrade, inhibit or alter an existing integration, or raise maintenance fees for existing customers, except for reasonable circumstances described in Compliance Reports.",
+   "category": "prohibition",
+   "who": "Respondent 365",
+   "quote": "Downgrade, inhibit, or alter an existing integration during the term of the integration (other than at the request of the customer), except for reasonable circumstances",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Do not discriminate among customers regarding their right to access their own data, including quality, cadence, robustness and cost of transfers.",
+   "category": "prohibition",
+   "who": "Respondent 365",
+   "quote": "Respondent 365 shall not discriminate among its customers related to the customer’s right to access their own data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Abide by industry consensus-based standards, such as NAMA standards, relating to facilitating integrations.",
+   "category": "affirmative_act",
+   "who": "Respondent 365",
+   "quote": "Respondent 365 shall abide by industry consensus-based standards, such as NAMA standards, in effect during the term of this Order relating to facilitating integrations.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "Do not use or derive Confidential Information, for itself or a third party, when establishing, facilitating or maintaining integrations, except as necessary to transfer data.",
+   "category": "prohibition",
+   "who": "Respondent 365",
+   "quote": "Respondent 365 shall not use, or derive, any Confidential Information, for itself or any third party, as part of establishing, facilitating, or maintaining any integrations",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "Submit a supplemental compliance report describing each instance in which an integration request is not complied with or completed.",
+   "category": "reporting",
+   "who": "Respondent 365",
+   "quote": "In instances where Respondent 365 does not comply with or complete an integration request from a customer or third party, Respondent 365 must submit a supplemental compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated for the supplemental report."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Do not modify or amend the Divestiture Agreement after issuance without prior Commission approval, except as the Commission Rules allow.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreement after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until the assets are divested and Business Information transferred, keep Business Information maintained and updated and give the Acquirer access to it and to knowledgeable employees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until Respondents have transferred all Business Information and divested the Three Square Market Assets to the Acquirer, Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of all Business Information and divestiture of the Three Square Market Assets",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B-C",
+   "summary": "At the Acquirer's option, provide Transitional Assistance at the price in the Divestiture Agreement (or Direct Cost) for a period sufficient to meet the Order's requirements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirer, Respondents shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Three Square Market Assets to the Acquirer, and (2) allow the Acquirer to operate",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "period sufficient to meet the requirements of Section V",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Allow the Acquirer to terminate Transitional Assistance in whole or part on commercially reasonable notice and without cost other than accrued fees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance of the Divestiture Agreement upon commercially reasonable notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Do not stop providing Transitional Assistance because of an Acquirer breach, and do not limit damages the Acquirer could receive for Respondents' breach.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transitional Assistance due to a breach by the Acquirer of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Until one year after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to any Relevant Employee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until one year after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment to any Relevant Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(1)",
+   "summary": "Within 10 days of an Acquirer request, provide a list of requested Relevant Employees and Employee Information, during the 90 days after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide a list of the requested Relevant Employees and provide Employee Information for each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(2)",
+   "summary": "Within 10 days of an Acquirer request, provide an opportunity to privately interview Relevant Employees and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide an opportunity to privately interview any of the Relevant Employees outside the presence or hearing of any employee or agent of Respondents",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(3)-(6)",
+   "summary": "For 90 days after the Divestiture Date, remove impediments to employees joining the Acquirer, keep benefits and incentives in place, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer, including removal of any non-compete or confidentiality provisions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Covers items 3 to 6 of VI.B, which share one 90-day period."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "For at least one year after the Divestiture Date, do not solicit or induce Acquirer employees to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for at least a period of one year after the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed by the Acquirer to terminate his or her employment with the Acquirer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Until the assets are fully transferred, operate the Three Square Market Business in the ordinary course and maintain its viability, staffing, relationships and assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Operate the Three Square Market Business relating to the Three Square Market Assets in the ordinary course of business consistent with past practices and take all actions necessary to maintain the full economic viability, marketability, and competitiveness",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Three Square Market Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Do not disclose or use Confidential Information except as permitted by the Orders, legal proceedings or law.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including to Respondents’ employees) or (y) use for any reason or purpose, any Confidential Information received or maintained by Respondents",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Enforce the confidentiality terms and take steps such as access and data controls and training to ensure employees and others comply.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VIII and take necessary actions to ensure that their employees and other Persons comply with the terms of this Section VIII",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(1)",
+   "summary": "Cooperate with and assist the Monitor, including full access to personnel, information and facilities.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Sections II and V are satisfied and the Monitor files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Pay the Monitor's fees and expenses under a Commission-approved agreement or, if none, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Sections II and V are satisfied and the Monitor files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring necessary rights and powers to the Trustee.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement that, subject to the prior approval of the Commission, transfers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "X.D(3)",
+   "summary": "Cooperate with any Divestiture Trustee, give access to records and personnel, and do not interfere with the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "For 10 years from issuance, give the Commission advance written notice before acquiring any interest in a company involving Micromarket Kiosks in the United States.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 10 years from the date this Order is issued, Respondents shall not, without providing advance written notification to the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "File the notification on the HSR form at least 30 days before consummating a covered transaction, and wait a further 30 days after complying with any request for more information.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall provide the notification to the Commission at least 30 days prior to consummating any such transaction",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "consummation of the transaction (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before consummation."
+  },
+  {
+   "clause": "XII",
+   "summary": "For 10 years from issuance, do not acquire any leasehold, ownership or other interest in the Three Square Market Assets.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "for a period of 10 years from the date this Order is issued, Respondents shall not, acquire directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A(1)",
+   "summary": "Notify Commission staff by email of the Acquisition Date and the Divestiture Date within 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date; Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A(2)",
+   "summary": "Submit the Divestiture Agreement to the Commission no later than 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B(1)a",
+   "summary": "File verified Interim Compliance Reports 30 days after issuance and every 60 days after until Section II is fully complied with.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, and every 60 days thereafter until Respondents have complied fully with Section II",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents have complied fully with Section II",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B(1)b",
+   "summary": "File verified Annual Compliance Reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B(1)c",
+   "summary": "File additional Compliance Reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B(3)",
+   "summary": "For 5 years after filing each Compliance Report, retain material written communications and internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondents shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of the Respondent entities, or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before the change."
+  },
+  {
+   "clause": "XV",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and facilities and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days’ notice to Respondents, made to their principal places of business as identified in this Order, registered office of their United States subsidiary, or their headquarters office, the Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order paired with an Order to Maintain Assets (not in this text). Duties in Sections III (interoperability) bind Respondent 365 only. Section IX monitor and X trustee mechanics partly omitted as Commission/Monitor rights. Backward-running notice deadlines (XI.B, XIV) are recorded with the 'before' noted in the event."
+ }
+}

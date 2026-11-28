@@ -1,0 +1,452 @@
+{
+ "order_id": "ftc-adamas",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Adamas",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Adamas-FinalOrder.pdf",
+ "source_sha256": "f6ab06e9559d428b3abbe5001d83db36b8358e6cdf00b3adb8e2463fff8fe08c",
+ "source_doc_id": "a0b7cc216a-decision-and-order",
+ "text_path": "data/text/ftc/adamas/a0b7cc216a-decision-and-order.txt",
+ "catalog_timeline_date": "2026-02-12",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4830"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-02-11",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Adamas Amenity Services LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "75 Orient Way # 303, Rutherford, NJ 07070",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Adamas Building Services LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "75 Orient Way # 303, Rutherford, NJ 07070",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Adamas Concierge LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "75 Orient Way # 303, Rutherford, NJ 07070",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Adamas Parking Services LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "75 Orient Way # 303, Rutherford, NJ 07070",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Adamas Security LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "75 Orient Way # 303, Rutherford, NJ 07070",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Do not enter, attempt, maintain, enforce or threaten to enforce a No-Hire Agreement with a Customer, or tell any Customer or other Person that an employee is or may be subject to one.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "shall cease and desist from, directly or indirectly, entering or attempting to enter into, maintaining or attempting to maintain, enforcing or attempting to enforce, or threatening to enforce a No-Hire Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days of issuance, deliver the Appendix A letter to each Customer that is or in the last 3 years was subject to a No-Hire Agreement, by mail, email with read-receipt, or hand delivery.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Customer that is subject to a No-Hire Agreement or has been subject to a No-Hire Agreement in the last 3 years from the date this Order is issued a letter in the form of Appendix A.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 30 days of issuance, deliver the Appendix B letter by name to each Adamas Employee subject to a No-Hire Agreement.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Adamas Employee that is subject to a No-Hire Agreement a letter in the form of Appendix B.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 30 days of issuance and for the duration of the Order, post a clear and conspicuous notice in new-hire documentation and shared employee spaces stating employment is not subject to a No-Hire Agreement.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, and continuing for the duration of this Order, post clear and conspicuous notice: (1) in the documentation, electronic or otherwise, provided to each new Adamas Employee upon hire",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Provide the Paragraph III.A and III.B notices in English and Spanish.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Provide notice pursuant to Paragraphs III.A and III.B in English and Spanish.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline is that of III.A and III.B."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Immediately cease enforcing all existing No-Hire Agreements and do not require any party to one to pay fees or penalties relating to it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Immediately cease enforcing all existing No-Hire Agreements, and not require any Person who is party to an existing No-Hire Agreement to pay any fees or penalties",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "'Immediately' is read as no later than issuance."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 30 days of issuance, provide a copy of the Order and Complaint to directors, officers and employees responsible for hiring, recruitment or negotiating Customer contracts in the United States.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days after the date on which this Order is issued, provide a copy of this Order and the Complaint to Respondents’ directors, officers, and employees with responsibility for hiring or recruitment",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For 10 years from issuance, provide the Order and Complaint to each new director, officer or covered employee within 30 days of the start of their employment or term.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 10 years from the date this Order is issued, provide a copy of this Order and the Complaint to any Person who becomes a director, officer, or employee of Respondents",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "commencement of the Person's employment or term"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Require each recipient of the Order to sign and submit within 30 days of receipt a statement that they have read it and understand non-compliance may subject Respondents to penalties.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Require each Person to whom a copy of this Order is furnished pursuant to Paragraphs IV.B and IV.C above to sign and submit to Respondents within 30 days of the receipt thereof a statement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "For 5 years after taking each action under Paragraphs IV.A-D, retain documents and records sufficient to record compliance with those obligations.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after taking each action obligated by Paragraphs IV.A-D of this Order, retain documents and records sufficient to record Respondents’ compliance with said obligations.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "each action under Paragraphs IV.A-D"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "File verified Interim Compliance Reports 30 days after issuance, and then 150 days thereafter for the first year.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after the date this Order is issued, and then 150 days thereafter for the first year",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text reads 'and then 150 days thereafter for the first year'; schedule not fully specified."
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "File Annual Compliance Reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "File additional Compliance Reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 5 years after filing each Compliance Report, retain material written communications and internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondents shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of any Respondent, or other changes that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before the change."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and facilities and interview directors, officers or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and upon 5 days’ notice to Respondents that Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order text printed 'ISSUED: February 11, 2026'; catalog timeline date is one day later. Backward-running notice deadline in VI noted in the event. Interim report schedule in V.A(1) is stated loosely in the order."
+ }
+}

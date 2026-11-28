@@ -7,6 +7,7 @@
  "source_sha256": "70f9c97f1918628505b912da9de15260e8a9e4d09a3c83d1fa89b5544495112e",
  "source_doc_id": "ac61667eb3-final-decision-and-order",
  "text_path": "data/text/ftc/222-3105-illuminate-education-inc-matter/ac61667eb3-final-decision-and-order.txt",
+ "catalog_timeline_date": "2026-06-05",
  "forum": "administrative",
  "court": null,
  "docket_numbers": [
@@ -17,17 +18,18 @@
  "anchor_dates": {
   "issuance": "2026-06-05",
   "entry": null,
-  "signing": null
+  "signing": null,
+  "filed": null
  },
  "term": {
   "anchor": "issuance",
   "amount": 10,
   "unit": "years",
-  "quote": "This Order will terminate 10 years from the date of its issuance"
+  "quote": "This Order will terminate 10 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 10 years from the most recent date that the United States or the Commission files a complaint (with or without an accompanying settlement)"
  },
  "respondents": [
   {
-   "name_as_written": "Illuminate Education, Inc.",
+   "name_as_written": "ILLUMINATE EDUCATION, INC.",
    "role": "respondent",
    "entity_type": "company",
    "state": "CA",
@@ -38,27 +40,32 @@
  "obligations": [
   {
    "clause": "I",
-   "summary": "Do not misrepresent how Respondent protects the privacy, security, availability, confidentiality or integrity of Covered Information, or the time within which it will notify school districts and students of a breach.",
+   "summary": "Do not misrepresent the extent to which Covered Information is protected, or the time period in which school districts and students will be notified of a breach.",
    "category": "prohibition",
    "who": "Respondent",
-   "quote": "must not misrepresent in any manner, expressly or by implication: A. The extent to which Respondent protects the privacy, security, availability, confidentiality, or integrity of any Covered Information; or",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. The extent to which Respondent protects the privacy, security, availability, confidentiality, or integrity of any Covered Information",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "II.A",
-   "summary": "Within 90 days of the Order Effective Date, delete Covered Information that is neither reasonably necessary for customer contracts nor requested by customers, and send the Commission a written statement confirming deletion.",
+   "summary": "Within 90 days of the Order Effective Date, delete or destroy Covered Information not reasonably necessary for customer contracts or requested by customers, and give the Commission a written statement confirming deletion.",
    "category": "affirmative_act",
    "who": "Respondent",
-   "quote": "Within 90 days of the Order Effective Date, Delete or destroy Covered Information, retention of which is neither (i) reasonably necessary to provide products or services under Respondent\u2019s contracts with its customers nor (ii) requested by Respondent\u2019s customers",
+   "quote": "Within 90 days of the Order Effective Date, Delete or destroy Covered Information, retention of which is neither (i) reasonably necessary to provide products or services under Respondent’s contracts with its customers nor (ii) requested by Respondent’s customers",
    "deadline": {
-    "anchor": "event",
+    "anchor": "effective",
     "amount": 90,
     "unit": "days"
    },
@@ -66,52 +73,39 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: the Order Effective Date (publication on ftc.gov as a final order)."
-  },
-  {
-   "clause": "II.B",
-   "summary": "Do not collect, process or maintain Covered Information that is not reasonably necessary to provide products or services under customer contracts, except as customers request.",
-   "category": "prohibition",
-   "who": "Respondent",
-   "quote": "Refrain from collecting, processing, or maintaining any Covered Information not reasonably necessary to provide products or services under Respondent\u2019s contracts with its customers, except as requested by Respondent\u2019s customers.",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "III",
-   "summary": "Within 90 days of the Order Effective Date, publish and follow a retention schedule for Covered Information (purposes, business needs, set deletion timeframes), and give the Commission a written statement describing it.",
+   "clause": "II.B",
+   "summary": "Refrain from collecting, processing or maintaining Covered Information not reasonably necessary to provide products or services under customer contracts, except as customers request.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Refrain from collecting, processing, or maintaining any Covered Information not reasonably necessary to provide products or services under Respondent’s contracts with its customers, except as requested by Respondent’s customers.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 90 days of the Order Effective Date, document, publish on its website and follow a retention schedule for Covered Information stating purposes, business needs and a deletion timeframe.",
    "category": "affirmative_act",
    "who": "Respondent",
    "quote": "Within 90 days of the Order Effective Date, document, make publicly available on its website(s), and adhere to a retention schedule for Covered Information",
    "deadline": {
-    "anchor": "event",
-    "amount": 90,
-    "unit": "days"
-   },
-   "duration": null,
-   "recurring": null,
-   "reports_to": "Commission",
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: the Order Effective Date (publication on ftc.gov as a final order)."
-  },
-  {
-   "clause": "IV",
-   "summary": "Within 90 days of the Order Effective Date, establish and maintain a comprehensive information security program with a qualified coordinator, risk assessments, specified safeguards, multi-factor authentication, encryption, testing and vendor oversight.",
-   "category": "affirmative_act",
-   "who": "Respondent",
-   "quote": "must, within ninety (90) days of the Order Effective Date, establish and implement, and thereafter maintain, a comprehensive information security program",
-   "deadline": {
-    "anchor": "event",
+    "anchor": "effective",
     "amount": 90,
     "unit": "days"
    },
@@ -120,27 +114,65 @@
     "amount": 10,
     "unit": "years"
    },
-   "recurring": {
-    "amount": 12,
-    "unit": "months"
-   },
+   "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: the Order Effective Date (publication on ftc.gov as a final order). Assessments, testing and evaluation recur at least every 12 months; vulnerability scanning every four months. Duration not stated in Provision IV; overall order term is 10 years."
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 90 days after the Order Effective Date, give the Commission a written statement describing the published retention schedule.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within 90 days after the Order Effective Date, provide a written statement to the Commission, pursuant to the Provision entitled Compliance Report and Notices",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 90 days of the Order Effective Date, establish, implement and maintain a comprehensive written information security program with the listed safeguards, risk assessments, testing and training.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must, within ninety (90) days of the Order Effective Date, establish and implement, and thereafter maintain, a comprehensive information security program that protects the security, confidentiality, and integrity of such Covered Information",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "One program obligation; sub-provisions IV.A to IV.I describe its required content. Assessments, testing and risk reviews recur at least every 12 months or within 120 days after a Covered Incident."
   },
   {
    "clause": "V",
-   "summary": "Obtain an initial and then biennial independent third-party information security assessment, with the assessor approved by the FTC, completed within 120 days (initial) or 60 days (biennial) after each reporting period.",
+   "summary": "Obtain initial and biennial third-party information security assessments from an Assessor approved by the FTC; the initial assessment is completed within 120 days after its reporting period and later ones within 60 days.",
    "category": "assessment",
    "who": "Respondent",
-   "quote": "Respondent must obtain initial and biennial assessments (\u201cAssessments\u201d):",
-   "deadline": {
-    "anchor": "event",
-    "amount": 120,
-    "unit": "days"
-   },
+   "quote": "Respondent must obtain initial and biennial assessments (“Assessments”):",
+   "deadline": null,
    "duration": {
     "anchor": "issuance",
     "amount": 10,
@@ -150,76 +182,139 @@
     "amount": 2,
     "unit": "years"
    },
-   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: end of the reporting period for the initial Assessment (first 180 days after the program is established); biennial Assessments are due 60 days after each 2-year period. Initial Assessment submitted to the Commission within 10 days after completion."
+   "confidence": 0.85,
+   "notes": "Initial reporting period covers at least the first 180 days after the program is established; biennial periods run for ten years after issuance. Initial assessment completed within 120 days after its period and submitted within 10 days after completion; biennial ones completed within 60 days after their period."
   },
   {
-   "clause": "VI",
-   "summary": "Give the third-party assessor all relevant non-privileged information and network access, and disclose all material facts without misrepresentation.",
+   "clause": "V.A(4)",
+   "summary": "Ensure the Assessor provides assessment documents to the Commission within 10 days of a written request, and retains them for five years.",
    "category": "cooperation",
    "who": "Respondent",
-   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner",
-   "deadline": null,
+   "quote": "will provide such documents to the Commission within ten (10) days of receipt of a written request from a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
    "duration": null,
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Retain unredacted and proposed redacted copies of each biennial Assessment until the order terminates and provide each to the FTC within 10 days of request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must retain an unredacted copy of each subsequent biennial Assessment as well as a proposed redacted copy of each subsequent biennial Assessment suitable for public disclosure until the order is terminated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request for the Assessment"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Give the Assessor all relevant information, network visibility and material facts, and do not misrepresent any fact material to the assessment.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Provide or otherwise make available to the Assessor all information and material in its possession, custody, or control that is relevant to the Assessment for which there is no reasonable claim of privilege",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "VII",
-   "summary": "One year after issuance and each year after, give the Commission a certification from the Chief Information Security Officer that the Order's requirements are maintained, with a description of Covered Incidents.",
+   "summary": "One year after issuance and each year after, provide the Commission a certification from the Chief Information Security Officer on compliance and a description of Covered Incidents.",
    "category": "reporting",
    "who": "Respondent",
-   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from Respondent\u2019s Chief Information Security Officer",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from Respondent’s Chief Information Security Officer responsible for Respondent’s Information Security Program",
    "deadline": {
     "anchor": "issuance",
     "amount": 1,
     "unit": "years"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": {
     "amount": 1,
     "unit": "years"
    },
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "VIII",
-   "summary": "Within 14 days of notifying any government entity of a Covered Incident, submit a detailed incident report to the Commission.",
+   "summary": "Within 14 days of notifying a government entity of a Covered Incident, submit a report to the Commission describing the incident and response.",
    "category": "reporting",
    "who": "Respondent",
    "quote": "within fourteen (14) days of any notification to a United States federal, state, or local entity of a Covered Incident, Respondent must submit a report to the Commission.",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "notification to a government entity of a Covered Incident"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: notification of a Covered Incident to a government entity."
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "IX.A",
-   "summary": "Within 10 days after the Order Effective Date, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "summary": "Within 10 days after the Order Effective Date, submit to the Commission an acknowledgment of receipt of the Order sworn under penalty of perjury.",
    "category": "notice",
    "who": "Respondent",
    "quote": "Respondent, within 10 days after the Order Effective Date, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
    "deadline": {
-    "anchor": "event",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -227,32 +322,63 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: the Order Effective Date (publication on ftc.gov as a final order)."
+   "confidence": 0.9,
+   "notes": null
   },
   {
-   "clause": "IX.B-C",
-   "summary": "Deliver the Order to principals, officers, directors, responsible employees and agents (current personnel within 10 days of the Order Effective Date) and obtain signed acknowledgments within 30 days.",
+   "clause": "IX.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors and relevant managerial employees within 10 days of the Order Effective Date, and to others before they assume responsibilities.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "Respondent must deliver a copy of this Order to: (1) all principals, officers, and directors;",
+   "quote": "Respondent must deliver a copy of this Order to: (1) all principals, officers, and directors; (2) all employees, agents and representatives having managerial responsibilities for cybersecurity, privacy",
    "deadline": {
-    "anchor": "event",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: the Order Effective Date (publication on ftc.gov as a final order). Acknowledgments within 30 days of delivery. Delivery duration not stated."
+   "confidence": 0.9,
+   "notes": "Ten days applies to current personnel; for later personnel delivery is due before they assume their responsibilities."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Within 30 days of delivering the Order, obtain a signed and dated acknowledgment of receipt from each recipient.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "From each individual or entity to which Respondent delivered a copy of this Order, Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "X.A",
-   "summary": "One year after issuance, submit a sworn compliance report covering contact points, businesses, activities and how Respondent complies with each Provision.",
+   "summary": "One year after issuance, submit a sworn compliance report identifying contacts and businesses and describing compliance with each Provision.",
    "category": "reporting",
    "who": "Respondent",
    "quote": "One year after issuance of this Order, Respondent must submit a compliance report, sworn under penalty of perjury.",
@@ -265,20 +391,22 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "X.B-C",
-   "summary": "For 10 years after issuance, submit a sworn compliance notice within 14 days of changes in contacts or corporate structure, and notify of any bankruptcy filing within 14 days.",
+   "clause": "X.B",
+   "summary": "For 10 years after issuance, submit a sworn compliance notice within 14 days of any change in designated point of contact or in structure that may affect compliance.",
    "category": "notice",
    "who": "Respondent",
-   "quote": "For 10 years after issuance of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "quote": "For 10 years after issuance of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "change in point of contact or structure"
    },
    "duration": {
     "anchor": "issuance",
@@ -288,13 +416,39 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: a change in the listed information, or the filing of a bankruptcy petition (X.C)."
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against Respondent within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "XI",
-   "summary": "For 10 years, create, and retain for 5 years, accounting, personnel, complaint, law-enforcement-communication, advertising, representation, retention-schedule and compliance records.",
+   "summary": "Create records for 10 years and retain each for 5 years: revenue, personnel, security complaints, law enforcement communications, representations, Provision III records and compliance records.",
    "category": "recordkeeping",
    "who": "Respondent",
    "quote": "Respondent must create certain records for 10 years and retain each such record for 5 years.",
@@ -307,50 +461,42 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Start of the 10-year creation period not stated; read as running from issuance."
+   "confidence": 0.9,
+   "notes": "Create for 10 years and retain each record for 5 years."
   },
   {
    "clause": "XII.A",
-   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports and produce documents for inspection and copying.",
+   "summary": "Within 14 days of a written request from the Commission, submit additional sworn compliance reports or information and produce documents for inspection and copying.",
    "category": "cooperation",
    "who": "Respondent",
-   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: receipt of a written Commission request."
-  },
-  {
-   "clause": "XII.B",
-   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who agrees to be interviewed.",
-   "category": "cooperation",
-   "who": "Respondent",
-   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "XIII",
-   "summary": "The Order terminates 10 years from issuance, or 10 years from the latest federal-court complaint alleging a violation of the Order, whichever is later.",
-   "category": "term",
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who has agreed to an interview.",
+   "category": "cooperation",
    "who": "Respondent",
-   "quote": "This Order will terminate 10 years from the date of its issuance",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -360,14 +506,36 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Order is final and effective on publication on ftc.gov."
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "The Order terminates 10 years from issuance, or 10 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 10 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 10 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Issued June 5, 2026 per the printed ISSUED line. Several clocks run from the 'Order Effective Date' (publication on ftc.gov), which is not a printed date, so they are anchored as event."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order Effective Date is publication on ftc.gov, so effective-anchored clocks use anchor 'effective' and the date is not printed in the text. Sunset runs from issuance or from a later federal-court complaint. Security program details (IV.A-I) summarised as one obligation. No monetary payment in this order."
  }
 }

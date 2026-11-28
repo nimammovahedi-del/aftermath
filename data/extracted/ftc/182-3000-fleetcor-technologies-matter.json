@@ -1,0 +1,153 @@
+{
+ "order_id": "ftc-182-3000-fleetcor-technologies-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Fleetcor Technologies, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Fleetcor-DecisionandOrder_1.pdf",
+ "source_sha256": "bc2ab20e5f99e7ce9dd054d393b4876f48bab3e1eb80e5835f7ee205827da106",
+ "source_doc_id": "59b975443e-decision-and-order",
+ "text_path": "data/text/ftc/182-3000-fleetcor-technologies-matter/59b975443e-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "D-9403"
+ ],
+ "catalog_timeline_date": "2026-09-17",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Corpay, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3280 Peachtree Road, Suite 2400, Atlanta, Georgia, 30305",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ronald Clarke",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondents must pay the Commission $100,000,000 as monetary relief, within 8 days of the effective date, by electronic fund transfer.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $100,000,000 as monetary relief.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 100000000,
+   "judgment_usd": 100000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline in paragraph I.B: within 8 days of the effective date."
+  },
+  {
+   "clause": "II.E",
+   "summary": "On default, interest accrues from the date of default; if default continues 10 days past the due date, the entire amount becomes immediately due.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "In the event of default on any obligation to make payment under this Order, interest, computed as if pursuant to 28 U.S.C. § 1961(a), shall accrue from the date of default to the date of payment.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "On the Commission's written request, Respondents must provide customer information related to redress, in the form prescribed, within 14 days.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondents must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request by Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Each Respondent must submit to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "The Order is effective upon publication on ftc.gov and terminates 20 years from its issuance, as long as Respondents have met all their obligations.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Termination is conditioned on Respondents having met all obligations. Effective date is publication on ftc.gov."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "ISSUED line is blank in the text, so no issuance date is shown; treated as unsigned copy. Order does not include recordkeeping, compliance report or other standard back-end clauses beyond those listed. Caption names FleetCor Technologies, Inc., now Corpay, Inc."
+ }
+}

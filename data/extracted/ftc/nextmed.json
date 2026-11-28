@@ -1,0 +1,572 @@
+{
+ "order_id": "ftc-nextmed",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "NextMed",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/NextMed-DandO.pdf",
+ "source_sha256": "a9cae2560af7e2b5f521aaa1d6d5dc8472a4a4f14a9ea52ed0858beaaab150f3",
+ "source_doc_id": "110d12c2e8-decision-and-order",
+ "text_path": "data/text/ftc/nextmed/110d12c2e8-decision-and-order.txt",
+ "catalog_timeline_date": "2025-12-03",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Southern Health Solutions, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "2248 Broadway #1158, New York, NY 10024",
+   "identifiers": {
+    "also_known_as": "Helio Logistics, Inc.; Next Medical; NextMed"
+   }
+  },
+  {
+   "name_as_written": "Robert S. Epstein",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": "2248 Broadway #1158, New York, NY 10024",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Frank Pat Leonardo, III",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": "2248 Broadway #1158, New York, NY 10024",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not misrepresent the cost, price or total cost of any Product or Service, that it is free, amounts or timing of Charges, consumer authorization, Negative Option Feature terms, or refund and cancellation terms.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any misrepresentation, expressly or by implication: A. that the cost of a telehealth service includes the cost of medical consultations or appointments",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Do not make claims about average or typical results or benefits unless non-misleading and supported by Competent and Reliable Evidence at the time.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, about the average or typical results or benefits achieved by users of such Product or Service",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not misrepresent that an endorsement or review is by an actual user, or misrepresent the status of an endorser or reviewer.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "that any endorsement or review of such Product or Service is a truthful endorsement or review by an actual user of the Product or Service",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Charge consumers only after obtaining unambiguously affirmative consent, following clear and conspicuous disclosure in close proximity to any request for Billing Information of seller, description, amount and timing of each Charge, and material restrictions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "only Charge consumers after obtaining unambiguously affirmative consent from consumers to be Charged, provided by consumers after Respondents disclose Clearly and Conspicuously, and in Close Proximity to any request for Billing Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Keep verification of each consumer's consent for at least three years, including an unedited voice recording of oral offers, retrievable by date and consumer details and provided on request to the consumer, their bank or law enforcement.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "keep or maintain verification of the consumer’s consent for at least three years, including, for oral offers, an unedited voice recording of the entire transaction",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "each consent"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Disclose all material cancellation and refund terms before payment, provide a simple cancellation or refund mechanism and a staffed phone number, honor cancellation and refund requests promptly, and do not impose undisclosed early termination fees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "fail to disclose, Clearly and Conspicuously, before consumers are asked to pay money, submit consideration, or reveal Billing Information, all Material terms and conditions of any cancellation or refund policy",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Provision V lists seven prohibitions (V.A to V.G) with no distinct deadlines, summarised as one obligation."
+  },
+  {
+   "clause": "VI",
+   "summary": "When making any representation about an endorser or reviewer, clearly disclose in close proximity any Unexpected Material Connection to a Respondent or an affiliated individual or entity.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "about any endorser or reviewer of a Product or Service without disclosing, Clearly and Conspicuously, and in Close Proximity to that representation, any Unexpected Material Connection",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Do not distort consumer reviews, including selectively soliciting favorable reviews, offering incentives tied to removing or posting reviews, or reporting negative reviews as false without reasonable basis.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not, in connection with consumers’ reviews of any Product or Service, take any actions that have the effect of distorting or otherwise misrepresenting what consumers think of the Products or Services",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For any Electronic Fund Transfer from a consumer Account, do not fail to obtain consumer authorization or to give advance notice of transfers varying in amount, as required by the EFTA and Regulation E.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "fail to obtain consumer authorization before initiating any Electronic Fund Transfer from any consumer Account as required by Section 907(a) of the Electronic Fund Transfer Act",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Pay the Commission $150,000 within 8 days of the effective date by electronic fund transfer.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $150,000, which Respondents stipulate their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 150000,
+   "judgment_usd": 150000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "IX.A and IX.B together: one sum of $150,000, due within 8 days of the effective date by electronic fund transfer."
+  },
+  {
+   "clause": "X.E",
+   "summary": "If a payment is in default, interest accrues from the date of default and the entire amount becomes due if default continues 10 days beyond the due date.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "In the event of default on any obligation to make payment under this Order, interest, computed as if pursuant to 28 U.S.C. § 1961(a), shall accrue from the date of default to the date of payment.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "payment due date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 150000,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Consequence of default on the Section IX payment; no separate sum."
+  },
+  {
+   "clause": "XI",
+   "summary": "Provide sufficient customer information to enable redress administration; if the Commission requests redress information in writing, provide it within 14 days in the form prescribed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondents must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Within 30 days of entry, send by first-class mail an exact copy of Attachment A to each current member of a weight-loss program; honor cancellation requests within 5 days of receipt and do not discourage cancellation.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "within 30 days of entry of this Order, Respondents shall send by first-class mail an exact copy of the notice attached as Attachment A to any customer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Entry date is not printed in the text; the ISSUED line is garbled. Cancellation requests prompted by the notice must be honored within 5 days of receipt."
+  },
+  {
+   "clause": "XII-cancel",
+   "summary": "Honor customers' cancellation requests made in response to the Attachment A notice within 5 days following receipt, and do not discourage them from canceling.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents are required to honor customers’ cancellation requests in response to the notice attached as Attachment A within 5 days following receipt of the request",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "receipt of a cancellation request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 10 days after the effective date, each Respondent submits to the Commission an acknowledgment of receipt sworn under penalty of perjury.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Deliver a copy of the Order to principals, managers, relevant employees and agents and successor entities, within 10 days of the effective date for current personnel and before others assume their responsibilities.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Ten days runs from the effective date for current personnel; for others delivery is before they assume responsibilities."
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "From each recipient of the Order, obtain within 30 days a signed and dated acknowledgment of receipt.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "One year after issuance, each Respondent submits a sworn compliance report with contact details, businesses, activities, compliance description and acknowledgments; Individual Respondents add personal contact and business details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in point of contact, structure, or (for Individual Respondents) name, residence, title or business role.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing by or against a Respondent within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "Create records for 15 years after issuance and retain each for 5 years: revenue, personnel, complaints and refund requests, compliance records, advertisements, substantiation, law enforcement communications and records showing lack of compliance.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for 15 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Create for 15 years; retain each record for 5 years unless otherwise specified. Binds the Corporate Respondent and each Individual Respondent for any business they majority-own or control."
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn additional compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with a Respondent who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "of the Commission to interview anyone affiliated with any Respondent who has agreed to",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote placed within one page; the clause spans a page break."
+  },
+  {
+   "clause": "XVII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "The 'ISSUED:' line in the text is garbled ('HFHPEHU') and the docket number reads 'C-' with no digits, so no issuance date or docket number is recorded; the Order Effective Date is publication on ftc.gov (effective anchor). Individuals named as respondents (role 'respondent'; the order calls them Individual Respondents). Payment: one sum of $150,000, not suspended. Provision V (seven prohibitions) and Provision I (misrepresentation list) are summarised as single obligations."
+ }
+}
