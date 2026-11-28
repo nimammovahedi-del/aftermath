@@ -1,0 +1,81 @@
+{
+ "order_id": "ftc-1110224-biglari-holdings-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Biglari Holdings, Inc.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2013/05/130612biglariorder.pdf",
+ "source_sha256": "aff54529a9801870993155365ab61e4cc3f176f583849009c458ec4a8a6d91db",
+ "source_doc_id": "283cf42bc9-final-judgment",
+ "text_path": "data/text/ftc/1110224-biglari-holdings-inc/283cf42bc9-final-judgment.txt",
+ "forum": "federal",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:12-cv-01586"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2013-05-30",
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Biglari Holdings, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "175 East Houston Street, Suite 1300, San Antonio, TX 78205",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Pay a civil penalty of $850,000 by wire transfer or cashier's check to the Department of Justice within 30 days of entry; 18 percent annual interest accrues on default or delay.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant Biglari Holdings, Inc. is hereby ordered to pay a civil penalty in the amount of eight hundred and fifty thousand dollars ($850,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States Department of Justice, Antitrust Division",
+   "amount_usd": 850000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For two years from entry, on each anniversary, file an annual written report with the Court and Plaintiff stating whether corrective HSR Act filings were made for acquisitions that should have been reported earlier.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "For two (2) years from the date this Final Judgment is entered, on the anniversary of the date this final Judgment is entered, Defendant shall file an annual written report with the Court and Plaintiff",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "the Court and Plaintiff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Hart-Scott-Rodino civil penalty judgment brought by the United States (DOJ) with FTC. No judge signature or SO ORDERED date appears in the text; entry date taken from the page header 'Filed 05/30/13'. No sunset clause. The Defendant's state of incorporation is not stated; Texas is the printed address only."
+ }
+}

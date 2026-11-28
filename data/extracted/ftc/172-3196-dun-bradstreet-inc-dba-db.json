@@ -1,0 +1,613 @@
+{
+ "order_id": "ftc-172-3196-dun-bradstreet-inc-dba-db",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Dun & Bradstreet, Inc., d/b/a D&B",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/c4761dunbradstreetmodifiedorderfinalr.pdf",
+ "source_sha256": "4ed34cff4cc7b0e0aa3564d643280f4cc1026075daa411a8ff16dd3ec7dc157b",
+ "source_doc_id": "627bbf7270-modified-decision-and-order",
+ "text_path": "data/text/ftc/172-3196-dun-bradstreet-inc-dba-db/627bbf7270-modified-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4761"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-01-16",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "event",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the issuance of the Decision and Order the Commission previously issued"
+ },
+ "respondents": [
+  {
+   "name_as_written": "DUN & BRADSTREET, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5335 Gate Parkway, Jacksonville, FL 32256",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not misrepresent, in selling or charging for any product, credit report building, trade reference acceptance, renewal pricing, or other material facts about price or features.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "in connection with the advertising, promotion, offering for sale, or sale of, or the Charging for, any product, must not misrepresent, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Do not use a negative option to renew or charge current customers for CreditBuilder 2018 or CreditMonitor Substitute products without express consent.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "To renew an existing agreement with or Charge a Current Customer for (1) a CreditBuilder 2018 product or (2) a CreditMonitor Substitute Product, unless Respondent receives a customer’s express consent to renew the product.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Do not auto-renew a covered product at a higher list price unless notice is first sent and the business has at least 30 days to cancel, with prescribed email or mail notice and a simple cancellation mechanism.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "To renew an agreement with or Charge a Business for any Covered Product when Respondent has increased the list price of the product, unless Respondent first provides the Business with notice of such increase before the agreement is scheduled to renew",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Do not auto-renew or charge a business for a covered product whose features have been materially reduced or eliminated.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "To renew an agreement with or Charge a Business for any Covered Product a Business purchased when Respondent has materially changed the product’s feature or features in a manner that limits, reduces, or eliminates such feature or features.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Do not substitute a different product for a covered product a business purchased, except an eliminated product replaced on stated price, feature, 30-day notice and reversion conditions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "To substitute a different product for the Covered Product a Business purchased, provided that, this Part D does not apply and Parts B and C of this Section apply instead if:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "II.E",
+   "summary": "For oral offers of covered products, get express oral confirmation of the negative option terms before taking billing information, and keep an unedited recording of each transaction for 3 years.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "For all oral offers for Covered Products, without obtaining express oral confirmation, before obtaining a Business’s Billing Information, that the Business understands that the transaction includes a Negative Option Feature",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Recording retention period of 3 years runs from the date of each transaction; the prohibition itself lasts for the order term."
+  },
+  {
+   "clause": "III",
+   "summary": "When selling CreditBuilder Line products, disclose clearly and conspicuously, before taking billing information, the prior calendar year's aggregated Trade Reference Acceptance Percentage.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must disclose while discussing CreditBuilder Line Products, Clearly and Conspicuously and before obtaining the Business’s Billing Information, the aggregated Trade Reference Acceptance Percentage for the preceding calendar year.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event. Updated percentage must be disclosed no later than April 1 each year."
+  },
+  {
+   "clause": "IV",
+   "summary": "When selling CreditBuilder Line products, disclose that ineligible trade references are not identified in advance and rejection reasons are not given.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must disclose while discussing CreditBuilder Line Products, Clearly and Conspicuously and before obtaining the Business’s Billing Information: A. that although Respondent maintains lists of named entities that are ineligible",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "V",
+   "summary": "Free of charge, give businesses access to the information reported about them and reasonable means to dispute its accuracy, then delete or reasonably reinvestigate disputed information.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "shall, free of charge, provide Businesses with access to all information gathered, collected or maintained by Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Complete investigation of disputed basic identifying information within 7 business days of notice (one extension of up to 7 more).",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall complete its investigation within seven (7) business days from the date on which Respondent receives notice of the dispute from the Business.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from receipt of the dispute notice."
+  },
+  {
+   "clause": "V.D",
+   "summary": "Complete investigation of disputed public-record or payment experience information within 14 business days of notice (one extension of up to 14 more).",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall complete its investigation within fourteen (14) business days from the date on which Respondent receives notice of the dispute from the Business.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from receipt of the dispute notice."
+  },
+  {
+   "clause": "V.E",
+   "summary": "Promptly correct or delete inaccurate or unverifiable information, and display corrections within 4 business days for daily-updating products.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall promptly adjust its records to correct, modify, or delete that item of information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 4,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "4-business-day display limit runs from completion of the investigation and applies to daily-updating products."
+  },
+  {
+   "clause": "V.F",
+   "summary": "After deleting inaccurate payment experience information, notify entities the business identifies that recently obtained it.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall furnish notification that the item has been deleted to any entity identified by the affected Business",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.G",
+   "summary": "Maintain reasonable procedures to prevent reoccurrence of corrected errors in a business's credit file and reports.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall maintain reasonable procedures designed to prevent the reoccurrence in a Business’s credit file and credit reports of errors corrected pursuant to this Section.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.H",
+   "summary": "Maintain reasonable procedures to prevent removed payment experience information from reappearing unless the source confirms it.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall maintain reasonable procedures to prevent the reappearance of such information in the Business’s file",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.I",
+   "summary": "Notify the disputing business of reinvestigation results within 5 business days of completion, with free access to the revised information.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall provide notice to a disputing Business of the results of a reinvestigation under this Section not later than five (5) business days after the completion of the reinvestigation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from completion of the reinvestigation."
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 60 days of entry, establish, implement and maintain a documented compliance and ethics program with board reporting, designated staff, service provider oversight and annual evaluation.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must, within 60 days of entry of this Order, establish and implement, and thereafter maintain, a comprehensive compliance and ethics program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event. Deadline is 'within 60 days of entry'; anchored to issuance."
+  },
+  {
+   "clause": "VII",
+   "summary": "For at least 3 years, use a third-party quality assurance provider to review sampled sales calls and report monthly on misrepresentations and missed disclosures; discipline and terminate employees as specified.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "For at least three years from the date of this Order, maintain the use of a qualified, [...] quality assurance provider (the “Quality Assurance Provider”) to monitor telemarketing to customers",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": "Dun & Bradstreet (monthly Communications Report)",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monthly report goes from the provider to Respondent, not to the Commission."
+  },
+  {
+   "clause": "VIII",
+   "summary": "One year after issuance and annually after, provide the Commission a certification from the CEO or designated officer on compliance and reportable incidents.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from Respondent’s Chief Executive Officer",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No end date stated within the section; presumed to run for the order term."
+  },
+  {
+   "clause": "IX",
+   "summary": "Within 60 days of determining a Reportable Incident occurred, submit a report to the Commission describing it and remediation.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within sixty (60) days of Respondent’s determination of the occurrence of a Reportable Incident, must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from Respondent's determination that a Reportable Incident occurred."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 10 days after the order's effective date, submit a sworn acknowledgment of receipt.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order is effective upon publication on ftc.gov (Section XV); anchored to issuance per guide."
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 3 years, deliver the order to principals, managers, relevant employees and sales agents, within 10 days.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For 3 years after the issuance date of this Order, Respondent must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "10 days from the effective date for current personnel; 10 days from assuming responsibilities for others."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Obtain a signed, dated acknowledgment of the order within 30 days from each person given a copy.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from delivery of the order to each recipient."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after issuance, submit a sworn compliance report on the new or modified sections of the order.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, as to any Sections of this Order that are new or have been modified from the Order dated April 6, 2022, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Within 14 days of changes in contact point or corporate structure that may affect compliance, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in: (1) any designated point of contact",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from each change."
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Respondent.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Create records for 10 years after issuance and keep each for 5 years: accounting, personnel, complaints, compliance records and advertisements.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for ten (10) years after the issuance date of the Order, and retain each such record for five (5) years",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from receipt of the request."
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The order terminates 20 years after the April 6, 2022 order, or 20 years after the latest federal complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate twenty (20) years from the issuance of the Decision and Order the Commission previously issued",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance of the April 6, 2022 order, or from a later federal-court complaint (Section XV); anchor event."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Modified order superseding the April 6, 2022 Decision and Order (Section XIV). Term anchor is the 2022 order's issuance (not a date in this text), expressed as event; it may be extended by later federal complaints. Order is effective upon publication on ftc.gov, not issuance; issuance used as the clock anchor."
+ }
+}

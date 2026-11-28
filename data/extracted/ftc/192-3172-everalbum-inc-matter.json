@@ -1,0 +1,303 @@
+{
+ "order_id": "ftc-192-3172-everalbum-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Everalbum, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/1923172_-_everalbum_decision_final.pdf",
+ "source_sha256": "4373a872f5ee487a5d72ec195ac0dca8d14e59a5ab85d94d25f633a267ef1e6d",
+ "source_doc_id": "148816d5ec-decision-and-order",
+ "text_path": "data/text/ftc/192-3172-everalbum-inc-matter/148816d5ec-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4743"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2021-05-06",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Everalbum, Inc., also d/b/a Ever and Paravision",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1160 Gorgas Ave., San Francisco, California 94129",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not misrepresent how Covered Information is collected, used, disclosed, kept or deleted, consumer control over it, access to it, retention after account deletion, or its protection.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Before using a User's biometric data to create a face embedding or train a face recognition model, clearly disclose all purposes separately from the privacy policy and obtain the User's affirmative express consent.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Clearly and Conspicuously disclose to the User from whom Respondent has collected the Biometric Information, separate and apart from any \u201cprivacy policy,\u201d \u201cterms of use\u201d page, or other similar document, all purposes for which Respondent will use, and to the extent applicable, share, the Biometric Information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days of issuance, delete photos and videos collected from Users who asked to deactivate their Ever accounts, and send a sworn statement to the Commission confirming deletion.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within thirty (30) days after the issuance date of this Order, delete or destroy all photos and videos that Respondent collected from Users who requested deactivation of their Ever accounts on or before the issuance date of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 90 days of issuance, delete face embeddings derived from biometric data of Users who have not given affirmative express consent, and send a sworn confirmation to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within ninety (90) days after the issuance of this Order, delete or destroy all Face Embeddings derived from Biometric Information Respondent collected from Users who have not, by that date, provided express affirmative consent",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 90 days of issuance, delete any models or algorithms developed using biometric data from Ever app Users, and send a sworn confirmation to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within ninety (90) days after the issuance of this Order, delete or destroy any Affected Work Product, and provide a written statement to the Commission, sworn under penalty of perjury, confirming such deletion or destruction.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 10 days of issuance, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent, within ten (10) days after the issuance date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "For 10 years after issuance, deliver the Order to principals, managers, responsible employees and agents (current personnel within 10 days) and obtain signed acknowledgments within 30 days.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For ten (10) years after the issuance date of this Order Respondent must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Current personnel within 10 days after the effective date; others before assuming responsibilities; acknowledgments within 30 days of delivery."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after issuance, submit a sworn compliance report covering contact points, businesses, data collected, and how Respondent complies with each Provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in designated contact or in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: a change in the point of contact or in structure."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Respondent.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: filing of a bankruptcy or similar proceeding."
+  },
+  {
+   "clause": "VI",
+   "summary": "For 10 years after issuance, create, and retain for 5 years, accounting, personnel, complaint, privacy representation and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for ten (10) years after the issuance date of the Order, and retain each such record for five (5) years",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within ten (10) days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of a written Commission request."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal-court complaint alleging a violation of the Order, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Order is final and effective on publication on ftc.gov as a final order."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "ISSUED date printed in text is May 6, 2021 (batch metadata says 2021-05-07)."
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "order_id": "ftc-1010023-idexx-laboratories-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "IDEXX Laboratories, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2013/02/130212idexxdo.pdf",
+ "source_sha256": "77b060b40b284f379089161f896f93a424d902ca5c0a9f4368df5c3b66c32a4e",
+ "source_doc_id": "8cc4931982-decision-and-order",
+ "text_path": "data/text/ftc/1010023-idexx-laboratories-inc-matter/8cc4931982-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4383"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2013-02-11",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2023-02-11",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on February 11, 2023."
+ },
+ "respondents": [
+  {
+   "name_as_written": "IDEXX Laboratories, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One IDEXX Drive, Westbrook, Maine",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "If IDEXX has an exclusive distribution agreement with any national distributor, it must stop having concurrent exclusive agreements with all of MWI, Webster and Butler.",
+   "category": "prohibition",
+   "who": "Respondent IDEXX",
+   "quote": "Shall cease and desist from having concurrent Exclusive Distribution Agreements with all of the National Distributors;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies where IDEXX has an Exclusive Distribution Agreement with any National Distributor."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Any non-exclusive agreement with a national distributor must have an initial term of at least two years, renew in one-year terms, be fully non-exclusive, and bar withholding, pressure or retaliation over sales of competitors' products.",
+   "category": "affirmative_act",
+   "who": "Respondent IDEXX",
+   "quote": "Shall provide an initial term of no less than two (2) years; [...] Shall provide renewal for one or more additional one (1) year terms on or before each Renewal Date;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "IDEXX must also send the Commission a copy of any termination, non-renewal or breach notice at the same time as the distributor, or within five days of receiving one."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Submit any non-exclusive distribution agreement other than the MWI agreement to the Commission at least 30 days before entering into it.",
+   "category": "notice",
+   "who": "Respondent IDEXX",
+   "quote": "Shall submit any Non-Exclusive Distribution Agreement that is not the MWI Distribution Agreement to the Commission at least thirty (30) days prior to entering into such Distribution Agreement.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due 30 days before entering the agreement."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Sixty days after the order is issued, file a verified report detailing how IDEXX intends to comply, is complying and has complied.",
+   "category": "reporting",
+   "who": "Respondent IDEXX",
+   "quote": "Sixty (60) days after the date this Order is issued, Respondent IDEXX shall submit to the Commission a verified written report setting forth in detail the manner and form in which it intends to comply, is complying, and has complied with the terms of this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Twelve months after issuance and annually for the next four years, and whenever the Commission requests, file verified compliance reports.",
+   "category": "reporting",
+   "who": "Respondent IDEXX",
+   "quote": "Beginning twelve (12) months after the date this Order is issued, and annually thereafter on the anniversary of the date this Order is issued, for the next four (4) years, and at such other times as the Commission requests",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation of IDEXX, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent IDEXX",
+   "quote": "Respondent IDEXX shall notify the Commission at least thirty (30) days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due 30 days before the proposed change."
+  },
+  {
+   "clause": "V",
+   "summary": "On written request and reasonable notice, give Commission representatives access to facilities and records, and on five days' notice allow interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent IDEXX",
+   "quote": "upon written request with reasonable notice to Respondent IDEXX, Respondent IDEXX shall permit any duly authorized representative of the Commission:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Five-day notice applies to interviews (V.B); event is the Commission's request."
+  },
+  {
+   "clause": "VI",
+   "summary": "The order terminates on February 11, 2023.",
+   "category": "term",
+   "who": "Respondent IDEXX",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on February 11, 2023.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2023-02-11"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Docket number C-4383 taken from the text (catalog had none). Printed ISSUED date February 11, 2013 (catalog 2013-02-12). Confidential Appendix A (MWI agreement) not in text. No recordkeeping or order-distribution clauses in this order. Directory holds two other files not in this batch."
+ }
+}
