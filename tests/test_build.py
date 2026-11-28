@@ -324,3 +324,26 @@ def test_cli_build_with_today_is_byte_reproducible(tmp_path):
         assert (tmp_path / "a" / rel).read_bytes() == (tmp_path / "b" / rel).read_bytes(), rel
     m = json.loads((tmp_path / "a" / "exports/v1/manifest.json").read_text())
     assert m["generated_at"] == "2024-04-15T00:00:00Z"
+
+
+# --------------------------------------------------------------------------- court filing stamp
+
+def test_court_order_without_entry_date_counts_from_filing_stamp(tmp_path):
+    import shutil
+    root = tmp_path / "root"
+    shutil.copytree(ROOT, root)
+    f = root / "data" / "extracted" / "ftc" / "zeta.json"
+    d = json.loads(f.read_text())
+    d["anchor_dates"]["filed"] = "2024-03-04"
+    for ob in d["obligations"]:
+        if ob["clause"] == "II.A":
+            ob["deadline"]["anchor"] = "entry"
+    f.write_text(json.dumps(d))
+    out = tmp_path / "dist"
+    r = build.build(out, date.fromisoformat("2024-04-15"), "https://test.example", root,
+                    generated_at="2026-01-01T00:00:00Z")
+    assert r["workarounds"]["entry_from_filed"] == ["ftc-zeta"]
+    rec = records(out)["ftc-zeta#II.A"]
+    assert rec["order_date"] == "2024-03-04" and rec["order_date_source"] == "court_filing_stamp"
+    assert rec["obligation"]["due_date"] is not None
+    assert "filing stamp" in page(out, "zeta")

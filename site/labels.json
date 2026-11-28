@@ -52,7 +52,8 @@
   },
   "date_source": {
     "order": "printed in the order",
-    "ftc_case_page": "date taken from the FTC case page"
+    "ftc_case_page": "date taken from the FTC case page",
+    "court_filing_stamp": "date taken from the court's filing stamp on the order"
   },
   "catalog_status": {
     "entered": "Entered or issued",
@@ -119,7 +120,8 @@
     "due_zero_resolved": "Due {date} (on {anchor}{note})",
     "due_zero_unresolved": "Due on {anchor}; date not public",
     "due_zero_proposed": "Due on {anchor}, if the order takes effect",
-    "entry_from_issuance_suffix": "; the order says “entry”; counted from its issue date"
+    "entry_from_issuance_suffix": "; the order says “entry”; counted from its issue date",
+    "entry_from_filed_suffix": "; the judge's date is not legible in the public copy; counted from the court's filing stamp"
   },
   "roles": {
     "respondent": "Respondent",
