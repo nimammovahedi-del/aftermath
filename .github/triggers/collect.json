@@ -1,23 +1,8 @@
 {
- "stage": "probe",
- "name": "packs-1",
- "minutes": 10,
- "note": "probe Federal Register fields, corporate-prosecution-registry.com pages and the DOJ press release API",
- "urls": [
-  {"name": "fr_sample", "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=antitrust-division&conditions[term]=%22proposed+final+judgment%22&per_page=3&order=oldest&fields[]=title&fields[]=type&fields[]=document_number&fields[]=publication_date&fields[]=html_url&fields[]=pdf_url&fields[]=raw_text_url&fields[]=body_html_url&fields[]=full_text_xml_url&fields[]=docket_ids&fields[]=action&fields[]=citation&fields[]=abstract&fields[]=page_length&fields[]=dates&fields[]=json_url&fields[]=agencies"},
-  {"name": "fr_newest", "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=antitrust-division&per_page=20&order=newest&fields[]=title&fields[]=type&fields[]=document_number&fields[]=publication_date&fields[]=raw_text_url&fields[]=body_html_url"},
-  {"name": "fr_one_doc", "follow": {"from": "fr_newest", "path": "results.0.json_url"}},
-  {"name": "fr_raw_text", "follow": {"from": "fr_sample", "path": "results.0.raw_text_url"}},
-  {"name": "fr_body_html", "follow": {"from": "fr_sample", "path": "results.0.body_html_url"}},
-  {"name": "fr_yearly_all_atr", "url": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions[agencies][]=antitrust-division"},
-  {"name": "fr_yearly_pfj", "url": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions[agencies][]=antitrust-division&conditions[term]=%22proposed+final+judgment%22"},
-  {"name": "cpr_home", "url": "https://corporate-prosecution-registry.com/"},
-  {"name": "cpr_downloads", "url": "https://corporate-prosecution-registry.com/downloads/"},
-  {"name": "cpr_dictionary", "url": "https://corporate-prosecution-registry.com/data-dictionary/"},
-  {"name": "cpr_browse", "url": "https://corporate-prosecution-registry.com/browse/"},
-  {"name": "cpr_about", "url": "https://corporate-prosecution-registry.com/about/"},
-  {"name": "doj_api_plain", "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=2"},
-  {"name": "doj_api_title", "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=5&parameters%5Btitle%5D=deferred+prosecution+agreement"},
-  {"name": "doj_api_keyword", "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=5&keyword=deferred+prosecution+agreement"}
+ "stage": "multi",
+ "note": "pack A: DOJ decree notices from the Federal Register (index 1994+, text 2010+); pack B: Corporate Prosecution Registry link index, 30 agreement texts, DOJ press API cross-check",
+ "stages": [
+  {"stage": "doj_decrees", "minutes": 34, "year_from": 1994, "text_year_from": 2010},
+  {"stage": "cpr", "minutes": 8, "texts": 30}
  ]
 }
