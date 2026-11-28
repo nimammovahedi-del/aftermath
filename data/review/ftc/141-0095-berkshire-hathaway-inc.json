@@ -1,0 +1,17 @@
+{
+ "slug":"141-0095-berkshire-hathaway-inc",
+ "answer_key_count":1,
+ "extracted_count":1,
+ "matched":1,
+ "missed":[],
+ "spurious":[],
+ "errors":[
+  {"clause":"II","field":"respondents","problem":"state is null although the caption gives the address '3555 Farnam Street, Omaha, NE 68131'; rule 9 says to give state when an address is stated.","should_be":"state: NE","severity":"minor"},
+  {"clause":"II","field":"deadline","problem":"Payment method (wire transfer or cashier's check to DOJ Antitrust Division) is omitted from the summary? No: it is included. Interest of 18% per annum on default is only in notes, not in a structured field; acceptable.","should_be":"no change needed","severity":"minor"}
+ ],
+ "tone_problems":[
+  {"clause":"II","problem":"Summary says 'for the Hart-Scott-Rodino Act violation', stating the violation as established fact. The judgment is entered on consent without adjudication or admission; the Complaint alleges the violation.","should_be":"'civil penalty of $896,000 in the action alleging violation of the Hart-Scott-Rodino Act' or simply 'civil penalty of $896,000'"}
+ ],
+ "order_level_notes":"Document is the proposed Final Judgment (Doc 1-3, filed with the complaint 08/20/14); Dated line and judge signature blank, so is_proposed_or_unsigned=true and null anchor dates are correct. Deadline (30 days from entry), amount ($896,000) and 18% interest verified. No term clause: correct. Civil action number blank in caption; 1:14-cv-01420 taken from the page stamp, acceptable. III (each party bears its own costs) is a cost allocation, not a duty worth extracting; no omissions. This is a DOJ-filed civil penalty (FTC-referred), so 'agency FTC' is a metadata question, not reviewed.",
+ "overall":"publishable_after_minor_fixes"
+}

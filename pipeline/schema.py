@@ -32,7 +32,8 @@ CATEGORIES = (
 )
 
 # What starts a clock. "fixed_date" means the document states a calendar date.
-ANCHORS = ("entry", "issuance", "service", "signing", "closing", "fixed_date", "event", "none")
+ANCHORS = ("entry", "issuance", "effective", "service", "signing", "closing", "fixed_date", "event", "none")
+FORUMS = ("administrative", "federal_court")
 UNITS = ("days", "business_days", "months", "years")
 
 REQUIRED_ORDER = ("order_id", "record_type", "agency", "title", "source_url", "source_sha256", "respondents", "obligations")
@@ -45,6 +46,8 @@ def validate(order: dict) -> list[str]:
     for k in REQUIRED_ORDER:
         if k not in order:
             errs.append(f"order: missing {k}")
+    if order.get("forum") not in FORUMS:
+        errs.append(f"order: bad forum {order.get('forum')!r}")
     if order.get("record_type") not in RECORD_TYPES:
         errs.append(f"order: bad record_type {order.get('record_type')!r}")
     for i, r in enumerate(order.get("respondents", [])):
@@ -70,7 +73,17 @@ def validate(order: dict) -> list[str]:
             if c.get("anchor") == "fixed_date":
                 if not c.get("date"):
                     errs.append(f"{tag}: {name} fixed_date needs date")
+            elif c.get("anchor") == "event" and not c.get("event"):
+                errs.append(f"{tag}: {name} event anchor needs an event description")
+            elif c.get("until_event"):
+                if name != "duration":
+                    errs.append(f"{tag}: until_event is only for durations")
             elif c.get("anchor") not in ("none",):
                 if c.get("unit") not in UNITS or not isinstance(c.get("amount"), int):
                     errs.append(f"{tag}: {name} needs integer amount and a unit")
+        a = ob.get("amount_usd")
+        if a is not None and not isinstance(a, (int, float)):
+            errs.append(f"{tag}: amount_usd must be a number")
+        if ob.get("category") == "payment" and "judgment_usd" not in ob:
+            errs.append(f"{tag}: payment needs judgment_usd (full figure, or null)")
     return errs

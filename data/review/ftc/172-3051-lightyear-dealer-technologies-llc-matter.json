@@ -1,0 +1,40 @@
+{
+ "answer_key_count": 16,
+ "extracted_count": 15,
+ "matched": 16,
+ "missed": [
+  {
+   "clause": "VII.C",
+   "what": "Separate duty to obtain signed acknowledgments within 30 days from each recipient; captured only inside the merged VII.B-C row",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "VII.B-C",
+   "field": "deadline",
+   "problem": "Merges delivery (10 days for current personnel / before others start) with signed acknowledgment (30 days). Guide rule 1 says not to merge duties with different deadlines; structured deadline shows only 10 days.",
+   "should_be": "split into VII.B and VII.C, VII.C deadline 30 days after delivery (event)",
+   "severity": "minor"
+  },
+  {
+   "clause": "II",
+   "field": "deadline",
+   "problem": "One row combines obtaining assessments, assessor-name approval notice (II.B) and the 10-day submission of the initial assessment (II.E); structured fields show only the 60-day completion.",
+   "should_be": "defensible as one program duty; consider separate II.E submission row",
+   "severity": "minor"
+  },
+  {
+   "clause": "IV",
+   "field": "duration",
+   "problem": "Annual certification has recurrence but no duration, though it lasts for the order term (20 years); other rows (I, II, VI) carry 20-year duration.",
+   "should_be": "duration issuance 20 years",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "ISSUED September 3, 2019 is printed, so anchor_dates.issuance is right. Effective date is publication on ftc.gov (not in text); anchoring to issuance follows the guide. Term row and term object are correct (fixed Sept 3, 2039 with later-of extension). Appended Safeguards Rule not in file. Directory contains other files not in this batch. All deadlines (60 days, 10 days, 14 days, 30 days, annual, 2-year assessments) verified against text.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "172-3051-lightyear-dealer-technologies-llc-matter"
+}

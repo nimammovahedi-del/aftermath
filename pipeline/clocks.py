@@ -36,6 +36,8 @@ def resolve(clock: dict | None, anchors: dict[str, str]) -> str | None:
         return None
     if clock["anchor"] == "fixed_date":
         return clock["date"]
+    if clock.get("until_event") or clock.get("amount") is None:
+        return None  # open-ended: runs until an event with no computable date
     start = anchors.get(clock["anchor"])
     if not start:
         return None
