@@ -3,7 +3,15 @@
   "statuses": {
     "not_yet_due": {
       "label": "Not yet due",
-      "explanation": "The due date worked out from the order has not arrived yet, or the date the clock starts from is not public, so no due date can be said to have passed."
+      "explanation": "The due date worked out from the order and its start date has not arrived yet."
+    },
+    "due_date_unknown": {
+      "label": "Due date not public",
+      "explanation": "The order sets a deadline counted from a date or event that is not public, such as an effective date, a date of service or a divestiture, so the due date cannot be worked out and is not shown as passed."
+    },
+    "in_force": {
+      "label": "In force",
+      "explanation": "The order requires this for as long as its stated period runs. This says nothing about whether it is being followed."
     },
     "evidence_on_record": {
       "label": "Public record found",
@@ -19,7 +27,7 @@
     },
     "ended_early": {
       "label": "Ended before its stated term",
-      "explanation": "The duty ended before the end of its stated term, for example because the order was set aside or terminated."
+      "explanation": "A later Commission or court order set aside or ended this order before its stated term. The linked document shows this."
     },
     "expired": {
       "label": "Term has ended",
@@ -39,7 +47,8 @@
     "modified": "This order was modified on {date}:",
     "petition": "A petition about this order was filed on {date}:",
     "date_from_catalog": "The order text prints no issuance date. The start date used for its clocks, {date}, is taken from the FTC case page, which can differ from the issuance date by a few days.",
-    "no_dates": "The order text prints no issuance or entry date, so clocks that run from issuance or entry are shown without calendar dates."
+    "no_dates": "The order text prints no issuance or entry date, so clocks that run from issuance or entry are shown without calendar dates.",
+    "set_aside": "This order was set aside on {date}:"
   },
   "date_source": {
     "order": "printed in the order",
@@ -109,7 +118,8 @@
     "runs_proposed_event": "Runs {span}, counted from the event “{event}”, if the order takes effect",
     "due_zero_resolved": "Due {date} (on {anchor}{note})",
     "due_zero_unresolved": "Due on {anchor}; date not public",
-    "due_zero_proposed": "Due on {anchor}, if the order takes effect"
+    "due_zero_proposed": "Due on {anchor}, if the order takes effect",
+    "entry_from_issuance_suffix": "; the order says “entry”; counted from its issue date"
   },
   "roles": {
     "respondent": "Respondent",
@@ -120,5 +130,6 @@
   "forums": {
     "administrative": "FTC administrative order",
     "federal_court": "Federal court order"
-  }
+  },
+  "evidence_text": "{label}, {date}"
 }

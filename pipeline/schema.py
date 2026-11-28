@@ -6,7 +6,7 @@ session writes to and that every later step reads from.
 from __future__ import annotations
 
 OBLIGATION_STATUSES = (
-    "not_yet_due", "evidence_on_record", "no_public_evidence",
+    "not_yet_due", "due_date_unknown", "in_force", "evidence_on_record", "no_public_evidence",
     "modified", "ended_early", "expired",
 )
 REMEDY_OUTCOMES = (

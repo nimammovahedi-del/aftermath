@@ -19,7 +19,12 @@
 `order`, `obligation`, `event`, `evidence`, plus respondents carried as written. Company matching belongs to the Priors lane.
 
 ## Status vocabulary (fixed)
-Obligations: `not_yet_due`, `evidence_on_record`, `no_public_evidence`, `modified`, `ended_early`, `expired`.
+Obligations: `not_yet_due`, `due_date_unknown`, `in_force`, `evidence_on_record`, `no_public_evidence`, `modified`, `ended_early`, `expired`.
+- `not_yet_due`: a computed due date that is today or later. `due_date_unknown`: a deadline counted from a date or event that is not public (effective, service, event, closing, or entry with no date).
+- `in_force`: a continuing duty (no deadline; a prohibition, the term clause, or any duty with a duration) whose end has not come or cannot be computed. It says nothing about whether the duty is being followed.
+- `no_public_evidence`: a computed due date has passed, or a one-time duty has neither deadline nor duration, and no public record of completion is on file.
+- `ended_early`: the whole order was set aside or vacated by a later order listed on the case page.
+- Precedence in `pipeline.clocks.status`: override (`modified`, `ended_early`), `expired`, `evidence_on_record`, deadline cases, `in_force`, `no_public_evidence`. Proposed orders get no status (a display state only).
 Merger remedy outcomes: `operating_under_buyer`, `resold`, `closed`, `buyer_bankrupt`, `reacquired`, `unknown`.
 Agreements: `active`, `extended`, `breach_declared`, `dismissed_on_time`, `ended_early`, `converted_to_plea`.
 

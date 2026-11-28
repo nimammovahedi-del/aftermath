@@ -1,0 +1,89 @@
+{
+ "order_id": "ftc-theta",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Theta, In the Matter of",
+ "source_url": "https://www.ftc.gov/theta.pdf",
+ "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "source_doc_id": "theta-order",
+ "text_path": "data/text/ftc/theta/order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-0001"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2024-03-01",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Theta Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {
+    "cik": "0000123"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Summary of I.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not misrepresent the privacy or security of any covered information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Summary of II.A.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "within sixty (60) days after the date of issuance of this Order, must deliver a copy of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "test",
+  "guide": "v2",
+  "date": "2026-11-27",
+  "notes": null
+ }
+}

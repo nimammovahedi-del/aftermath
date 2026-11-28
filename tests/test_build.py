@@ -37,8 +37,8 @@ def page(out, slug):
 
 def test_publish_filter_skips_v1_invalid_and_broken_files(tmp_path):
     out, r = run(tmp_path)
-    assert r["files_seen"] == 7
-    assert sorted(r["published"]) == ["ftc-alpha", "ftc-beta", "ftc-gamma", "ftc-zeta"]
+    assert r["files_seen"] == 8
+    assert sorted(r["published"]) == ["ftc-alpha", "ftc-beta", "ftc-gamma", "ftc-theta", "ftc-zeta"]
     reasons = {s["file"]: s["reason"] for s in r["skipped"]}
     assert set(reasons) == {"broken.json", "delta.json", "eps.json"}
     assert "not 'v2'" in reasons["delta.json"]
@@ -55,7 +55,7 @@ def test_unverified_quote_is_dropped(tmp_path):
     recs = records(out)
     assert "ftc-alpha#IV" not in recs and "ftc-alpha#I" in recs
     assert "never sell widgets" not in page(out, "alpha")
-    assert r["obligations_published"] == len(recs) == 5 + 2 * 3
+    assert r["obligations_published"] == len(recs) == 6 + 2 * 4
 
 
 # --------------------------------------------------------------------------- clocks
@@ -97,15 +97,22 @@ def test_statuses_follow_dates_and_stay_in_vocabulary(tmp_path):
     out, _ = run(tmp_path, today="2024-04-15")
     recs = records(out)
     assert recs["ftc-alpha#II.A"]["obligation"]["status"] == "not_yet_due"
-    assert recs["ftc-alpha#II.B"]["obligation"]["status"] == "not_yet_due"  # unknown start: never "passed"
+    assert recs["ftc-alpha#II.B"]["obligation"]["status"] == "due_date_unknown"  # effective date not public
+    assert recs["ftc-alpha#III"]["obligation"]["status"] == "due_date_unknown"   # event
+    assert recs["ftc-alpha#I"]["obligation"]["status"] == "in_force"             # prohibition, term running
+    assert recs["ftc-alpha#V"]["obligation"]["status"] == "in_force"             # the term clause
+    assert recs["ftc-zeta#I"]["obligation"]["status"] == "in_force"              # end not computable
+    assert recs["ftc-zeta#II.A"]["obligation"]["status"] == "due_date_unknown"  # federal, no entry date
     out2, _ = run(tmp_path, today="2024-06-01", name="later")
     assert records(out2)["ftc-alpha#II.A"]["obligation"]["status"] == "no_public_evidence"
     out3, _ = run(tmp_path, today="2045-01-01", name="much-later")
     assert records(out3)["ftc-alpha#I"]["obligation"]["status"] == "expired"
+    assert records(out3)["ftc-alpha#II.B"]["obligation"]["status"] == "due_date_unknown"
     for o in (out, out2, out3):
         for rec in records(o).values():
             assert rec["obligation"]["status"] in schema.OBLIGATION_STATUSES + (None,)
-            assert rec["obligation"]["evidence_url"] is None
+            if not rec["order_id"] == "ftc-theta":          # the set-aside fixture links its record
+                assert rec["obligation"]["evidence_url"] is None
 
 
 def test_status_labels_are_one_place_and_neutral():
@@ -113,6 +120,9 @@ def test_status_labels_are_one_place_and_neutral():
     assert set(data["statuses"]) == set(schema.OBLIGATION_STATUSES)
     npe = labels.status("no_public_evidence")
     assert npe["label"] == "No public record of completion found"
+    assert labels.status("in_force")["label"] == "In force"
+    assert "says nothing about whether it is being followed" in labels.status("in_force")["explanation"]
+    assert labels.status("due_date_unknown")["label"] == "Due date not public"
     assert "does not mean the duty was not met" in npe["explanation"]
     banned = re.compile(r"breach|violat|fail|overdue|missed|non-?complian|delinquent|late\b", re.I)
     assert not banned.search(json.dumps(data))
@@ -123,6 +133,7 @@ def test_status_labels_are_one_place_and_neutral():
 def test_rendered_label_and_explanation_on_page(tmp_path):
     out, _ = run(tmp_path, today="2024-06-01")
     html = page(out, "alpha")
+    assert labels.status("in_force")["label"] in html
     assert labels.status("no_public_evidence")["label"] in html
     assert "does not mean the duty was not met" in html
 
@@ -201,12 +212,12 @@ def test_export_is_deterministic(tmp_path):
 
 def test_pages_and_search_index(tmp_path):
     out, r = run(tmp_path, today="2024-04-15")
-    for rel in ("index.html", "orders/index.html", "deadlines/index.html", "method/index.html", "_headers"):
+    for rel in ("index.html", "orders/index.html", "deadlines/index.html", "method/index.html", "_headers", "404.html"):
         assert (out / rel).is_file(), rel
     method = (out / "method" / "index.html").read_text()
     assert "CONTACT_EMAIL_TBD" in method and "not legal advice" in method
     idx = json.loads((out / "data" / "orders.json").read_text())
-    assert {o["id"] for o in idx} == {"alpha", "beta", "gamma", "zeta"}
+    assert {o["id"] for o in idx} == {"alpha", "beta", "gamma", "theta", "zeta"}
     assert set(idx[0]) == {"id", "title", "respondents", "date", "forum", "status", "obligations"}
     dl = (out / "deadlines" / "index.html").read_text()
     assert "2024-04-30" in dl            # alpha II.A, inside the window
@@ -234,7 +245,7 @@ def test_file_count_guard(tmp_path):
 def test_cli_fails_when_limits_exceeded(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(build, "MAX_FILES", 3)
     real = build.build
-    monkeypatch.setattr(build, "build", lambda out, today, base, root: real(out, today, base, root, max_files=3))
+    monkeypatch.setattr(build, "build", lambda out, today, base, root, **kw: real(out, today, base, root, max_files=3, **kw))
     rc = build.main(["--out", str(tmp_path / "d"), "--today", "2024-04-15", "--root", str(ROOT)])
     assert rc == 1
     assert "LIMIT EXCEEDED" in capsys.readouterr().out
@@ -246,3 +257,70 @@ def test_refuses_to_wipe_a_non_build_directory(tmp_path):
     with pytest.raises(build.BuildError):
         build.build(tmp_path / "keep", date(2024, 4, 15), root=ROOT)
     assert (tmp_path / "keep" / "important.txt").exists()
+
+
+# --------------------------------------------------------------------------- entry wording, set-aside, reproducibility
+
+def test_administrative_entry_clock_counts_from_issuance_and_says_so(tmp_path):
+    out, r = run(tmp_path)
+    rec = records(out)["ftc-alpha#II.C"]
+    assert rec["obligation"]["due_date"] == "2024-03-31"
+    assert "ftc-alpha" in r["workarounds"]["entry_from_issuance"]
+    assert "the order says \u201centry\u201d; counted from its issue date" in page(out, "alpha")
+    # combined with a case-page issuance date, both notes show
+    out2, _ = run(tmp_path, today="2025-02-01", name="b")
+    assert records(out2)["ftc-beta#II.A"]["obligation"]["due_date"] == "2025-03-11"
+    # federal orders never borrow the issuance date for entry
+    assert records(out)["ftc-zeta#II.A"]["obligation"]["due_date"] is None
+
+
+@pytest.mark.parametrize("label,expected", [
+    ("Order Reopening and Setting Aside Order", True),
+    ("Commission Order Reopening and Setting Aside Order", True),
+    ("Commission Order Granting Petition to Reopen and Set Aside", True),
+    ("Order Setting Aside Decision and Order", True),
+    ("Order Vacating the Final Order", True),
+    ("Order Vacating Consent Judgment", True),
+    ("Commission Order Reopening and Modifying Order", False),
+    ("Order Setting Aside in Part the Decision and Order", False),
+    ("Stipulated Order Partially Modifying the Court's Orders", False),
+    ("Order Denying Petition to Reopen and Set Aside Order", False),
+    ("Petition to Reopen and Set Aside Order", False),
+    ("Petition of Northrop Grumman to Reopen and Set Aside Decision and Order", False),
+    ("Order Vacating Status Conference", False),
+    ("Order Granting Petition for Review, Vacating Administrative Law Judge's Decision, and Remanding", False),
+    ("[Proposed] Order Setting Aside Order", False),
+    ("", False),
+    (None, False),
+])
+def test_sets_aside_whole_order(label, expected):
+    assert build.sets_aside_whole_order(label) is expected
+
+
+def test_set_aside_order_marks_every_duty_ended_early(tmp_path):
+    out, r = run(tmp_path, today="2026-01-01")
+    recs = [v for k, v in records(out).items() if k.startswith("ftc-theta#")]
+    assert recs and all(x["obligation"]["status"] == "ended_early" for x in recs)
+    assert all(x["obligation"]["status_as_of"] == "2025-05-05" for x in recs)
+    assert all(x["obligation"]["evidence_url"] == "https://www.ftc.gov/theta-setaside.pdf" for x in recs)
+    html = page(out, "theta")
+    assert "This order was set aside on 2025-05-05:" in html
+    assert "This order was modified on 2024-09-01:" in html       # the plain modification stays a notice
+    assert labels.status("ended_early")["label"] in html
+    assert 'href="https://www.ftc.gov/theta-setaside.pdf"' in html
+    # an ordinary modification changes nothing
+    assert records(out)["ftc-alpha#I"]["obligation"]["status"] == "in_force"
+    assert records(out)["ftc-alpha#I"]["obligation"]["evidence_url"] is None
+    assert any(x.startswith("ftc-theta:") for x in r["workarounds"]["set_aside"])
+    # before the set-aside date the duties keep their ordinary statuses
+    early, _ = run(tmp_path, today="2025-01-01", name="early")
+    assert records(early)["ftc-theta#I"]["obligation"]["status"] == "in_force"
+
+
+def test_cli_build_with_today_is_byte_reproducible(tmp_path):
+    for n in ("a", "b"):
+        assert build.main(["--out", str(tmp_path / n), "--today", "2024-04-15", "--root", str(ROOT)]) == 0
+    for rel in ("exports/v1/manifest.json", "exports/v1/obligations.ndjson.gz"):
+        assert (tmp_path / "a" / rel).read_bytes() == (tmp_path / "b" / rel).read_bytes(), rel
+    m = json.loads((tmp_path / "a" / "exports/v1/manifest.json").read_text())
+    assert m["generated_at"] == "2024-04-15T00:00:00Z"
