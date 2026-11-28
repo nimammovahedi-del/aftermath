@@ -1,0 +1,785 @@
+{
+ "order_id": "ftc-191-0039-boston-scientific-btg-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Boston Scientific and BTG, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/191_0039_c-4684_bsc_final_order_7-16-19_0.pdf",
+ "source_sha256": "7e72c80760c40cda67330066a6b3565db1e2939513467a1994e36c38155dc48b",
+ "source_doc_id": "992d7b9b7a-decision-and-order",
+ "text_path": "data/text/ftc/191-0039-boston-scientific-btg-matter/992d7b9b7a-decision-and-order.txt",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [
+  "C-4684"
+ ],
+ "catalog_timeline_date": "2019-09-19",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2019-09-18",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2029-09-18",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate September 18, 2029."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Boston Scientific Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "300 Boston Scientific Way, Marlborough, Massachusetts 01752",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Within 10 days after the Acquisition Date, BSC must divest the Bland Beads and DEBs assets to the Acquirer, absolutely and in good faith, under the Divestiture Agreements.",
+   "category": "divestiture",
+   "who": "Respondent",
+   "quote": "No later than 10 days after the Acquisition Date, Respondent shall divest the Divestiture Product Assets, absolutely and in good faith, to the Acquirer pursuant to, and in accordance with, the Divestiture Agreements.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "If the Commission finds the Acquirer or the manner of divestiture unacceptable when making the order final, BSC must rescind and re-divest within 180 days of issuance, or make the changes the Commission directs.",
+   "category": "divestiture",
+   "who": "Respondent",
+   "quote": "then Respondent shall immediately rescind the Divestiture Agreements, and shall divest the Divestiture Product Assets no later than 180 days from the date this",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional on Commission notice; quote ends at a page break so continues in next page; two alternatives (II.B.1 and II.B.2)."
+  },
+  {
+   "clause": "II.C",
+   "summary": "BSC must deliver the Business Information and Product Intellectual Property to the Acquirer as soon as practicable after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall deliver the Business Information and Product Intellectual Property related to the Divestiture Products to the Acquirer as soon as practicable after the Divestiture Date",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline is 'as soon as practicable after' the Divestiture Date, with no fixed number of days."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Before the Divestiture Date, BSC must let the Acquirer review all Contracts included in the divested assets.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Prior to the Divestiture Date, Respondent shall provide the Acquirer with the opportunity to review all Contracts included in the Divestiture Product Assets",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Before the Divestiture Date, BSC must secure all consents, assignments and waivers needed for the divestiture, or certify that the Acquirer has obtained them directly.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Prior to the Divestiture Date, Respondent shall secure all consents, assignments, and waivers from all Persons that are necessary for the divestiture of the Divestiture Product Assets",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Within 15 days after the Divestiture Date, BSC must notify each third-party purchaser under a Shared Contract that the products were divested, with the stated contact and supply information, after Monitor review.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "No later than 15 days after the Divestiture Date, Respondent shall send written notification to each Third Party that purchases the Divestiture Products as part of a Shared Contract",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "List of notified Third Parties goes in the first Compliance Report."
+  },
+  {
+   "clause": "III.B",
+   "summary": "BSC must not modify, replace or extend the Divestiture Agreements without the Commission's prior approval.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not modify, replace, or extend the terms of the Divestiture Agreements after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all Business Information is transferred, BSC must give the Acquirer access to untransferred records and to employees who hold them.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Until Respondent has transferred all Business Information included in the Divestiture Product Assets, Respondent shall provide the Acquirer with access to records and information",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "transfer of all Business Information",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "BSC must provide Transition Services to the Acquirer at the agreed price or Direct Cost for a period sufficient to meet the order, stated as 30 months after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall provide the Acquirer with Transition Services sufficient (i) to efficiently transfer the Divestiture Product Assets to the Acquirer and (ii) to operate the Divestiture Product Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30-month period appears in IV.B.4; extension possible on Acquirer's request."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "BSC must provide Transitional Product Supply under an approved agreement, including warranties, indemnity, cost information, records, uninterrupted supply and facility access.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall provide Transitional Product Supply pursuant to a Divestiture Agreement that has been approved by the Commission, including the following:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "term of the Transition Manufacturing Agreement",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "During any transition services or supply agreement, BSC must keep supply uninterrupted, not limit damages, not terminate for the Acquirer's bankruptcy, and let the Acquirer terminate without penalty.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "During the term of any agreement with the Acquirer to provide Transition Services or Transitional Product Supply, and pursuant to such agreements and this Order, Respondent shall:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "term of any agreement with the Acquirer to provide Transition Services or Transitional Product Supply",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "On request, BSC must within 5 business days give the Acquirer a list of Core Employees with Employee Information and a chance to interview them.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Not later than 5 business days after a request from the Acquirer, Respondent shall, to the extent permitted by applicable law:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "Within 10 days after a request, BSC must let the Acquirer meet privately with Core Employees and make employment offers.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days after a request from the Acquirer, Respondent shall provide an opportunity for the Acquirer to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3-5)",
+   "summary": "BSC must not interfere with the Acquirer's hiring of Core Employees, must remove impediments such as non-competes, and must provide financial incentives to stay until hired.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall not directly or indirectly interfere with the Acquirer's offer of employment to any one or more of the Divestiture Product Core Employees",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Groups V.A.3, V.A.4 and V.A.5 (no deadlines stated)."
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 2 years after the Divestiture Date, BSC must not solicit or hire the Acquirer's Divestiture Product Employees, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "For a period of 2 years after the Divestiture Date, not: (i) directly or indirectly solicit or otherwise attempt to induce any employee of the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "From signing the consent agreement until divestiture, BSC must run the divested assets in the ordinary course and keep them viable.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "From the date Respondent signs the Agreement Containing Consent Orders until such time as Respondent divests the Divestiture Product Assets to Acquirer, Respondent shall:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "divestiture of the Divestiture Product Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Until the Acquirer replicates the manufacturing equipment and obtains approvals, BSC must preserve and operate the BSC Manufacturing Equipment and keep its operating staff available.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Shall take actions as are necessary to prevent the destruction, removal, wasting, deterioration, or impairment of the BSC Manufacturing Equipment related to the Divestiture Product Businesses;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "Acquirer replicates the BSC Manufacturing Equipment and obtains all relevant Product Approvals worldwide",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "BSC must deliver all Confidential Business Information to the Acquirer, not use or disclose it except as allowed, keep firewalls and training, and destroy copies within 30 days of the Acquirer's request.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Transfer and deliver to the Acquirer, at Respondent's expense, all Confidential Business Information (a) in good faith; (b) in a timely manner",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Groups VII.A.1-8; the destruction duty (VII.A.7) runs 30 days from the Acquirer's request."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 30 days after the Divestiture Date, BSC must notify relevant employees by email of the Confidential Business Information restrictions, keep receipts for one year and certify to the Commission.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Not later than 30 days after the Divestiture Date, Respondent shall provide written notification of the restrictions on the use and disclosure of the Confidential Business Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "BSC must not bring or maintain patent suits against the Acquirer, its licensees or customers that would limit the Acquirer's freedom to make or sell the divested products.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not join, file, prosecute, or maintain any suit, in law or equity, against the Acquirer, its licensees, or its customers under any Patent",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "On the Acquirer's written request, BSC must provide knowledgeable employees, at no more than Direct Cost, to help defend litigation over the divested Product Intellectual Property.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Upon reasonable written notice and request from the Acquirer to Respondent, Respondent shall provide, in a timely manner, at no greater than Direct Cost, assistance of knowledgeable employees of Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "For patent suits pending or prepared at the Divestiture Date, BSC must cooperate with the Acquirer, waive conflicts for its outside counsel, and transfer litigation files.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Cooperate with the Acquirer and provide any and all necessary technical and legal assistance, documentation, and witnesses from Respondent in connection with obtaining resolution of any pending patent litigation",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Groups VIII.C.1-3."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "No later than one day after the Acquisition Date, BSC must transfer to the Monitor all rights and powers needed to perform the Monitor's duties.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "No later than one day after the Acquisition Date, Respondent shall transfer to the Monitor all rights, powers, and authorities necessary to permit the Monitor to perform his duties and responsibilities",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "BSC must give the Monitor full access to personnel, records and facilities, cooperate with the Monitor, bear the Monitor's costs and indemnify the Monitor.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent shall (i) ensure that the Monitor has full and complete access to all Respondent's personnel, books, records, documents, and facilities relating to compliance with this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Groups IX.C.1-5."
+  },
+  {
+   "clause": "IX.F",
+   "summary": "If the Commission appoints a substitute Monitor, BSC must enter into an agreement with the substitute within 5 days after appointment.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent shall, no later than 5 days after the Commission appoints a substitute Monitor, enter into an agreement with the substitute Monitor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission appoints a substitute Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "If a Divestiture Trustee is appointed, BSC must sign a trust agreement within 10 days of appointment.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Within 10 days after appointment of a Divestiture Trustee, Respondent shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on appointment of a Divestiture Trustee."
+  },
+  {
+   "clause": "X.E",
+   "summary": "If a Divestiture Trustee is appointed, BSC must give the trustee access and cooperation, pay the trustee's costs, indemnify the trustee, and select among approved acquirers within 5 days.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional on appointment of a Divestiture Trustee; groups X.E.3-6."
+  },
+  {
+   "clause": "XI.A(1)",
+   "summary": "BSC must email Commission staff the Acquisition Date within 5 days after it.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date no later than 5 days after the Acquisition Date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A(2)",
+   "summary": "BSC must submit the complete Divestiture Agreements to the Commission within 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Submit the complete Divestiture Agreements to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)",
+   "summary": "BSC must submit verified interim compliance reports 30 days after the Order is issued and every 90 days thereafter until it has fully complied with Paragraph IV.C.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall submit interim compliance reports 30 days after the Order is issued, and every 90 days thereafter until Respondent has fully complied with Paragraph IV.C.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "full compliance with Paragraph IV.C",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(2)",
+   "summary": "BSC must submit annual verified compliance reports one year after issuance and annually for the next 9 years, plus others on request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall submit annual compliance reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(4)",
+   "summary": "BSC must retain material written communications and non-privileged internal memoranda about meeting its obligations and give copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent shall retain all material written communications with each party identified in the compliance report and all non-privileged internal memoranda, reports, and recommendations",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "BSC must notify the Commission at least 30 days before any dissolution, acquisition, merger, or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days before the proposed change."
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request and 5 days' notice, BSC must let Commission representatives access facilities and records and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "upon written request and 5 days' notice to Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is the operative request/notice phrase; permission duty follows in the same sentence."
+  },
+  {
+   "clause": "XV",
+   "summary": "The Order terminates on September 18, 2029.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate September 18, 2029.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-09-18"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final Decision and Order issued 2019-09-18 (printed ISSUED date). Accompanying Order to Maintain Assets is not in this text. Appendices A-D, F redacted. Definitions-only paragraph I skipped. Several clauses (II.C, IV, VII.A, IX.C, X.E) group sub-items into one duty per guide rule 1; II.C 'as soon as practicable' has no fixed deadline (null). Duty durations for continuing duties default to the order termination date."
+ }
+}

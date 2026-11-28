@@ -1,0 +1,304 @@
+{
+ "order_id": "ftc-182-3201-environmental-safety-international-inc--raymond-carney",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Environmental Safety International, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/signed_order_-_rc_doc._no._8.pdf",
+ "source_sha256": "7d81bc4ea72d3f09e1ff287d28e59ba110889b64eabaa80a6f2006c697564801",
+ "source_doc_id": "b88240e4e6-stipulated-order-for-permanent-injunction-and-ci",
+ "text_path": "data/text/ftc/182-3201-environmental-safety-international-inc/b88240e4e6-stipulated-order-for-permanent-injunction-and-ci.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of New Jersey",
+ "docket_numbers": [
+  "2:21-cv-13350-MCA-LDW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2021-07-16",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-07-15",
+  "signing": null,
+  "filed": "2021-07-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RAYMOND CARNEY",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Raymond Carney is permanently barred from telemarketing, from calls about septic products or to numbers on the National Do Not Call Registry, from prerecorded calls, from calls to persons who asked not to be called, and from owning a business that does so.",
+   "category": "prohibition",
+   "who": "Defendant Raymond Carney",
+   "quote": "Engaging in, assisting others, or causing others to engage in Telemarketing, which includes, without limitation, using or providing others with access to automated dialing systems,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Judgment of $10,203,784.30 is entered against Raymond Carney as a civil penalty; he pays $15,000 to the Treasurer of the United States within 7 days of entry, and the remainder is suspended subject to the accuracy of his financial statements.",
+   "category": "payment",
+   "who": "Defendant Raymond Carney",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 15000,
+   "judgment_usd": 10203784.3,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Raymond Carney may not disclose, use, or benefit from customer information obtained before entry, except as a government agency or law requires.",
+   "category": "prohibition",
+   "who": "Defendant Raymond Carney",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security Number, other identifying information,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Raymond Carney must destroy customer information in all forms within 30 days after written direction from the Commission, unless an agency or law requires otherwise.",
+   "category": "affirmative_act",
+   "who": "Defendant Raymond Carney",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 7 days of entry, Raymond Carney submits a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendant Raymond Carney",
+   "quote": "Raymond Carney, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years after entry, Raymond Carney delivers the order to principals, managers, relevant staff, and telephone service providers of businesses he majority-owns or controls; current personnel within 7 days, others before they assume duties.",
+   "category": "notice",
+   "who": "Defendant Raymond Carney",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "V.C",
+   "summary": "From each person given a copy of the order, Raymond Carney obtains a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Defendant Raymond Carney",
+   "quote": "he must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30 days appears to run from delivery."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after entry, Raymond Carney submits a sworn compliance report with contact details, business descriptions, and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Defendant Raymond Carney",
+   "quote": "One year after entry of this Order, Raymond Carney must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after entry, Raymond Carney submits a sworn compliance notice within 14 days of any change in contact points, entity structure, name, residence, or business role.",
+   "category": "notice",
+   "who": "Defendant Raymond Carney",
+   "quote": "For 10 years after entry of this Order, Raymond Carney must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in a designated point of contact, entity structure, name, residence address, or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Raymond Carney notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against him.",
+   "category": "notice",
+   "who": "Defendant Raymond Carney",
+   "quote": "Raymond Carney must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against him within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "For 10 years after entry, Raymond Carney creates specified records (revenues, personnel, complaints, telephone call records, compliance, advertisements, invoices) and retains each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant Raymond Carney",
+   "quote": "Raymond Carney must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Raymond Carney submits additional sworn compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Defendant Raymond Carney",
+   "quote": "Raymond Carney must submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Raymond Carney permits representatives of the Commission and Plaintiff to interview any employee or affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Defendant Raymond Carney",
+   "quote": "Raymond Carney must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Defendant Raymond Carney; co-defendants Environmental Safety International, Inc., Joseph Carney and Sean Carney are covered by a separate order. Plaintiff is the United States acting on FTC authorization. Entry date from 'SO ORDERED this 15th day of July, 2021'. No sunset clause. The Section I ban is recorded as one prohibition sub-items A-E and provisos are not split."
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "order_id": "ftc-152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al--jay-wigdore",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Electronic Payment Solutions of America, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/342_-_wigdore_final_order.pdf",
+ "source_sha256": "bf27e5f8cb2ad3387ee6af557439c708f00a6cd7915393cdb120b2eb82f75ead",
+ "source_doc_id": "cc42823b9c-judgment-and-permanent-injunction-jay-wigdore",
+ "text_path": "data/text/ftc/152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al/cc42823b9c-judgment-and-permanent-injunction-jay-wigdore.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "CV-17-02535-PHX-SMM",
+  "2:17-cv-02535-SMM"
+ ],
+ "catalog_timeline_date": "2021-01-22",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-01-22",
+  "signing": "2021-01-22",
+  "filed": "2021-01-22"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Jay Wigdore",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Jay Wigdore is permanently banned from Payment Processing and from acting as an ISO or Sales Agent, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant is permanently restrained and enjoined from Payment Processing or acting as an ISO or Sales Agent, whether directly or through an intermediary.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Wigdore and those acting with him are permanently barred from Credit Card Laundering.",
+   "category": "prohibition",
+   "who": "Jay Wigdore",
+   "quote": "are permanently restrained and enjoined from Credit Card Laundering.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Wigdore is permanently banned from Telemarketing or assisting others to engage in Telemarketing, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant is permanently restrained and enjoined from Telemarketing or assisting others to engage in Telemarketing, whether directly or through an intermediary.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $462,925.20 is entered in favor of the Commission against Wigdore as equitable monetary relief; the judgment is suspended subject to his financial representations being truthful and complete.",
+   "category": "payment",
+   "who": "Jay Wigdore",
+   "quote": "is entered in favor of the Commission against the Settling Defendant as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 0,
+   "judgment_usd": 462925.2,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "IV.B suspends the whole judgment; suspension depends on the sworn financial statements listed in IV.C."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Wigdore is permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with Payment Processing or acting as an ISO or Sales Agent.",
+   "category": "prohibition",
+   "who": "Jay Wigdore",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Wigdore must destroy such customer information in all forms within 30 days after entry, except where a government agency requests it or law requires it be kept.",
+   "category": "affirmative_act",
+   "who": "Jay Wigdore",
+   "quote": "Failing to destroy such customer information in all forms in his possession, custody, or control within thirty (30) days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Wigdore must cooperate fully with the Commission, give truthful and complete information, and appear on 5 days written notice without subpoena.",
+   "category": "cooperation",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, Wigdore must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Jay Wigdore",
+   "quote": "Within 7 days of entry of this Order, Settling Defendant must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, Wigdore must deliver the Order to principals, officers, directors, managers, certain employees and agents, and successor entities of businesses he majority-owns or controls; current personnel within 7 days, others before starting.",
+   "category": "notice",
+   "who": "Jay Wigdore",
+   "quote": "For 5 years after entry of this Order, Settling Defendant, for any business that he, individually or collectively with any other defendant, is the majority owner or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Wigdore must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person he delivered the Order to.",
+   "category": "notice",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, Wigdore must submit a sworn compliance report with contact points, addresses, businesses, his involvement in them, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Jay Wigdore",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years after entry, Wigdore must submit a sworn compliance notice within 14 days of any change in contact point, name, residence, business role or entity structure.",
+   "category": "reporting",
+   "who": "Jay Wigdore",
+   "quote": "For 10 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, name, residence, business role or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Wigdore must notify the Commission within 14 days of filing of any bankruptcy or insolvency proceeding by or against him.",
+   "category": "notice",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry, Wigdore must create and retain, for 5 years each, accounting, personnel, complaint and Chargeback, compliance and advertising sample records for businesses he majority-owns or controls.",
+   "category": "recordkeeping",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, Wigdore must submit additional sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Jay Wigdore",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Wigdore must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Jay Wigdore",
+   "quote": "Settling Defendant must permit representatives of the Commission to interview any employee or other Person affiliated with Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judgment and permanent injunction against only Defendant Jay Wigdore in FTC v. Electronic Payment Solutions of America Inc., et al.; the companion order against Electronic Payment Solutions of America Inc. and Electronic Payment Services Inc. is a separate document. Judge McNamee's 'Dated this 22nd day of January, 2021' is printed. The whole $462,925.20 judgment is suspended (amount_usd 0) on the truthfulness of his financial representations. No sunset clause; prohibitions are permanent. VIII.B's lead-in says 'each Settling Defendant' although only one is defined. Suspension conditions (IV.C-E), the credit-report authorization (X.D) and the Commission's rights are not recorded as duties."
+ }
+}

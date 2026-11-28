@@ -1,0 +1,464 @@
+{
+ "order_id": "ftc-182-3184-kuuhuub-inc-et-al-us-v-recolor-oy",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Kuuhuub, Inc., et al., U.S. v. (Recolor Oy)",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/1823184recolororder.pdf",
+ "source_sha256": "72eed380099833e4a595b202edb13ba9c9d36720642bb7df23accacb9502aae1",
+ "source_doc_id": "0a5380c1c3-order-for-permanent-injunction-and-civil-penalty",
+ "text_path": "data/text/ftc/182-3184-kuuhuub-inc-et-al-us-v-recolor-oy/0a5380c1c3-order-for-permanent-injunction-and-civil-penalty.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:21-cv-01758-RDM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2021-07-22",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-07-21"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "KUUHUUB INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "KUU HUBB OY",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RECOLOR OY",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants, as operators of services directed to children or with actual knowledge of collecting children's information, are permanently enjoined from violating the COPPA Rule, including failing to give parents notice, obtain verifiable consent, delete data on request, or retain data longer than necessary.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from violating the Children's Online Privacy Protection Rule, 16 C.F.R. Part 312 (attached as Appendix A), including but not limited to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 30 days of entry, Defendants implement an in-app pop-up alert in the exact wording of Appendix B that each user must acknowledge, remaining in the app for 180 days from implementation or until acknowledged.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall implement an in-app pop-up alert, in the exact wording set forth in Appendix B to this Order and in an easily legible format consistent with the format set forth in Appendix B.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "initial implementation of the alert"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30-day deadline is stated in the lead-in to Section II; the 180-day period runs from initial implementation or until the user acknowledges the alert."
+  },
+  {
+   "clause": "II.B",
+   "summary": "In conjunction with the alert, Defendants publish a news feed post in the exact wording of Appendix C on the Recolor app news feed, and keep it there for 180 days from initial publication.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall, in conjunction with implementing the alert required by Subsection A above, publish a news feed post, in the exact wording set forth in Appendix C to this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "initial publication of the news feed post"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30-day deadline is stated in the lead-in to Section II."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 60 days of entry, Defendants delete all personal information in all forms associated with Covered App Users (children who created Recolor accounts on or before September 1, 2019), subject to the stated exceptions.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall, within 60 days of entry of this Order, Delete all Personal Information, in all forms, in their possession, custody, or control, that is associated with Covered App Users;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 60 days of entry, Defendants instruct any third party that received personal information collected from Covered App Users to delete it.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within 60 days of entry of this Order, Defendants must instruct any Third Party that has received from Defendants Personal Information Collected from Covered App Users to Delete",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants refund qualified Recolor subscribers who were under 13 when signing up and who request a refund within 9 months of entry, issuing or instructing the app store to issue the refund within 14 days of the request.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Within 14 days of receiving such notice, Defendants must, depending on the preference or functionality of the mobile application store",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a qualifying refund request notice"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Refund amounts are not stated; amount_usd is null. The 9-month request window is stated in IV.A."
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Judgment of $3,000,000 is entered jointly and severally as a civil penalty; Defendants pay $100,000 to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Pay One Hundred Thousand Dollars ($100,000) to the Treasurer of the United States within 7 days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 100000,
+   "judgment_usd": 3000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "The remainder of the judgment is suspended on timely completion of V.B.1 to V.B.3 and subject to the accuracy of the financial statements."
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "If within one year of entry Defendants sell or substantially divest from Recolor Oy, they remit all net proceeds to the Treasurer of the United States within 90 days of payment for the sale or divestiture.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "If, within one year of entry of this Order, Defendants sell Recolor Oy or substantially all of the assets of Recolor Oy, or otherwise substantially divest from Recolor Oy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "payment for the sale or divestiture"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": 3000000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Duty applies only if a sale or divestiture occurs within one year; amount depends on net proceeds as defined, so amount_usd is null. Quote is trimmed to one page; the remittance duty continues on the next page."
+  },
+  {
+   "clause": "V.B(3)",
+   "summary": "Within 120 days of any such sale or divestiture, Defendants give Plaintiff the closing documents and an accounting of the entire transaction, including the calculation of net proceeds.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within 120 days of a sale or divestiture under subparagraph 2, if any, Defendants shall provide Plaintiff a copy of the closing documents pertaining to",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "a sale or divestiture under subparagraph 2"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies only if a sale or divestiture occurs."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, each Defendant submits a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, each Defendant delivers the order to principals, managers, and relevant staff; current personnel within 7 days, others before they assume duties.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "From each person given a copy of the order, the Defendant obtains a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30 days appears to run from delivery."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Ninety days after entry, Defendants submit a sworn compliance report on deletion of personal information, including each third party's response to the deletion instruction.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Ninety days after entry of this Order, Defendants must submit a compliance report, sworn under penalty of perjury, describing in detail their compliance with the Section titled Injunction",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report with contact details, business descriptions, refund counts and amounts, privacy notices, consent methods, and a description of compliance with each Section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "For 10 years after entry, each Defendant submits a sworn compliance notice within 14 days of any change in its point of contact or the structure of an entity it owns or controls.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in a designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Each Defendant notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition; insolvency proceeding, or similar proceeding by or against such Defendant within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry, Defendants create specified records (revenues, personnel, complaints about children's data, compliance, forms and notices, advertisements) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text reads 'l O years' (OCR); quote below is kept short for that reason."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Defendant submits additional sworn compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants permit representatives of the Commission and Plaintiff to interview any employee or affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other Person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Federal court order in United States v. Kuuhuub Inc. et al. (COPPA). Plaintiff is the United States acting on FTC authorization. Binds all three defendants. The judge's 'SO ORDERED this ... day of ...' line is garbled in the source text, so entry is null and only the clerk's 'Filed 07/21/21' header date is recorded. A separate proposed copy of this order exists in the data folder and was not used. No sunset clause. The COPPA Rule (Appendix A) is not extracted. Judgment is suspended in part subject to V.B.1-V.B.3 and accurate financial statements."
+ }
+}

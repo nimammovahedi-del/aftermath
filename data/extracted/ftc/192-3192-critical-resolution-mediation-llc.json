@@ -1,0 +1,397 @@
+{
+ "order_id": "ftc-192-3192-critical-resolution-mediation-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Critical Resolution Mediation LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/1923192criticalresolutionmediationstipperminjunction.pdf",
+ "source_sha256": "e27cedc37e62f84e35bc047937b5def566625b9c8afc4e53b0c94e275aaa56cf",
+ "source_doc_id": "946abdccf1-stipulated-permanent-injunction-and-monetary-jud",
+ "text_path": "data/text/ftc/192-3192-critical-resolution-mediation-llc/946abdccf1-stipulated-permanent-injunction-and-monetary-jud.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Georgia, Atlanta Division",
+ "docket_numbers": [
+  "1:20-cv-3932-JPB"
+ ],
+ "catalog_timeline_date": "2021-09-27",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-08-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Critical Resolution Mediation LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "GA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Parliament Services LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "GA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Brian Charles McKenzie",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tracey Dottrice Warren",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from debt collection activities and from advertising, selling or buying consumer or commercial debt or consumer debt information.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants, whether directly or through any other Person, are permanently restrained and enjoined from: A. Participating in Debt Collection Activities; and B. Advertising, marketing, promoting, offering for sale, selling, or buying any Consumer or commercial Debt",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting legal obligations to pay, attorney affiliation, refund terms, or any material fact about a product or service.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained, and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication: A. That any Person has a legal obligation to pay Defendants;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "On written request from the Commission, Defendants must provide customer information needed to administer redress, in the form the Commission prescribes, within 14 days.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within fourteen (14) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants are barred from disclosing, using or benefitting from customer information obtained before entry of the order, subject to the stated proviso.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Defendants must destroy customer information in all forms within 30 days after written direction from the Commission, except where a government agency requests it or law requires retention.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within thirty (30) days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $3,010,123.65 is entered in favor of the Commission against Individual and Corporate Defendants, jointly and severally, as monetary relief; part is suspended under IV.F.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of THREE MILLION TEN THOUSAND ONE HUNDRED TWENTY-THREE DOLLARS AND SIXTY-FIVE CENTS ($3,010,123.65) is entered in favor of the Commission against Individual Defendants and Corporate Defendants, jointly and severally, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 3010123.65,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Remainder of judgment is suspended after the transfers in IV.B-E (IV.F); suspension can be lifted on a court finding of misstated financial representations (IV.I-J). Amount payable now is not stated beyond IV.B."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants are ordered to pay the Commission $266,258.95, which the Receiver has already recovered from Defendants' and Portfolio Management Group LLC's accounts.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission TWO HUNDRED SIXTY-SIX THOUSAND TWO HUNDRED FIFTY-EIGHT DOLLARS AND NINETY-FIVE CENTS ($266,258.95), which the Receiver has already recovered",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 266258.95,
+   "judgment_usd": 3010123.65,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Part of the IV.A judgment, not an additional sum."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Effective on entry, Defendants surrender to the Commission all control, title, dominion and interest in the assets of Portfolio Management Group LLC and other Receivership Entities.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "effective upon the entry of this Order, Defendants shall surrender to the Commission all control, title, dominion, and interest in the assets of Receivership Entity Portfolio Management Group LLC and any other Receivership Entities",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years, Individual Defendants (for businesses they own or control) and Corporate Defendants must deliver a copy of the order to principals, officers, managers, relevant employees and agents; current personnel within 7 days, others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Individual Defendants and Corporate Defendants",
+   "quote": "For twenty (20) years after entry of this Order, each Individual Defendant for any business that such Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly, and each Corporate Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; for all others delivery must occur before they assume their responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendants must obtain a signed and dated acknowledgment of receipt of the order from each person to whom they delivered a copy, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, business details, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years, each Defendant must submit a sworn compliance notice within 14 days of any change in points of contact or in the structure of a Corporate Defendant or related entity; Individual Defendants also report name, residence and role changes.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For twenty (20) years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 20 years Defendants must create, and retain each record for 5 years, accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for twenty (20) years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Each Defendant must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Court header 'Filed 08/10/21'; the page where a judge's signature would appear is blank in the text, so entry date left null and is_proposed_or_unsigned false because catalog marks it entered. Defendants named as Warren/Tracy variously. Financial-institution transfer duties (IV.C, IV.E), receivership (V) and Commission-rights clauses (IX.C-D) omitted as not duties of Defendants."
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "order_id": "ftc-1810162-axon-enterprise-safariland-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Axon Enterprise and Safariland, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/181_0162_d9389_safariland_decision_and_order.pdf",
+ "source_sha256": "9e0a23c47c90a3d1cbe078c69f9e0e58e0bd8bb0fc9f92a6f5f5183e8e91b702",
+ "source_doc_id": "0800ac9e3a-decision-and-order",
+ "text_path": "data/text/ftc/1810162-axon-enterprise-safariland-matter/0800ac9e3a-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9389"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2020-06-16",
+ "anchor_dates": {
+  "issuance": "2020-06-11",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2030-06-11",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 11, 2030."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Safariland, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "13386 International Parkway, Jacksonville, Florida 32218",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Safariland, having rescinded the Prohibited Provisions, must not modify the Operative Amendments or enter any agreement with Axon that incorporates the language or substance of the Prohibited Provisions.",
+   "category": "prohibition",
+   "who": "Respondent Safariland",
+   "quote": "Respondent Safariland, having rescinded the Prohibited Provisions through execution of the Operative Amendments, shall not, directly or indirectly, modify the Operative Amendments",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2030-06-11"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Without the Commission's prior approval, not enter into, enforce or solicit any agreement with Axon made after issuance that prohibits or restricts competition between Safariland and Axon, such as employee hiring, supply, acquisitions or customer solicitation.",
+   "category": "prohibition",
+   "who": "Respondent Safariland",
+   "quote": "Respondent Safariland shall not, without the prior approval of the Commission, enter into, enforce, or solicit any agreement or understanding, whether written or oral, expressed or implied, entered into with Axon after the date this Order is issued",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until final determination of the Axon litigation, authenticate, at Complaint Counsel's request, documents and data Safariland has produced or produces to the Commission.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "At the request of Complaint Counsel, authenticate any documents and/or data that Respondent Safariland produces or has produced to the Commission;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "At Complaint Counsel's request, make Safariland representatives available on reasonable notice for interviews with Commission staff.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "At the request of Complaint Counsel, make representatives of Safariland available, upon reasonable notice, for in-person or telephone interviews with Commission staff;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Agree to service of process of subpoenas issued by Complaint Counsel under Commission Rule 3.34.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "Agree to service of process of subpoenas issued by Complaint Counsel under Rule 3.34 of the Commission Rules of Practice;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Respond to outstanding discovery requests from Complaint Counsel without objecting on the basis that Safariland is not a party to the litigation.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "Respond to any outstanding discovery requests issued by Complaint Counsel and not object on the basis that Respondent Safariland is not a party to the litigation",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Make available at least 3 Safariland officers, directors, agents, employees or designated corporate representatives selected by Complaint Counsel for deposition at a mutually agreed date, time and location.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "Make available at least 3 Safariland officers, directors, agents, or employees, or corporate representatives (designated under Rule 3.33(c)(1) of the Commission Rules of Practice) selected by Complaint Counsel for deposition",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F",
+   "summary": "Make Safariland deponents available to give hearing testimony if requested by Complaint Counsel.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "Make available Safariland deponents to provide hearing testimony if requested to do so by Complaint Counsel;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.G",
+   "summary": "Provide Complaint Counsel the best available contact information for the former Safariland employees on Confidential Exhibit B and, on request, any other former employees.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "Provide to Complaint Counsel the best available contact information (current addresses, phone numbers, and email addresses) for the former Safariland employees identified on Confidential Exhibit B attached",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.H",
+   "summary": "Not withhold information, testimony or documents on the basis of a joint defense or common interest agreement when responding to discovery or testimony sought by Complaint Counsel after issuance.",
+   "category": "prohibition",
+   "who": "Respondent Safariland",
+   "quote": "Not withhold information, testimony or documents based on a joint defense agreement or common interest basis when responding to discovery or testimony sought by Complaint Counsel after this Order is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "final determination of the litigation with Axon in Docket 9389, including any appeals",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "For 5 years from issuance, include in an Antitrust Compliance Program the designation of an officer or director to supervise it personally and answer questions from officers and directors.",
+   "category": "affirmative_act",
+   "who": "Respondent Safariland",
+   "quote": "Designation of an officer or director to supervise personally the design, maintenance, and operation of the program, and to be available on an ongoing basis to respond to any questions",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "V lead-in: for 5 years from the date the Order is issued, include the listed elements in the Antitrust Compliance Program. Clauses V.A to V.D are separate elements."
+  },
+  {
+   "clause": "V.B.1",
+   "summary": "Distribute a copy of the Order to all officers and directors within 30 days after the Order is issued.",
+   "category": "notice",
+   "who": "Respondent Safariland",
+   "quote": "Distribution of a copy of this Order to all officers and directors: 1. Within thirty (30) days after the Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B.2",
+   "summary": "Annually, within 30 days of the anniversary of the Order Date until the Order terminates, distribute a copy of the Order to all officers and directors.",
+   "category": "notice",
+   "who": "Respondent Safariland",
+   "quote": "Annually within thirty (30) days of the anniversary of the Order Date until the Order terminates",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Text says until the Order terminates (June 11, 2030) while the compliance program lead-in says 5 years from issuance; 'Order Date' is not defined. Deadline modeled as 30 days of each anniversary of issuance."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Provide annual training to Safariland's officers and directors on its obligations under Paragraphs II, III and V of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent Safariland",
+   "quote": "Annual training on the requirements of its obligations under Paragraphs II, III, and V of this Order for Respondent Safariland’s officers and directors",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Retain documents and records sufficient to record Safariland's compliance with Paragraphs II, III and V of the Order.",
+   "category": "recordkeeping",
+   "who": "Respondent Safariland",
+   "quote": "Retention of documents and records sufficient to record Respondent’s compliance with its obligations under Paragraphs II, III, and V of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "File verified compliance reports: an interim report 30 days after issuance, annual reports one year after issuance and annually for the next 4 years, and additional reports on request.",
+   "category": "reporting",
+   "who": "Respondent Safariland",
+   "quote": "Respondent Safariland shall submit an interim compliance report 30 days after the Order is issued; annual compliance reports one year after the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Interim report due 30 days after issuance; annual reports begin one year after issuance and continue annually for the next 4 years."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Retain all material written communications with parties identified in compliance reports and non-privileged internal memoranda on fulfilling Order obligations, and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent Safariland",
+   "quote": "Respondent Safariland shall retain all material written communications with each party identified in the compliance report and all non-privileged internal memoranda, reports, and recommendations",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of Safariland, LLC, or any other change that may affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondent Safariland",
+   "quote": "Respondent Safariland shall notify the Commission at least 30 days prior to: A. The dissolution of Safariland, LLC;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "dissolution, acquisition, merger, consolidation or other change in Respondent Safariland"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is 30 days before the change."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Upon written request and 5 days' notice, permit Commission representatives access to facilities and records and to interview officers, directors or employees, to determine or secure compliance.",
+   "category": "cooperation",
+   "who": "Respondent Safariland",
+   "quote": "upon written request and 5 days’ notice to Respondent Safariland, made to its principal place of business as identified in this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The Order terminates on June 11, 2030.",
+   "category": "term",
+   "who": "Respondent Safariland",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 11, 2030.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2030-06-11"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Decision and Order binds only Respondent Safariland, LLC; Axon Enterprise, Inc. is named in the caption and continues in Docket 9389 and is not covered by this order. Issued June 11, 2020 (printed). Paragraph III lists four sub-items and ends with a trailing comma in the source. Paragraph IX (Purpose) and definitions skipped."
+ }
+}
