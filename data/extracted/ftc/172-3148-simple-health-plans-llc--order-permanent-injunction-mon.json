@@ -1,0 +1,509 @@
+{
+ "order_id": "ftc-172-3148-simple-health-plans-llc--order-permanent-injunction-mon",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Simple Health Plans LLC",
+ "catalog_timeline_date": "2024-02-09",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/SimpleHealthPermanentInjunction.pdf",
+ "source_sha256": "82d003ef7ec2b2ec3390b832a726bb9d6fa209f544a0614f8779324b4bccdf57",
+ "source_doc_id": "9eeb5dbc26-order-for-permanent-injunction-and-monetary-reli",
+ "text_path": "data/text/ftc/172-3148-simple-health-plans-llc/9eeb5dbc26-order-for-permanent-injunction-and-monetary-reli.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "18-cv-62593-GAYLES"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-02-08",
+  "signing": "2024-02-08",
+  "filed": "2024-02-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Simple Health Plans LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Health Benefits One LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Health Center Management LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Innovative Customer Care LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Simple Insurance Leads LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Senior Benefits One LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Steven J. Dorfman",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Litigating Defendants are permanently barred from advertising, marketing, promoting, offering or selling any Healthcare-Related Products, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Litigating Defendants",
+   "quote": "permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the advertising, marketing, promoting, offering for sale, or selling, of any Healthcare-Related Products.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Litigating Defendants are permanently barred from participating in Telemarketing, or owning, controlling, managing or sharing revenue in a company that does.",
+   "category": "prohibition",
+   "who": "Litigating Defendants",
+   "quote": "permanently restrained and enjoined, whether acting directly or through an intermediary, from: A. Participating in Telemarketing, including by consulting, brokering, planning, or advising;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Litigating Defendants and those in active concert with them are permanently barred from misrepresenting material aspects of any good or service when promoting or selling it.",
+   "category": "prohibition",
+   "who": "Litigating Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $195,466,443 is entered jointly and severally as equitable monetary relief; Litigating Defendants must pay it to the Commission immediately upon entry.",
+   "category": "payment",
+   "who": "Litigating Defendants",
+   "quote": "Litigating Defendants are ordered to pay the Commission this amount immediately upon entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 195466443,
+   "judgment_usd": 195466443,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "The Receiver must liquidate assets transferred to the Receiver and, after Court-approved expenses, pay the proceeds to the Commission.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver shall liquidate all assets transferred to the Receiver pursuant to this Order. After payment to the Receiver of any expenses approved by the Court, all proceeds from the liquidation of those assets shall be paid to the Commission.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty of the court-appointed Receiver, not a defendant; recorded because it carries out the monetary judgment. Same sum as IV.A, no separate amount."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Any entity, person or financial institution holding Litigating Defendants' assets must transfer them to the Commission or Receiver within seven days of receiving notice of the order.",
+   "category": "affirmative_act",
+   "who": "Any person or institution holding assets",
+   "quote": "must transfer those assets to the Commission or Receiver, in accordance with instructions provided by a representative of the Commission, within seven days of receiving notice of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "receiving notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Binds third-party asset holders after notice."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Defendant Dorfman must assist in transferring frozen assets and sign any needed transfer documents within three days of a request from the Commission or Receiver.",
+   "category": "affirmative_act",
+   "who": "Defendant Dorfman",
+   "quote": "Defendant Dorfman shall execute such documents within three (3) days of a request from a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "a request from a representative of the Commission or the Receiver"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Litigating Defendants may not charge or sell rights to charge consumers for previously sold Healthcare-Related Products unless the consumer affirmatively consented through the Receiver's notice process; interim charges are escrowed.",
+   "category": "prohibition",
+   "who": "Litigating Defendants",
+   "quote": "unless the consumer has affirmatively consented to such charges pursuant to a notice process undertaken or directed by the Receiver.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Litigating Defendants must give the Commission customer information it requests in writing for redress administration, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Litigating Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Litigating Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Litigating Defendants may not disclose, use or benefit from customer information obtained before the order in connection with Healthcare-Related Products.",
+   "category": "prohibition",
+   "who": "Litigating Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Litigating Defendants must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Litigating Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The Receiver must wind down the Receivership Defendants, take custody of assets, notify enrolled consumers, liquidate, report, and distribute remaining assets to the Commission within 120 days after entry, extendable by the Court.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "The Receiver is directed and authorized to accomplish the following within 120 days after entry of this Order, but any party or the Receiver may request that the Court extend the Receiver\u2019s term for good cause:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty of the Receiver, not a defendant."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Litigating Defendant must submit to the Commission a sworn acknowledgment of receipt of the order within seven days of entry.",
+   "category": "notice",
+   "who": "Litigating Defendants",
+   "quote": "Each Litigating Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For five years, each Litigating Defendant must deliver a copy of the order to principals, managers, and relevant employees and agents of businesses it controls; within seven days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Litigating Defendants",
+   "quote": "For five (5) years after entry of this Order, each Litigating Defendant, for any business that such Defendant, individually or collectively with any other Defendant, is the majority owner or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Litigating Defendants must obtain a signed and dated acknowledgment of receipt from each person who received the order, within 30 days.",
+   "category": "notice",
+   "who": "Litigating Defendants",
+   "quote": "From each individual or entity to which a Litigating Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Sixty days after entry, Litigating Defendants must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments; Dorfman has additional disclosures.",
+   "category": "reporting",
+   "who": "Litigating Defendants",
+   "quote": "Sixty (60) days after entry of this Order, Litigating Defendants must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years, Defendant Dorfman must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence, or business role.",
+   "category": "notice",
+   "who": "Defendant Dorfman",
+   "quote": "For 20 years after entry of this Order, Defendant Dorfman must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the listed matters"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant Dorfman must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of its filing.",
+   "category": "notice",
+   "who": "Defendant Dorfman",
+   "quote": "Defendant Dorfman must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant Dorfman within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 20 years, Litigating Defendants must create and retain accounting, personnel, complaint, compliance and advertising records, each kept for five years.",
+   "category": "recordkeeping",
+   "who": "Litigating Defendants",
+   "quote": "Litigating Defendants must create certain records for 20 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, each Litigating Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Litigating Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Litigating Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Litigating Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Litigating Defendants",
+   "quote": "Litigating Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only the Litigating Defendants (Dorfman and six corporate defendants); caption also names defendant Candida L. Girouard, who is not covered. Judge's 'DONE AND ORDERED ... 8th day of February, 2024' printed. Order has no sunset; prohibitions permanent. Receiver and third-party asset-holder duties included as written. Compliance report IX.A continues with Dorfman-specific items."
+ }
+}

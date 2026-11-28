@@ -1,0 +1,283 @@
+{
+ "order_id": "ftc-2023173-walmart-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Walmart, U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Walmart%20Order.pdf",
+ "source_sha256": "7a0a4ba27c8a6563c3284f3a87b167c464ccdf5f5bd42062c2125e6d1116d051",
+ "source_doc_id": "9ab7290803-stipulated-order-and-judgment-for-civil-penaltie",
+ "text_path": "data/text/ftc/2023173-walmart-us-v/9ab7290803-stipulated-order-and-judgment-for-civil-penaltie.txt",
+ "catalog_timeline_date": "2022-04-08",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:22-cv-00965"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-04-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "WALMART INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant may not represent that Covered Products are made of bamboo or have environmental benefits from bamboo unless non-misleading and backed by competent and reliable scientific evidence.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from making any representation, expressly or by implication, that such product: A. is made of bamboo or bamboo fiber",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction, no sunset; no order date printed in the text."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant is enjoined from violating the Textile Act and Textile Rules in labeling, advertising and selling Covered Products (items A through I), subject to the stated guaranty provisos.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from: A. Selling, offering for sale, or advertising in commerce any Covered Product that is falsely or deceptively stamped, tagged, labeled, invoiced",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction."
+  },
+  {
+   "clause": "III.A-III.B",
+   "summary": "Defendant pays $3,000,000 to the Treasurer of the United States within 7 days of entry by electronic transfer.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 3000000,
+   "judgment_usd": 3000000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Judgment of $3,000,000 civil penalty entered under III.A; recorded once here."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendant submits a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years, Defendant delivers a copy of the Order to principals, managers and related personnel, within 7 days for current personnel and before others assume duties.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For 5 years after entry of this Order, Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendant obtains a signed and dated acknowledgment of the Order within 30 days from each recipient of a copy.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery of the Order to each recipient (reading of the text)."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, Defendant submits a sworn compliance report covering contacts, businesses, activities, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years, Defendant submits a sworn compliance notice within 14 days of any change in points of contact or in corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Defendant notifies the Commission of any bankruptcy or insolvency filing by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "For 10 years, Defendant creates and retains for 5 years accounting, personnel, compliance and sample advertising records for Covered Products.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request, Defendant submits further sworn reports, appears for depositions and produces documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendant permits Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the [...] Commission and Plaintiff to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text shows judge signature line with date blank and a stray '8 April'; page header shows Filed 04/08/22, so filed is recorded and entry left null. Treated as entered order (not proposed) because clerk filing stamp is present, but no judge signature date is printed. No sunset clause."
+ }
+}

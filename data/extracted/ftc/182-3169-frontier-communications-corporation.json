@@ -1,0 +1,517 @@
+{
+ "order_id": "ftc-182-3169-frontier-communications-corporation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Frontier Communications Corporation",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Stipulation%20for%20Entry%20of%20Permanent%20Injunction%20%26%20Monetary%20Judgment.pdf",
+ "source_sha256": "8012d557b7fdf6e810860ee48af3bba26846507eb0cd5448de0f4996fbba366e",
+ "source_doc_id": "9a495d27e3-stipulation-as-to-entry-of-order-for-permanent-i",
+ "text_path": "data/text/ftc/182-3169-frontier-communications-corporation/9a495d27e3-stipulation-as-to-entry-of-order-for-permanent-i.txt",
+ "catalog_timeline_date": "2022-05-05",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "2:21-cv-4155 RGK-MAA"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-05-05"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Frontier Communications Corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Frontier Communications Parent, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Frontier Communications Intermediate, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Frontier Communications Holdings, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not advertise DSL Internet speeds without required disclosures, misrepresent speed or performance, or omit material restrictions on speed.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is lead-in; sub-items A through D list the barred practices."
+  },
+  {
+   "clause": "II",
+   "summary": "Beginning 60 days after entry, Defendants may not subscribe, provision, or bill new customers for Advertised Speed plans except as the section permits, and must follow speed-complaint notice steps before billing existing customers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "IT IS ORDERED that, beginning 60 days after entry of this Order, Defendants, Defendants\u2019 officers, agents, and employees, and all other persons in active concert or participation with any of them,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Prohibition begins 60 days after entry; no stated end."
+  },
+  {
+   "clause": "III.A",
+   "summary": "By the later of 60 days after entry or October 31, 2022, Defendants clearly disclose to new customers, at or before sale, the maximum Advertised Speed and the likely speed range for their address.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Clearly and Conspicuously disclose, to all New Customers, at or before the point of sale or change in Internet Service Plan with an Advertised Speed:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order says not later than 60 days after entry, or by October 31, 2022, whichever is later; the fixed date is in the text but the clock is recorded as 60 days from entry."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 10 business days of installation, or of the Section III effective date, Defendants send new customers provisioned below maximum speed a notice offering to continue, change plan, or cancel without fees.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 10 business days of the time Internet service with an Advertised Speed is installed, whether by a technician, self-installation, or another method",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "installation of Internet service with an Advertised Speed, or the effective date of Section III"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Alternatively 10 business days after the Section III effective date."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 90 days of entry or by October 31, 2022 (later), Defendants send existing customers provisioned below maximum Advertised Speed a notice offering to continue, change plan, or cancel without fees.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall, for Existing Customers for whom the Provisioned Speed is less than the maximum Advertised Speed, issue a notice in the form shown in Attachment B",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline for identifying customers is stated in the lead-in of Section IV: within 90 days after entry or by October 31, 2022, whichever is later."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 90 days of entry or by October 31, 2022 (later), Defendants send existing customers whose provisioned speed cannot be readily determined a notice in the Attachment C form with plan options.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall, for Existing Customers for whom the Provisioned Speed cannot be readily ascertained based on limitations in Frontier\u2019s facilities or system capabilities",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline from lead-in of Section IV; the quote omits the clause's trailing words to stay on one page."
+  },
+  {
+   "clause": "V.A",
+   "summary": "For customers served by DSLAMs with 90% or greater average peak utilization over any 3-month period, Defendants send a speed notice within 60 days of the end of that period.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "to those Customers within 60 days of the end of the 3-month period, informing them of: (1) the speed at which they are provisioned; (2) the range of Internet",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the 3-month period of 90% or greater average peak DSLAM utilization"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Section V is introduced with a lead-in of within 90 days after entry or by October 31, 2022, whichever is later."
+  },
+  {
+   "clause": "V.B",
+   "summary": "When a customer complains that speed is slower than the Advertised Speed, Defendants respond either by initiating a review or by sending an Attachment D notice offering plan options.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "respond to the Customer by, at Defendants\u2019 option: (a) initiating a review to respond to the Customer\u2019s",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Alternatives (a) review then notice, or (b) notice."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Defendants pay $8,573,570 to the People of California (via Riverside County District Attorney's Office) within 30 days of entry, for investigation and litigation costs.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay eight million five hundred seventy-three thousand five hundred seventy dollars ($8,573,570) to the PEOPLE",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Riverside County District Attorney's Office",
+   "amount_usd": 8573570,
+   "judgment_usd": 8573570,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Section VI applies between Defendants and Plaintiff California only."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Defendants pay an additional $250,000 to the People of California within 30 days of entry, for distribution to consumers the People choose.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are also ordered to pay an additional two hundred and fifty thousand dollars ($250,000) to the PEOPLE within 30 days of the date of the entry",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Riverside County District Attorney's Office",
+   "amount_usd": 250000,
+   "judgment_usd": 250000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Section VI applies between Defendants and Plaintiff California only. Separate sum from VI.A."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Defendants or their affiliates deploy fiber-to-the-premises to 60,000 residential locations in their California territory over the four years following entry.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants and/or Defendants\u2019 subsidiaries or affiliates must deploy FTTP to 60,000 residential locations in their California service territory over the four years",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 4,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "California-only section. VI.E (reasonable best efforts about 15,000 locations a year) and VI.G (410,000 total locations) relate to this commitment."
+  },
+  {
+   "clause": "VI.H",
+   "summary": "From 12 to 36 months after entry, Defendants credit half the monthly internet charge to California customers provisioned below stated speed thresholds, in each such month.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall credit one half the monthly internet charges to individual California customers for all months in which",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 36,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Credits run beginning 12 months and concluding 36 months after entry; California-only section."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order to the Commission and California within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission and to California an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and California",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years, each Defendant delivers a copy of the Order to principals, managers and related agents, within 7 days for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline is for current personnel."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant obtains, within 30 days, a signed and dated acknowledgment of receipt from each person who was given the Order.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each recipient (reading of the text)."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report to the Commission and California covering contacts, businesses, activities, compliance and acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and California",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 7 years, each Defendant submits a sworn compliance notice within 14 days of any change in point of contact or in corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 7 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and California",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant notifies the Commission and California of any bankruptcy or similar filing by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission and to California notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and California",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "One year after entry and for 7 years thereafter, Defendants prepare an annual state-by-state performance report on plans, customers, notices and fiber deployment, and submit it within 14 days of completion.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order and for 7 years thereafter, Defendants must prepare an annual performance report that sets forth the following information for",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "completion of each annual performance report"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration is one year plus 7 years after entry (8 years) by reading of the text."
+  },
+  {
+   "clause": "IX",
+   "summary": "For 7 years, Defendants create and retain for 5 years accounting, personnel, complaint, compliance, advertising and speed-assessment records for Internet Service Plans.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 7 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request, Defendants submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or California, Defendants must: submit additional compliance reports or",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or California"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and California",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants permit Commission and California representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission and California to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document is the parties' Stipulation as to Entry of Order (Document 97, filed 05/05/22) with the proposed order embedded; no judge's signature or entry date is printed, so treated as proposed or unsigned. Frontier Communications Corporation dissolved about April 30, 2021 (footnote). Section VI (monetary and fiber terms) binds only as between Defendants and Plaintiff California. No sunset clause. Several deadlines are 'later of N days after entry or October 31, 2022'; recorded as N days from entry."
+ }
+}

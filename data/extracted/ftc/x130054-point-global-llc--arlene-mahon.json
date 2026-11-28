@@ -1,0 +1,323 @@
+{
+ "order_id": "ftc-x130054-point-global-llc--arlene-mahon",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "On Point Global LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/OnPointGlobalArleneMahonOrder2.pdf",
+ "source_sha256": "0a00d508e43e575e4b42b440ddf9f862b2161f8e7b67a77db782d161623dcedc",
+ "source_doc_id": "073b374ff1-stipulated-order-for-permanent-injunction-agains",
+ "text_path": "data/text/ftc/x130054-point-global-llc/073b374ff1-stipulated-order-for-permanent-injunction-agains.txt",
+ "catalog_timeline_date": "2022-04-07",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "19-CV-25046",
+  "1:19-cv-25046-RNS"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-10-18"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Arlene Mahon",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Arlene Mahon must not disclose or use information obtained from a customer without the customer's Express Verifiable Authorization for that disclosure or use.",
+   "category": "prohibition",
+   "who": "Arlene Mahon",
+   "quote": "are permanently restrained and enjoined from disclosing or using information obtained from a customer without that customer\u2019s Express Verifiable Authorization for such disclosure or use.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Arlene Mahon must not misrepresent that consumers can complete government transactions on Defendants' websites, will receive government services, or can do so faster or more accurately than through the government, or misrepresent other material facts.",
+   "category": "prohibition",
+   "who": "Arlene Mahon",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Arlene Mahon must not disclose, use or benefit from customer information obtained before entry in connection with websites offering assistance with government services.",
+   "category": "prohibition",
+   "who": "Arlene Mahon",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Arlene Mahon must destroy that customer information within 30 days after written direction from the Commission, except where a government agency or law requires or permits retention.",
+   "category": "affirmative_act",
+   "who": "Arlene Mahon",
+   "quote": "custody, or control within 30 days after receipt of written direction to do so from a representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clause begins at the end of page 6 ('failing to destroy such customer information in all forms in their possession,'); quote kept on page 7."
+  },
+  {
+   "clause": "IV",
+   "summary": "Arlene Mahon must fully cooperate with the Commission, provide truthful information and testimony, and appear for interviews, discovery and proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Arlene Mahon",
+   "quote": "Arlene Mahon must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 7 days of entry, Arlene Mahon must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Arlene Mahon",
+   "quote": "Arlene Mahon, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years after entry, Arlene Mahon must deliver a copy of the Order to principals, managers, relevant personnel and agents of businesses she controls; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Arlene Mahon",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Arlene Mahon must obtain, within 30 days, a signed and dated acknowledgment of receipt from each person to whom she delivered the Order.",
+   "category": "notice",
+   "who": "Arlene Mahon",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after entry, Arlene Mahon must submit a sworn compliance report with points of contact, businesses, activities, addresses, her role in each business, and compliance with each Section.",
+   "category": "reporting",
+   "who": "Arlene Mahon",
+   "quote": "One year after entry of this Order, Arlene Mahon must submit a compliance report,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years after entry, Arlene Mahon must submit a sworn compliance notice within 14 days of any change in her point of contact, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Arlene Mahon",
+   "quote": "For 20 years after entry of this Order, Arlene Mahon must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Arlene Mahon must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against her.",
+   "category": "notice",
+   "who": "Arlene Mahon",
+   "quote": "Arlene Mahon must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against her within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Arlene Mahon must create specified records for 20 years after entry and retain each for 5 years: accounting, personnel, complaints, compliance records, and copies of advertisements, websites and marketing material.",
+   "category": "recordkeeping",
+   "who": "Arlene Mahon",
+   "quote": "Arlene Mahon must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request from the Commission, Arlene Mahon must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Arlene Mahon",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Arlene Mahon must:  submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Arlene Mahon must permit Commission representatives to interview any employee or other person affiliated with her who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Arlene Mahon",
+   "quote": "Arlene Mahon must permit representatives of the Commission to interview any employee or other person affiliated with her who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only Defendant Arlene Mahon; the other Individual and Corporate Defendants in FTC v. On Point Global LLC are not bound by this order. The copy is the docketed stipulated order (Document 540, entered on docket 10/18/2021) but the judge's 'SO ORDERED this day of , 2021' line is blank, so no entry date is shown and it is marked unsigned. No sunset clause; no money provision."
+ }
+}

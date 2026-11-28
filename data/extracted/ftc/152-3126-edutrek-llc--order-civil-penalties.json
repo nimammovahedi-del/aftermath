@@ -1,0 +1,95 @@
+{
+ "order_id": "ftc-152-3126-edutrek-llc--order-civil-penalties",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "EduTrek, LLC",
+ "catalog_timeline_date": "2024-01-31",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/0314-Final-Order-Entering-Civil-Penalties-%28002%29.pdf",
+ "source_sha256": "4fddd07bbdf348391f6ec3a55a03bcf949479478e3581ef0af66f48ddc1621fd",
+ "source_doc_id": "cc284dcb59-order-for-civil-penalties",
+ "text_path": "data/text/ftc/152-3126-edutrek-llc/cc284dcb59-order-for-civil-penalties.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of Illinois, Eastern Division",
+ "docket_numbers": [
+  "1:19-cv-01984"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-01-23",
+  "signing": null,
+  "filed": "2024-01-23"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Day Pacer LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Edutrek L.L.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Raymond Fitzgerald",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ian Fitzgerald",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "estate of David Cumming",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B",
+   "summary": "Defendants must pay $28,681,863.88 to the Commission by electronic fund transfer within 60 days of entry of the order; judgment is entered jointly and severally as a civil penalty.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission $28,681,863.88. Such payment must be made within 60 days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 28681863.88,
+   "judgment_usd": 28681863.88,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Clause I.A enters the same judgment; recorded once."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order for civil penalties only; supplements a separate Injunctive Order (Dkt. 293) not in this document. Submissions clause II and retention of jurisdiction are not separate duties. Judge's dated Enter line printed January 23, 2024."
+ }
+}

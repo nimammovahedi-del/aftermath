@@ -1,0 +1,411 @@
+{
+ "order_id": "ftc-202-3089-inmate-magazine-service-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Inmate Magazine Service, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/doc_34_321cv294_stipulated_order_signed_by_judge.pdf",
+ "source_sha256": "e039ea964dec54cff4e942ca560c724b1104ecba188ad8cd6803461e51fea94a",
+ "source_doc_id": "4954595bf3-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/202-3089-inmate-magazine-service-inc/4954595bf3-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2021-09-28",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Florida, Pensacola Division",
+ "docket_numbers": [
+  "Case No. 3:21-CV-294-TKW-HTC",
+  "3:21-cv-00294-TKW-HTC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-09-07"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Roy Snowden",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Snowden is permanently barred from advertising, marketing, promoting or offering for sale any magazine subscriptions, or assisting in doing so.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "is permanently restrained and enjoined from advertising, marketing, promoting, or offering for sale, or assisting in the advertising, marketing, promoting, or offering for sale, of any magazine",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In selling goods ordered by mail, internet or telephone, Snowden and those in concert are permanently barred from representing shipment times without a reasonable basis, and from failing to offer buyers the option to consent to delay or cancel with a prompt refund, or to cancel and refund as required.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Failing to provide buyers with the Option either to consent to the delay in Shipping or to cancel the order and receive a Prompt Refund",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Section II.A to II.E lists related shipping-delay and refund prohibitions; recorded as one obligation per guide rule 1."
+  },
+  {
+   "clause": "IV",
+   "summary": "In selling goods ordered by mail, internet or telephone, Snowden and those in concert are permanently barred from misrepresenting delivery, delivery time, goods delivered, refund policy or other material facts.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from, or assisting others in, expressly or by implication, misrepresenting",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $2,200,000.00 is entered in favor of the Plaintiffs against Snowden, jointly and severally with the other named defendants to the extent judgment is entered against them; partially suspended.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of TWO MILLION AND TWO HUNDRED [...] THOUSAND DOLLARS AND ZERO CENTS ($2,200,000.00) is entered in favor of the Plaintiffs against Settling Defendant as monetary relief",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 2200000.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break and is cut by it; verified by checker. Amount payable now is not stated; assets in V.B and V.C are applied to the judgment."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Wells Fargo Bank, N.A. and Hancock Whitney Bank must turn over the listed accounts to the Receiver within 10 days of receiving notice of the Order.",
+   "category": "affirmative_act",
+   "who": "Wells Fargo Bank, N.A.; Hancock Whitney Bank",
+   "quote": "within ten (10) days of receiving notice of this Stipulated Order by any means, the entities listed below shall",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receiving notice of this Stipulated Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Binds third-party financial institutions, not Snowden."
+  },
+  {
+   "clause": "V.E-F",
+   "summary": "If the Court finds on the Plaintiffs' motion that Snowden misstated or omitted a material fact in his financial attestations, the suspension is lifted and the full judgment, less payments, becomes due with interest.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "The suspension of the judgment will be lifted as to Settling Defendant if, upon motion by Plaintiffs, the Court finds that Settling Defendant failed to disclose",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 2200000.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Conditional consequence stated in the order."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Snowden must provide customer information needed to administer redress, and requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "requests in writing any information related to redress, Settling Defendant must",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of Plaintiffs for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Snowden is barred from disclosing, using or benefitting from customer information obtained before entry in connection with sale of magazine subscriptions.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Snowden must destroy such customer information within 30 days after entry of the Order.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Snowden must fully cooperate with the Plaintiffs, the Receiver and related investigations, give truthful information and testimony, and appear on 5 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must fully cooperate with representatives of Plaintiffs in this case, with the Receiver",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written notice from a Plaintiff representative to appear"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Snowden must submit to Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 15 years, Snowden must deliver the Order to principals, officers, directors, managers and managerial personnel and agents; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 15 years after entry of this Order, Settling Defendant must deliver a",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Snowden must obtain a signed and dated acknowledgment of receipt of the Order from each person given a copy, within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor read as delivery of the Order copy."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, Snowden must submit a sworn compliance report covering contacts, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 15 years, Snowden must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence or business role.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "For 15 years after entry of this Order, Settling Defendant must submit a",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC and Florida Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Snowden must notify Plaintiffs of any bankruptcy or insolvency filing by or against him within 14 days of filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote is the clean tail of the clause; the opening words are separated by a page break."
+  },
+  {
+   "clause": "XII",
+   "summary": "For 15 years Snowden must create accounting, personnel, complaint, compliance and advertising records for businesses he majority-owns or controls, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "must create certain records for 15 years after entry of the Order, and retain each such record for",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request Snowden must submit further sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Plaintiff representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Snowden must permit representatives of Plaintiffs to communicate directly with him and to interview affiliated employees or persons who agree to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must permit",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only Roy Snowden (Settling Defendant); co-defendants Inmate Magazine Service, Inc., 318 LLC (Florida), 318 LLC (Wyoming), Inmate Magazine Service of N.A. LLC and Inmate Magazines Plus.com of N.A., LLC are not covered. Plaintiffs are the FTC and the Florida Attorney General. Judge's date line is blank in the text but a handwritten mark appears above it and the catalog file name states it is signed by the judge; treated as entered with entry date unknown (null); filed 09/07/21 from header. Receiver termination (IX) not recorded as respondent duty. III (rebuttable presumption) is not a duty. No sunset clause."
+ }
+}
