@@ -1,0 +1,67 @@
+{
+ "batch": "batch-0044",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Comcast Corp., et al.",
+   "civil_action_numbers": [
+    "1:11-cv-00106",
+    "10-56",
+    "09-51",
+    "90-191",
+    "07-52"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2011-1821",
+   "order_id": "doj-2011-1821",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2011/01/31/2011-1821/united-states-et-al-v-comcast-corp-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2011-1821.json",
+   "parties_note": null,
+   "related": [
+    "2011-14629"
+   ],
+   "sha256": "fc2d2f60a37ad49bfcd16382a2a984b9c744309979b2735bcbfceade08e9196a",
+   "slug": "comcast-2011",
+   "status": "proposed",
+   "text_length": 201983,
+   "text_path": "data/text/doj/2011-1821.txt",
+   "timeline_date": "2011-01-31",
+   "title": "United States, et al. v. Comcast Corp., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. L.B. Foster Company and Portec Rail Products, Inc.",
+   "civil_action_numbers": [
+    "1:10-cv-02115"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2010-31863",
+   "order_id": "doj-2010-31863",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2010/12/20/2010-31863/united-states-v-lb-foster-company-and-portec-rail-products-inc-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2010-31863.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "696296906aa7c38c97fdd7f3ec4f5873916c4562b1979a491257a4934b1a4d91",
+   "slug": "l-b-foster-2010",
+   "status": "proposed",
+   "text_length": 90014,
+   "text_path": "data/text/doj/2010-31863.txt",
+   "timeline_date": "2010-12-20",
+   "title": "United States v. L.B. Foster Company and Portec Rail Products, Inc.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 291997
+}

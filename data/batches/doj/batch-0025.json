@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0025",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States V. Danone S.A. and the Whitewave Foods Company",
+   "civil_action_numbers": [
+    "00592"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2017-07924",
+   "order_id": "doj-2017-07924",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2017/04/19/2017-07924/united-states-v-danone-sa-and-the-whitewave-foods-company-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2017-07924.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "e906654c8362aafa684df8901c5d9a188a52797719bfd82b236cbad00f1d8615",
+   "slug": "danone-s-a-2017",
+   "status": "proposed",
+   "text_length": 102405,
+   "text_path": "data/text/doj/2017-07924.txt",
+   "timeline_date": "2017-04-19",
+   "title": "United States V. Danone S.A. and the Whitewave Foods Company; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Smiths Group plc, et al.",
+   "civil_action_numbers": [
+    "1:17-cv-00580"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2017-07099",
+   "order_id": "doj-2017-07099",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2017/04/10/2017-07099/united-states-v-smiths-group-plc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2017-07099.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "9326f55f54308ea4404ee3db13e927285fd9f8ba75c18d8dd5289b86ba1822e6",
+   "slug": "smiths-2017",
+   "status": "proposed",
+   "text_length": 101470,
+   "text_path": "data/text/doj/2017-07099.txt",
+   "timeline_date": "2017-04-10",
+   "title": "United States v. Smiths Group plc, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 203875
+}

@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0035",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Gannett Co., Inc., Belo Corp., and Sander Media LLC",
+   "civil_action_numbers": [
+    "1:13-cv-01984"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2013-31182",
+   "order_id": "doj-2013-31182",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2013/12/30/2013-31182/united-states-v-gannett-co-inc-belo-corp-and-sander-media-llc-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2013-31182.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "99e8bc1840a857747a25fccb91c44188e1d5b2d9f9ec99bd8c595ba01a96e223",
+   "slug": "gannett-2013",
+   "status": "proposed",
+   "text_length": 97025,
+   "text_path": "data/text/doj/2013-31182.txt",
+   "timeline_date": "2013-12-30",
+   "title": "United States v. Gannett Co., Inc., Belo Corp., and Sander Media LLC; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States et al. v. US Airways Group, Inc. and AMR Corporation",
+   "civil_action_numbers": [
+    "1:13-cv-01236 (CKK)"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2013-28224",
+   "order_id": "doj-2013-28224",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2013/11/27/2013-28224/united-states-et-al-v-us-airways-group-inc-and-amr-corporation-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2013-28224.json",
+   "parties_note": null,
+   "related": [
+    "2014-05555"
+   ],
+   "sha256": "94a060215e060fe91948c7fb826623c5aaa4cbf576321802228a250e7a25661a",
+   "slug": "us-airways-2013",
+   "status": "proposed",
+   "text_length": 159334,
+   "text_path": "data/text/doj/2013-28224.txt",
+   "timeline_date": "2013-11-27",
+   "title": "United States et al. v. US Airways Group, Inc. and AMR Corporation; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 256359
+}

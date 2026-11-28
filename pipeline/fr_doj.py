@@ -18,7 +18,9 @@ collect
    response_to_comments, termination, modification, pfj_cis (proposed final
    judgment and competitive impact statement), other_case_notice (any other
    title with a case caption "X v. Y"), other (dropped). Kept rows go to
-   data/sources/doj/decrees.jsonl.
+   data/sources/doj/decrees.jsonl. A bare-caption notice whose text opens with
+   both "Competitive Impact Statement" and "proposed Final Judgment" becomes
+   pfj_cis (`kind_source: text`; `title_kind` keeps the title rule's answer).
 3. For kept rows published in or after --text-year-from, fetch `raw_text_url`
    (an HTML page holding the GPO text in <pre>; `body_html_url` is 404 for old
    documents, so it is not used) and store the plain text at
@@ -28,10 +30,14 @@ collect
    court and civil action numbers from the text.
 5. Decide the matter type from the text with MATTER_RULES. Every pattern count
    is kept in `signals`:
-     merger         the text cites Clayton Act section 7 (15 U.S.C. 18)
-     hsr_violation  no section 7, but section 7A / 15 U.S.C. 18a / Hart-Scott-Rodino
-                    (premerger notification or gun-jumping penalties)
-     conduct        neither, but Sherman Act section 1 or 2
+     merger         the text cites Clayton Act section 7 (15 U.S.C. 18) at least
+                    half as often as section 7A, and at least a quarter as often
+                    as Sherman Act sections 1 and 2 together (HSR penalty and
+                    conduct notices mention section 7 in passing)
+     hsr_violation  otherwise, section 7A / 15 U.S.C. 18a / Hart-Scott-Rodino
+                    cited at least as often as the Sherman Act (premerger
+                    notification and gun-jumping penalties)
+     conduct        otherwise, Sherman Act section 1 or 2
      unknown        none of these, or no text
    `is_merger` is matter_type == "merger"; `divestiture` is true when the text
    uses "divest". `case_matter_type` is the strongest type among notices of the
@@ -90,7 +96,8 @@ def year_url(year: int, per_page: int = 1000) -> str:
 CAPTION = re.compile(r"\bv\.?\s|\bversus\b", _I)
 KIND_RULES = [
     ("ncrpa", re.compile(r"national cooperative (research|production)", _I)),
-    ("response_to_comments", re.compile(r"response[s]?\b.{0,40}\bcomments?\b|comments?\b.{0,20}\b(and|with)\b.{0,10}\bresponse", _I)),
+    ("response_to_comments", re.compile(r"response[s]?\b.{0,40}\bcomments?\b|comments?\b.{0,20}\b(and|with)\b.{0,40}\bresponse"
+                                        r"|\bpublic comments?\b", _I)),
     ("termination", re.compile(r"\bterminat", _I)),
     ("modification", re.compile(r"\bmodif", _I)),
     ("pfj_cis", re.compile(r"proposed\s+(amended\s+|revised\s+)?(final\s+)?judgment|competitive\s+impact\s+statement"
@@ -132,13 +139,21 @@ def case_key(name: str) -> str:
 
 
 # text ------------------------------------------------------------------------
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0e-\x1f\x7f]")
+
+
+def clean_control(s: str) -> str:
+    """Drop control characters (GPO text carries stray NULs); keep newline, tab and form feed."""
+    return CONTROL.sub("", s)
+
+
 def fr_text(body: bytes) -> str:
     """Plain text of a raw_text_url page: the <pre> block(s), tags dropped, entities decoded."""
     s = body.decode("utf-8", errors="replace")
     pres = re.findall(r"<pre[^>]*>(.*?)</pre>", s, flags=re.S | re.I)
     s = "\n".join(pres) if pres else s
     s = re.sub(r"<[^>]+>", "", s)
-    s = html.unescape(s).replace("\r\n", "\n").replace("\r", "\n")
+    s = clean_control(html.unescape(s).replace("\r\n", "\n").replace("\r", "\n"))
     lines = [ln.rstrip() for ln in s.split("\n")]
     out = re.sub(r"\n{4,}", "\n\n\n", "\n".join(lines)).strip("\n")
     return out + "\n" if out else ""
@@ -167,35 +182,43 @@ def signals(text: str) -> dict:
 
 
 def matter_type(sig: dict | None) -> str:
+    """merger / hsr_violation / conduct / unknown from the citation counts (see the module docstring)."""
     if not sig:
         return "unknown"
-    if sig.get("clayton7"):
+    c, h = sig.get("clayton7", 0), sig.get("hsr_7a", 0)
+    sh = sig.get("sherman1", 0) + sig.get("sherman2", 0)
+    if c and c * 2 >= h and c * 4 >= sh:
         return "merger"
-    if sig.get("hsr_7a"):
+    if h and h >= sh:
         return "hsr_violation"
-    if sig.get("sherman1") or sig.get("sherman2"):
+    if sh:
         return "conduct"
-    return "unknown"
+    return "hsr_violation" if h else ("merger" if c else "unknown")
 
 
 COURT = re.compile(r"United\s+States\s+District\s+Court\s+for\s+the\s+"
                    r"((?:(?:Northern|Southern|Eastern|Western|Middle|Central)\s+)?District\s+of\s+"
                    r"(?:the\s+)?[A-Z][A-Za-z.]+(?:\s+(?!at\b|in\b|on\b|as\b|and\b)[A-Z][A-Za-z.]+)?)")
 CIVIL = re.compile(r"\b(?:Civil\s+Action|Civil\s+Case|Case|Civ\.?\s*A?\.?|Docket)\s+(?:No|Number|Nos)\.?\s*:?\s*"
-                   r"((?:\d:\s?)?\d{2}[-\s]?(?:cv|CV|civ|Civ|c|C)?[-\s]?\d{2,6}(?:\s*\([A-Z]{2,5}\))?)")
+                   r"((?:\d:\s?)?\d{2}[-\s]{0,2}(?:cv|civ|c)?[-\s]{0,2}\d{2,6}(?:\s*\([A-Z]{2,5}\))?)", _I)
 
 
 def court(text: str) -> str | None:
     m = COURT.search(flat(text))
-    return re.sub(r"\s+", " ", m.group(1)).rstrip(".,") if m else None
+    return re.sub(r"\s+", " ", m.group(1)).split(". ")[0].rstrip(".,") if m else None
 
 
 def civil_actions(text: str) -> list[str]:
-    out = []
+    """Civil action numbers in order of appearance; a number that is the tail of a
+    longer one already seen ("18-cv-1473" after "1:18-cv-1473") is dropped."""
+    out: list[str] = []
     for m in CIVIL.finditer(flat(text)):
-        v = re.sub(r"\s+", " ", m.group(1)).strip()
-        if v not in out:
-            out.append(v)
+        v = re.sub(r"(?<=[-:])\s+|\s+(?=-)", "", m.group(1).strip())
+        v = re.sub(r"\s+", " ", v)
+        core = v.split(" (")[0].lower()
+        if any(o.split(" (")[0].lower().endswith(core) or core.endswith(o.split(" (")[0].lower()) for o in out):
+            continue
+        out.append(v)
     return out[:5]
 
 
@@ -256,10 +279,27 @@ def read_text(row: dict) -> str | None:
     return None
 
 
+PFJ_HEAD = (re.compile(r"competitive\s+impact\s+statement", _I), re.compile(r"proposed\s+final\s+judgment", _I))
+
+
+def kind_from_text(title_kind: str, text: str | None) -> str:
+    """A bare caption title ("United States v. Baker Hughes Inc., et al.") is a proposed
+    judgment notice when the opening of its text names both a Competitive Impact
+    Statement and a proposed Final Judgment."""
+    if title_kind != "other_case_notice" or not text:
+        return title_kind
+    head = flat(text[:6000])
+    return "pfj_cis" if all(rx.search(head) for rx in PFJ_HEAD) else title_kind
+
+
 def enrich(rows: list[dict]) -> list[dict]:
     """Add text-derived fields and link notices of the same case. Pure function of rows + text files."""
     for r in rows:
         t = read_text(r)
+        tk = notice_kind(r["title"])
+        r["title_kind"] = tk
+        r["notice_kind"] = kind_from_text(tk, t)
+        r["kind_source"] = "text" if r["notice_kind"] != tk else "title"
         if t is None:
             r.update(signals=None, matter_type="unknown", is_merger=False, divestiture=None,
                      court=None, civil_action_numbers=[])

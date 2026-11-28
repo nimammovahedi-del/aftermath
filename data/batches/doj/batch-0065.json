@@ -1,0 +1,64 @@
+{
+ "batch": "batch-0065",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "hsr_violation",
+   "case_name": "United States v. Third Point Offshore Fund, Ltd., et al.: Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:19-cv-02593"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "hsr_violation",
+   "order_doc_id": "2019-19919",
+   "order_id": "doj-2019-19919",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2019/09/16/2019-19919/united-states-v-third-point-offshore-fund-ltd-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2019-19919.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "49c5bfc4725d3cbef22d47c1ab052696276cd85a1e6b87332577866a6a6e2ff1",
+   "slug": "third-point-offshore-fund-2019",
+   "status": "proposed",
+   "text_length": 56235,
+   "text_path": "data/text/doj/2019-19919.txt",
+   "timeline_date": "2019-09-16",
+   "title": "United States v. Third Point Offshore Fund, Ltd., et al.: Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States v. Sinclair Broadcast Group, Inc., et al., Proposed Final Judgments and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:18-cv-2609"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2019-17987",
+   "order_id": "doj-2019-17987",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2019/08/22/2019-17987/united-states-v-sinclair-broadcast-group-inc-et-al-proposed-final-judgments-and-competitive-impact",
+   "out_path": "data/extracted/doj/2019-17987.json",
+   "parties_note": null,
+   "related": [
+    "2018-26201",
+    "2019-00555"
+   ],
+   "sha256": "1a57baffe092fff68f901755ed257dd9182cb7d853de3a6b3b9447f1b51165f1",
+   "slug": "sinclair-broadcast-2018",
+   "status": "proposed",
+   "text_length": 257199,
+   "text_path": "data/text/doj/2019-17987.txt",
+   "timeline_date": "2019-08-22",
+   "title": "United States v. Sinclair Broadcast Group, Inc., et al., Proposed Final Judgments and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 313434
+}

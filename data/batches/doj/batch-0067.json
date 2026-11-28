@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0067",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "hsr_violation",
+   "case_name": "United States v. James Dolan",
+   "civil_action_numbers": [
+    "1:18-cv-02858"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "hsr_violation",
+   "order_doc_id": "2018-27055",
+   "order_id": "doj-2018-27055",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2018/12/14/2018-27055/united-states-v-james-dolan-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2018-27055.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "9cd83a300809c035865f979242b3d81fbce16df13a89b0b6a7353bc033dcb9db",
+   "slug": "james-dolan-2018",
+   "status": "proposed",
+   "text_length": 37448,
+   "text_path": "data/text/doj/2018-27055.txt",
+   "timeline_date": "2018-12-14",
+   "title": "United States v. James Dolan; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States et al. v. The Charlotte-Mecklenburg Hospital Authority, d/b/a Carolinas Healthcare System",
+   "civil_action_numbers": [
+    "3:16-cv-00311"
+   ],
+   "court": "Western District of North Carolina",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2018-26755",
+   "order_id": "doj-2018-26755",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2018/12/11/2018-26755/united-states-et-al-v-the-charlotte-mecklenburg-hospital-authority-dba-carolinas-healthcare-system",
+   "out_path": "data/extracted/doj/2018-26755.json",
+   "parties_note": null,
+   "related": [
+    "2019-07195"
+   ],
+   "sha256": "f0787bde0b8ffe61ee3e8769adb5ae45e8f013c59d7e19341da59454b843d672",
+   "slug": "charlotte-mecklenburg-hospital-authority-2018",
+   "status": "proposed",
+   "text_length": 102790,
+   "text_path": "data/text/doj/2018-26755.txt",
+   "timeline_date": "2018-12-11",
+   "title": "United States et al. v. The Charlotte-Mecklenburg Hospital Authority, d/b/a Carolinas Healthcare System; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 140238
+}

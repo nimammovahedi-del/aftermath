@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0005",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Hewlett Packard Enterprise Co., et al.",
+   "civil_action_numbers": [
+    "5:25-CV-00951"
+   ],
+   "court": "Northern District of California",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2025-12887",
+   "order_id": "doj-2025-12887",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2025/07/10/2025-12887/united-states-v-hewlett-packard-enterprise-co-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2025-12887.json",
+   "parties_note": null,
+   "related": [
+    "2025-20260"
+   ],
+   "sha256": "09e7235f26a5a04df79017456dce2c0f24837ab01045b104000762d6069556c2",
+   "slug": "hewlett-packard-enterprise-2025",
+   "status": "proposed",
+   "text_length": 120626,
+   "text_path": "data/text/doj/2025-12887.txt",
+   "timeline_date": "2025-07-10",
+   "title": "United States v. Hewlett Packard Enterprise Co., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Safran S.A., et al.",
+   "civil_action_numbers": [
+    "1:25-cv-01897"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2025-12329",
+   "order_id": "doj-2025-12329",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2025/07/02/2025-12329/united-states-v-safran-sa-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2025-12329.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "19a96d4bc9aa434152a9baf39f06697aff6ce3154149af5829d042d91804af90",
+   "slug": "safran-s-a-2025",
+   "status": "proposed",
+   "text_length": 102939,
+   "text_path": "data/text/doj/2025-12329.txt",
+   "timeline_date": "2025-07-02",
+   "title": "United States v. Safran S.A., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 223565
+}

@@ -1,0 +1,65 @@
+{
+ "batch": "batch-0062",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States v. Cargill Meat Solutions Corp., et al.",
+   "civil_action_numbers": [
+    "1:22-cv-01821",
+    "22-cv-1821"
+   ],
+   "court": "District of Maryland",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2023-11058",
+   "order_id": "doj-2023-11058",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2023/05/25/2023-11058/united-states-v-cargill-meat-solutions-corp-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2023-11058.json",
+   "parties_note": null,
+   "related": [
+    "2022-20014",
+    "2023-11388"
+   ],
+   "sha256": "f6bf4222643a9441b68d5c43385b8be88cc3c8a5b1045d472bd070bdbb11cf72",
+   "slug": "cargill-meat-solutions-2022",
+   "status": "proposed",
+   "text_length": 244947,
+   "text_path": "data/text/doj/2023-11058.txt",
+   "timeline_date": "2023-05-25",
+   "title": "United States v. Cargill Meat Solutions Corp., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States v. Activision Blizzard, Inc.",
+   "civil_action_numbers": [
+    "1:23-cv-00895"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2023-08726",
+   "order_id": "doj-2023-08726",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2023/04/25/2023-08726/united-states-v-activision-blizzard-inc-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2023-08726.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "2a5f5ab701a6e02cb6261ecbede1c718935279e6ee07899081fb0376e4b1a720",
+   "slug": "activision-blizzard-2023",
+   "status": "proposed",
+   "text_length": 64239,
+   "text_path": "data/text/doj/2023-08726.txt",
+   "timeline_date": "2023-04-25",
+   "title": "United States v. Activision Blizzard, Inc.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 309186
+}

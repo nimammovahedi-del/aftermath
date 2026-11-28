@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0006",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Keysight Technologies Inc., et al.",
+   "civil_action_numbers": [
+    "1:25-cv-01734"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2025-10536",
+   "order_id": "doj-2025-10536",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2025/06/12/2025-10536/united-states-v-keysight-technologies-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2025-10536.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "ced536f84ab2f535a671a610c6ca0305e60d90915c634b438aaa80f33b7a5762",
+   "slug": "keysight-technologies-2025",
+   "status": "proposed",
+   "text_length": 127802,
+   "text_path": "data/text/doj/2025-10536.txt",
+   "timeline_date": "2025-06-12",
+   "title": "United States v. Keysight Technologies Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. ASSA ABLOY AB, et al.",
+   "civil_action_numbers": [
+    "22-2791"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2023-10343",
+   "order_id": "doj-2023-10343",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2023/05/15/2023-10343/united-states-v-assa-abloy-ab-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2023-10343.json",
+   "parties_note": null,
+   "related": [
+    "2023-19530"
+   ],
+   "sha256": "3d095f3bff213a00a82f749482394495473d400171c3a302373a6db79a65fe6b",
+   "slug": "assa-abloy-ab-2023",
+   "status": "proposed",
+   "text_length": 166336,
+   "text_path": "data/text/doj/2023-10343.txt",
+   "timeline_date": "2023-05-15",
+   "title": "United States v. ASSA ABLOY AB, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 294138
+}

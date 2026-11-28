@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0001",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States of America, et al. v. CRH PLC, et al. Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "2:26-cv-03012"
+   ],
+   "court": "Western District of Tennessee",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2026-16850",
+   "order_id": "doj-2026-16850",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16850/united-states-of-america-et-al-v-crh-plc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2026-16850.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "a27bcc6b6e0e4fa984a1eb35cbabedca61fab6d1a1ee176f9ee743b1cd22ac2e",
+   "slug": "crh-2026",
+   "status": "proposed",
+   "text_length": 101367,
+   "text_path": "data/text/doj/2026-16850.txt",
+   "timeline_date": "2026-08-19",
+   "title": "United States of America, et al. v. CRH PLC, et al. Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Taiheiyo Cement Corporation, et al.",
+   "civil_action_numbers": [
+    "1:26-cv-01783"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2026-11658",
+   "order_id": "doj-2026-11658",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/06/11/2026-11658/united-states-et-al-v-taiheiyo-cement-corporation-et-al-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2026-11658.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "46257e9d383397d90af7cd55fce0863cfeb25992d2271a67b9be73c0a7b7b991",
+   "slug": "taiheiyo-cement-2026",
+   "status": "proposed",
+   "text_length": 121439,
+   "text_path": "data/text/doj/2026-11658.txt",
+   "timeline_date": "2026-06-11",
+   "title": "United States, et al. v. Taiheiyo Cement Corporation, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 222806
+}

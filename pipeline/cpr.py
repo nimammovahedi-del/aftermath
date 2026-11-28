@@ -214,7 +214,8 @@ def crosscheck(rows: list[dict], press: list[dict], since: str) -> dict:
 def doj_queries(fetcher: Fetcher, robots: Robots, log=print) -> dict:
     out = {}
     if not robots.allowed(DOJ_API):
-        return {"error": "justice.gov robots.txt disallows the API"}
+        return {"error": "justice.gov robots.txt disallows the API",
+                "robots_status": robots.status.get("https://www.justice.gov")}
     for q in DOJ_QUERIES:
         try:
             r = fetcher.get(doj_url(q), use_cache=False)
