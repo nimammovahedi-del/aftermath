@@ -390,3 +390,15 @@ def test_case_timeline_pager_followed_and_incomplete_marked():
             return super().get(u, use_cache, max_age)
     c2 = ftc_case.fetch_case(Fail({url: page1}), url, log=lambda *a: None)
     assert c2["timeline_incomplete"] is True and len(c2["timeline"]) == len(one["timeline"])
+
+
+def test_extract_html_text():
+    from pipeline.ftc_docs import extract_html_text
+    html = (b"<html><head><title>x</title><style>p{}</style></head><body><script>var a=1;</script>"
+            b"<h1>STIPULATED FINAL JUDGMENT</h1><p>IT IS ORDERED that Defendant<b>s</b>&nbsp;shall not<br>misrepresent.</p>"
+            b"<p>SO ORDERED this 5th day of October, 1999.</p></body></html>")
+    t = extract_html_text(html)
+    assert "var a" not in t and "p{}" not in t
+    assert t.startswith("STIPULATED FINAL JUDGMENT\n")
+    assert "IT IS ORDERED that Defendants shall not\nmisrepresent." in t
+    assert t.endswith("SO ORDERED this 5th day of October, 1999.\n")

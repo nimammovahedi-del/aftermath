@@ -6,7 +6,8 @@ order is pending, never the main order), complaint, analysis, comment_letters,
 other. Documents of the kinds in DOWNLOAD_KINDS are
 downloaded (PDFs are never committed), hashed and indexed in
 data/sources/ftc/docs.jsonl; their text goes to data/text/ftc/<slug>/<doc_id>.txt
-with one form feed between pages. PDFs with almost no extractable text get
+with one form feed between pages (HTML order pages, posted for some older
+orders, become one page of text). PDFs with almost no extractable text get
 needs_ocr: true.
 
 Note: the label alone cannot tell a proposed Decision and Order (published for
@@ -180,6 +181,25 @@ def extract_pdf_text(data: bytes) -> tuple[list[str], str | None]:
         return [], f"{type(e).__name__}: {e}"[:300]
 
 
+def extract_html_text(data: bytes) -> str:
+    """Plain text of an HTML order page (older orders were posted as .htm). Scripts and styles dropped."""
+    from .ftc_common import soup
+    doc = soup(data)
+    for t in doc(["script", "style", "noscript", "head"]):
+        t.decompose()
+    for br in doc.find_all("br"):
+        br.replace_with("\n")
+    # block elements end a line; inline ones (<b>, <i>, <a>, <font>) join without a break
+    for t in doc.find_all(["p", "div", "li", "tr", "td", "th", "h1", "h2", "h3", "h4", "h5", "h6",
+                           "blockquote", "pre", "center", "table", "dt", "dd", "hr"]):
+        t.insert_before("\n")
+        t.insert_after("\n")
+    text = doc.get_text("")
+    lines = [re.sub(r"[ \t\xa0]+", " ", ln).strip() for ln in text.replace("\r", "\n").split("\n")]
+    out = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip("\n")
+    return out + "\n" if out else ""
+
+
 OCR_MIN_CHARS_PER_PAGE = 200  # a typed legal page has ~1,500-3,000 non-space characters
 
 
@@ -218,6 +238,17 @@ def process_doc(fetcher: Fetcher, doc: dict, log=print) -> dict:
     rec.update(sha256=hashlib.sha256(data).hexdigest(), bytes=len(data), content_type=ctype or None,
                http_last_modified=http_date_to_iso(r.header("Last-Modified")))
     if not data.startswith(b"%PDF") and "pdf" not in ctype:
+        if ctype in ("text/html", "application/xhtml+xml") or re.search(rb"<html|<body", data[:2048], re.I):
+            text = extract_html_text(data)
+            rec.update(status="ok", format="html", pages=1, text_chars=len(re.sub(r"\s", "", text)),
+                       needs_ocr=False)
+            tp = text_path_for(doc["case_slug"], doc["doc_id"])
+            if rec["text_chars"] > 0:
+                write_if_changed(tp, text)
+                rec["text_path"] = tp.replace(os.sep, "/")
+            else:
+                rec["text_path"] = None
+            return rec
         rec.update(status="not_pdf")
         return rec
     pages, err = extract_pdf_text(data)
