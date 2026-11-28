@@ -228,3 +228,14 @@ def test_label_signals_and_parties():
     assert fo.status_from(2, "federal_court", []) == "unknown"  # weak signals alone are not enough
     assert fo.status_from(-3, "administrative", [("text_issued_blank", -1)]) == "unknown"
     assert fo.status_from(-3, "administrative", [("label_proposed", -3)]) == "proposed"
+
+
+def test_admin_only_consent_agreement_posted_is_one_proposed_row():
+    rows = rows_for("202-3047-hempmecbd-matter")
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["label"] == "Agreement Containing Consent Order"
+    assert r["timeline_date"] == "2021-03-05"  # the latest agreement
+    assert "only_consent_agreement_posted" in names(r)
+    assert r["status"] == "proposed"
+    assert [c["doc_id"] for c in r["other_copies"] + r["supersedes"]]  # the earlier agreement is listed
