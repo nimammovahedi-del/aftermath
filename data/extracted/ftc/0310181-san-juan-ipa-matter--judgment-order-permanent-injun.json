@@ -1,0 +1,196 @@
+{
+ "order_id": "ftc-0310181-san-juan-ipa-matter--judgment-order-permanent-injun",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "San Juan, IPA, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Stipulation%20filed.pdf",
+ "source_sha256": "cead77d96993701f8bbd83e0691dd9be41d388360b68ff248b7b5b930461f02a",
+ "source_doc_id": "a0ed2be75e-stipulated-final-judgment-and-order-for-permanen",
+ "text_path": "data/text/ftc/0310181-san-juan-ipa-matter/a0ed2be75e-stipulated-final-judgment-and-order-for-permanen.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:22-cv-02961"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-09-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SAN JUAN IPA, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NM",
+   "address": "2325 East 30th Street, Farmington, NM 87401",
+   "identifiers": {}
+  }
+ ],
+ "catalog_timeline_date": "2022-09-30",
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Judgment of $263,000 is entered as a civil penalty; Defendant must pay it to the Commission by electronic funds transfer within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant shall pay the civil penalty by making payment to the Federal Trade Commission within 30 days of entry of this Stipulated Order by electronic funds transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 263000,
+   "judgment_usd": 263000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment amount in I.A; payment duty in I.B; recorded once."
+  },
+  {
+   "clause": "II.A(1)",
+   "summary": "Within 30 days after entry, Defendant must file a verified report stating whether it intends to act as a messenger for physicians with payors, with specified details if so.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "No later than 30 days after entry of this Stipulated Order, in which Defendant shall state if it intends to operate an arrangement with any Physicians under which Defendant will act as a messenger",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(2)",
+   "summary": "Within 15 days after executing or renewing a payor contract, Defendant must file a verified report with a copy of the contract and a narrative of how it complied with the FTC Order during negotiation.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "No later than 15 days after Defendant executes or renews a contract with a Payor that includes a complete copy of such contract",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "Defendant executes or renews a contract with a Payor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For 5 years, Defendant must retain written communications with payors or third parties and internal memoranda and reports on payor contract negotiations, and give copies to FTC staff on request.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "for a period of 5 years, Defendant shall retain copies of all written communications with any Payor or third party and all internal memoranda and reports relating to the negotiation of any contract with a Payor.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text does not state the anchor for the 5 years."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 15 days after entry, Defendant must send the Order and Complaint, with a cover letter, to each member and to each payor it contracted with since January 1, 2018.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "No later than 15 days after entry of this Stipulated Order, Defendant shall send a copy of this Stipulated Order and Complaint (with Attachment B as a cover letter)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years after entry, Defendant must send the Order and Complaint, with a cover letter, to each new payor no later than 5 days before executing a contract with it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For a period of 5 years after entry of this Stipulated Order, Defendant shall send a copy of this Stipulated Order and Complaint (with Attachment C as a cover letter)",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each mailing is due no later than 5 days before the contract is executed."
+  },
+  {
+   "clause": "V",
+   "summary": "At the written request of a payor made within 30 days of receiving the Order, Defendant must terminate its preexisting contract with that payor without penalty by the date the payor specifies.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant shall, at the written request of a Payor made within 30 days after receiving a copy of this Stipulated Order and Complaint pursuant to Paragraph IV.A of this Stipulated Order, terminate, without penalty or charge",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendant and its successors must consent to reopening FTC Docket No. C-4142 and to modifying its Decision and Order so that it terminates on June 30, 2030.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "shall consent to: (A) reopening of the proceeding in FTC Docket No. C-4142; (B) waiver of its rights under the show cause procedures",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Replacement text states 'this Order shall terminate on June 30, 2030' for the separate Commission order C-4142; the court order itself has no sunset clause."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated final judgment filed 09/30/22 (clerk header); judge's SO ORDERED line is blank and no entry date is printed, so unsigned/proposed and entry is null. The text file also reproduces the 2005 FTC Decision and Order, Docket C-4142 (Attachment A), which is the order alleged to have been violated; its duties (3-year notification, etc.) are not extracted here because only the court order is the document. No sunset clause in the court order, so term is null. Extracted identically for two batch entries (order ids ftc-0310181-san-juan-ipa-matter--judgment-order-permanent-injun and ftc-san-juan-ipa-inc) that point to the same document."
+ }
+}

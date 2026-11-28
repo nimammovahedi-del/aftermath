@@ -1,0 +1,433 @@
+{
+ "order_id": "ftc-052-3092-x080019-bluehippo-funding-llc-bluehippo-capital-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "BlueHippo Funding, LLC, and BlueHippo Capital, LLC",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2008/02/080225bluehippostipfinal.pdf",
+ "source_sha256": "731ed69f105d8806b50cc133cf2322279ebf63a18310d0a01cd3a01663b5a290",
+ "source_doc_id": "0a95403d8a-stipulated-final-judgment-and-order-of-permanent",
+ "text_path": "data/text/ftc/052-3092-x080019-bluehippo-funding-llc-bluehippo-capital-llc/0a95403d8a-stipulated-final-judgment-and-order-of-permanent.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of New York",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2008-02-25",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BLUEHIPPO FUNDING, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BLUEHIPPO CAPITAL, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not make false or misleading representations about Covered Products, nor fail to disclose refund and cancellation policies before taking payment.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from: A. Making any express or implied representation of material fact that is false or misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants may not violate the Mail Order Rule, 16 C.F.R. Part 435, in selling products or services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from violating any provision of the Mail Order Rule, 16 C.F.R. Part 435",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants may not violate the Truth in Lending Act or Regulation Z when offering or extending credit.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from violating any provision ofthe TILA, 15 U.S.C. §§1601-1666j, and its implementing Regulation Z",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants may not condition the extension of credit on mandatory preauthorized electronic fund transfers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "hereby permanently restrained and enjoined from conditioning the extension of credit on mandatory preauthorized transfers",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C(1)(a)",
+   "summary": "Pay $1,000,000 to the FTC by electronic funds transfer within five days of entry. Judgment of up to $5,000,000 is entered, to be satisfied through compliance with Part VI.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Within five (5) days of entry of this Order, Defendants shall pay to the FTC by electronic funds transfer the sum of One Million Dollars ($1,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 1000000.0,
+   "judgment_usd": 5000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clause V.A enters the judgment of up to $5,000,000, satisfied by compliance with Part VI; recorded once here through the Part VI payments rather than as a separate payment obligation."
+  },
+  {
+   "clause": "VI.C(1)(b)",
+   "summary": "Pay a further $1,000,000 to the FTC by electronic funds transfer six months from entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Six months from the date of entry of this Order, Defendants shall pay to the FTC by electronic funds transfer the additional sum of One Million Dollars ($1,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 1000000.0,
+   "judgment_usd": 5000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C(1)(c)",
+   "summary": "Pay a further $1,500,000 to the FTC by electronic funds transfer one year from entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "One year from the date ofentry ofthis Order, Defendants shall pay to the FTC by electronic funds transfer the additional sum of One Million Five Hundred Thousand Dollars ($1,500,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 1500000.0,
+   "judgment_usd": 5000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C(2)",
+   "summary": "If the first-year payments are less than the amount claimed by eligible purchasers, pay up to a further $1,500,000 to the FTC eighteen months from entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "In the event that funds paid by the Defendants pursuant to subpart C(l) of this Part VI are less than the amount claimed by Current Eligible Purchasers",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 18,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 1500000.0,
+   "judgment_usd": 5000000.0,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Payment is conditional and capped at up to $1,500,000; amount_usd shows the cap."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Provide the Commission a searchable electronic Consumer Database of Eligible Purchasers, with payment and refund details and a sworn affidavit of accuracy, within 30 days of entry.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall, no later than thirty (30) days following entry ofthis Order, provide to the Commission a searchable electronic file (the \"Consumer Database\")",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Within five days of entry, deliver to the Commission a security interest in Defendants' assets valued at $4,000,000, substantially in the form of Appendix C, and perform the steps needed to perfect it.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Deliver to the Commission a security interest in all of the assets of the Defendants (the \"Collateral\") with a value of Four Million Dollars",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote runs into the next page; kept to the first page."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Discontinue collection proceedings against Current Eligible Purchasers, stop furnishing derogatory credit information on them, and notify credit reporting agencies that their accounts are in good standing.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Discontinue all collection proceedings seeking to collect monies from Current Eligible Purchasers",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline or length stated."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within five days of written notice from the Commission, submit sworn written reports, produce documents, appear for deposition and/or allow entry to business locations.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within five (5) days of receipt of written notice from a representative ofthe Commission, Defendants shall submit additional written reports, sworn to under penalty ofperjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "receipt of written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Permit Commission representatives to interview any employer, consultant, contractor, agent or employee who has agreed to be interviewed about conduct subject to the Order.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants shall permit representatives ofthe Commission to interview any employer, consultant, independent contractor, representative, agent, or employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "For five years from entry, notify the Commission of changes in corporate structure that may affect compliance, at least 30 days before the change (or as soon as practicable if learned later).",
+   "category": "notice",
+   "who": "each Defendant",
+   "quote": "each Defendant shall notify the Commission ofany changes in its corporate structure or any business entity that any Defendant directly or indirectly controls",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the change in corporate structure (notice due at least 30 days before)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the change; deadline anchored to the change event."
+  },
+  {
+   "clause": "X.B",
+   "summary": "Provide the FTC a sworn written report on how Defendants have complied and are complying with the Order, 180 days after entry.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One hundred eighty (180) days after the date of entry ofthis Order, Defendants shall provide a written report to the FTC, sworn to under penalty ofperjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "For six years from entry, create and retain accounting, personnel, customer, complaint and refund, marketing and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "for a period of six (6) years from the date of entry of this Order, Defendants and their agents, employees, officers, corporations, successors, and assigns",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "For five years from entry, deliver a copy of the Order to principals, officers, directors and managerial employees: within five days of service for current personnel, before they assume duties for new personnel.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must deliver a copy ofthis Order to each oftheir principals, officers, directors, and employees in a managerial capacity",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "New personnel: delivery before assuming responsibilities."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Secure a signed and dated acknowledgment of receipt of the Order from each person who receives a copy, within 30 days of delivery.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the person"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Within five business days of receiving the Order as entered by the Court, submit to the Commission a sworn statement acknowledging receipt.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants shall, within five (5) business days of receipt ofthis Order as entered by the Court, submit to the Commission a truthful sworn statement acknowledging receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of this Order as entered by the Court"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature and date lines are blank and the docket number is garbled, so treated as unsigned copy. No sunset clause. Appendices A-C (rules text, security form) are attachments, not read as separate duties. Part VII (right to reopen) not recorded as a duty."
+ }
+}

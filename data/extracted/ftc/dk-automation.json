@@ -1,0 +1,520 @@
+{
+ "order_id": "ftc-dk-automation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "DK Automation",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DK-Automation-Proposed-Stipulated-Order.pdf",
+ "source_sha256": "567e3f4597977f8a9633e390b6da1f3cc2d97ee35f139ee38073915e69db97e7",
+ "source_doc_id": "8473ad039a-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/dk-automation/8473ad039a-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "1:22-cv-23760"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-11-16"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "DK AUTOMATION LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AMZ AUTOMATION LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "THATLIFESTYLENINJA LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PROFICIENT SUPPLY LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "DIGITAL NINJAZ LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ZONBASE, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "KEVIN DAVID HULSE, a/k/a Kevin David",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "DAVID SHAWN ARNETT",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "catalog_timeline_date": "2022-11-16",
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not make earnings claims unless non-misleading, backed by a reasonable basis and written substantiation of typical earnings, with substantiation available on request.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from making any Earnings Claims or assisting others in making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants may not misrepresent the description of goods or services, past performance, testimonials, likely profits, risk or earnings potential, refund terms, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication: A. The description of the good or service;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "In selling business coaching programs or business opportunities, Defendants must disclose specified material information in writing at least 7 days before the consumer signs or pays.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to disclose, or disclose adequately in writing, material information pertaining to any Business Coaching Program or Business Opportunity at least seven (7) days before the consumer signs a contract or makes a payment",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants may not make an earnings claim in general media without stating the dates earned and the number and percentage of purchasers who achieved at least that level.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Making any Earnings Claim in the General Media unless Defendants state in immediate conjunction with the claim the beginning and ending dates when the represented earnings were achieved",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants may not restrict or suppress customer reviews, use contract provisions that restrict or penalize reviews, or tell purchasers that a contract does so.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Prohibiting or restricting the ability of Purchasers of Defendants’ goods or services, Business Opportunities, or Business Coaching Programs from providing reviews of those goods and services;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Judgment of $52,929,621.74 is entered against Defendants jointly and severally; Defendants must pay $2,600,000 to the Commission within 7 days of entry, and the remainder is suspended on conditions.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission two million, six hundred thousand ($2,600,000), which, as Defendants stipulate, their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 2600000,
+   "judgment_usd": 52929621.74,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment entered in V.A; payment in V.B; remainder suspended under V.D-G on the accuracy of sworn financial statements. Order text says 7 days of entry on the following page."
+  },
+  {
+   "clause": "V.C(a)",
+   "summary": "Individual Defendants and EHR must transfer 60 percent of each payment received under the assigned Proprietary Trading Relationship Agreements to the Commission within 3 business days.",
+   "category": "payment",
+   "who": "Individual Defendants and EHR",
+   "quote": "Individual Defendants and EHR must transfer sixty percent (60%) of each payment received pursuant to this subsection by the Individual Defendants and EHR to the Commission within three (3) business days of the time that it is made;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "business_days",
+    "event": "receipt of each payment under the assigned agreements"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount depends on payments received, so amount_usd is null; credited against the same judgment, not a second sum."
+  },
+  {
+   "clause": "V.C(b)",
+   "summary": "Individual Defendants and EHR must notify the Commission in writing every 15 days on payments received and made, with documentation.",
+   "category": "reporting",
+   "who": "Individual Defendants and EHR",
+   "quote": "Individual Defendants and EHR must notify the Commission every fifteen (15) days in writing on the status of the payments received and provide documentation showing any payments received and payments made to the Commission;",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 15,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "On written request from the Commission, Defendants must provide customer information needed for redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendants may not disclose, use or benefit from customer information obtained before entry in connection with business coaching or business opportunity sales, except as a government agency or law requires.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Defendants must fully cooperate with the Commission in this case and related investigations, providing truthful information and appearing for interviews and proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX(1)",
+   "summary": "Within 7 days of entry, Defendants must email the Attachment A notice to everyone who bought their goods or services between May 10, 2019 and entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "within 7 days of entry of this Order, Defendants shall email notice in the form shown in Attachment A to all persons who purchased Defendants’ goods or services of any type at any time between May 10, 2019 and the date of the entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX(2)",
+   "summary": "Within 15 days of entry, Defendants must mail the Attachment A notice to the last known address of anyone whose email delivery failed.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 15 days of entry of this Order, Defendants shall mail the form shown in Attachment A via first-class mail, postage prepaid with address forwarding requested",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 10 years after entry, Individual and Corporate Defendants must deliver the Order to principals, officers, managers and relevant employees and agents; current personnel within 7 days of entry, others before they assume responsibilities.",
+   "category": "notice",
+   "who": "Individual Defendants (for businesses they control) and Corporate Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt from each person it delivered the Order to, within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contact points, businesses, activities, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its contact point or structure; Individual Defendants must also report changes in name, residence or business roles.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For 10 years after entry, Corporate Defendants and Individual Defendants for businesses they control must create specified records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants and each Individual Defendant (for businesses they majority-own or control)",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or other person affiliated with a Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order, clerk header 'Entered on FLSD Docket 11/16/2022' is not a judge's entry date; judge's SO ORDERED line blank, so unsigned and entry null. Ecom Honors Reinsurance Co. Ltd. (EHR) is a non-party signatory bound only by Sections V.C, VI.A, VI.D, VI.E and is not listed as a respondent. Judgment suspension (V.D-G) is not a separate duty. No sunset clause; term null. Paragraph letters are partly lost in the text so some clause ids are inferred."
+ }
+}

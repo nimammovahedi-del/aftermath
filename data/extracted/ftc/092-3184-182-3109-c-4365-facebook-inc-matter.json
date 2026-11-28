@@ -1,0 +1,1061 @@
+{
+ "order_id": "ftc-092-3184-182-3109-c-4365-facebook-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Facebook, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/c4365facebookproposedmodifieddecisionandorder.pdf",
+ "source_sha256": "23e3140d63ad2ea08a710d378d063f4bfb97c019ddf2ef05720a02b33f03b855",
+ "source_doc_id": "fbdffbdb76-proposed-modified-decision-and-order",
+ "text_path": "data/text/ftc/092-3184-182-3109-c-4365-facebook-inc-matter/fbdffbdb76-proposed-modified-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4365"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-05-03",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Meta Platforms, Inc., (f/k/a Facebook, Inc. and Facebook)",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1601 Willow Road, Menlo Park, California 94025",
+   "identifiers": {
+    "docket": "C-4365",
+    "file_no": "182-3109"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Permanently barred, for Youth users' Covered Information, from collecting, using, selling, sharing or otherwise benefitting from it except for stated operational, security and legal purposes, including for training algorithms or targeted advertising.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Collecting, using, selling, licensing, transferring, sharing, disclosing, or otherwise benefitting from Covered Information from Youth Users, except for the purposes of operating the website or online service",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order text says 'permanently restrained and enjoined'; the order term of 20 years is recorded as the duration."
+  },
+  {
+   "clause": "I.B",
+   "summary": "Develop and implement policies letting users delete information collected before age 18, requiring deletion of it unless consent is obtained within 6 months of the user's 18th birthday, and posting a deletion-request notice link.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Failing to develop and implement policies and practices that: (1) permit each User to",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Update the terms of service and privacy policy to reflect Parts I.A and I.B.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Failing to update its terms of service and privacy policy to reflect the requirements set",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Not misrepresent the extent to which it maintains the privacy, confidentiality, security or integrity of Covered Information.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "shall not misrepresent in any manner, expressly or by implication, the extent to which Respondent maintains the privacy, confidentiality, security, or",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Before sharing Nonpublic User Information with a Covered Third Party beyond a user's privacy settings, give a clear and conspicuous stand-alone disclosure and obtain affirmative express consent.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Clearly and Conspicuously disclose (such as in a stand-alone disclosure or notice) to the User, separate and apart from",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Create a comprehensive data map of Covered Information within 90 days of the effective date and maintain it.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must create, within ninety (90) days of the effective date of this Order, a comprehensive data map",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Add any new database containing Covered Information to the data map within 20 days of its creation.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Any new database containing Covered Information must be added to the comprehensive data map within twenty (20) days of its creation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "creation of the new database"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Within a reasonable period not exceeding 30 days after a user deletes data or terminates the account, ensure the user's Covered Information cannot be accessed by any Covered Third Party.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within a reasonable period, not to exceed thirty (30) days, after a User deletes his or her",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "user deletes data or deletes or terminates account"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Delete or de-identify user-entered Covered Information on servers under its control within a reasonable period not exceeding 120 days after the user deletes it or the account.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "is deleted from servers under Respondent’s control, or is de-identified such that it is no longer associated with the User",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "user deletes the information or the account"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Not use for advertising, or share for that purpose, telephone numbers obtained before the effective date for account security features.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "shall not use for the purpose of serving advertisements, or share with any",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Implement and maintain a comprehensive information security program, with password safeguards: no requests for passwords to third-party services, cryptographic protection, and automated plaintext scans.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must implement, and thereafter maintain, a comprehensive information security program designed to protect the security of Covered Information.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Not create new Facial Recognition Templates for affected users unless it gives a clear stand-alone disclosure and obtains affirmative express consent.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "shall not create any new Facial Recognition Templates for any Affected Facial Recognition User, unless Respondent Clearly and",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Establish, implement and maintain a Mandated Privacy Program, documented in writing, within 180 days of the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must, within 180 days of the effective date of this Order, at a minimum:",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Parts VIII.B, D, E.2.d, F, H and K carry their own recurring clocks and are listed separately."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Provide the written privacy program and any evaluations to the Principal Executive Officer and the Independent Privacy Committee at least every 12 months.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "to the Principal Executive Officer and to the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": "Independent Privacy Committee",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Conduct and document a comprehensive privacy risk assessment at least every 12 months, and within 30 days after a Covered Incident is verified.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Conduct and document, at least once every twelve (12) months, a comprehensive risk",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Also a risk assessment within 30 days after a Covered Incident is verified or confirmed."
+  },
+  {
+   "clause": "VIII.E.1",
+   "summary": "For third-party apps using Covered Information, require annual self-certification, deny access on failure, monitor and audit at least every 12 months, and enhance monitoring of higher-risk third parties.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Requiring an annual self-certification by each Covered Third Party",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.E.2",
+   "summary": "Before launching any new or modified product, service or practice involving Covered Information, conduct a documented Privacy Review, and write a Privacy Review Statement where material risks exist.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Conducting and documenting a comprehensive risk assessment of the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.E.2.d",
+   "summary": "Deliver a Quarterly Privacy Review Report to the Principal Executive Officer and the Assessor; appendices go to the Assessor 21 days, and the summary 14 days, before the committee's quarterly meeting.",
+   "category": "reporting",
+   "who": "Designated Compliance Officer(s)",
+   "quote": "shall deliver a quarterly report",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": "Principal Executive Officer and Assessor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.F",
+   "summary": "Assess, monitor and test the effectiveness of safeguards at least every 12 months and within 30 days after a Covered Incident is resolved; modify the program accordingly.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Assess, monitor, and test, at least once every twelve (12) months and promptly (not to exceed thirty (30) days)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.H",
+   "summary": "Run privacy training for all employees at least annually; deny access to Covered Information to anyone not trained within the prior 13 months.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Establish regular privacy training programs for all employees on at least an annual basis",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.K",
+   "summary": "Evaluate and adjust the Mandated Privacy Program at least every 12 months and when material changes occur.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Evaluate and adjust the Mandated Privacy Program in light of any material changes to",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Obtain an initial and biennial independent third-party assessment of the Mandated Privacy Program, with the Assessor's reporting periods running for 20 years after issuance.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent must obtain initial and biennial assessments",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Assessor's documents are retained 5 years and furnished to the Commission within 10 days of request (IX.A)."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Give the FTC's Associate Director for Enforcement the name and affiliation of each Assessor, subject to approval.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For each Assessment, Respondent must provide the Associate Director for Enforcement",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.H(1)",
+   "summary": "Complete each Assessment within 60 days after the end of its reporting period.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Each Assessment must be completed within sixty (60) days after the end of the reporting",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period to which the Assessment applies"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.H(2)",
+   "summary": "Submit each completed Assessment to the Commission within 10 days after completion.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must submit each Assessment to the Commission within ten",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completion of the Assessment"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Before introducing new or modified products, services or features, the most recent Assessment must show the program meets Part VIII with no material gaps; otherwise no introduction until the Assessor confirms remediation.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Prior to Respondent introducing any new or modified products, services, or features, the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Give the Commission written notice at least 30 days in advance of introducing a privacy-protective new product during open assessment gaps, with Assessor written approval.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "as long as Respondent provides the Commission with a written description",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "release of the new product or service"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Notice is at least 30 days before release; anchor is the release of the product."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Report each Covered Incident to the Assessor(s) and the Commission within 30 days of verification, updated every 30 days until investigated and remediated.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "must submit a report within thirty (30) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Respondent’s verification or confirmation of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Assessor(s) and Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Publish a public version of each Covered Incident report on its website within 45 days of verification, and keep it posted for 2 years.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must publish on its website a public version of each Covered Incident report and maintain each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "Respondent’s verification or confirmation of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "publication of the Covered Incident report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Maintain an Independent Privacy Committee of independent directors, with a charter setting out meetings, briefings and Assessor oversight.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall maintain the Independent Privacy Committee responsible for monitoring",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(7)",
+   "summary": "Cause the Independent Privacy Committee to submit a written progress report to the Board within 45 days after the end of each calendar quarter.",
+   "category": "reporting",
+   "who": "Independent Privacy Committee",
+   "quote": "Within forty-five (45) days after the end of the first full quarter after the effective",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "end of the first full quarter after the effective date"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": "Board of Directors",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "First report 45 days after the first full quarter after the effective date; thereafter 45 days after each calendar quarter."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Maintain the Independent Nominating Committee, with sole authority over board nominations and privacy committee membership.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall maintain the Independent Nominating Committee, including the relevant",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Not alter or amend the 2020 amendment to Article VI, Section 4 of its Certificate of Incorporation on removal of directors.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not alter or amend the 2020 amendment to",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Provide the Commission a quarterly certification, signed by the Principal Executive Officer and Designated Compliance Officer(s), within 45 days after each full fiscal quarter, and publish a public version within 14 days.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "provide the Commission with its certification, signed by the Principal Executive Officer and the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Clause also requires a public version on its website within 14 days of submission, kept for 2 years."
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Provide the Commission an annual certification of compliance with the Order within 45 days after the first full fiscal quarter following each anniversary of the effective date, and publish a public version within 14 days.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within forty-five (45) days after the end of the first full fiscal quarter (but in no event later",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "within seven (7) days of entry of this Order, must submit to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For 5 years, deliver a copy of the Order to principals, officers, directors, relevant employees and agents and successor entities; within 7 days for current personnel, before assuming duties for others.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must deliver a copy of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Current personnel within 7 days of entry; others before assuming responsibilities."
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Obtain a signed and dated acknowledgment from each recipient within 30 days.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Submit a sworn compliance report 180 days after entry covering contacts, businesses, activities and compliance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One hundred eighty (180) days after entry of this Order, Respondent must submit a compliance report",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of a change in contact point or corporate structure.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For twenty (20) years after entry of this Order, Respondent must submit a compliance notice",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit to the Commission notice of the filing of any bankruptcy petition",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "Create records for 20 years after entry and retain each for 5 years, including public privacy statements, third-party access records, complaints, youth-data procedures, consent documents and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for twenty (20) years after entry of the Order and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "Within 14 days of a written Commission request, submit additional reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and interview any affiliated person who agrees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview any",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal complaint alleging an Order violation, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed Modified Decision and Order (modifying C-4365 of 2012 as modified 2020); ISSUED and signature blank, so is_proposed_or_unsigned true. Respondent is Meta Platforms, Inc. f/k/a Facebook, Inc. Prior orders' dates appear in the text but are not anchor dates for this order. Several quotes are short because page breaks split long clauses."
+ }
+}

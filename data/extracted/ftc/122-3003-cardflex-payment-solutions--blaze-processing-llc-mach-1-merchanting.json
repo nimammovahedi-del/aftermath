@@ -1,0 +1,392 @@
+{
+ "order_id": "ftc-122-3003-cardflex-payment-solutions--blaze-processing-llc-mach-1-merchanting",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "CardFlex Payment Solutions",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/140801cardflexorder.pdf",
+ "source_sha256": "1724ae2495a6dd400d31ac18df835b0c01e55860ced764c42eba318faa886361",
+ "source_doc_id": "01757e025f-stipulated-permanent-injunction-and-final-order",
+ "text_path": "data/text/ftc/122-3003-cardflex-payment-solutions/01757e025f-stipulated-permanent-injunction-and-final-order.txt",
+ "forum": "federal_court",
+ "catalog_timeline_date": "2014-08-01",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "3:14-cv-00397"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2014-07-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BLAZE PROCESSING, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "ID",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MACH 1 MERCHANTING, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "ID",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "SHANE FISHER",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendants may not engage in Payment Processing or act as an ISO or Sales Agent for any Client (Shane Fisher may obtain payment processing for businesses in which he owns at least 25 percent).",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from Payment Processing or acting as an ISO or Sales Agent for any Client.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Individual Defendant pays the Commission $328,467.23 from escrow by electronic funds transfer within 7 days of entry.",
+   "category": "payment",
+   "who": "Individual Defendant (Shane Fisher)",
+   "quote": "Individual Defendant is ordered to pay to the Commission $328,467.23",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 328467.23,
+   "judgment_usd": 328467.23,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Mach 1 pays the Commission $100.01 from escrow within 7 days of entry; the remainder of its $270,802.84 judgment is then suspended, subject to the stated conditions.",
+   "category": "payment",
+   "who": "Mach 1 Merchanting, LLC",
+   "quote": "Mach 1 is ordered to pay the Commission $100.01 (One hundred One Dollars and One Cent)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 100.01,
+   "judgment_usd": 270802.84,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Blaze pays the Commission $40.54 from escrow within 7 days of entry; the remainder of its $386,131.62 judgment is then suspended, subject to the stated conditions.",
+   "category": "payment",
+   "who": "Blaze Processing, LLC",
+   "quote": "Blaze is ordered to pay the Commision $40.54 (Forty Dollars and Fifty Four Cents)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 40.54,
+   "judgment_usd": 386131.62,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Settling Defendants may not disclose, use or benefit from iWorks customer information obtained before entry of the Order, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Disclosing, using, or benefitting from iWorks customer information",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Dispose of iWorks customer information in all forms within 30 days after entry, except as requested by a government agency or required by law, regulation or court order.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Failing to dispose of such customer information in all forms in their possession, custody,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Cooperate fully with the Commission in this case and related investigations, provide truthful information and testimony, and appear on 5 days written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written notice from a Commission representative"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Each Settling Defendant submits to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "reporting",
+   "who": "each Settling Defendant",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For ten years after entry, deliver a copy of the Order to principals, officers, directors, LLC members and managers, and relevant employees, agents and representatives: within seven days of entry for current personnel, before assuming duties for others.",
+   "category": "affirmative_act",
+   "who": "Individual Defendant and each Corporate Defendant",
+   "quote": "Delivery must occur within seven days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each individual or entity to which a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "that Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the person"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "180 days after entry, each Settling Defendant submits a sworn compliance report covering contact points, businesses, activities and how it complies with each Section.",
+   "category": "reporting",
+   "who": "each Settling Defendant",
+   "quote": "180 days after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For ten years after entry, submit a sworn compliance notice within 14 days of any change in contact point, corporate structure, or (for the Individual Defendant) name, address, title or role.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a change in designated contact point, structure, or (for Individual Defendant) name, address, title or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote runs over a page break in the source; verified as written."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission of the filing of any bankruptcy or insolvency proceeding by or against the Settling Defendant within 14 days of filing.",
+   "category": "notice",
+   "who": "each Settling Defendant",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "For ten years after entry, create and retain for 5 years accounting, personnel, complaint and refund, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants and Individual Defendant",
+   "quote": "Settling Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Records retained for 5 years each; 10-year creation period shown as duration."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request from the Commission, submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "each Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Settling Defendant must: submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote runs over a line break; verified as written."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or other Person affiliated with a Settling Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must permit representatives of the Commission to interview any employee or other Person affiliated with any Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Marked [Proposed]; judge's date and signature lines are blank, so unsigned copy. Binds only Settling Defendants Blaze Processing, LLC, Mach 1 Merchanting, LLC and Shane Fisher. Not covered: CardFlex, Inc., Andrew Phillips, John Blaugrund and Jeremy Livingston (see separate order). The caption states Central District of California but the clerk header shows case 3:14-cv-00397-HDM-WGC (District of Nevada style number); docket taken from the header. State of organization (Idaho) from the caption. Suspended judgments recorded with the amount payable now. No sunset clause."
+ }
+}
