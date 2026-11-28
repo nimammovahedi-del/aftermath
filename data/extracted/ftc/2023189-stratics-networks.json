@@ -1,0 +1,475 @@
+{
+ "order_id": "ftc-2023189-stratics-networks",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Stratics Networks",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/48%20-%20Stipulated%20Final%20Order%20Netlatitude-Hannigan.pdf",
+ "source_sha256": "5df8abc808774ace56d0dc0e41eb491a13adb98b5c0cacb2476aa8f739fa9e80",
+ "source_doc_id": "57e6a49c04-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2023189-stratics-networks/57e6a49c04-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of California",
+ "docket_numbers": [
+  "23-cv-0313-BAS-KSC"
+ ],
+ "catalog_timeline_date": "2023-02-17",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-06-16"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Netlatitude, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Kurt Hannigan",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "In connection with Telemarketing, Settling Defendants may not engage in, cause, or assist prerecorded calls without written consent, calls to people who asked not to be called, calls outside 8 a.m. to 9 p.m., calls without required disclosures, or any other Telemarketing Sales Rule violation.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from engaging in, causing others to engage in, or",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendants are permanently barred from Assisting or providing substantial assistance to any High Risk Customer they know or should know is making Do Not Call Registry calls or calls with caller ID numbers it has no legal authority to use.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "indirectly, are permanently restrained and enjoined from Assisting or providing",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Settling Defendants may not provide interconnected VoIP, wholesale SIP termination or ringless voicemail services without ongoing automated procedures to block calls showing Unassigned or Invalid Numbers or lacking STIR/SHAKEN authentication.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "through an intermediary, are permanently restrained and enjoined from providing [...] without having ongoing automated procedures in place to block calls that:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV(1)",
+   "summary": "Before providing services to a new or prospective customer, Settling Defendants must complete a reasonable screening, including obtaining business, ownership, payment and telemarketing-compliance information and checking its accuracy.",
+   "category": "assessment",
+   "who": "Settling Defendants",
+   "quote": "ringless voicemail services to any new or prospective customer, without first engaging in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "beginning to provide services to the new customer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Screening content is listed in Sections IV.A-C."
+  },
+  {
+   "clause": "IV(2)",
+   "summary": "Settling Defendants must complete the same reasonable screening of existing Customers within 60 days of entry of the Order.",
+   "category": "assessment",
+   "who": "Settling Defendants",
+   "quote": "For existing Customers, such reasonable screening must occur and [...] be completed within sixty (60) days of the entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV(3)",
+   "summary": "Reasonable screening of all Customers must recur annually.",
+   "category": "assessment",
+   "who": "Settling Defendants",
+   "quote": "For all Customers, such [...] reasonable screening must recur annually. Such reasonable screening must include, but",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Settling Defendants must immediately terminate, or refrain from entering into, any business relationship with a Customer if a review reveals specified red flags, such as no DNC Registry subscription number, false information, or three or more government subpoenas for a High Risk Customer.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must immediately terminate, or refrain from entering into, [...] any business relationship with a Customer if a review under Section IV reveals",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "a review under Section IV revealing a listed circumstance"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Settling Defendants must also immediately terminate, or refrain from entering into, any business relationship with a Customer if they become aware of information indicating it is likely engaging in conduct prohibited by Sections I or II.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must also immediately terminate, or refrain from entering",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "becoming aware of information indicating likely prohibited conduct"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Judgment of $8,000,000 is entered as a civil penalty; Settling Defendants must pay $325,000 to the Treasurer of the United States within 7 days of entry, and the remainder of the judgment is suspended based on their sworn financial statements.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Dollars ($325,000), which, as Defendants stipulate, their undersigned counsel [...] must be made within 7 days of entry of this Order by electronic fund transfer in",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 325000,
+   "judgment_usd": 8000000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Section VI.A enters the $8,000,000 civil penalty; recorded once here. If the court lifts the suspension under VI.D-E, the full judgment less payments becomes due with interest."
+  },
+  {
+   "clause": "VII",
+   "summary": "Settling Defendants must fully cooperate with Plaintiff and the Commission, give truthful and complete information, and make officers and agents available for interviews, hearings and trials on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with [...] representatives of Plaintiff and the Commission in this case and in any investigation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Settling Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant, within (7) days entry of this Order, 1 seven of must",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text is scrambled by pleading-paper line numbers; the 7-day period is read from the garbled words 'within (7) days entry of this Order' and 'seven'."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, deliver a copy of the Order to principals, officers, managers, relevant employees and agents of any business the Defendant controls; within 7 days for current personnel, and before others take up their duties.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For five ( 5) years after entry of this Order, Settling Defendants, for any business [...] Compliance Reporting. Delivery must occur within seven (7) days of entry of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is partly scrambled; the 7-day deadline applies to current personnel, with later personnel served before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain from each recipient of the Order a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "within thirty (30) days, a signed this Order, Settling Defendants must obtain, [...] and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text is scrambled; 30 days run from delivery, as the text implies."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Settling Defendants must submit a sworn compliance report with contact details, business descriptions, how each Section is complied with, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, Settling Defendants must submit a [...] compliance report, sworn under penalty of perjury. Settling Defendants must:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years, Settling Defendants must submit a sworn compliance notice within 14 days of any change in a designated contact, the structure of an entity they control, name, or business role.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For twenty (20) years after entry of this Order, Settling Defendants must submit [...] a compliance notice, sworn under penalty of perjury, within fourteen ( 14) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact, entity structure, name or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C(1)",
+   "summary": "For 20 years, Corporate Settling Defendant must submit a sworn compliance notice within 14 days of any change in address.",
+   "category": "notice",
+   "who": "Corporate Settling Defendant",
+   "quote": "For twenty (20) years after entry of this Order, Corporate Settling Defendant [...] must submit a compliance notice, sworn under penalty of perjury, reporting",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in address"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C(2)",
+   "summary": "For 10 years, Individual Settling Defendant must submit a sworn compliance notice within 14 days of any change in address.",
+   "category": "notice",
+   "who": "Individual Settling Defendant",
+   "quote": "Individual Settling Defendant must submit a [...] compliance notice, sworn under penalty of perjury, reporting any change in [...] address within fourteen (14) days of that change.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in address"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Settling Defendants must notify the Commission of any bankruptcy, insolvency or similar proceeding by or against them within 14 days of filing.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must submit to the Commission notice of the filing of any [...] bankruptcy petition, insolvency proceeding, or similar proceeding by or against",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Create records for 20 years after entry and retain each for 5 years: accounting, personnel, complaints, Customer reviews and terminations, subpoenas, call detail records, number provisioning records and compliance records.",
+   "category": "recordkeeping",
+   "who": "Corporate Settling Defendant and Individual Settling Defendant",
+   "quote": "for twenty (20) years after entry of the Order, and retain each such record for five (5)",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Each record is retained for 5 years; call detail records for non-telemarketing Customers are kept at least 2 years (X.F). Source text is partly scrambled."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Settling Defendant must submit sworn additional compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Settling Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative [...] of the Commission or Plaintiff, each Settling Defendant must: submit additional",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Settling Defendants must permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "employee or other person affiliated with any Settling Defendant who has agreed",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text of the first sentence is scrambled by pleading-paper line numbers."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Settling Defendants Netlatitude, Inc. and Kurt Hannigan; other defendants in the Stratics Networks case (et al.) are covered separately. Plaintiff is the United States on notification from the FTC. Judge's signature date is garbled in the text, so entry and signing are null; clerk header shows Filed 06/16/23. Pleading-paper line numbers interleave the text, so quotes are single-line pieces joined with [...]. No sunset clause. Attachment A (TSR) omitted."
+ }
+}

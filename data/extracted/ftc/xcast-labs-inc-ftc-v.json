@@ -1,0 +1,64 @@
+{
+ "order_id": "ftc-xcast-labs-inc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "XCast Labs, Inc., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/xcastjudgment.pdf",
+ "source_sha256": "f9b0fcec7202bfde652c3430b880a1610c3dad24a44ec2a716c8c42ea5e9ea30",
+ "source_doc_id": "1f7510b6cc-judgment",
+ "text_path": "data/text/ftc/xcast-labs-inc-ftc-v/1f7510b6cc-judgment.txt",
+ "catalog_timeline_date": "2022-02-14",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "Misc. 21-1026 MWF (MRWx)",
+  "2:21-mc-01026-MWF-MRW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2022-01-06",
+  "signing": null,
+  "filed": "2022-01-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "XCAST LABS, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "1",
+   "summary": "Respondent XCast Labs must comply in full with the Commission's civil investigative demand within 21 days.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent XCast Labs is ORDERED to comply in full with the civil investigative demand within 21 days.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 21,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Judgment enforcing an administrative subpoena (civil investigative demand); the 21 days are not tied to a stated anchor, so entry is used."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Short judgment granting enforcement of an administrative subpoena (civil investigative demand), not a conduct order. No sunset clause. Deadline anchor assumed to be the judgment date."
+ }
+}

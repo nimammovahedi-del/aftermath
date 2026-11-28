@@ -1,0 +1,817 @@
+{
+ "order_id": "ftc-2210212-qep-partnerseqt-corporation-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "QEP Partners/EQT Corporation, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2210121c4799eqtquantumfinalorder.pdf",
+ "source_sha256": "183625cdae45ce5d53e4003af275bafd4b67972ec00b2f0ed2f020bf24caaebd",
+ "source_doc_id": "415ca28031-final-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/2210212-qep-partnerseqt-corporation-matter/415ca28031-final-decision-and-order-redacted-public-version.txt",
+ "catalog_timeline_date": "2023-10-10",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4799"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2023-10-10",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "QEP Partners, LP",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "800 Capitol Street, Suite 3600, Houston, Texas 77002",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Quantum Energy Partners VI, LP",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "800 Capitol Street, Suite 3600, Houston, Texas 77002",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Q-TH Appalachia (VI) Investment Partners, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "800 Capitol Street, Suite 3600, Houston, Texas 77002",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "EQT Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "PA",
+   "address": "625 Liberty Avenue, Suite 1700, Pittsburgh, Pennsylvania 15222",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Before the Acquisition Date, amend the Acquisition Agreement and related agreements to remove any right of Quantum personnel to serve on EQT's board.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "prior to the Acquisition Date, Respondents shall amend and remove from any agreement relating to the Acquisition, including the Acquisition Agreement and any related exhibits, the right of any director, officer, partner, employee, or agent of Quantum to serve on the board of directors of EQT.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Quantum must not appoint or seek board representation at EQT or its covered entities, or have personnel serve as an EQT officer or director or in a decision-making role at an EQT Covered Entity.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum shall not, directly or indirectly: 1. Appoint any persons to the board of directors of EQT Corporation or any EQT Covered Entity",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "EQT must not have its directors, officers or agents serve simultaneously in a management capacity at Quantum, its operating entities or funds, subject to the Independent Director proviso.",
+   "category": "prohibition",
+   "who": "EQT",
+   "quote": "EQT shall not directly or indirectly, have any of its directors, officers, or agents serve simultaneously in any management capacity within Quantum",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Quantum must divest all EQT Shares no later than the Stock Divestiture Deadline.",
+   "category": "divestiture",
+   "who": "Quantum",
+   "quote": "Quantum shall divest all the EQT Shares no later than the Stock Divestiture Deadline",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Stock Divestiture Deadline"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The Stock Divestiture Deadline is set in Non-Public Appendix A, redacted in this public version."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Quantum must not sell EQT Shares outside the open market to a top-7 Appalachian natural gas producer without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum shall not divest any of the EQT Shares outside the open market to any entity that is one of the top 7 natural gas producers in the Relevant Area",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of all EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Except as law requires, Quantum must not share non-public information about its EQT stock position or intent to sell or hold with EQT.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Except as required by applicable law, Quantum shall not share with EQT any non-public information regarding its stock position or intent to sell or hold any of the EQT Shares",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of all EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Before divesting the EQT Shares, Quantum must not give EQT non-public information about Quantum Covered Entities or seek non-public information about EQT.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum shall not, during the period prior to the divestiture of the EQT Shares: 1. Provide or attempt to provide to EQT Corporation or any EQT Covered Entity any Non-Public Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of the EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Before the EQT Shares are divested, EQT must not give Quantum non-public information about EQT Covered Entities or seek non-public information about Quantum Covered Entities.",
+   "category": "prohibition",
+   "who": "EQT",
+   "quote": "EQT shall not, during the period prior to the divestiture of the EQT Shares: 1. Provide or attempt to provide to Quantum or any Quantum Covered Entity any",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of the EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "No later than 10 days after the Acquisition Date, Quantum must appoint an independent trustee, after consulting Commission staff, to exercise voting rights on the Original EQT Shares.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "No later than 10 days after the Acquisition Date and after consultation with Commission staff for purposes of conflict and bias, Quantum shall appoint a trustee (“Trustee”)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Quantum must grant the Trustee sole voting rights on the Original EQT Shares and direct the Trustee to vote proportionally to all other EQT shareholders.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "Direct the Trustee to vote the Original EQT Shares in an amount and in a manner proportional to the vote of all other EQT shareholders entitled to vote on a",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of the Original EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(3)",
+   "summary": "Quantum must vote any Additional EQT Shares proportionally to the vote of all other EQT shareholders.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "Shall vote or cause to be voted such Additional EQT Shares in an amount and in a manner proportional to the vote of all other EQT shareholders entitled to vote on a",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of all EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "While holding EQT shares, Quantum must hold them as a passive investor: no proxy solicitation, no proposing shareholder actions, and no attempts to influence EQT management or operations.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum will hold such shares as a passive investor, it being understood that Quantum shall not:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of all EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Quantum must not acquire Additional EQT Shares without prior Commission approval, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum shall not acquire any Additional EQT Shares without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Before divestiture of the EQT Shares, Quantum personnel must not serve as officer or director of a top-7 Appalachian gas producer without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Quantum",
+   "quote": "Quantum shall not, without the prior approval of the Commission, have any of its partners, employees, or agents serve simultaneously as an officer or director of any entity that is",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of the EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Quantum and EQT must not enter into an agreement not to compete with each other, other than one ancillary to the sale of a business, assets or company.",
+   "category": "prohibition",
+   "who": "Quantum and EQT",
+   "quote": "Quantum and EQT shall not enter into any agreement not to compete with each other, other than in connection with, and ancillary to, the sale of a business, assets, or company.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Before all EQT Shares are divested, Quantum and EQT must not enter into agreements or transactions with each other on Appalachian mineral rights or gas production without HSR notification or Commission prior approval.",
+   "category": "prohibition",
+   "who": "Quantum and EQT",
+   "quote": "Quantum and EQT shall not enter into any agreement or transaction with each other related to the acquisition of mineral rights or natural gas exploration",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "divestiture of all the EQT Shares",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "No later than the Acquisition Date, Respondents must have caused The Mineral Company to distribute its assets and discontinue operations, and eliminate its non-compete agreements.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "no later than the Acquisition Date, Respondents shall: A. Have caused The Mineral Company to distribute its assets to each of Quantum and EQT",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.D",
+   "summary": "Cooperate with and assist the Monitor, give access to personnel, information and facilities, not interfere, and pay the Monitor's fees and expenses.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under this",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines that Respondents have satisfied all obligations under Paragraph IV.A and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "If a Divestiture Trustee is appointed, Quantum must execute a trust agreement within 10 days after the appointment.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Quantum shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on appointment of a Divestiture Trustee."
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "No later than 10 days after issuance, send a copy of the order, complaint and Analysis to Aid Public Comment to board members and officers.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "no later than 10 days after this Order is issued, Respondents shall send a copy of this Order, the Complaint, and the Analysis to Aid Public Comment",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For 5 years after issuance, send the order materials to each new board member, officer and director within 10 days of their appointment.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after this Order is issued, each new board member, officer, and director no later than 10 days after an individual becomes a board member, officer, or director",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "an individual becomes a board member, officer, or director"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Quantum must appoint an Antitrust Compliance Officer no later than 30 days from issuance, as part of an antitrust compliance program.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "No later than 30 days from the date this Order is issued, appoint an Antitrust Compliance Officer to supervise Quantum’s antitrust compliance program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B(1)",
+   "summary": "Quantum must give antitrust compliance training to managerial personnel at QEP Partners no later than 60 days after issuance.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "No later than 60 days after this Order is issued;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Initial training deadline; XV.B(2) and (3) add new-manager and annual training."
+  },
+  {
+   "clause": "XV.B(2)",
+   "summary": "Quantum must train a person within 30 days after they first become a manager at QEP Partners.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "No later than 30 days after an employee first becomes a person with managerial responsibility at QEP Partners, LP;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "an employee first becomes a person with managerial responsibility at QEP Partners, LP"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B(3)",
+   "summary": "Quantum must provide antitrust compliance training to managerial personnel at least annually.",
+   "category": "affirmative_act",
+   "who": "Quantum",
+   "quote": "Provide in-person or online training concerning Quantum’s obligations under this Order and an overview of the Antitrust Laws",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Quantum must maintain policies for confidential reporting, discipline for non-compliance, and retention of training and compliance records.",
+   "category": "recordkeeping",
+   "who": "Quantum",
+   "quote": "Maintain policies and procedures for: 1. Managerial personnel to ask questions about, and report violations of, this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Respondents must notify Commission staff within 5 days of the Acquisition Date and of completing the Mineral Company dissolution.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 5 days after its occurrence, Respondents shall notify Commission staff via email at bccompliance@ftc.gov of:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "occurrence of the Acquisition Date or completion of the dissolution required by Section XI"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Quantum must notify Commission staff within 5 days of completing the EQT stock divestiture and of acquiring any EQT shares not needing prior approval.",
+   "category": "notice",
+   "who": "Quantum",
+   "quote": "No later than 5 days after its occurrence, Quantum shall notify Commission staff via email at bccompliance@ftc.gov of the date on which it has:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "completing the divestiture or acquiring EQT Shares not requiring prior approval"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.C(1-2)",
+   "summary": "Quantum and EQT must each submit verified interim compliance reports 30 days after issuance and every 60 days thereafter for one year.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondent Quantum shall submit interim compliance reports 30 days after this Order is issued and every 60 days thereafter for one year;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "XVI.C.2 imposes the same schedule on EQT."
+  },
+  {
+   "clause": "XVI.C(3)",
+   "summary": "Each Respondent must submit annual compliance reports one year after issuance and annually for the next nine years, plus additional reports on request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual compliance reports one year after the date this Order is issued and annually thereafter for the next nine years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.C(5)",
+   "summary": "For 5 years after filing a compliance report, retain material written communications and non-privileged internal documents about order compliance; provide copies on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a compliance report, each Respondent shall retain all material written communications with each party identified in each",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing a compliance report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "Quantum and EQT must each notify the Commission at least 30 days before dissolution, acquisition, merger or other change that may affect order compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Shall each notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due before the change; no 'before' anchor in the clock model."
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "Notify the Commission no later than 10 days after a Quantum entity or EQT files a bankruptcy petition.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 10 days after Quantum Energy Partners VI, LP, Q-TH Appalachia (VI) Investment Partners LLC, QEP Partners LP, or EQT Corporation files a petition for bankruptcy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "filing of a petition for bankruptcy"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "On written request and 5 days' notice, give Commission representatives access to facilities and records related to compliance and permit interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Access, during business office hours of the Respondent and in the presence of counsel, to all facilities and access to inspect and copy all business and other records and all",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice to the relevant Respondent"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XX",
+   "summary": "The order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Redacted public version of the order (Non-Public Appendix A, containing the Stock Divestiture Deadline, is redacted). No separate effective-date clause. 'Quantum' collectively means QEP, Quantum VI and Q-TH."
+ }
+}

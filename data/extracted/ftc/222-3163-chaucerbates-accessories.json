@@ -1,0 +1,421 @@
+{
+ "order_id": "ftc-222-3163-chaucerbates-accessories",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Chaucer/Bates Accessories",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Chaucer-Bates-Decision-and-Order.pdf",
+ "source_sha256": "619fed931aa3d299624bcc71c879dc54382671f8d6b08cd707385c6b1528afb9",
+ "source_doc_id": "3566da26af-decision-and-order",
+ "text_path": "data/text/ftc/222-3163-chaucerbates-accessories/3566da26af-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4797"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-08-29",
+ "anchor_dates": {
+  "issuance": "2023-08-22",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end ofthis Order, near the Commission's seal), or 20 years from the most recent date that the United States or the Commission"
+ },
+ "respondents": [
+  {
+   "name_as_written": "CHAUCER ACCESSORIES, INC., a corporation, also d/b/a CHAUCER LEATHER CORP.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MA",
+   "address": "143 Essex St., Haverhill, Massachusetts 01832",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BATES ACCESSORIES, INC., a corporation, also d/b/a THOMAS BATES, TB PHELPS, DAVID SPENCER SHOES, and CUSTOM BRAND FOOTWEAR",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "370 Portsmouth Ave.,# 211, Greenland, New Hampshire 03840",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BATES RETAIL GROUP, INC., a corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NH",
+   "address": "36 Piscataqua St., P.O. Box 243, New Castle, New Hampshire 03854",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "THOMAS P. BATES, individually and as an officer of CHAUCER ACCESSORIES, INC; BATES ACCESSORIES, INC.; and BATES RETAIL GROUP, INC.",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not claim a product is Made in the United States unless final assembly, significant processing and virtually all components are U.S., or a clear qualification is adjacent, or the assembly-claim conditions are met.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, that a product is Made in the United States unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Do not make any country-of-origin representation unless it is non-misleading and backed by a reasonable basis the Respondents possess and rely upon.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation regarding the country of origin of any Product or Service, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not give others the means and instrumentalities (advertising, labeling, sales materials) to make a representation barred by Provisions I or II.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not provide to others the means and instrumentalities with which to make any representation prohibited by Provision I or II above.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Pay $191,481 to the Commission by electronic fund transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $191,481, which Respondents stipulate their undersigned counsel holds in escrow",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 191481,
+   "judgment_usd": 191481,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Deadline from Part IV.B."
+  },
+  {
+   "clause": "VI",
+   "summary": "Provide customer information, including identification of resellers, so the Commission can administer redress; provide requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must directly or indirectly provide sufficient customer information, including sufficient identification of all resellers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 14-day clock applies to information requested in writing; the general duty has no stated deadline."
+  },
+  {
+   "clause": "VII.A-C",
+   "summary": "Identify Affected Customers and notify each by mail or email using the Attachment A notice within 30 days after the issuance date, and later-identified customers within 30 days of identification.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents must notify all Affected Customers within 30 days after the issuance date of this Order and any eligible customers identified thereafter within 30 days oftheir identification.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D(1)",
+   "summary": "Submit a sworn report on the customer notification program within 60 days of issuance and again at the conclusion of the program.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit a report within 60 days of issuance ofthis Order and at the conclusion ofthe program summarizing their compliance to date.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D(2)",
+   "summary": "Provide any requested information about the notification program, including underlying customer data, within the stated period after a Commission request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "If a representative ofthe Commission requests any information regarding the program, including any ofthe underlying customer data, Respondents must",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request by a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text prints the period as 'JO days' (OCR); read as 10 days."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Respondent submits a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Each Respondent, within IO days after the effective date ofthis Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source prints 'IO days' (OCR)."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents within 10 days after the effective date for current personnel, and before others assume their duties.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Delivery must occur within I 0 days after the effective date ofthis Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source prints 'I 0 days' (OCR)."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person or entity to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after issuance, each Respondent submits a sworn compliance report with contact points, business descriptions and how it complies with each Provision; the Individual Respondent adds further details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in designated contact or in the structure of a Corporate Respondent that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against a Respondent within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice ofthe filing ofany bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Create and retain accounting, personnel, advertising, substantiation, complaint and compliance records for 5 years unless otherwise specified.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Retention period is 5 years per record; anchored loosely to creation of each record."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 10 days of a written Commission request, submit additional sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "each Respondent must: submit additional compliance reports or other requested information, which must be sworn under penalty ofperjury, and produce records for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source prints 'IO days' (OCR)."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit Commission representatives to communicate directly with each Respondent and to interview anyone affiliated with a Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation, whichever is later, with stated exceptions.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end ofthis Order, near the Commission's seal), or 20 years from the most recent date that the United States or the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order effective on publication on ftc.gov, so effective anchor used. Provision V (additional monetary terms) not recorded as separate duties. Recordkeeping list skips item C (absent in source). OCR errors in source ('IO days')."
+ }
+}

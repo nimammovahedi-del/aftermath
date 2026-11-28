@@ -1,0 +1,59 @@
+{
+ "order_id": "ftc-132-3116-x140025-npb-advertising-inc-et-al--dylan-loher",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "NPB Advertising, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/161103npbjudgmentloher_0.pdf",
+ "source_sha256": "669d0edf505088fa4a7d7fe85858e0bbe0619f500fdee364cbfa03ab1062adac",
+ "source_doc_id": "dde9108b05-judgment-against-defendant-dylan-loher",
+ "text_path": "data/text/ftc/132-3116-x140025-npb-advertising-inc-et-al/dde9108b05-judgment-against-defendant-dylan-loher.txt",
+ "catalog_timeline_date": "2016-11-14",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida, Tampa Division",
+ "docket_numbers": [
+  "8:14-cv-1155-T-23TGW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2016-11-03"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "DYLAN CRAIG LOHER",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "1",
+   "summary": "Judgment is entered for the FTC against Dylan Loher in the amount of $549,000, for which execution may issue.",
+   "category": "payment",
+   "who": "Loher",
+   "quote": "Judgment is entered in the amount of $549,000 for the Federal Trade Commission and against Dylan Loher for which sum let execution issue.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": 549000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment form alone; the companion injunction order provides that the Twelfth Street property is to be sold with proceeds applied to this judgment."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Clerk's judgment in a civil case; covers only Dylan Loher (named as relief defendant in the companion order). Page header shows Filed 11/03/16 (clerk's filing, not a judge-signed entry date), so entry is null. No sunset clause. Companion order is ftc-132-3116-x140025-npb-advertising-inc-et-al."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0051",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "hsr_violation",
+   "case_name": "United States v. KKR & Co. Inc., et al.",
+   "civil_action_numbers": [
+    "1:25-cv-343"
+   ],
+   "court": "Southern District of New York",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "hsr_violation",
+   "order_doc_id": "2026-18136",
+   "order_id": "doj-2026-18136",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/09/04/2026-18136/united-states-v-kkr-and-co-inc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2026-18136.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "ccfa9540878222de1c9f34ba6b2da1c836baf337f2c60d94e5a32545f2a8cc11",
+   "slug": "kkr-2026",
+   "status": "proposed",
+   "text_length": 113810,
+   "text_path": "data/text/doj/2026-18136.txt",
+   "timeline_date": "2026-09-04",
+   "title": "United States v. KKR & Co. Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States et al. v. Cal-Maine Foods, Inc. et al.",
+   "civil_action_numbers": [
+    "5:26-cv-04060"
+   ],
+   "court": "Northern District of Iowa",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2026-16112",
+   "order_id": "doj-2026-16112",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/08/07/2026-16112/united-states-et-al-v-cal-maine-foods-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2026-16112.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "a16bdbf9732653422b89e69b234120bae935f8182aac19268e203e5ca0e41d4c",
+   "slug": "cal-maine-foods-2026",
+   "status": "proposed",
+   "text_length": 161978,
+   "text_path": "data/text/doj/2026-16112.txt",
+   "timeline_date": "2026-08-07",
+   "title": "United States et al. v. Cal-Maine Foods, Inc. et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 275788
+}

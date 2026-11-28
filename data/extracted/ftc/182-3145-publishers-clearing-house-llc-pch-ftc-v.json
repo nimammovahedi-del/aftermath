@@ -1,0 +1,448 @@
+{
+ "order_id": "ftc-182-3145-publishers-clearing-house-llc-pch-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Publishers Clearing House, LLC (PCH), FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/15StipulatedOrderasenteredbycourt.pdf",
+ "source_sha256": "a48a3729df6b069b81f589fc6e60c7f2ffa1af128cf889b293a88c643b44163c",
+ "source_doc_id": "651a7fcd8d-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/182-3145-publishers-clearing-house-llc-pch-ftc-v/651a7fcd8d-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-06-26",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of New York",
+ "docket_numbers": [
+  "23-cv-4735 (ENV) (LGD)"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-06-30",
+  "signing": null,
+  "filed": "2023-06-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Publishers Clearing House LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those in active concert are permanently barred from representing that a purchase is necessary to enter a sweepstakes or improves chances of winning.",
+   "category": "prohibition",
+   "who": "Defendant and those in active concert or participation with it",
+   "quote": "permanently restrained and enjoined from representing or assisting others in representing, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant and those in active concert are permanently barred from misrepresenting winning likelihood, entry status, costs, data practices, or other material facts about sweepstakes and product offers.",
+   "category": "prohibition",
+   "who": "Defendant and those in active concert or participation with it",
+   "quote": "permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Where sweepstakes and product orders appear together, Defendant must separate sweepstakes content from product content, show a no-purchase acknowledgment, offer entry calls-to-action, and confirm entries and orders as specified.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must visually delineate between the parts of the webpage, screen, or other digital display",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Sections III.B, III.D and III.G have the separate time limits described in III.I."
+  },
+  {
+   "clause": "III.I",
+   "summary": "Defendant has 60 days from entry to meet Sections III.B and III.G (and III.D, which applies immediately on entry in the manner described).",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant shall have 60 days from entry of this Order to fulfill the requirements of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Section cross-references in the PDF text are garbled (III.B, III.D, III.G); the 60-day period is read from the context."
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendant must clearly and conspicuously include specified no-purchase-necessary disclosures in emails, on ecommerce pages, empty-cart pages, and in visual and audible sweepstakes ads.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "In any email from Defendant that may lead a consumer directly or indirectly to an Ecommerce Platform that advertises or markets Sweepstakes, the following text:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F",
+   "summary": "Defendant has 60 days from entry to meet Sections IV.B and IV.C (page-level no-purchase disclosure and link).",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "F. Defendant shall have 60 days from entry of this Order to fulfill the requirements of Sections IV.Band IV.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendant must clearly and conspicuously disclose prices, shipping and other costs, installments, itemized order totals and cancellation or return terms before and after orders, on screen and by email.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "enjoined from failing to Clearly and Conspicuously make the following disclosures:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.G",
+   "summary": "Defendant has 60 days from entry to meet Sections V.B and V.F (order-list and post-order communication disclosures).",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "G. Defendant shall have 60 days from entry of this Order to fulfill the requirements of Sections V.B and V.F.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 30 days of entry, Defendant must delete Collected Information gathered from consumers before January 1, 2019, subject to stated exceptions for processing, legal requirements, and re-registered consumers.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "must within thirty (30) days of entry of this Order, delete all Collected Information in",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendant and those in active concert are permanently barred from sending commercial email with a subject heading likely to mislead a recipient about a material fact.",
+   "category": "prohibition",
+   "who": "Defendant and those in active concert or participation with it",
+   "quote": "initiating, procuring, or transmitting, or assisting others in initiating, procuring, or transmitting, a commercial electronic mail message that contains a subject heading that is likely to mislead a recipient",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Judgment of $18,500,000 is entered; Defendant must pay it to the Commission by electronic transfer within 14 days of entry.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 14 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 18500000,
+   "judgment_usd": 18500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendant must provide customer information needed for redress and, on written request from the Commission, supply redress information in the prescribed form within 14 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 7 days of entry, Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "A. Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 10 years after entry, deliver a copy of the Order to principals, officers, managers, relevant employees and agents: within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Seven-day deadline applies to current personnel; later personnel before they assume responsibilities."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "From each individual or entity to which Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contact points, businesses, activities, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 15 years after entry, submit a sworn compliance notice within 14 days of any change in points of contact or in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 15 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the tiling of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text reads 'tiling' (OCR) for 'filing'."
+  },
+  {
+   "clause": "XII",
+   "summary": "For 15 years after entry, create and retain for 5 years records of revenues, personnel, research and testing, consumer complaints, compliance, and each unique marketing page.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "for 15 years after entry of the Order and retain each such record for 5 years. Specifically, Defendant, must create and retain the following records:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request, Defendant must submit sworn compliance reports or information, appear for depositions, and produce documents; the Commission may use specified discovery.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendant must permit the Commission to communicate directly with it and to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Single defendant, Publishers Clearing House LLC (also d/b/a Liquid Wireless, Liquid, PCH Media). Text is OCR with some garbled cross-references. Document is the stipulated order attached as Exhibit 1 to a joint motion, with the judge's '/s/ Eric N. Vitaliano' signature and 'SO ORDERED this 30th day of June' printed (year digit garbled; clerk header shows Filed 06/30/23). No sunset clause; prohibitions are permanent. Pages 33 onward are the CAN-SPAM Act exhibit and notice of motion, not obligations. Sections III, IV and V disclosure mandates are each one obligation rather than split by sub-item."
+ }
+}

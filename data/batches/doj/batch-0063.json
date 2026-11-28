@@ -1,0 +1,65 @@
+{
+ "batch": "batch-0063",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States v. Cargill Meat Solutions Corp., et al.",
+   "civil_action_numbers": [
+    "1:22-cv-01821",
+    "22-cv-1821"
+   ],
+   "court": "District of Maryland",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2022-20014",
+   "order_id": "doj-2022-20014",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2022/09/16/2022-20014/united-states-v-cargill-meat-solutions-corp-et-al-proposed-final-judgments-and-competitive-impact",
+   "out_path": "data/extracted/doj/2022-20014.json",
+   "parties_note": null,
+   "related": [
+    "2023-11058",
+    "2023-11388"
+   ],
+   "sha256": "30121488378ec521b80efcb4db2dcb1a4d6083efe3120f481d9a51472398824e",
+   "slug": "cargill-meat-solutions-2022",
+   "status": "proposed",
+   "text_length": 280737,
+   "text_path": "data/text/doj/2022-20014.txt",
+   "timeline_date": "2022-09-16",
+   "title": "United States v. Cargill Meat Solutions Corp., et al.; Proposed Final Judgments and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "hsr_violation",
+   "case_name": "United States v. Clarence L. Werner",
+   "civil_action_numbers": [
+    "1:21-cv-03332"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "hsr_violation",
+   "order_doc_id": "2021-28538",
+   "order_id": "doj-2021-28538",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2022/01/05/2021-28538/united-states-v-clarence-l-werner-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2021-28538.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "c9e29a14b8c69a7029c7dc9b77913a4b15428f7b724afc2520b0eb0dfe898812",
+   "slug": "clarence-l-werner-2022",
+   "status": "proposed",
+   "text_length": 41572,
+   "text_path": "data/text/doj/2021-28538.txt",
+   "timeline_date": "2022-01-05",
+   "title": "United States v. Clarence L. Werner; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 322309
+}

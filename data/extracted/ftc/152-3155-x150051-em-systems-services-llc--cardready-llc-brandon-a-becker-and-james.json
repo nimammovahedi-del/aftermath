@@ -1,0 +1,383 @@
+{
+ "order_id": "ftc-152-3155-x150051-em-systems-services-llc--cardready-llc-brandon-a-becker-and-james",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "E.M. Systems & Services, LLC",
+ "catalog_timeline_date": "2016-11-30",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/em_systems_cardready_becker_berland_stipulated_order_.pdf",
+ "source_sha256": "d3e7ea701ea299c478d6f3a51465a891fd8705931ca388c190812ede98a4acc8",
+ "source_doc_id": "4fc6750b78-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/152-3155-x150051-em-systems-services-llc/4fc6750b78-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida, Tampa Division",
+ "docket_numbers": [
+  "8:15-cv-1417-T-23EAJ"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2016-09-14"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "CardReady, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "CA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Brandon A. Becker",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "James F. Berland",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The CardReady Defendants are permanently barred from credit card laundering.",
+   "category": "prohibition",
+   "who": "CardReady Defendants",
+   "quote": "are permanently restrained and enjoined from Credit Card Laundering.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "The CardReady Defendants are permanently barred from payment processing or acting as an ISO or sales agent for any merchant, except that an Individual Defendant may operate a lending marketplace platform for low-risk merchants.",
+   "category": "prohibition",
+   "who": "CardReady Defendants",
+   "quote": "are hereby permanently restrained and enjoined from Payment Processing or acting as an ISO or Sales Agent for any Merchant.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "The CardReady Defendants may not give substantial assistance to anyone they know or should know is engaged in specified deceptive or unauthorized payment practices.",
+   "category": "prohibition",
+   "who": "CardReady Defendants",
+   "quote": "are permanently restrained and enjoined from providing substantial assistance or support to any Person that they know, or should know, is engaged in:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $12,365,731.00 entered against the CardReady Defendants jointly and severally; remainder suspended after the $1,800,000 payment.",
+   "category": "payment",
+   "who": "CardReady Defendants",
+   "quote": "are ordered to pay to the Plaintiffs the sum of $1,800,000.00 (One Million Eight Hundred Thousand Dollars) (the \"Settlement Amount\").",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 12365731.0,
+   "suspended": true,
+   "confidence": 0.88,
+   "notes": "Judgment figure printed as '$12,365, 731.00'; read as $12,365,731.00 (words say Twelve Million Three Hundred Sixty-five Thousand Seven Hundred and Thirty-one). Quote is the payment sentence; judgment entered in IV.A. Partially suspended per IV.B-E."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "The CardReady Defendants pay $1,800,000.00 (the Settlement Amount) within 14 days of entry; the remainder of the judgment is then suspended.",
+   "category": "payment",
+   "who": "CardReady Defendants",
+   "quote": "Such payment must be made within 14 days of entry of this Order by electronic fund transfer in accordance with",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": 1800000.0,
+   "judgment_usd": 12365731.0,
+   "suspended": true,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "The CardReady Defendants may not disclose, use or benefit from customer information obtained in connection with payment processing for Short or E.M. Systems.",
+   "category": "prohibition",
+   "who": "CardReady Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "The CardReady Defendants must destroy that customer information within 30 days after entry.",
+   "category": "affirmative_act",
+   "who": "CardReady Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "The CardReady Defendants must cooperate fully with the Commission and Florida Attorney General, give truthful information and testimony, and appear on five days' notice.",
+   "category": "cooperation",
+   "who": "CardReady Defendants",
+   "quote": "The CardReady Defendants must provide truthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each CardReady Defendant must submit a sworn acknowledgment of receipt of the order to Plaintiffs within 7 days of entry.",
+   "category": "notice",
+   "who": "Each CardReady Defendant",
+   "quote": "Each CardReady Defendant, within 7 days of entry of this Order, must submit to Plaintiffs",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, each Individual Defendant and the Corporate Defendant must deliver the order to principals, officers and relevant personnel, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Individual Defendants and Corporate Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Source text prints the duration as 'l 0 years' (OCR); read as 10 years."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each CardReady Defendant must obtain a signed, dated acknowledgment from each person given the order within 30 days.",
+   "category": "notice",
+   "who": "Each CardReady Defendant",
+   "quote": "that CardReady Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry each CardReady Defendant must submit a sworn compliance report covering contacts, businesses and compliance with each Section.",
+   "category": "reporting",
+   "who": "Each CardReady Defendant",
+   "quote": "One year after entry of this Order, each CardReady Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years after entry, each CardReady Defendant must file a sworn compliance notice within 14 days of changes in contact points or structure.",
+   "category": "notice",
+   "who": "Each CardReady Defendant",
+   "quote": "For 20 years after entry of this Order, each CardReady Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each CardReady Defendant must notify Plaintiffs within 14 days of filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each CardReady Defendant",
+   "quote": "Each CardReady Defendant must submit to Plaintiffs notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 20 years after entry, the Corporate Defendant and each Individual Defendant must create specified business records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Individual Defendants",
+   "quote": "the CardReady Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request, each CardReady Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each CardReady Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Plaintiffs, each CardReady Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Each CardReady Defendant must permit Plaintiffs to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Each CardReady Defendant",
+   "quote": "Each CardReady Defendant must permit representatives of the Plaintiffs to interview any employee or other person affiliated with any CardReady Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order, judge's signature and date blank. Binds only CardReady, LLC, Brandon A. Becker and James F. Berland; other caption defendants have separate orders. Permanent injunction, no sunset; term null. Plaintiffs are the FTC and the Florida Attorney General. Filed date from clerk header (Document 118-1, Filed 09/14/16). Case number printed with OCR spacing ('8: 15-cv-1417-T-23EAJ'). Settlement Amount payment sentence quoted under IV.A for the amount; judgment figure itself is garbled by a stray space."
+ }
+}

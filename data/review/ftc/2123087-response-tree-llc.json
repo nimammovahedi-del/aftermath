@@ -1,0 +1,45 @@
+{
+ "answer_key_count": 18,
+ "extracted_count": 16,
+ "matched": 16,
+ "missed": [
+  {
+   "clause": "VII.A",
+   "what": "Defendants relinquish rights in assets transferred under the order",
+   "severity": "minor"
+  },
+  {
+   "clause": "VII.D",
+   "what": "Defendants must submit taxpayer identification numbers to the Commission",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "X.B-C",
+   "field": "deadline",
+   "problem": "delivery (7 days, 20 years) and acknowledgments (30 days) merged; only 7-day deadline in field",
+   "should_be": "Split X.B and X.C (rule 1: different deadlines)",
+   "severity": "minor"
+  },
+  {
+   "clause": "VIII.A, VIII.C, VIII.D",
+   "field": "deadline",
+   "problem": "'effective date' anchored to entry; guide says entry for court orders, acceptable",
+   "should_be": "ok",
+   "severity": "minor"
+  },
+  {
+   "clause": "XIII.B",
+   "field": "summary",
+   "problem": "reports_to Commission set on an interview-permission duty",
+   "should_be": "null",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "The document is the parties' Stipulation lodging the proposed order; no judge signature, defendants' signature lines blank apart from an unattached 'December 21, 2023' date and plaintiff's filing 01/02/2024. is_proposed_or_unsigned true and null anchor dates are correct. Forum federal_court correct. $7,000,000 civil penalty suspended in full, amount_usd 0, full figure in notes: correct. VIII.D five sub-duties plus 5-day confirmation forwarding captured as one; defensible. A separate 'proposed stipulated order' document exists in this directory and was not in the batch. XIII.D (consumer reporting agency) correctly excluded.",
+ "overall": "publishable_as_is",
+ "slug": "2123087-response-tree-llc"
+}

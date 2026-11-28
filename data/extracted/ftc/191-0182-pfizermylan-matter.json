@@ -1,0 +1,1397 @@
+{
+ "order_id": "ftc-191-0182-pfizermylan-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Pfizer/Mylan, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/c4727pfizermylanfinalorder.pdf",
+ "source_sha256": "82673d480e16794714bf90b019668c0215cdefe705034c6122f594101f7beb4d",
+ "source_doc_id": "26d9294e1a-final-decision-and-order",
+ "text_path": "data/text/ftc/191-0182-pfizermylan-matter/26d9294e1a-final-decision-and-order.txt",
+ "catalog_timeline_date": "2021-01-28",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4727"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2021-01-25",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2031-01-25",
+  "quote": "this Order shall terminate on January 25, 2031."
+ },
+ "respondents": [
+  {
+   "name_as_written": "PFIZER INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "235 East 42nd Street, New York, New York 10017",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "UPJOHN INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "235 East 42nd Street, New York, New York 10017",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "VIATRIS INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "1000 Mylan Boulevard, Canonsburg, Pennsylvania 15317",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MYLAN N.V.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "Building 4, Trident Place, Mosquito Way, Hatfield, Hertfordshire, AL10 9UL, England",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "UTAH ACQUISITION SUB INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "235 East 42nd Street, New York, New York 10017",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "No later than 10 days after the Acquisition Date, Respondents must divest the Eplerenone Divestiture Assets (with a license to related intellectual property), grant the Authorized Generic Product License for each Authorized Generic Product, and assign Gatifloxacin authorized generic rights, all to Prasco.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall, absolutely and in good faith, pursuant to the Divestiture Agreements:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "For the Authorized Generic Product License, Respondents must let the Acquirer terminate product by product without penalty, not terminate it for Acquirer breach or bankruptcy, not withdraw the FDA Authorizations, and let the Acquirer acquire an FDA Authorization at no cost if withdrawn.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "With respect to the Authorized Generic Product License, Respondents shall: [...] Permit the Acquirer to terminate the license on a product-by-product basis without penalty",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "If the Commission notifies Respondents that a named Acquirer or the manner of divestiture is unacceptable, Respondents must rescind and re-divest to an approved Acquirer within 180 days after the Order Date, or modify the manner of divestiture as directed.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Respondents shall immediately rescind the transaction with that Acquirer as directed by the Commission",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on Commission notification at the time it makes the Order final. Order Date is defined as the date the final Decision and Order is issued."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Before the Divestiture Date, Respondents must give the Acquirer the opportunity to review Product Contracts for each Divestiture Product and, where a contract also covers a Retained Product, assign or make available the related rights at the Acquirer's option.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Prior to the Divestiture Date, Respondents shall provide the Acquirer with the opportunity to review Product Contracts related to each of the Divestiture Products",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty is due before the Divestiture Date (amount 0 records the event as the outer limit)."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Before the Divestiture Date, Respondents must secure all non-governmental third-party approvals and consents needed to divest the assets and let the Acquirer continue the business without interruption.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Prior to the Divestiture Date, Respondents shall secure all approvals, consents, ratifications, waivers, or other authorizations from all non-governmental third parties",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due before the Divestiture Date."
+  },
+  {
+   "clause": "II.F(1)",
+   "summary": "Respondents must not enforce any agreement with a third party or the Acquirer to the extent it would limit the Acquirer's use of, or ability to obtain, Product Manufacturing Technology or manufacturing ingredients and components.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not enforce any agreement against a third party or the Acquirer to the extent that such agreement may limit or otherwise impair the ability of that Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F(2)",
+   "summary": "No later than 10 days after the Divestiture Date, Respondents must grant each affected third party a release allowing it to supply the Product Manufacturing Technology or ingredients to the Acquirer, unless they certify the Acquirer has executed all such agreements directly.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall grant a release to each third party that is subject to any such agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F(3)",
+   "summary": "Within 5 days of executing each such release, Respondents must give a copy to the Acquirer.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within 5 days of the execution of each such release, Respondents shall provide a copy of the release to that Acquirer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "execution of each release"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "Respondents must transfer the Product Manufacturing Technology for the Spironolactone, Prazosin and Phenytoin Products to Pfizer (or the Acquirer's Manufacturing Designee) consistent with the Technology Transfer Standards, with Pfizer validating and qualifying manufacture, at Respondents' cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall transfer the Product Manufacturing Technology related to the Spironolactone Products, the Prazosin Products, and the Phenytoin Products to Respondent Pfizer",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.H",
+   "summary": "If the Acquirer asks to move manufacturing of an Authorized Generic Product out of a Respondent facility during the license term, that Respondent must transfer the Product Manufacturing Technology and ensure validation and qualification at the new facility, at its own cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "If, at any time during the term of the Authorized Generic Product License, the Acquirer notifies the Respondents that the Acquirer wants to move manufacturing of an Authorized Generic Product",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.I",
+   "summary": "No later than 10 days after the Divestiture Date, Respondents must designate employees knowledgeable about marketing, distribution, warehousing and sale of each Divestiture Product to help the Acquirer transfer and integrate the business.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall designate employees of Respondents knowledgeable about the marketing, distribution, warehousing, and sale",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "No later than 10 days after the Divestiture Date, Respondents must give the Acquirer specified information for each Divestiture Product, including out-of-specification batch lists, net price lists by customer, inventory levels, reorder dates, NDC Numbers and unfilled purchase orders.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall provide the following to the relevant Acquirer of each of the Divestiture Products:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.K",
+   "summary": "Respondents must not bring or maintain patent suits against the Product Releasees that would limit the Acquirer's freedom to research, develop, manufacture, distribute, market or sell a Divestiture Product.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not join, file, prosecute, or maintain any suit, in law or equity, against the Product Releasees under any Patent",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.L",
+   "summary": "On reasonable written request, a Respondent must provide knowledgeable employees to help the Acquirer in third-party litigation about the Product Intellectual Property, at the fee in the Divestiture Agreement or no more than Direct Cost.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Upon reasonable written request from the Acquirer to a Respondent, that Respondent shall provide, in a timely manner, assistance of knowledgeable employees of that Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.M",
+   "summary": "For pending or prepared patent suits related to a Divestiture Product, the Respondent must cooperate with the Acquirer, waive conflicts to let its outside counsel represent the Acquirer, and permit transfer of litigation files.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with the Acquirer and provide any and all necessary technical and legal assistance, documentation, and witnesses from that Respondent in connection with obtaining resolution of such patent infringement suit",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondents must include in the Divestiture Agreements a reference to this Order, its remedial purposes, and provisions reflecting the full scope of their obligations to the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall include in the Divestiture Agreements a specific reference to this Order, the remedial purposes thereof",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Respondents must not modify or amend any Divestiture Agreement without the Commission's prior approval, except as provided in Rule 2.41(f)(5).",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend any of the terms of any Divestiture Agreement without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "At the Acquirer's request, Respondents must provide transition services, at no more than Direct Cost or the cost in a Divestiture Agreement, sufficient for the Acquirer to run each Divestiture Product Business as before the Acquisition Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the request of the Acquirer, in a timely manner, at no greater than Direct Cost or at such cost as provided in a Divestiture Agreement, Respondents shall provide transition services",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "On the Acquirer's reasonable written request, Respondents must manufacture and supply the Authorized Generic Products and related active ingredients, at no more than Supply Cost during the initial 10-year term of the Authorized Generic Agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Upon reasonable written notice and request from the Acquirer of the rights to the Authorized Generic Products, Respondents shall manufacture, deliver and supply",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Respondents must give the Acquirer representations and warranties that the Supplied Products meet the Agency-approved specifications.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall make representations and warranties to the Acquirer that the Supplied Products meet the relevant Agency-approved specifications.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Respondents must agree to indemnify, defend and hold the Acquirer harmless from claims alleged to result from Supplied Products failing to meet cGMP, subject to the stated conditions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall agree to indemnify, defend, and hold the Acquirer harmless from any and all suits, claims, actions, demands, liabilities, expenses, or losses alleged to result",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Respondents must agree to hold harmless and indemnify the Acquirer for losses from untimely delivery of Supplied Products, unless the failure was beyond their control and is cured within 30 days after notice.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall agree to hold harmless and indemnify the Acquirer for any liabilities, loss of profits, or consequential damages resulting from the failure of the Respondents to deliver the Supplied Products",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F",
+   "summary": "Respondents must give priority to supplying the Acquirer over supplying Products for any Respondent's own use or sale.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall give priority to supplying the Acquirer over the supplying of Products for any Respondent’s own use or sale.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.G",
+   "summary": "During any supply agreement, on written request of the Acquirer or a Monitor, a Respondent must make available all records created after the Divestiture Date that relate directly to manufacture of the Supplied Products.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request of the Acquirer or a Monitor, the Respondent shall make available to the supplied Acquirer and a Monitor all records generated or created after the Divestiture Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.H",
+   "summary": "Respondents must give the Acquirer the actual costs or prices paid for the active ingredients, components and excipients used to make the Supplied Products.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall provide the Acquirer with the actual costs incurred or the price paid for active ingredients, components, and excipients",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.I",
+   "summary": "During any supply agreement, Respondents must take all reasonably necessary actions to ensure an uninterrupted supply of each Supplied Product.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall take all actions as are reasonably necessary to ensure an uninterrupted supply of each of the Supplied Products.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.J",
+   "summary": "Respondents may not terminate a supply agreement because of an Acquirer breach or bankruptcy, though they may seek damages for non-payment.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not be entitled to terminate any agreement to supply the Supplied",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at a page break; the clause continues on the next page."
+  },
+  {
+   "clause": "IV.K",
+   "summary": "Respondents must permit the Acquirer to terminate a supply agreement product by product, at any time, on commercially reasonable notice and without cost or penalty (other than third-party costs).",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Respondents shall permit the Acquirer to terminate the agreement for the supply of the Supplied Products on a product-by-product basis, at any time",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.L",
+   "summary": "If a Respondent cannot supply from the current facility, it must at the Acquirer's option supply the Supplied Product, or its Therapeutic Equivalent, from another suitable facility on the same terms.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "such Respondent shall, at the option of the supplied Acquirer, provide a supply of either the Therapeutic Equivalent or the Supplied Product from the other facility",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.M",
+   "summary": "During any supply agreement, Respondents must provide consultation and training, at the Acquirer's written request, so the Acquirer or its designee can obtain Product Approvals and manufacture the Supplied Products independently.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "the Respondents shall provide consultation with knowledgeable employees of Respondents and training, at the written request of the supplied Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.N",
+   "summary": "For any Supplied Product made after the Acquisition Date in a facility owned by Upjohn or Viatris, Respondents must transfer manufacturing to a Pfizer facility or the Acquirer's Manufacturing Designee, at Respondents' cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall transfer such manufacturing to a facility owned, controlled, or operated by Respondent Pfizer or, at the option of the Acquirer, to its Manufacturing Designee.",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.O",
+   "summary": "For Authorized Generic Products sourced from Upjohn or Viatris active ingredient, Respondents must give the Acquirer priority in supply and, at its option, bear the cost to qualify a change of active-ingredient source.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall give priority to supplying the active pharmaceutical ingredients for use in such Authorized Generic Product over supplying the active pharmaceutical ingredients",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Until the Divestiture Assets are transferred and rights granted, Respondents must operate and maintain the Divestiture Assets and Product Businesses in the ordinary course, preserving their economic viability, marketability and competitiveness.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall operate and maintain each of the respective Divestiture Assets and each of the respective Divestiture Product Businesses in the ordinary course of business consistent with past practices.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "completion of the divestitures under Paragraph II"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Until 2 years after the Divestiture Date, Respondents must cooperate with and assist the Acquirer to evaluate and offer employment to the Relevant Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until 2 years after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment to the Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(1)",
+   "summary": "No later than 10 days after the Acquirer's request, Respondents must give the Acquirer a list of all Relevant Employees with their Employee Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide to that Acquirer a list of all Relevant Employees and provide Employee Information for each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(2)",
+   "summary": "No later than 10 days after the Acquirer's request, Respondents must give the Acquirer or its designee the chance to meet individually with Relevant Employees and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide that Acquirer or its Manufacturing Designee an opportunity to meet individually",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(3)",
+   "summary": "Respondents must remove impediments that may deter Relevant Employees from accepting employment with the Acquirer, including non-compete and confidentiality provisions, and make no counteroffer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer or its Manufacturing Designee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration inferred as the 2-year period of VI.A; the text does not state a separate length for VI.B(3)."
+  },
+  {
+   "clause": "VI.B(4)",
+   "summary": "Respondents must not interfere with the Acquirer's hiring of Relevant Employees, offer them incentives to decline, or interfere with their recruitment.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not interfere, directly or indirectly, with the hiring or employing by that Acquirer or its Manufacturing Designee of any Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration inferred as the 2-year period of VI.A; the text does not state a separate length for VI.B(4)."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Until the Divestiture Date, or as needed to meet manufacturing, supply and transition obligations, Respondents must continue Relevant Employees' compensation and benefits, including regularly scheduled raises and bonuses.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall continue to provide Relevant Employees compensation and benefits, including regularly scheduled raises and bonuses, until the Divestiture Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Respondents must provide reasonable financial incentives for Relevant Employees to stay in their positions and, as necessary, to facilitate their employment by the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall provide reasonable financial incentives for Relevant Employees to continue in their positions",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.F",
+   "summary": "For one year after the Divestiture Date, Respondents must not solicit or induce Relevant Employees who accepted offers from the Acquirer to leave, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of one year following the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any of the Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(1)",
+   "summary": "Respondents must deliver all Business Information for each Divestiture Product Business to the Acquirer at Respondents' expense, in good faith and in a timely manner, and give access to it and to knowledgeable employees pending delivery of Confidential Business Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall deliver the Business Information to that Acquirer, at Respondents’ expense, in good faith, in a timely manner",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(2)",
+   "summary": "Respondents must not use or disclose Confidential Business Information except as permitted, must keep it from employees of retained businesses, and must maintain firewalls, procedures and controls to prevent unauthorized access.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not disclose or convey any such Confidential Business Information, directly or indirectly, to any Person except",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "As a condition of continued employment after the Divestiture Date, Respondents must require relevant marketing, sales and development employees and their supervisors who may have had access to Confidential Business Information to sign confidentiality agreements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall require each employee that has had responsibilities related to the marketing or sales of the Divestiture Products within the one-year period prior to the Divestiture Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline is not stated; the duty applies as a condition of continued employment after the Divestiture Date."
+  },
+  {
+   "clause": "VII.C(1)",
+   "summary": "No later than 30 days after the Divestiture Date, Respondents must give written notice, by e-mail with return receipt requested or similar, of the restrictions on use and disclosure of Confidential Business Information to employees who may hold or have access to it, and copy the Acquirer.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days after the Divestiture Date, Respondents shall provide written notification of the restrictions on the use and disclosure of the above-described Confidential Business Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C(2)",
+   "summary": "Respondents must keep a file of the return receipts for 2 years after the Divestiture Date, keep records of the notifications at their U.S. principal executive offices, and give the Commission an officer's certification of compliance.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "keep a file of those receipts for 2 years after the Divestiture Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Each Respondent must ensure its own counsel does not keep unredacted copies of, or access originals of, documents given to the Acquirer, except for listed compliance and litigation purposes under confidentiality arrangements.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Each Respondent shall assure that its own counsel (including its own in-house counsel under appropriate confidentiality arrangements) shall not retain unredacted copies of documents",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "During the term of any Authorized Generic Product license, Pfizer must retain and maintain each FDA Authorization for an Authorized Generic Product, unless it is transferred to the Acquirer, withdrawn as required for safety or efficacy, or the Acquirer consents.",
+   "category": "affirmative_act",
+   "who": "Respondent Pfizer",
+   "quote": "Respondent Pfizer shall retain and maintain each FDA Authorization that is the FDA Authorization for an Authorized Generic Product",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the license term of each Authorized Generic Product"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "No later than one day after the Commission issues the Order to Maintain Assets, Respondents must confer on the Monitors all rights, powers and authorities needed to monitor compliance and consent to the Monitor terms.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "No later than one day after the Commission issues the Order to Maintain Assets, Respondents shall:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "issuance of the Order to Maintain Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Respondents must give the Monitors full access to information and facilities, make arrangements with third parties as necessary, and cooperate with and not interfere with the Monitors.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall (i) provide the Monitors full and complete access to all information and facilities",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the Monitors' service"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.E",
+   "summary": "Respondents must indemnify and hold the Monitors harmless against losses and expenses from claims about the Monitors' performance, except for gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall indemnify and hold the Monitors harmless against losses, claims, damages, liabilities, or expenses",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the Monitors' service"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.H(2)",
+   "summary": "Not later than 5 days after the Commission appoints a substitute Monitor, Respondents must enter into an agreement with it conferring the Monitor's rights, powers and authority.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Not later than 5 days after the Commission appoints a substitute Monitor, Respondents shall enter into an agreement with the substitute Monitor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "appointment of a substitute Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if the Commission appoints a substitute Monitor."
+  },
+  {
+   "clause": "X.A",
+   "summary": "If the Commission or Attorney General brings an enforcement action, Respondents must consent to appointment of a Divestiture Trustee in that action to convey the assets, if Respondents have not fully complied with the divestiture obligations.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if a Divestiture Trustee is sought."
+  },
+  {
+   "clause": "X.C",
+   "summary": "No later than 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement, subject to Commission approval, transferring to the trustee the rights and powers needed to effect the divestiture.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X.D(3)",
+   "summary": "If a Divestiture Trustee is appointed, Respondents must give it access to personnel, books, records and facilities, develop requested information, cooperate, and take no action to impede the divestiture.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the Divestiture Trustee's service"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Without prior Commission approval, each Respondent other than Pfizer must not acquire rights or interests in the Levothyroxine, Sucralfate or Varenicline Products, or their Therapeutic Equivalents.",
+   "category": "prohibition",
+   "who": "Each Respondent other than Respondent Pfizer",
+   "quote": "Each Respondent (other than Respondent Pfizer) shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, acquire any rights or interests in the Levothyroxine Products",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Without prior Commission approval, Pfizer must not acquire any stock, equity, convertible notes or debt of Viatris, Upjohn or Mylan.",
+   "category": "prohibition",
+   "who": "Respondent Pfizer",
+   "quote": "Respondent Pfizer shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, acquire any voting or non-voting stock, equity",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(1)",
+   "summary": "Respondents must notify Commission staff by email of the Acquisition Date and each Divestiture Date no later than 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Dates no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "occurrence of the Acquisition Date or each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(2)",
+   "summary": "No later than 30 days after the Divestiture Date, Respondents must submit complete copies of each Divestiture Agreement to the Commission.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the complete copies of each of the Divestiture Agreements to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)",
+   "summary": "Respondents must file verified interim Compliance Reports within 30 days after the Order to Maintain Assets is issued and every 90 days thereafter until the transfers and FDA approvals listed in the clause are complete.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit interim Compliance Reports within 30 days after the Order to Maintain Assets is issued, and every 90 days thereafter",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "issuance of the Order to Maintain Assets"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Continues until the transfers and FDA approval described in the clause are complete."
+  },
+  {
+   "clause": "XII.B(2)",
+   "summary": "Respondents must file verified annual Compliance Reports one year after the Order Date and annually for the following 9 years on the anniversary of the Order Date, and additional reports on request, with prior-year market information.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit annual Compliance Reports one year after the Order Date, and annually for the following 9 years on the anniversary of the Order Date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(3)",
+   "summary": "Pfizer must continue to submit interim Compliance Reports every 6 months on its manufacturing and supply of the Authorized Generic Products to the Acquirer.",
+   "category": "reporting",
+   "who": "Respondent Pfizer",
+   "quote": "Respondent Pfizer shall continue to submit interim Compliance Reports every 6",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 6,
+    "unit": "months"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at a page break; the clause continues 'months regarding Respondent Pfizer’s provision of manufacturing and supply of the Authorized Generic Products to the Acquirer'."
+  },
+  {
+   "clause": "XII.B(5)",
+   "summary": "Respondents must retain all material written communications with each party identified in the Compliance Report and non-privileged internal documents on fulfilling the Orders, and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents shall retain all material written communications with each party identified in the Compliance Report and all non-privileged internal memoranda",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No retention period is stated; the order term is used."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Respondents must notify the Commission at least 30 days before dissolution of Pfizer, Upjohn, Viatris or Mylan, any proposed acquisition, merger or consolidation of them, or any other change that might affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the dissolution, proposed acquisition, merger or consolidation, or other change"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due at least 30 days before the event."
+  },
+  {
+   "clause": "XIV",
+   "summary": "On written request and 5 days' notice, each Respondent must permit Commission representatives access to facilities and to inspect and copy records related to compliance, and to interview its officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "each Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "notice of a written request"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates on January 25, 2031.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate on January 25, 2031.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final Decision and Order in an administrative merger matter (Pfizer/Upjohn/Mylan, Viatris). The Order to Maintain Assets is a separate document not read here; clauses refer to it for the Monitor, interim report and Order Date events. 'Order Date' is defined as the date the final Decision and Order is issued, recorded as issuance. Commissioners Slaughter and Chopra dissented (printed). Duty durations without a stated length use the fixed term end date 2031-01-25. The Monitor Agreement appendix is a private agreement and was not extracted as duties."
+ }
+}

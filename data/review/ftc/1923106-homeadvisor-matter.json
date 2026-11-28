@@ -1,0 +1,17 @@
+{
+ "slug":"1923106-homeadvisor-matter",
+ "answer_key_count":18,
+ "extracted_count":16,
+ "matched":18,
+ "missed":[],
+ "spurious":[],
+ "errors":[
+  {"clause":"V","field":"deadline","problem":"Merges two duties with different clocks: contact information within 8 days of entry, and any other redress information within 14 days of a written request. Only the 8-day clock is structured; 14 days appears only in notes/summary. Rule 1 says not to merge duties with different deadlines.","should_be":"split, or at least note both clocks (already in summary), so minor","severity":"minor"},
+  {"clause":"VI.C","field":"category","problem":"Obtaining signed acknowledgments from recipients is a notice/acknowledgment duty, not recordkeeping","should_be":"notice","severity":"minor"},
+  {"clause":"II.A","field":"deadline","problem":"Payment is due within 8 days of the 'effective date' (II.B), which X defines as the 60th day after the order is served. The extraction anchors it to 'issuance' (per guide rule 5), so a computed due date would be about 60 days too early. Conforms to the guide but the guide rule conflicts with this order's own definition; same issue on II.A, VI.A, VI.B, VII.A.","should_be":"guide-conformant; recommend a distinct 'effective' anchor, or flag in notes (notes already say so)","severity":"minor"},
+  {"clause":"I.A","field":"duration","problem":"Duration 20 years from issuance given on I.A, I.B, III.C; actual term is 20 years or 20 years from later federal complaint, whichever is later (noted). Acceptable simplification.","should_be":"fine; noted in notes","severity":"minor"}
+ ],
+ "tone_problems":[],
+ "order_level_notes":"ISSUED April 20, 2023 printed; anchor_dates.issuance correct. is_proposed_or_unsigned=false correct. Term (20 years from issuance, with extension if a federal complaint is filed) captured with explanatory notes; term object uses only the base 20 years, defensible. Respondent: Delaware corporation, addresses verified; d/b/a names (Angi Leads, HomeAdvisor Powered by Angi) not in name_as_written, minor. Not extracted and defensible: IV.A relinquishment of dominion over paid assets, IV.C interest/acceleration on default, III.A no-challenge waiver, IV.E TIN acknowledgment (all non-duties or consequences). Guide-level concern: rule 5 equates 'effective date' with 'issuance', but here effective date = 60 days after service, so every 'within X days of the effective date' clock (II.B 8 days, VI.A 10 days, VI.B 10 days, VII.A 90 days) is anchored 60 days earlier than the text. Published page could mislead on dates unless it shows the note. The extractor flagged this. Letters to commenters following the order in the text file are not part of the order and were correctly ignored. Numbers verified: $4,448,000; up to $2,752,000; 8 days; 14 days; 10 days; 90 days; 10/5 year record periods.",
+ "overall":"publishable_after_minor_fixes"
+}

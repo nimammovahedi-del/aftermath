@@ -1,0 +1,802 @@
+{
+ "order_id": "ftc-pornhubmindgeekaylo",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Pornhub/Mindgeek/Aylo",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Pornhub-StipOrder.pdf",
+ "source_sha256": "7d6403bca5c4281b169fffdd6351afa07817a3b7ce69df3864ddef2e8d5add47",
+ "source_doc_id": "55f4c2a313-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/pornhubmindgeekaylo/55f4c2a313-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2025-09-08",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Utah",
+ "docket_numbers": [
+  "2:25-cv-00752"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2025-09-08",
+  "signing": null,
+  "filed": "2025-09-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "AYLO GROUP LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "DONORMASS LIMITED",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO FREESITES LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO PREMIUM LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO TECHNOLOGIES LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "9279-2738 QUEBEC INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "9219-1568 QUEBEC INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO HOLDINGS USA CORP.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO BILLING US CORP.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "TOQON, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO GLOBAL ENTERTAINMENT INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO USA INCORPORATED",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "FTSA, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AYLO BILLING LIMITED",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from misrepresenting how they review, remove, prevent or moderate CSAM and NCM on Covered Services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "in connection with promoting or offering for sale any product or service, are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 30 days of entry, indefinitely suspend legacy Model-uploaded Content for which participants' age (18 or older) has not been verified; may be republished once verified.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within thirty (30) days after entry of this Order, indefinitely Suspend all Content uploaded by a Model to any Covered Service prior to the implementation of the CSAM and NCM Prevention Program pursuant to Provision III",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Within 3 months of entry, indefinitely suspend legacy Model-uploaded Content for which participants' consent has not been verified; may be republished once verified.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within three (3) months after entry of this Order, indefinitely Suspend all Content uploaded by a Model to any Covered Service prior to the implementation of the CSAM and NCM Prevention Program pursuant to Provision III that Defendants have not verified that any non-Model individual participating in Sexually Explicit Conduct in the Content consented",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Within 3 months of entry, indefinitely suspend legacy Content Partner uploads not verified as meeting the required safeguards; may be republished once verified.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within three (3) months after entry of this Order, indefinitely Suspend all Content uploaded by a Content Partner to any Covered Service prior to the implementation of the CSAM and NCM Prevention Program pursuant to Provision III that Defendants have not verified meets the safeguards required under sub-Provision III.E.3.a.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 90 days of entry, establish, implement and maintain a written CSAM and NCM Prevention Program with age and consent verification, moderation, removal-request, flagging, banning, reporting and audit safeguards.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "must, within ninety (90) days after entry of this Order, establish and implement, and thereafter maintain, comprehensive procedures (“CSAM and NCM Prevention Program”) that are designed to prevent the publication, or dissemination of, and that protects consumers from exposure to, CSAM and/or NCM on a Covered Service.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Sub-provisions III.A-G carry their own shorter response times (for example 24 hours to 7 days for suspensions and 72 hours for NCMEC reports); recorded here as one program duty per rule 1, with training and transparency reports split out below."
+  },
+  {
+   "clause": "III.E.6",
+   "summary": "Provide CSAM and NCM prevention training to Moderators and relevant employees on hire or within 120 days of entry, and at least annually after.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "This training must be provided to all Moderators and employees with responsibilities related to Content and CSAM and NCM prevention upon hire or within one hundred and twenty (120) days after entry of this Order, and on at least an annual basis thereafter.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.H",
+   "summary": "Within 90 days of each June 30 and December 31, publish on each Covered Service's home page a hyperlink to a CSAM and NCM Prevention Transparency Report covering the prior six months.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within ninety (90) days of June 30 and December 31 of each calendar year, publish a hyperlink on the home page of each Covered Service to a report detailing",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 6,
+    "unit": "months"
+   },
+   "reports_to": "public",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is 90 days after each June 30 and December 31 reporting date, not tied to entry; no single clock fits so deadline left null."
+  },
+  {
+   "clause": "IV",
+   "summary": "Obtain an initial assessment and biennial assessments of the CSAM and NCM Prevention Program from a qualified, independent third-party assessor approved by the FTC, for ten years.",
+   "category": "assessment",
+   "who": "Defendants",
+   "quote": "The CSAM and NCM Prevention Assessments must be obtained from one or more qualified, objective, independent third-party professionals",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Submit the initial CSAM and NCM Prevention Assessment to the Commission and the Division within 14 days after it is completed.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit the initial CSAM and NCM Prevention Assessment to the Commission and the Division within fourteen (14) days after the CSAM and NCM Prevention Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "completion of the initial CSAM and NCM Prevention Assessment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each assessment must itself be completed within 90 days after its reporting period ends; later biennial assessments are retained and produced within 10 days of request."
+  },
+  {
+   "clause": "V",
+   "summary": "Give the CSAM and NCM Prevention Assessor all relevant information and access to content management and support systems, and disclose all material facts.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Provide or otherwise make available to the CSAM and NCM Prevention Assessor all information and material in their possession, custody, or control that is relevant",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration follows the ten-year assessment period in Provision IV.C."
+  },
+  {
+   "clause": "VI",
+   "summary": "Each year starting one year after entry, give the Commission and the Division a certification from the Chief Executive Officer on compliance with Provisions I-V.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after the entry date of this Order, and each year thereafter, provide the Commission and the Division with a certification from the Chief Executive Officer that",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(1)",
+   "summary": "Within 14 days of entry, post on the landing page of each Covered Service a link to the Exhibit A notice.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "on or before fourteen (14) days after the entry date of this Order, Defendants must post Clearly and Conspicuously on the landing pages for each Covered Service, a link to an exact copy of the notice attached hereto as Exhibit A",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(2)",
+   "summary": "Leave the Exhibit A notice in place for two years after posting it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants must leave this Notice in place for two (2) years after posting it.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "posting of the Notice"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Defendants are permanently barred from misrepresenting how they collect, use, delete, disclose or protect Covered Information.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication: A. The extent to which Defendants collect, maintain, use, disclose, Delete, or permit or deny access to any Covered Information;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Within 60 days of entry, establish, implement and maintain a written privacy and information security program protecting Covered Information.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "must, within sixty (60) days after entry of this Order, establish and implement, and thereafter maintain, a comprehensive privacy and information security program (“Privacy and Information Security Program”) that protects the privacy, security, availability, confidentiality, and integrity of Covered Information.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Sub-items carry shorter or recurring clocks (30-day post-incident assessments, 4-month vulnerability tests, annual penetration tests); recorded as one program duty per rule 1."
+  },
+  {
+   "clause": "X",
+   "summary": "Obtain an initial assessment and biennial assessments of the Privacy and Information Security Program from a qualified, independent third-party assessor approved by the FTC, for ten years.",
+   "category": "assessment",
+   "who": "Defendants",
+   "quote": "in connection with compliance with Provision IX of this Order titled Mandated Privacy and Information Security Program, Defendants must obtain initial and biennial assessments",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.E",
+   "summary": "Submit the initial Privacy and Security Assessment to the Commission and the Division within 14 days after it is completed.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit the initial Privacy and Security Assessment to the Commission and the Division within fourteen (14) days after the Privacy and Security Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "completion of the initial Privacy and Security Assessment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each assessment must itself be completed within 60 days after its reporting period ends."
+  },
+  {
+   "clause": "XI",
+   "summary": "Give the Privacy and Security Assessor all relevant information and network and IT asset access, and disclose all material facts.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Provide or otherwise make available to the Privacy and Security Assessor all information and material in its possession, custody, or control that is relevant",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration follows the ten-year assessment period in Provision X.C."
+  },
+  {
+   "clause": "XII",
+   "summary": "Each year starting one year after entry, give the Commission and the Division a certification from the responsible senior corporate manager or officer on compliance and Covered Incidents.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after the entry date of this Order, and each year thereafter, provide the Commission and the Division with a certification from the senior corporate manager",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Within 10 days of notifying any US government entity of a Covered Incident, submit a report on the incident to the Commission and the Division.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "within ten (10) days of any notification to a United States federal, state, or local entity of a Covered Incident, Defendants shall submit a report to the Commission and the Division.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "notification of a Covered Incident to a government entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A-B",
+   "summary": "Judgment of $15,000,000 in civil penalties is entered in favor of the Utah Division of Consumer Protection, jointly and severally; Defendants pay $5,000,000 within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of fifteen million dollars ($15,000,000) is entered in favor of the Division against Defendants, jointly and severally, as civil penalties. B. The Defendants are ordered to pay the Division five million dollars ($5,000,000) by electronic fund transfer within seven (7) days of entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Utah Division of Consumer Protection",
+   "amount_usd": 5000000,
+   "judgment_usd": 15000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Payable to the Division, not the FTC. The remaining $10,000,000 is suspended (see XIV.C-E)."
+  },
+  {
+   "clause": "XIV.C-E",
+   "summary": "The remaining $10,000,000 of the judgment is suspended; it becomes payable within 30 days only if the Division gives notice of suspension revocation after the conditions in XIV.D are met.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "After receipt of the Notice of Suspension Revocation, Defendants must pay to the Division the full amount of the remaining judgment within thirty (30) days, for which all Defendants are jointly and severally liable.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of the Notice of Suspension Revocation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 15000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspended amount of $10,000,000; amount payable now is 0. Revocation requires written notice, a 60-day cure period, and a final contempt finding."
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the Commission and the Division an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "For ten years, deliver a copy of the Order to principals, officers, directors, managers and responsible employees, within 7 days of entry or of assuming responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For ten (10) years after entry of this Order, each Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person who was given a copy.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, activities and how each Provision is complied with.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, Defendants must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "For ten years, submit a sworn compliance notice within 14 days of any change in a point of contact or in corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For ten (10) years after entry of this Order, Defendants must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in a designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.C",
+   "summary": "Notify the Commission and the Division within 14 days of the filing of any bankruptcy or insolvency proceeding by or against a Defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants must submit to the Commission and the Division notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against any such Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "Create specified records (accounting, personnel, complaints, compliance, advertising, privacy representations, assessment materials, law enforcement communications) for ten years and retain each for five years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for ten (10) years after entry of this Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIX.A",
+   "summary": "Within 14 days of a written request from the Commission or the Division, submit sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission or the Division, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or the Division"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Division",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIX.B",
+   "summary": "Permit Commission or Division representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission or the Division to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIX.D",
+   "summary": "Defendants will not transfer management or operation of pornhub.com or any other Covered Service in a manner intended or reasonably expected to evade the Order.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants will not take any action, enter into any agreement, or assist any other party to transfer the management or operation of www.pornhub.com or any other Covered Service in any manner that is intended to evade, or could reasonably be expected to evade, any requirements set forth in this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Joint FTC and Utah Division of Consumer Protection order; the $15,000,000 civil penalty judgment runs to the Division. No sunset clause found; term is null and duties without their own stated length have null duration. Several defendants' signature blocks are undated in the text but the judge's SO ORDERED date is printed. Defendants who are not US entities have null state."
+ }
+}

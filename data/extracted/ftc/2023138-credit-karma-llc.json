@@ -1,0 +1,337 @@
+{
+ "order_id": "ftc-2023138-credit-karma-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Credit Karma, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023138-credit-karma-combined-final-consent-without-signatures.pdf",
+ "source_sha256": "c51f2dce5c580237bd76874506f00a40583ea9652ebe9097286828747f771127",
+ "source_doc_id": "c9a494de9c-final-order",
+ "text_path": "data/text/ftc/2023138-credit-karma-llc/c9a494de9c-final-order.txt",
+ "catalog_timeline_date": "2023-01-23",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4781"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2023-01-19",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Credit Karma, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1100 Broadway, STE 1800, Oakland, California 94607",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not make representations about approval, including pre-approval, or about a consumer's odds of approval for credit products, unless non-misleading and backed by a reasonable basis it holds and relies on.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any representation, expressly or by implication, about: A. approval, including pre-approval; or B. a consumer’s odds or likelihood of being approved; unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must pay the Commission $3,000,000 by electronic funds transfer within eight days of the effective date.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission $3,000,000. B. Such payment must be made within eight (8) days of the effective date of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 3000000,
+   "judgment_usd": 3000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV(1)",
+   "summary": "Respondent must directly or indirectly provide sufficient customer information to enable the Commission to efficiently administer consumer redress.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must directly or indirectly provide sufficient customer information to enable the Commission to efficiently administer consumer redress.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated for the general duty."
+  },
+  {
+   "clause": "IV(2)",
+   "summary": "If the Commission requests redress information in writing, Respondent must provide it in the prescribed form within 14 days.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "redress, Respondent must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written Commission request for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Respondent must submit to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Respondent must deliver a copy of the Order to principals, officers, directors, managers, relevant employees and successor entities; current personnel within 10 days of the effective date, others before assuming duties.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No separate delivery period stated; order term used."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Respondent must obtain a signed and dated acknowledgment of receipt of the Order from each person it delivered it to, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "From each individual or entity to which Respondent delivered a copy of this Order, Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery; anchor recorded as event."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after issuance, Respondent must submit a sworn compliance report describing contacts, businesses and how it complies with each provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years Respondent must submit a sworn compliance notice within 14 days of any change in its point of contact or in the structure of an entity it controls that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For 5 years after the issuance date of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Respondent must notify the Commission of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "For 5 years Respondent must create, and retain for 5 years, accounting, personnel, complaint, advertising, research and A/B testing, law-enforcement communication and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 5 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 30 days of a written Commission request, Respondent must submit additional sworn compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 30 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondent must permit Commission representatives to interview anyone affiliated with it who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "File contains the Complaint, the Decision and Order, and appended FTC form response letters to commenters (not read for duties). Effective date is publication on ftc.gov, not printed. Provision III (additional monetary provisions) holds no separate duty of Respondent beyond relinquishing rights in paid assets; not recorded."
+ }
+}

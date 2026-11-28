@@ -1,0 +1,440 @@
+{
+ "order_id": "ftc-182-3177-beam-financial-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Beam Financial Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/22_-_order_for_permanent_injunction_and_monetary_judgment.pdf",
+ "source_sha256": "f2ee46544bf3377e94672877734e7c8a2471a9d44a733946c033db35f1e50924",
+ "source_doc_id": "f65ad1fd04-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/182-3177-beam-financial-inc/f65ad1fd04-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2021-03-30",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of California",
+ "docket_numbers": [
+  "3:20-cv-08119-AGT"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-03-30",
+  "signing": "2021-03-30",
+  "filed": "2021-03-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BEAM FINANCIAL INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "YINAN DU",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from advertising, marketing, offering, or distributing, or assisting with, any product or service that can be used to deposit, store, or withdraw funds.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are permanently restrained and enjoined from advertising, marketing, promoting, offering, or distributing, or assisting in the advertising, marketing, promoting, offering, or distributing of any product or service that can be used to deposit, store, or withdraw funds.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Defendants and those in active concert are permanently barred from misrepresenting consumers' access to funds, interest rates or returns, or other material facts about any financial product or service.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "making any misrepresentation, expressly or by implication, about",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendants and those in active concert may not make performance, efficacy, nature, or characteristics claims about a financial product or service unless non-misleading and backed by competent and reliable evidence at the time.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "making any representation, expressly or by implication, about the performance, efficacy, nature, or central characteristics of such financial product or service, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Defendants relinquish all rights in assets transferred under the order and may not seek their return.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants relinquish dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendants identify and fully refund Covered Consumers, by transfer or check, all amounts due and not yet refunded, within 20 days after the date of the order.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants must, within 20 days after the date of this Order, identify and fully refund, by transfer of funds or by check, all amounts due to Covered Consumers not fully refunded prior to the date of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Full Refund Amount stated as at least $2.6 million on November 15, 2020; the order enters no stated judgment sum. Anchor is 'the date of this Order', read as entry."
+  },
+  {
+   "clause": "IV.B(1)(a)",
+   "summary": "Defendants submit a sworn report on refunds to Covered Consumers 30 days after entry.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit a report after 30 days, after 90 days, and after 180 days of the entry of this Order summarizing their compliance to date",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Separate report due at each of 30, 90 and 180 days; recorded as three obligations (IV.B(1)(a), (b), (c))."
+  },
+  {
+   "clause": "IV.B(1)(b)",
+   "summary": "Defendants submit a sworn report on refunds to Covered Consumers 90 days after entry.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit a report after 30 days, after 90 days, and after 180 days of the entry of this Order summarizing their compliance to date",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same sentence as IV.B(1)(a)."
+  },
+  {
+   "clause": "IV.B(1)(c)",
+   "summary": "Defendants submit a sworn report on refunds to Covered Consumers 180 days after entry.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit a report after 30 days, after 90 days, and after 180 days of the entry of this Order summarizing their compliance to date",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same sentence as IV.B(1)(a)."
+  },
+  {
+   "clause": "IV.B(3)",
+   "summary": "Defendants give the Commission requested refund information, including customer data, within 14 days of the request.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests any information regarding refunds, including any of the underlying customer data, Defendants must submit it within 14 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "If Defendants refund less than the Full Refund Amount, they remit the balance to the Commission 200 days after entry by electronic funds transfer.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "If Defendants refund less than the Full Refund Amount, they shall, two hundred days after entry of this Order, remit the balance to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 200,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amount is the unrefunded balance, not stated in the order."
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants and those in active concert are permanently barred from disclosing, using, or benefiting from customer information obtained before entry in connection with the mobile banking application.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from directly or indirectly disclosing, using, or benefitting from customer information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, Corporate Defendant and Individual Defendant (for businesses they control) deliver a copy of the order to principals, officers, directors, and managerial personnel; current personnel within 7 days, others before they assume duties.",
+   "category": "notice",
+   "who": "Corporate Defendant and Individual Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each Defendant obtains a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the order.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report with contact points, businesses, activities, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, each Defendant submits a sworn compliance notice within 14 days of any change in contact point or in structure of covered entities; Individual Defendant also reports changes in name, residence, or business roles.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, corporate structure, or (Individual Defendant) name, residence, title or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant gives the Commission notice of any bankruptcy or insolvency filing by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, Corporate Defendant and Individual Defendant (for businesses they control) create specified records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Individual Defendant",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Records retained for 5 years each."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request, each Defendant submits sworn compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text file holds two copies: the proposed order (Doc 21-1, filed 03/29/21, unsigned) followed by the entered order (Doc 22, filed 03/30/21) signed 'SO ORDERED this 30 day of March, 2021' by a United States Magistrate Judge. Quotes are identical in both copies. Binds both defendants. No money judgment sum is entered; relief is a refund obligation with remittance of any unrefunded balance. Permanent injunction with no sunset clause, so term is null and prohibitions carry no duration. Refund reports at 30, 90 and 180 days split into three obligations."
+ }
+}

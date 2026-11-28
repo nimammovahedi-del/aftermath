@@ -1,0 +1,186 @@
+{
+ "order_id": "ftc-alpha",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Alpha, In the Matter of",
+ "source_url": "https://www.ftc.gov/alpha.pdf",
+ "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "source_doc_id": "alpha-order",
+ "text_path": "data/text/ftc/alpha/order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-0001"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2024-03-01",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate twenty (20) years from the date of its issuance."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Alpha Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {
+    "cik": "0000123"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Summary of I.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not misrepresent the privacy or security of any covered information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Summary of II.A.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "within sixty (60) days after the date of issuance of this Order, must deliver a copy of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Summary of II.B.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "within thirty (30) days after the effective date of this Order, must submit a compliance report",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Summary of III.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "must pay to the Commission One Million Dollars and fifty cents ($1,000,000.50), which is suspended",
+   "deadline": {
+    "anchor": "event",
+    "event": "Payment Date",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 1000000.5,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Summary of II.C.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "must submit a compliance report to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Summary of IV.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall never sell widgets to anyone at any time, this text is not in the source",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Summary of V.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate twenty (20) years from the date of its issuance.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "test",
+  "guide": "v2",
+  "date": "2026-11-27",
+  "notes": null
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0043",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States and State of New York v. Stericycle, Inc., et al.",
+   "civil_action_numbers": [
+    "1:11-cv-00689"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2011-9106",
+   "order_id": "doj-2011-9106",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2011/04/14/2011-9106/united-states-and-state-of-new-york-v-stericycle-inc-et-al-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2011-9106.json",
+   "parties_note": null,
+   "related": [
+    "2010-1959"
+   ],
+   "sha256": "7a0faa2f0bab8f81ebeac999a6749550b38a2e208cd947a2b07a2fe4de54dfcc",
+   "slug": "stericycle-2010",
+   "status": "proposed",
+   "text_length": 76848,
+   "text_path": "data/text/doj/2011-9106.txt",
+   "timeline_date": "2011-04-14",
+   "title": "United States and State of New York v. Stericycle, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States et al. v. Dean Foods Company",
+   "civil_action_numbers": [
+    "2:10-cv-00059 (JPS)"
+   ],
+   "court": "Eastern District of Wisconsin",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2011-7938",
+   "order_id": "doj-2011-7938",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2011/04/05/2011-7938/united-states-et-al-v-dean-foods-company-proposed-final-judgment-stipulation-and-competitive-impact",
+   "out_path": "data/extracted/doj/2011-7938.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "e1bf71435bb6dce8a4f63bbcbd90df6fa002cbcf0f273cf34eaa6fd357e918c2",
+   "slug": "dean-foods-2011",
+   "status": "proposed",
+   "text_length": 103797,
+   "text_path": "data/text/doj/2011-7938.txt",
+   "timeline_date": "2011-04-05",
+   "title": "United States et al. v. Dean Foods Company; Proposed Final Judgment, Stipulation and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 180645
+}

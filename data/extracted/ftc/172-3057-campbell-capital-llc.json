@@ -1,0 +1,245 @@
+{
+ "order_id": "ftc-172-3057-campbell-capital-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Campbell Capital LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/55-default_judgment.pdf",
+ "source_sha256": "fadcaa266c14f87e4af36532b7a8103c696e71e77e8744aa3e06e2418c210fd4",
+ "source_doc_id": "9c1970ac7b-default-judgment-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/172-3057-campbell-capital-llc/9c1970ac7b-default-judgment-order-for-permanent-injunction.txt",
+ "catalog_timeline_date": "2020-02-25",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of New York",
+ "docket_numbers": [
+  "18-cv-1163-LJV-MJR",
+  "1:18-cv-01163-LJV-MJR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2020-02-07",
+  "signing": null,
+  "filed": "2020-02-07"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Campbell Capital LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Kahl, Heidenreich, and Nemmer LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Urban, Heidenreich, Melendez, and Associates, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "J & V Receivables LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Rich Financial LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BCH & Associates Ltd.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NY",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Corporate Defendants are permanently barred from debt collection activities and from advertising, selling, buying or processing payments on any Debt or consumer information relating to a Debt.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "the Corporate Defendants, whether acting directly or through an intermediary, are permanently restrained and enjoined from: A. Participating in Debt Collection Activities;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Corporate Defendants must not misrepresent any material fact about financial-related products or services, such as credit terms, credit repair, debt relief, guarantees or refunds, or advertise credit terms not actually offered.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "in connection with the advertising, marketing, promotion, offering for sale or sale of any Financial-related Product or Service, are permanently restrained and enjoined from:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $1,700,000 is entered against the Corporate Defendants jointly and severally, due immediately on entry, with post-judgment interest accruing.",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Judgment in the amount of 1. 7 Million Dollars ($1,700,000) is entered in favor of the plaintiffs against the Corporate Defendants, jointly and severally, as equitable monetary relief.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and New York Attorney General",
+   "amount_usd": 1700000.0,
+   "judgment_usd": 1700000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due and payable immediately upon entry; interest under 28 U.S.C. 1961(a)."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Corporate Defendants must furnish their Tax Identification Numbers to the plaintiffs.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "The Corporate Defendants are hereby required to furnish to the plaintiffs their Tax Identification Numbers",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and New York Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Corporate Defendants must not disclose, use or benefit from consumer information obtained before entry in connection with debt collection, subject to exceptions.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "Disclosing, using, or benefitting from consumer information, including the name, address, telephone number, email address, social security number,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Corporate Defendants must destroy that consumer information in all forms within 30 days after entry, subject to exceptions.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "Failing to destroy such consumer information in all forms in their possession, custody, or control within 30 days after entry of this order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Corporate Defendants must create specified business records for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants",
+   "quote": "the Corporate Defendants must create certain records for 20 years after entry of the order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request from the plaintiffs, Corporate Defendants must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "Within 14 days of receipt of a v.Titten request from a representative of the plaintiffs, the Corporate Defendants must: submit compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a plaintiff's representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and New York Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote reproduces an OCR error in the source."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Corporate Defendants must permit representatives of either plaintiff to interview any willing employee or affiliated person.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "the plaiutiffs are authorized to communicate directly with the Corporate Defendants. The Corporate Defendants must permit",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and New York Attorney General",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at a page break; duty continues on next page."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Default judgment binds only the six Corporate Defendants (Campbell Capital LLC; Kahl, Heidenreich, and Nemmer LLC; Urban, Heidenreich, Melendez, and Associates, LLC; J & V Receivables LLC; Rich Financial LLC; BCH & Associates Ltd.); individual defendant Robert Heidenreich is not bound by this order. Plaintiffs are the FTC and the New York Attorney General. Entry date taken from the judge's printed 'Dated: February 7, 2020'. No sunset clause. Receivership termination (VI) is a receiver duty, not extracted. Orders in this document carry no stated length for prohibitions (permanent)."
+ }
+}

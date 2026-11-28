@@ -1,0 +1,10 @@
+{
+ "stage": "probe",
+ "name": "packs-3",
+ "minutes": 5,
+ "note": "does the justice.gov press release API filter on body text? one request each",
+ "urls": [
+  {"name": "doj_body_dpa", "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=3&parameters%5Bbody%5D=deferred+prosecution+agreement"},
+  {"name": "doj_body_breach", "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=3&parameters%5Bbody%5D=breached+its+deferred+prosecution+agreement"}
+ ]
+}

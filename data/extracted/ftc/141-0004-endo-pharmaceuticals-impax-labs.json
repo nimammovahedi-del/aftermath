@@ -1,0 +1,248 @@
+{
+ "order_id": "ftc-141-0004-endo-pharmaceuticals-impax-labs",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Endo Pharmaceuticals / Impax Labs",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/160407teikokustiporder.pdf",
+ "source_sha256": "5e2f2790a9f22c36e60b025a6a706c0cb863141e220d9b88b0d03d2aae5aa7dd",
+ "source_doc_id": "8f520a8ed6-stipulated-order-for-permanent-injunction-as-to",
+ "text_path": "data/text/ftc/141-0004-endo-pharmaceuticals-impax-labs/8f520a8ed6-stipulated-order-for-permanent-injunction-as-to.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Pennsylvania",
+ "docket_numbers": [
+  "2:16-cv-01440-PD"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2016-04-07",
+  "signing": null
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 20,
+  "unit": "years",
+  "quote": "this Order shall expire twenty (20) years after the date it is entered."
+ },
+ "respondents": [
+  {
+   "name_as_written": "TEIKOKU PHARMA USA, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "CA",
+   "address": "1718 Ringwood A venue San Jose, California 95131",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "TEIKOKU SEIYAKU CO., LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": "567 Sanbonmatsu, Higashikagawa, Kagawa 769\u00b72695 Japan",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "From the date they sign, Teikoku Defendants may not enter a brand/generic patent settlement that includes both a payment from the NDA holder to the generic filer and the generic filer's agreement to delay selling the product, unless the Commission pre-approves.",
+   "category": "prohibition",
+   "who": "Teikoku Defendants",
+   "quote": "Teikoku Defendants, individually and collectively, are prohibited from entering into any Brand/Generic Settlement that includes: (I) Payment by the NOA Holder to the Generic Filer; and (2) an agreement by the",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies from the date Teikoku Defendants sign the Order; lasts until expiry 20 years after entry. Quote text contains OCR errors ('NOA' for NDA, '(I)' for (1))."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Teikoku Defendants must submit a verified written compliance report within 60 days after entry, on the first anniversary, and annually for nine more years.",
+   "category": "reporting",
+   "who": "Teikoku Defendants",
+   "quote": "Teikoku Defendants shall submit to the Commission a verified written repo11 setting forth in detail the manner and form in which they have complied and are complying with this Order:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "First report within 60 days of entry; then on the first anniversary of entry and annually thereafter for nine years."
+  },
+  {
+   "clause": "II.B",
+   "summary": "With each report, include a copy of any additional agreement signed by a Teikoku Defendant with a party to a settlement containing a delay-in-sale agreement and entered within a year of the settlement.",
+   "category": "reporting",
+   "who": "Teikoku Defendants",
+   "quote": "Teikoku Defendants shall include with each verified written report required by this provision a copy of any additional agreement with a party to a Brand/Generic Settlement",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Notify the Commission at least 30 days before any dissolution, acquisition, merger, consolidation, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Teikoku Defendants",
+   "quote": "Teikoku Defendants shall notify the Commission at least thirty (30) days prior to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "On written request and reasonable notice, permit Commission representatives to access facilities and records and interview a reasonable number of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Teikoku Defendants shall permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "In any FTC Litigation, agree to service of process of Commission subpoenas issued under Rule 45.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Agree to service of process of all Commission subpoenas issued under Rule 45 of the .Federal Rules of Civil Procedure;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "In any FTC Litigation, respond to Commission document requests as though a party and limit objections to those available to a party.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Respond to the Commission's requests for production of documents as though Teikoku Defendants were parties to the FTC Litigation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "In any FTC Litigation, on reasonable notice make up to three officers, directors, agents, employees or Rule 30(b)(6) designees available for deposition in the continental United States.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Upon reasonable notice. make up to three (3) of their officer(s), director(s). agent(s), or employee(s), or corporate representative(s) designated under Federal Rule of Civil",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote contains OCR punctuation errors."
+  },
+  {
+   "clause": "V.D",
+   "summary": "In any FTC Litigation, do not object to document requests on the ground that documents are located outside the United States.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Refrain from objecting to any document request on the grounds that the requested documents are not located in the United States;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "In any FTC Litigation, do not object on timeliness grounds to motions to compel documents withheld as privileged during the FTC Investigation.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Not object on !,.>Tounds of timeliness to any motion(s) to compel the production of documents that T eikoku Defendants withheld as privileged",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote contains OCR errors."
+  },
+  {
+   "clause": "V.F",
+   "summary": "In any FTC Litigation, negotiate in good faith to provide a declaration, affidavit or sponsoring witness to establish authenticity and admissibility of produced documents.",
+   "category": "cooperation",
+   "who": "Teikoku Defendants",
+   "quote": "Negotiate in good faith with the Commission to provide a declaration, affidavit, and/or sponsoring witness, if necessary, to establish the authenticity and admiss.ibility of any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The Order expires twenty years after the date it is entered.",
+   "category": "term",
+   "who": "Teikoku Defendants",
+   "quote": "IT IS FURTHER ORDERED that this Order shall expire twenty (20) years after the date it is entered.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Order resolves the FTC case only as to Teikoku Pharma USA, Inc. and Teikoku Seiyaku Co., Ltd.; the Endo, Allergan/Watson and Impax defendants named in the matter title are not covered by this document. The 'FILED APR 07 2016' stamp is used as the entry date; the judge's 'SO ORDERED this day of' line is garbled in the text, so no signing date is given. Case caption lists California for Teikoku Pharma USA by address only, not as state of incorporation (state entered from address)."
+ }
+}

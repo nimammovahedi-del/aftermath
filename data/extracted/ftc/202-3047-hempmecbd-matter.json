@@ -1,0 +1,462 @@
+{
+ "order_id": "ftc-202-3047-hempmecbd-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "HempmeCBD, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/fully_executed_complete_agreement_and_order_december_10_2020_with_attachments_a_and_b.pdf",
+ "source_sha256": "f17d60bb65d56c06b10dc02f206a514dc262f18df5ec5066cbbc5960c16ead73",
+ "source_doc_id": "920c16e28f-agreement-containing-consent-order",
+ "text_path": "data/text/ftc/202-3047-hempmecbd-matter/920c16e28f-agreement-containing-consent-order.txt",
+ "catalog_timeline_date": "2021-03-05",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "EasyButter, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "FL",
+   "address": "1289 Clint Moore Rd, Boca Raton, FL 33487",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Michael Solomon",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondents and those in active concert must not claim a covered product alleviates or cures seizures, or cures, mitigates or treats any disease, unless non-misleading and backed by randomized, double-blind, placebo-controlled human clinical testing.",
+   "category": "prohibition",
+   "who": "Respondents and persons in active concert",
+   "quote": "must not make, or assist others in making, expressly or by implication, any representation that such product: A. alleviates or cures seizures; or B. cures, mitigates, or treats any disease",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondents and those in active concert must not make other health, performance, efficacy, safety or side-effect claims about a covered product unless non-misleading and supported by competent and reliable scientific evidence.",
+   "category": "prohibition",
+   "who": "Respondents and persons in active concert",
+   "quote": "about the health benefits, performance, efficacy, safety, or side effects of any Covered Product for humans or animals, including that such product prevents diabetes",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For any human clinical test relied on to substantiate a covered claim, Respondents must secure and preserve the underlying data and documents, and must keep written safeguards for participants' personal information in tests they conduct or sponsor.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must secure and preserve all underlying or supporting data and documents generally accepted by experts in the field as relevant to an assessment of the test",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order gives no separate period; order term used."
+  },
+  {
+   "clause": "IV",
+   "summary": "Respondents and those in active concert must not misrepresent that a product is clinically proven to treat autism, that doctors recommend it over prescription medications, that benefits are scientifically proven, or the existence or results of any test or study.",
+   "category": "prohibition",
+   "who": "Respondents and persons in active concert",
+   "quote": "must not misrepresent, in any manner, expressly or by implication that:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondents must pay the Commission $36,254.37, held in escrow by their counsel, within 8 days of the effective date of the Order by electronic fund transfer.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Such payment must be made within 8 days of the effective date of this Order by electronic fund transfer in accordance with instructions provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 36254.37,
+   "judgment_usd": 36254.37,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.E",
+   "summary": "If a payment is in default, interest accrues from the date of default; if default continues 10 days beyond the due date, the entire amount becomes immediately due.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "In the event of default on any obligation to make payment under this Order, interest, computed as if pursuant to 28 U.S.C. \u00a7 1961(a), shall accrue from the date of default to the date of payment.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 36254.37,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Same sum as VI; recorded as a consequence-of-default clause with no separate amount."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Respondents must identify all consumers who bought CBD Products from January 1, 2018 through September 1, 2020, including those identified up to 1 year after the issuance date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must identify all consumers who purchased CBD Products on or after January 1, 2018 and through September 1, 2020",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Eligibility period runs 1 year after issuance (VIII.A.2)."
+  },
+  {
+   "clause": "VIII.B-C",
+   "summary": "Respondents must mail each eligible customer the Attachment A notice by first-class mail within 180 days after issuance (later-identified customers within 30 days), re-mailing returned notices within 8 days.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents must notify all eligible customers within 180 days after the issuance date of this Order and any eligible customers identified thereafter within 30 days of their identification.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Later-identified customers: 30 days from identification. Re-mailing of returned notices within 8 days (VIII.B.4)."
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Respondents must post a notice on all social media accounts and the first page of their websites, linking to the Order and giving a redress administrator contact, within 3 days of the effective date and for at least 1 year after the redress period ends.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "The notice must be posted not later than 3 days after the effective date of the Order and for at least 1 year after the redress period ends.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration is 1 year after the redress period ends; end date not fixed in the text."
+  },
+  {
+   "clause": "VIII.E",
+   "summary": "Respondents must submit sworn reports on the customer notification program annually and at its conclusion, and give the Commission any requested program information within 10 days.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit a report annually and at the conclusion of the program summarizing its compliance to date",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Annual report plus a report at program conclusion; 10-day response to Commission requests in VIII.E.2."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Each Respondent must submit to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years after issuance, each Individual Respondent (for businesses he majority-owns or controls) and each Corporate Respondent must deliver a copy of the Order to principals, officers, managers and relevant employees and agents; within 10 days of the effective date for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Individual Respondent and Corporate Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current-personnel deadline recorded."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Respondent must obtain a signed and dated acknowledgment of receipt of the Order from each person to whom it delivered a copy, within a period printed in brackets as [30] days.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "that Respondent must obtain, within [30] days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "The period appears as \"[30]\" in the source and the anchor is not named; read as 30 days from delivery."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Sixty days after the issuance date each Respondent must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments; Individual Respondents must add personal business details.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "Sixty days after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Each Respondent must submit a sworn compliance notice within 14 days of any change in points of contact, entity structure, and (for Individual Respondents) name, residence or business role.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in covered information"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order gives no separate duration; order term used."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Each Respondent must notify the Commission of the filing of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "For 20 years after issuance Respondents must create, and retain for 5 years, accounting, personnel, complaint, compliance, advertising, substantiation, law-enforcement-contact and noncompliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 10 days of a written request each Respondent must submit sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with a Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "The Order is final and effective on publication on ftc.gov as a final order, and terminates 20 years from its issuance date or 20 years from the latest federal complaint alleging a violation of the Order, whichever is later, with stated exceptions.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Agreement Containing Consent Order with attached proposed Decision and Order (File No. 2023047, also d/b/a Hempme); not final. Docket number is blank (\"C-\"), ISSUED date blank, signature and date blank in the text, so is_proposed_or_unsigned is true. Binds both respondents. Order is effective on publication on ftc.gov, so deadlines from the effective date use the effective anchor. Where the order gives no separate length for a continuing duty, the 20-year order term is used. Order also contains a clause V (FDA-approved claims safe harbor), which is not a duty, and Attachments A and B (letter and envelope forms), not recorded. Findings, definitions and waivers skipped."
+ }
+}

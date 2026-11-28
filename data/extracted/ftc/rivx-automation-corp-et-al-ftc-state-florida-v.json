@@ -1,0 +1,232 @@
+{
+ "order_id": "ftc-rivx-automation-corp-et-al-ftc-state-florida-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "RivX Automation Corp., et al., FTC and State of Florida v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DiamondCargo-FinalOrder_0.pdf",
+ "source_sha256": "08e4ac84351f309fe3e243eab279e551230a6267f9169a5e3cca240fc498673c",
+ "source_doc_id": "20f86cbbbc-stipulated-order-for-monetary-judgment-and-other",
+ "text_path": "data/text/ftc/rivx-automation-corp-et-al-ftc-state-florida-v/20f86cbbbc-stipulated-order-for-monetary-judgment-and-other.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "1:24-cv-23152-JB"
+ ],
+ "catalog_timeline_date": "2026-01-28",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2025-12-08",
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "DIAMOND CARGO LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B",
+   "summary": "Judgment of $15,000 is entered against Settling Relief Defendant; it must be transferred to the Receivership Estate within seven days of entry by electronic fund transfer.",
+   "category": "payment",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant shall cause the $15,000 to be transferred immediately to the Receivership Estate held by the Receiver in this matter.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": 15000,
+   "judgment_usd": 15000,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Source text has OCR damage (judgment figure printed as 'SI 5,000' in I.A, '$15,000' in I.B). Text says both 'immediately' and 'within seven (7) days of entry'."
+  },
+  {
+   "clause": "I.C",
+   "summary": "Settling Relief Defendant must transfer all right, title and interest in two listed Freightliner trucks to the Receiver within seven days of entry, and cooperate in their liquidation.",
+   "category": "affirmative_act",
+   "who": "Settling Relief Defendant",
+   "quote": "take all steps necessary to transfer or cause to be transferred to the Receiver or his designated agent",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Settling Relief Defendant must provide customer information the Commission requests in writing for redress, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Relief Defendant must provide it",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Settling Relief Defendant is permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with sale of any Business Opportunity or Investment Opportunity.",
+   "category": "prohibition",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant, its officers, agents, employees, and attorneys, and all other persons in active concert or participation with any of them",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Settling Relief Defendant must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Settling Relief Defendant",
+   "quote": "within 30 days afier receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote reproduces OCR spelling 'afier' from the source text."
+  },
+  {
+   "clause": "IV",
+   "summary": "Settling Relief Defendant must cooperate fully with Plaintiffs' representatives, provide truthful and complete information and testimony, and cause its personnel to appear on 5 days written notice.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant must provide truthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Settling Relief Defendant must cooperate fully with the Receiver and take other steps the Receiver requires, including transferring the judgment amount and title to the trucks to the Receivership Estate.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant shall fully cooperate with the Receiver and shall take",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Settling Relief Defendant must submit to Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant. within 7 days of entry of this Order, must submit to the Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from a Plaintiff, Settling Relief Defendant must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Within 14 days of receipt of a wrinen request from n representative of a Plaintiff",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote reproduces OCR damage in the source text."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Settling Relief Defendant must permit Plaintiffs' representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Settling Relief Defendant must permit representatives of",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "covers_only_some_parties: binds only Settling Relief Defendant Diamond Cargo LLC; the other defendants and relief defendants in FTC and State of Florida v. RIV:X Automation Corp. et al. are not covered. Entered on FLSD docket 12/08/2025 with 'SO ORDERED, this 8th day of December, 2025' signed by Judge Jacqueline Becerra. No sunset clause. Source text is OCR-damaged; quotes use the damaged spellings exactly. Receiver duties (V.B-D) are not the respondent's and are not recorded."
+ }
+}

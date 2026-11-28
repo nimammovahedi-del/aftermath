@@ -1,0 +1,509 @@
+{
+ "order_id": "ftc-172-3072-mobe-ltd-et-al--matthew-lloyd-mcphee",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "MOBE Ltd., et al.",
+ "catalog_timeline_date": "2020-02-13",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/mobe_stipulated_final_order_as_to_mcphee_countersigned.pdf",
+ "source_sha256": "dfee36d73821ab443ab3938d20b18b10c4bf7094e99fdccb49eafd00f5f3f18a",
+ "source_doc_id": "3926c74a4b-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/172-3072-mobe-ltd-et-al/3926c74a4b-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Orlando Division",
+ "docket_numbers": [
+  "6:18-CV-862-ORL-37DCI"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-02-12"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Matthew Lloyd McPhee",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "McPhee is permanently barred from creating, advertising, marketing or selling any Business Coaching Program or Investment Opportunity, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Creating, advertising, marketing, promoting, offering for sale, or selling, or assisting others in creating, advertising, marketing, promoting, offering for sale, or selling any Business Coaching Program or any Investment Opportunity;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "McPhee may not hold any ownership or financial interest in a business that markets or sells Business Coaching Programs or Investment Opportunities; he may still sell interests in real estate he owns and manages.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Holding, directly or through a third-person, any ownership or other financial interest in any business entity that is creating, advertising, marketing, promoting, offering for sale, or selling",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "McPhee and those in active concert who receive notice are permanently barred from misrepresenting income, refundability, or other material facts in marketing any goods or services.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $318,512,336 is entered against McPhee as equitable monetary relief; after the surrenders and transfers in Section III the remainder is suspended, and the suspension can be lifted if the financial representations were materially untrue or he defaults.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of Three Hundred Eighteen Million, Five Hundred Twelve Thousand, Three Hundred Thirty Six Dollars ($318,512,336) is entered in favor of the Commission against the Settling Defendant as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 318512336,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Payable amount not stated in dollars; satisfaction is by asset surrenders under III.B and III.G. amount_usd left null."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Effective on entry, McPhee must surrender to the Receiver all control, title, dominion and interest in the Costa Rica Resort Property, the Fiji Resort Property and the Kuala Lumpur Properties.",
+   "category": "divestiture",
+   "who": "Settling Defendant",
+   "quote": "Effective upon entry of this Order, Settling Defendant shall surrender to the Receiver all control, title, dominion and interest in the assets or properties listed below:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "McPhee and the Related Entities must maintain, and take no action to diminish the value of, the surrendered properties, including adding or removing structures or fixtures.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "shall maintain and take no action to diminish the value of any asset or property referenced in Subsection B, including adding or removing any structures,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Stated as McPhee's representation; no end date given."
+  },
+  {
+   "clause": "III.D",
+   "summary": "McPhee must cooperate fully with the Receiver and sign documents and provide information the Receiver requires to transfer, sell and liquidate the surrendered properties.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant shall cooperate fully with the Receiver and take such steps as the Receiver may require, including executing any documents and providing any information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "From the date he signs the Order, McPhee and the Related Entities must not transfer, encumber, sell or otherwise dispose of the surrendered properties without the Receiver's prior written permission.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "he shall refrain from transferring, converting, encumbering, selling, assigning, or otherwise disposing of the assets or properties referenced in Subsection B, except with the express prior written permission of the Receiver.",
+   "deadline": {
+    "anchor": "signing",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Runs from the date McPhee signs the Order; no end date stated."
+  },
+  {
+   "clause": "III.G",
+   "summary": "Immediately on entry, McPhee must surrender to the Commission all control, title and interest in listed funds held by the Receiver and other funds of MOBE entities and Receivership Entities, including payment processor reserves.",
+   "category": "divestiture",
+   "who": "Settling Defendant",
+   "quote": "immediately upon entry of this Order, Settling Defendant, for himself and on behalf of the MOBE Corporate Defendants and any of the Related Entities, is ordered to surrender to the Commission all control, title, dominion, and interest he has to the following assets:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.H",
+   "summary": "To the extent the Receiver does not already hold the assets in Subsection G, McPhee must deliver them to the Receiver within 7 days of entry.",
+   "category": "divestiture",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant shall deliver the assets identified in Subsection G above to the Receiver within 7",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at the page-line break; the clause continues 'days of the entry of this Order.'"
+  },
+  {
+   "clause": "V.A",
+   "summary": "If the Commission requests redress information in writing, McPhee must provide it in the form prescribed within 14 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendant must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a written Commission request for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "McPhee may not disclose, use or benefit from customer information obtained earlier in connection with the sale of Business Coaching Programs or Investment Opportunities.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "McPhee must destroy that customer information within 30 days after receiving written direction from a Commission representative, except where a government agency requests it or law requires it.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in his possession, custody, or control within 30 days after receipt of written direction to do so from a",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at line break; clause continues 'representative of the Commission.'"
+  },
+  {
+   "clause": "VI",
+   "summary": "McPhee must fully cooperate with the Commission, provide truthful information and testimony, and appear on 5 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, McPhee must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years after entry, McPhee must deliver a copy of the Order to principals, officers, managers, relevant employees and agents of businesses he majority-owns or controls; within 7 days of entry for current personnel, before others assume duties.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline is for current personnel; others before assuming responsibilities."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "McPhee must obtain, within 30 days, a signed and dated acknowledgment of receipt from each person to whom he delivered a copy of the Order.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor for the 30 days is not named; read as running from delivery."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, McPhee must submit a sworn compliance report covering contact points, businesses, activities, how he complies with each Section, copies of acknowledgments, and personal details.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clause numbered IX in the text (no Section VIII appears)."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years after entry, McPhee must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 20 years after entry of this Order, Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the reportable items"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "McPhee must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of the filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Settling",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of any bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 20 years after entry, McPhee must create and for 5 years retain accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record retained 5 years."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, McPhee must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "McPhee must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Catalog title says 'countersigned' but the judge's signature date line is blank ('SO ORDERED, this ____day of ____, 2019') and the page header shows Filed 02/12/20, so treated as proposed/unsigned. Binds only Settling Defendant Matthew Lloyd McPhee; the case names the MOBE corporate defendants, Susan Zanghi and Ingrid Whitney as other defendants. Signature dates of the parties are handwritten and illegible so anchor_dates.signing is null. Section numbering skips VIII (text goes from VII to IX). No sunset clause; 20-year periods apply to specific clauses."
+ }
+}

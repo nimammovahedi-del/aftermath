@@ -1,0 +1,1059 @@
+{
+ "order_id": "ftc-211-0083-tractor-supply-companyorscheln-farm-home-llc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Tractor Supply Company/Orscheln Farm and Home LLC, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2110083C4776TractorSupplyDecisionOrder.pdf",
+ "source_sha256": "a407690bc6da178da0a90b488ba8c6ed426c262b701d56606519219002841436",
+ "source_doc_id": "e00c9b7e4c-final-decision-and-order",
+ "text_path": "data/text/ftc/211-0083-tractor-supply-companyorscheln-farm-home-llc-matter/e00c9b7e4c-final-decision-and-order.txt",
+ "catalog_timeline_date": "2022-12-09",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4776"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-12-02",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Tractor Supply Company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5401 Virginia Way, Brentwood, Tennessee 37027",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Orscheln Farm and Home LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MO",
+   "address": "1800 Overcenter Drive, Moberly, Missouri 65270",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A(1)",
+   "summary": "No later than 10 days after the Merger Date, Respondents must divest the specified Farm Store Assets, as ongoing businesses, to Bomgaars (Appendix E stores) and Buchheit (Appendix F stores).",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Merger Date, divest, as ongoing businesses, absolutely and in good faith, the Farm Store Assets relating to the (a) Farm Stores identified on Appendix E of this Order to Bomgaars",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Merger Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(2)",
+   "summary": "No later than 10 days after completing the separation required by Paragraph II.C, Respondents must divest the Moberly Distribution Center assets to Bomgaars.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after completing the requirements of Paragraph II.C, divest, as an ongoing business, absolutely and in good faith, the Farm Store Assets relating to the Moberly Distribution Center to Bomgaars.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completing the requirements of Paragraph II.C"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)(rescind)",
+   "summary": "If the Commission notifies Respondents that an Acquirer is not acceptable, Respondents must rescind the divestiture to that Acquirer within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that an Acquirer is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on the Commission's notification when it makes the Order final."
+  },
+  {
+   "clause": "II.B(1)(redivest)",
+   "summary": "In that case Respondents must divest the affected assets, with prior Commission approval and at no minimum price, no later than 180 days from the date the Order is issued.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall divest the applicable Farm Store Assets no later than 180 days from the date this Order is issued, as ongoing businesses, absolutely and in",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on the Commission's notification; quote ends at a page boundary."
+  },
+  {
+   "clause": "II.C(1)",
+   "summary": "Respondents must act diligently to separate the Orscheln Farm Stores from the Moberly Distribution Center, and completely separate it from at least 12 stores no later than April 30, 2023.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At least 12 of the Orscheln Farm Stores no later than April 30, 2023",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-04-30"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C(2)",
+   "summary": "Respondents must completely separate the Moberly Distribution Center operations from at least 40 Orscheln Farm Stores no later than July 31, 2023.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At least 40 of the Orscheln Farm Stores no later than July 31, 2023",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-07-31"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C(3)",
+   "summary": "Respondents must completely separate the Moberly Distribution Center operations from at least 60 Orscheln Farm Stores no later than October 31, 2023.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At least 60 of the Orscheln Farm Stores no later than October 31, 2023",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-10-31"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C(4)",
+   "summary": "Respondents must completely separate the Moberly Distribution Center operations from all Orscheln Farm Stores no later than December 31, 2023.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "All the Orscheln Farm Stores no later than December 31, 2023",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-12-31"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Respondents must grant each Acquirer a license under any Retained Intellectual Property needed to operate the relevant Farm Store Business.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall grant a license to each Acquirer under any Retained Intellectual Property that is needed for the Acquirer to operate the relevant Farm Store Business.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Respondents must obtain, at their expense and no later than the applicable Divestiture Date, all third-party Consents and Governmental Authorizations needed to transfer and operate the divested assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the applicable Divestiture Date and at their sole expense, all Consents from third parties and all Governmental Authorizations",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Respondents must assist each prospective Acquirer's due diligence, giving timely access to information, personnel, assets and records.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist each prospective Acquirer to conduct a due diligence investigation of the applicable Farm Store Assets and Farm Store Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text states no end point; order term used."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondents must not modify or amend the Divestiture Agreement without prior Commission approval, except as Commission Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreement after the Commission issues the Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all Business Information is transferred, Respondents must keep it maintained and updated and give the Acquirer access to untransferred records and the employees who hold them.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until Respondents have transferred all Business Information included in the Farm Store Assets, Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "transfer of all Business Information included in the Farm Store Assets"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Respondents must appoint Transition Managers to direct Transitional Assistance and compliance with the separation in II.C, with the necessary authority.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall appoint a Transition Manager who is responsible for directing the provision of Transitional Assistance to each Acquirer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C-D(a)",
+   "summary": "At an Acquirer's option, Respondents must provide Transitional Assistance to Bomgaars for up to 15 months after divesting the Appendix E stores, at the agreed price or no more than Direct Cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Bomgaars, for up to 15 months after the date that Respondents divest the Farm Store Assets relating to the Farm Stores identified on Appendix E of this Order to Bomgaars",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs from the date of divestiture to Bomgaars; anchor recorded as event."
+  },
+  {
+   "clause": "IV.C-D(b)",
+   "summary": "At an Acquirer's option, Respondents must provide Transitional Assistance to Buchheit for up to 6 months after divesting the Appendix F stores, at the agreed price or no more than Direct Cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Buchheit, for up to 6 months after the date that Respondents divest the Farm Store Assets relating to the Farm Stores identified on Appendix F of this Order to Buchheit",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs from the date of divestiture to Buchheit; anchor recorded as event."
+  },
+  {
+   "clause": "IV.D(proviso)",
+   "summary": "Within 15 days after an Acquirer's request, Respondents must file with the Commission a request for prior approval to extend the term of Transitional Assistance as the Acquirer requests.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "within 15 days after a request by an Acquirer, Respondents shall file with the Commission a request for prior approval to extend the term for providing Transitional Assistance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "request by an Acquirer to extend Transitional Assistance"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Respondents must allow an Acquirer to terminate any Transitional Assistance provisions, in whole or part, on commercially reasonable notice and without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow an Acquirer to terminate, in whole or part, any Transitional Assistance provisions of the relevant Divestiture Agreement upon commercially reasonable notice and without cost or penalty.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until 6 months after a Divestiture Date, Respondents must cooperate with and assist the Acquirer to evaluate and offer employment to each Farm Store Employee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until 6 months after a Divestiture Date, Respondents shall cooperate with and assist an Acquirer to evaluate independently and offer employment to each Farm Store Employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 10 days after an Acquirer's request, Respondents must provide a list of applicable Farm Store Employees with Employee Information for each.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from an Acquirer, provide a list of all applicable Farm Store Employees and provide Employee Information for each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from an Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Within 10 days after an Acquirer's request, Respondents must give the Acquirer an opportunity to privately interview any applicable Farm Store Employee and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from an Acquirer, provide the Acquirer an opportunity to privately interview any applicable Farm Store Employee",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from an Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)-(6)",
+   "summary": "Until 6 months after the Divestiture Date, Respondents must remove impediments to employees joining the Acquirer, keep compensation and benefits, provide retention incentives, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter any applicable Farm Store Employee from accepting employment with an Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Sub-items 3 to 6 of V.B share the same duration and are recorded as one obligation."
+  },
+  {
+   "clause": "V.C",
+   "summary": "For one year after divesting Farm Store Assets, Respondents must not solicit or induce a Farm Store Employee who accepted employment with the Acquirer to leave, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of one year after divesting any of the Farm Store Assets pursuant to Paragraph II.A of this Order, directly or indirectly, solicit or otherwise attempt to induce any Farm Store Employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Respondent must not enforce any non-compete provision or agreement against anyone who seeks or obtains a position with, or does business with, the Farm Store Business.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondent shall not enforce any non-compete provision or non-compete agreement against any individual who seeks or obtains a position with the Farm Store Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until the assets are fully transferred, Respondents must operate and maintain the Farm Store Assets in the ordinary course, preserving their viability, marketability and relationships, and must not sell, encumber or terminate them.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "ensure that the Farm Store Assets relating to each Farm Store identified on Appendix E and Appendix F and the Moberly Distribution Center are operated and maintained in the ordinary course of business consistent with past practices",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "full transfer of the assets to the relevant Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondents must not disclose or use Confidential Information relating to the Farm Store Assets or Business, except as the Order, the Order to Maintain Assets, a Divestiture Agreement or law permits.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (1) disclose (including to Respondents’ employees) or (2) use for any reason or purpose, any Confidential Information received or maintained by Respondents relating to the Farm Store Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Respondents must enforce the confidentiality terms and take steps such as access and data controls and employee training to ensure compliance.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VII and take necessary actions to ensure that their employees and other Persons comply with the terms of this Section VII",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Respondents must physically separate employees providing Transition Services to an Acquirer at the Moberly Distribution Center and segregate the Acquirer's data in their systems.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that employees providing Transition Services to an Acquirer are physically separated from other employees at the Moberly Distribution Center",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Details are in non-public Appendix H."
+  },
+  {
+   "clause": "VIII.D(1)-(2)",
+   "summary": "Respondents must cooperate with and assist the Monitor, including weekly communications by the Transition Manager and full access to personnel, information and facilities, and not interfere with the Monitor.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "Commission staff determination that Respondents have satisfied Sections II, IV and VI and filing of the Monitor's final report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(3)",
+   "summary": "Respondents must pay the Monitor's fees and expenses as set in a Commission-approved agreement, or the Monitor's customary fees and expenses if none is approved.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the Monitor's service"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "If a Divestiture Trustee is appointed, Respondents must execute, within 10 days after the appointment, a trust agreement transferring to the trustee the powers needed to effect the divestitures.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a Divestiture Trustee being appointed."
+  },
+  {
+   "clause": "IX.E(3)",
+   "summary": "If a Divestiture Trustee is appointed, Respondents must give the trustee full access to personnel, books, records and facilities, cooperate, and not impede the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "end of the Divestiture Trustee's appointment"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a Divestiture Trustee being appointed."
+  },
+  {
+   "clause": "X",
+   "summary": "Respondents must not, without prior Commission approval, acquire any interest in a facility or entity operating a Farm Store in a Relevant Area, other than building or opening new facilities.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, without the prior approval of the Commission, acquire, directly or indirectly, through subsidiaries, partnerships, or otherwise:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Respondents must not enter into or enforce any agreement restricting any Person's ability to operate a Farm Store at a former Respondent location in a Relevant Area.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall neither enter into nor enforce any agreement that restricts the ability of any Person to operate a Farm Store at any location formerly owned or operated by Respondents in a Relevant Area.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "For 3 years after the Divestiture Date, Bomgaars must not sell, license or convey any Farm Store divested to it without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Bomgaars",
+   "quote": "For a period of 3 years after the applicable Divestiture Date, sell, license, or otherwise convey, through subsidiaries or otherwise, without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Bomgaars, which is not a captioned respondent. Exempts change of control, merger, reorganization or sale of substantially all business."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 7 years after XII.A ends, Bomgaars must not sell, license or convey a divested Farm Store without Commission approval to a Person with a Farm Store within 60 miles.",
+   "category": "prohibition",
+   "who": "Bomgaars",
+   "quote": "For a period of 7 years after the term of Paragraph XII.A ends, sell, license, or convey, through subsidiaries or otherwise, without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "years",
+    "event": "end of the term of Paragraph XII.A"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Bomgaars, which is not a captioned respondent."
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "For 3 years after the Divestiture Date, Buchheit must not sell, license or convey any Farm Store divested to it without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Buchheit",
+   "quote": "For a period of 3 years after the applicable Divestiture Date, sell, license, or otherwise convey, through subsidiaries or otherwise, without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Buchheit, which is not a captioned respondent. Exempts change of control, merger, reorganization or sale of substantially all business."
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 7 years after XIII.A ends, Buchheit must not sell, license or convey a divested Farm Store without Commission approval to a Person with a Farm Store within 60 miles.",
+   "category": "prohibition",
+   "who": "Buchheit",
+   "quote": "For a period of 7 years after the term of Paragraph XIII.A ends, sell, license, or convey, through subsidiaries or otherwise, without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "years",
+    "event": "end of the term of Paragraph XIII.A"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Buchheit, which is not a captioned respondent."
+  },
+  {
+   "clause": "XIV.A(1)",
+   "summary": "Respondents must email Commission staff the Merger Date and the Divestiture Date of the Bomgaars and Buchheit assets no later than 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Merger Date and of the Divestiture Date of the Farm Store Assets relating to Bomgaars and Buchheit no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Merger Date and Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A(2)",
+   "summary": "Respondents must submit each complete Divestiture Agreement to the Commission no later than 30 days after closing on it.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit each complete Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after Respondents close on such Divestiture Agreement.",
+   "deadline": {
+    "anchor": "closing",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B(1)(a)",
+   "summary": "Respondents must file verified interim compliance reports 30 days after issuance and every 30 days after, until fully compliant with Sections II and IV.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued and every 30 days thereafter until Respondents have fully complied with the provisions of Sections II and IV of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "until_event": true,
+    "event": "full compliance with Sections II and IV"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B(1)(b)",
+   "summary": "Respondents must file verified annual compliance reports one year after issuance and annually for the next nine years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued and annually thereafter for the next nine years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B(1)(c)",
+   "summary": "Respondents must file additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No deadline stated; reports are due when requested."
+  },
+  {
+   "clause": "XIV.B(3)",
+   "summary": "For 5 years after filing a Compliance Report, each Respondent must retain material written communications and non-privileged internal documents about fulfilling the Order, and provide copies on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, each Respondent shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "Respondents must notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of either Respondent, or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change in Respondents"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due at least 30 days BEFORE the event."
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "On written request and 5 days' notice, Respondents must permit Commission representatives access to facilities and to inspect and copy records related to compliance.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days’ notice to the relevant Respondent, made to its principal place of business as identified in this Order, registered office of its United States subsidiary, or its headquarters office",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice from the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Respondents must permit Commission representatives to interview officers, directors or employees, who may have counsel present.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "To interview officers, directors, or employees of the Respondent, who may have counsel present, regarding such matters.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Merger divestiture order. Bomgaars Supply, Inc. and Buchheit Enterprises, Inc. are named in the findings and bound by Sections XII and XIII but are not captioned respondents, so are not listed under respondents. Appendices A to C (divestiture agreements) and H are non-public and not in the text; Appendices D to G are asset and store lists. Section VIII (Monitor) and IX (Divestiture Trustee) mostly describe the Monitor's/Trustee's powers, not Respondent duties; only Respondent duties are recorded. Compliance-report verification and filing mechanics (XIV.C) not separately recorded."
+ }
+}

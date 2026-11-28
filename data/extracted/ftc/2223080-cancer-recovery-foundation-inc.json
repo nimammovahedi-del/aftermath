@@ -1,0 +1,183 @@
+{
+ "order_id": "ftc-2223080-cancer-recovery-foundation-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cancer Recovery Foundation, Inc",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/CRFI-Order.pdf",
+ "source_sha256": "4815d075cd3877b9a0df29df42dea7dc2afe765f1937b4831179a8e5a704a110",
+ "source_doc_id": "0f54f1ca3c-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/2223080-cancer-recovery-foundation-inc/0f54f1ca3c-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Texas",
+ "docket_numbers": [
+  "4:24-cv-00881"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-12-17"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Cancer Recovery Foundation International, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Gregory Anderson",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "CRFI is permanently barred from any fundraising or receiving payment or benefit from soliciting contributions, and must permanently cease doing business.",
+   "category": "prohibition",
+   "who": "Defendant CRFI",
+   "quote": "from engaging in any Fundraising or otherwise receiving any payment or other financial benefit from engaging, participating, or assisting in the solicitation of Contributions.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; the order also says CRFI may not be reinstated or reformed."
+  },
+  {
+   "clause": "II.A",
+   "summary": "CRFI and those in active concert with it are permanently barred from disclosing, using or benefiting from donor information obtained before entry.",
+   "category": "prohibition",
+   "who": "Defendant CRFI and persons in active concert or participation with it",
+   "quote": "restrained and enjoined from disclosing, using, or benefiting from any",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-garbled in this clause; quote chosen from a clean stretch. Exception for disclosure requested by a government agency or required by law."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Within 10 days of entry, destroy all donor information, including donor lists, in their possession, custody or control.",
+   "category": "affirmative_act",
+   "who": "Defendant CRFI and persons in active concert or participation with it",
+   "quote": "Shall destroy, or cause to be destroyed, all information related to Donors",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline of ten days read from garbled OCR '(I 0) days'."
+  },
+  {
+   "clause": "II.C(1)",
+   "summary": "Within 7 days of entry, coordinate with Plaintiffs in sending the Order and notice of the donor-information prohibitions to each fundraiser or third party holding donor information.",
+   "category": "notice",
+   "who": "Defendant CRFI and persons in active concert or participation with it",
+   "quote": "Coordinate with Plaintiffs in sending a copy of this Order and",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text garbled in this clause."
+  },
+  {
+   "clause": "II.C(2)",
+   "summary": "Coordinate with Plaintiffs in directing each such third party to destroy donor information and provide a sworn certification within 15 days of entry.",
+   "category": "affirmative_act",
+   "who": "Defendant CRFI and persons in active concert or participation with it",
+   "quote": "provide a sworn statement certifying that they have destroyed such Donor",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text garbled; the 15-day period is for third-party certification, and the coordination step falls within the 7-day period in the lead-in to II.C."
+  },
+  {
+   "clause": "III",
+   "summary": "Judgment of $18,250,000 is entered against CRFI and suspended based on its sworn financial statement; the suspension lifts if the court finds a material misstatement or omission.",
+   "category": "payment",
+   "who": "Defendant CRFI",
+   "quote": "is entered in favor of Plaintiffs against Defendant [...] The suspension of the judgment will be lifted as to Defendant",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 18250000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Judgment amount read from garbled OCR 'Eighteen Million Two Hundred Fifty Thousand Dollars ($18,250,000)'. If the suspension is lifted the judgment is due immediately, with interest from entry, less payments made."
+  },
+  {
+   "clause": "V",
+   "summary": "Within 7 days of the Order, CRFI through counsel must submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Defendant CRFI",
+   "quote": "IT IS FURTHER ORDERED that within 7 days of this Order, Defendant [...] must submit to the Commission an acknowledgment",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchor 'this Order'; mapped to entry."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Cancer Recovery Foundation International, Inc. (d/b/a Women's Cancer Fund); co-defendant Gregory Anderson is stated to be deceased and no duties are placed on him. Plaintiffs include the FTC and ten states. Header shows 'ENTERED December 17, 2024' and 'Filed on 12/17/24'; judge's dated signature line is garbled, so filed is set and entry left null. OCR is poor throughout; quotes chosen from clean stretches. No sunset clause."
+ },
+ "catalog_timeline_date": "2024-12-17"
+}

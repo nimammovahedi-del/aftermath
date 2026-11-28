@@ -1,0 +1,400 @@
+{
+ "order_id": "ftc-192-3033-educare-centre-services-inc--charles-kharouf",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Educare Centre Services, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/272-4_proposed_order_kharouf.pdf",
+ "source_sha256": "a80c9b2121a332dd1f4476cb3bcbfedc4200b6381c1bb3009a20c5577277319f",
+ "source_doc_id": "edcdc2d617-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/192-3033-educare-centre-services-inc/edcdc2d617-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "catalog_timeline_date": "2020-09-22",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Texas",
+ "docket_numbers": [
+  "3:19-cv-00196-KC",
+  "EP-19-CV-196-KC"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-09-21"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Charles Kharouf",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Kharouf is permanently barred from advertising, marketing, promoting or offering any debt relief product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Charles Kharouf",
+   "quote": "enjoined from advertising, marketing. promoting, or offering for sale. or  [...] assisting in the advertising. marketing, promoting, or o!tering for sale of any debt relief",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "OCR noise in quote."
+  },
+  {
+   "clause": "II",
+   "summary": "Kharouf is permanently barred from participating in telemarketing to the United States, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Charles Kharouf",
+   "quote": "enjoined from participating in Telemarketing to the United States.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Kharouf and those in active concert with him who receive notice are barred from misrepresenting material facts about goods or services, including refund policies, costs, restrictions and performance, and from making unsubstantiated benefit claims.",
+   "category": "prohibition",
+   "who": "Charles Kharouf and persons in active concert",
+   "quote": "restrained and enjoined from misrepresenting or assisting others in misrepresenting,  [...] expressly or by  [...] implication, any material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote start verified after OCR cleanup; paired text spans a line."
+  },
+  {
+   "clause": "IV",
+   "summary": "Kharouf and those in active concert are barred from unfair or deceptive acts or practices in violation of the Ohio CSPA and TSSA.",
+   "category": "prohibition",
+   "who": "Charles Kharouf and persons in active concert",
+   "quote": "restrained and enjoined from c.ngaging in unfair or deceptive acts or practices in violation  [...] of the ohio cspa. r.c. 1345.01 et seq. and the ohio tssa, o.r.c. 4719.01 et seq.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR noise in quote."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $7,500,000 is entered against Kharouf as equitable monetary relief and is suspended on conditions; the suspension may be lifted if the court finds a material misstatement or omission in his financial representations (V.D-E).",
+   "category": "payment",
+   "who": "Charles Kharouf",
+   "quote": "judgment in the amount of seven million five hundred thousand dollars  [...] ($7,500,000.00) is entered in favor of plaintiffs against charles kharouf as equitable  [...] monetary relief. the judgment is suspended subject to the conditions",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 7500000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Kharouf must provide customer information needed for consumer redress within 14 days of a written request from the Plaintiffs' representative.",
+   "category": "affirmative_act",
+   "who": "Charles Kharouf",
+   "quote": "requests in writing  [...] any infonnation related to redress, charles khtiroufmust provide it, in the form  [...] prescribed by plaintiffs' representative, within fourtcun ( 14) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from Plaintiffs' representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote has OCR noise."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Kharouf and those in active concert are barred from disclosing, using or benefiting from customer information obtained before entry in connection with marketing credit card interest rate reduction services.",
+   "category": "prohibition",
+   "who": "Charles Kharouf and persons in active concert",
+   "quote": "disclosing. using, or benditting from customer information, including the name.  [...] address, telephone number, email address. social security number.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR noise in quote; clause is drafted as part of a list following a restraint."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Kharouf must destroy covered customer information within 30 days after written direction from the Plaintiffs' representative, unless a government agency or law requires or requests otherwise.",
+   "category": "affirmative_act",
+   "who": "Charles Kharouf",
+   "quote": "failing to destroy such customer infom1ation in all fonns in their possession,  [...] custody. or control within thirty (30) days after receipt of written direction to do so from  [...] a representative of the plaintiffs.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from Plaintiffs' representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR noise in quote."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Kharouf must cooperate fully with the Plaintiffs, provide truthful information and testimony, and appear for interviews and proceedings on 10 days written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Charles Kharouf",
+   "quote": "must fully cooperate with  [...] representatives of the plaintiffs in this case and in any investigation related 10 or  [...] associated with the transactions or the occurrences that are the subject of the first",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "OCR noise."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Kharouf must submit to the Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Charles Kharouf",
+   "quote": "within seven (7) days of entry of this order, must submit to the  [...] plaintiffs an acknowledgment of receipt of this order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For five years, Kharouf must deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents of businesses he majority-owns or controls; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Charles Kharouf",
+   "quote": "delivery must occur within seven (7) days of entry of this  [...] order for current personnel. for all others, delivery must occur before they assume their  [...] responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current-personnel deadline recorded; later personnel before assuming responsibilities."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Kharouf must obtain a signed and dated acknowledgment of receipt of the Order from each person to whom he delivered it, within 30 days.",
+   "category": "notice",
+   "who": "Charles Kharouf",
+   "quote": "must obtain, within thirty (30) days, a signed and dated  [...] acknowledgment of receipt of this order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order says within 30 days without naming the anchor; read as from delivery."
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry Kharouf must submit a sworn compliance report with contact points, businesses, activities, compliance description, acknowledgments and personal business involvement.",
+   "category": "reporting",
+   "who": "Charles Kharouf",
+   "quote": "one year after entry of this order. charles kharouf must submit a compliance  [...] report, sworn under penalty of per:iury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "OCR noise."
+  },
+  {
+   "clause": "X.B",
+   "summary": "For ten years after entry Kharouf must submit a sworn notice within 14 days of any change in points of contact, entity structure, name, residence, or business role.",
+   "category": "reporting",
+   "who": "Charles Kharouf",
+   "quote": "for ten ( 10) years after ent1y of this order, charles kharouf must submit a  [...] compliance notice, sworn under penalty of perjury, within fourteen ( 14) days of any  [...] change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in covered information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "OCR noise (\"8.\" for B)."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Kharouf must notify the Plaintiffs within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against him.",
+   "category": "notice",
+   "who": "Charles Kharouf",
+   "quote": "within fourteen (14) days of its ftling.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote is the short deadline phrase; kept short due to OCR noise in the preceding words."
+  },
+  {
+   "clause": "XI",
+   "summary": "For ten years after entry Kharouf must create, and retain for five years, accounting, personnel, complaint and refund and compliance records for businesses he majority-owns or controls.",
+   "category": "recordkeeping",
+   "who": "Charles Kharouf",
+   "quote": "must create certain records for  [...] ten (10) years after entry of the order, and retain each such record for fi ve (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written request, Kharouf must submit sworn compliance reports or information, appear for depositions and produce documents; the Plaintiffs may take discovery without leave.",
+   "category": "cooperation",
+   "who": "Charles Kharouf",
+   "quote": "witl1in fourteen ( 14) days of receipt of a written request from a representative of  [...] the plaintiffs, charles k.harouf must: submit additional compliance reports or other  [...] requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR noise."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Kharouf must permit Plaintiffs' representatives to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Charles Kharouf",
+   "quote": "charles kharouf must permit representatives of the  [...] plaintiffs to interview any employee or other person affiliated him",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (unsigned: judge signature date blank, \"SO ORDERED, this ___ day of ___ 2020\"). Binds only Defendant Charles Kharouf in a multi-defendant case (Educare Centre Services, Tripletel, Sam Madi, Wissam Jalil, Souheil and others are not covered). No sunset clause; prohibitions treated as permanent. Text is OCR with noise; Sections XIII retention of jurisdiction and credit reporting agency clause skipped. Filed date from header of document 272-4. Some obligations (VII.A-C) are drafted inside a restraint list; summaries describe the intended duty."
+ }
+}

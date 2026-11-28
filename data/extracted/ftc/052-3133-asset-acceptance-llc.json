@@ -1,0 +1,405 @@
+{
+ "order_id": "ftc-052-3133-asset-acceptance-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Asset Acceptance, LLC",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2012/01/120131assetconsent.pdf",
+ "source_sha256": "1965221298c4118c23b6e7c145c9a73b9210cf3ac01337cd79222b2c6a1fb067",
+ "source_doc_id": "f41342afdc-consent-decree",
+ "text_path": "data/text/ftc/052-3133-asset-acceptance-llc/f41342afdc-consent-decree.txt",
+ "forum": "federal",
+ "court": "United States District Court for the Middle District of Florida",
+ "docket_numbers": [
+  "8:12-cv-00182-JDW-EAJ"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Asset Acceptance, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A-B",
+   "summary": "Pay a $2,500,000 civil penalty to the United States by electronic transfer on or before the tenth day after entry.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant shall pay to the Plaintiff [...] the amount of two million five hundred thousand dollars ($2,500,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Office of Consumer Protection Litigation, Civil Division, U.S. Department of Justice",
+   "amount_usd": 2500000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Payment due on or before the tenth day following entry (Part I.B)."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Do not make material misrepresentations to collect or try to collect a debt or to obtain information about a consumer.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Making any material misrepresentation, expressly or by implication, to collect or to attempt to collect a debt or to obtain information concerning a consumer",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Do not represent that a consumer owes a debt or the amount owed unless there is a reasonable basis at the time.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "owes a debt or as to the amount of a debt, unless, at the time of making the representation, Defendant has a reasonable basis for making such representation.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "When a consumer disputes the accuracy of debt information, or the information is facially unreliable, either close the account and request deletion, or report it as disputed and complete a reasonable investigation within 30 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "1. Close the account, permanently terminate collection efforts with respect to the specific debt, and request deletion of that item of information from the .. consumer's credit reporting file, or",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Stop collecting on every account in a portfolio whose information is facially unreliable until a reasonable investigation is done; do not sell a portfolio that cannot be verified.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant shall terminate collection efforts on each account in the portfolio until it conducts a reasonable investigation into the accuracy or completeness of the information relating to that",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A-C",
+   "summary": "Make the prescribed time-barred-debt disclosures in the initial communication, and in later communications where required, for debts that may be past the statute of limitations.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall make the disclosure(s) set forth in Part IV.D, below, in its validation notice or other written communication",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.G",
+   "summary": "Where the time-barred disclosure was given, do not start arbitration or legal action on the debt, and withhold those rights and notify buyers when selling it.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Defendant shall not initiate any arbitration or legal action to recover on such debt;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.I",
+   "summary": "Be responsible for the Part IV disclosure requirements from 45 days after entry.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "be responsible for the requirements in Section IV forty-five (45)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Sentence continues onto next page: 'days after entry of this Decree.'"
+  },
+  {
+   "clause": "V",
+   "summary": "Send each consumer a written notice no later than 30 days after furnishing negative information about them to a consumer reporting agency.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "from failing to provide, to any consumer about whom Defendant reports negative information to any consumer reporting agency, a written notice no later than thirty (30) days after furnishing such negative information.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: furnishing negative information to a consumer reporting agency."
+  },
+  {
+   "clause": "VI",
+   "summary": "Do not furnish consumer information in violation of FCRA 623(a)(1), fail to investigate disputes under FCRA 623(b) or the Furnisher Rule, or otherwise fail to comply with the FCRA.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Furnishing information relating to any consumer to any consumer reporting agency in violation of Section 623(a)(1) of the FCRA, 15 U.S.C. \u00a7 1681s-2(a)(1).",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Do not violate the FDCPA, including third-party location contacts, third-party disclosures, false or misleading representations, and continuing collection without verification.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Using any false, deceptive, or misleading representation or means in connection with the collection of any debt, in violation of Section 807 of the FDCPA, 15 U.S.C. \u00a7 1692e",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "For five years from entry, print the prescribed FDCPA rights and complaint notice on each written collection communication to consumers.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For a period of five (5) years from the date of entry of this Decree, Defendant [...] shall make the. following disclosure clearly and prominently on each written collection communication that is sent to a consumer for the purpose of collecting a debt",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Responsible for Part VIII.A 45 days after entry."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Give the prescribed FDCPA notice to employees with debt-collection duties within 30 days of entry and to new hires for five years, and obtain signed acknowledgments within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "employees having responsibility with respect to the collection of consumer debts, within thirty (30) days of the date of entry of this Decree",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote taken from a line with OCR noise; may need check."
+  },
+  {
+   "clause": "IX",
+   "summary": "For three years from entry, give copies of the Decree, the FCRA furnisher notice and the FDCPA to principals, officers, managers and relevant staff, and obtain signed acknowledgments within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall provide copies of this Decree, Notice to Furnishers of Information: Obligations of Furnishers Under the FCRA, 16 C.F.R. Part 698, Appendix G, and the FDCPA to all of its principals, officers, directors, and managers.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Current personnel within five days of service of the Decree; new personnel before assuming responsibilities; acknowledgments within 30 days of delivery."
+  },
+  {
+   "clause": "X",
+   "summary": "Within 30 days of the Commission's written notice, submit sworn reports, produce documents, appear for deposition and allow entry to business locations; permit interviews.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within thirty (30) days of receipt of written notice from a representative of the Commission, Defendant shall submit additional written reports, which are true and accurate and sworn to under penalty of perjury; produce documents for inspection and copying; appear for deposition",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of written notice from the Commission."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "For four years from entry, notify the Commission at least 30 days before changes in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For a period of four (4) years from the date of entry of this Decree, Defendant shall notify the Commission of any changes in its structure or the structure of any business entity that Defendant directly or indirectly controls",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "File a sworn compliance report 180 days after entry and annually for four years.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One hundred eighty (180) days after the date of entry of this Decree and annually thereafter for a period of four (4) years, Defendant shall provide a written report to the FTC",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Notify the Commission within 15 days of filing a bankruptcy petition.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall notify the Commission of the filing of a bankruptcy petition by Defendant within fifteen (15) days of filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: filing of a bankruptcy petition."
+  },
+  {
+   "clause": "XII",
+   "summary": "For seven years from entry, create and retain accounting, personnel, consumer, complaint, training and marketing records and records showing compliance for debt-collection businesses.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "for a period of seven (7) years from the date of entry of this Decree, Defendant, for any of its businesses for which the primary activity is the collection of debts, is hereby restrained and enjoined from failing to create and retain the",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Within five business days of receiving the entered Decree, submit a sworn statement acknowledging receipt.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within five (5) business of receipt of this Decree as entered by the Court, must submit to the Commission a truthful sworn statement acknowledging receipt of this Decree.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: receipt of the Decree as entered. Source text reads 'five (5) business of receipt'."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Duplicated page text in source (each page appears twice). Entry date stamp is illegible so entry anchor date is null. No sunset clause; retention of jurisdiction only. Several obligation quotes have OCR noise; verified by checker."
+ }
+}

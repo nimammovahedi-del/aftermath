@@ -1,0 +1,1684 @@
+{
+ "order_id": "ftc-241-0098-boeing-co-spirit-aerosystems-holdings",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "The Boeing Co. /Spirit AeroSystems Holdings",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2410098c4826boeingspiritmodifiedorder.pdf",
+ "source_sha256": "3ca477bd1eafb9f4715f72ec54e02810dd5cf3dfcd1b060b0d304f199a2ed6b0",
+ "source_doc_id": "aacd6558d0-final-decision-and-order",
+ "text_path": "data/text/ftc/241-0098-boeing-co-spirit-aerosystems-holdings/aacd6558d0-final-decision-and-order.txt",
+ "catalog_timeline_date": "2026-02-17",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4826"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-02-17",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "The Boeing Company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "929 Long Bridge Drive, Arlington, Virginia, 22202",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Spirit AeroSystems Holdings, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3801 South Oliver Street, Wichita, Kansas, 67210",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Divest the Airbus Assets as an ongoing business, absolutely and in good faith, to Airbus within 10 days after the Acquisition Date, excluding the Specified Spirit Assets.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest the Airbus Assets, absolutely and in good faith, as an ongoing business, to Airbus",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)-rescind",
+   "summary": "If the Commission notifies at finalization that Airbus is not acceptable, rescind the Airbus divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall rescind the divestiture within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that Airbus is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty. The same sentence structure appears in III.B(1) for CTRM; clause III.B(1) quotes its own text."
+  },
+  {
+   "clause": "II.B(1)-divest",
+   "summary": "In that event, divest the Airbus Assets no later than 180 days from issuance, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "and shall divest the Airbus Assets no later than 180 days from the date this Order is issued, as an ongoing business, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Grant Airbus a royalty-free, fully paid-up, perpetual, irrevocable, non-transferable license to Retained Intellectual Property used in the Airbus Business for stated purposes.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "license to Airbus to use any Retained Intellectual Property (other than any Intellectual Property owned by Spirit that was developed",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated; timing follows the divestiture."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Obtain, at Respondents' sole expense, all Governmental Authorizations needed to transfer the Airbus Assets and operate the Airbus Business no later than the applicable Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the applicable Divestiture Date and at their sole expense, all Governmental Authorizations that are necessary to effect the complete transfer and divestiture of the Airbus Assets to Airbus",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "applicable Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "For up to 15 months after the Divestiture Date, cooperate with Airbus and use commercially reasonable best efforts to obtain third-party Consents needed for the transfer, subject to the cost cap in the Airbus Divestiture Agreement.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "For up to 15 months after the Divestiture Date, Respondents shall cooperate with Airbus and shall use their respective commercially reasonable best efforts to obtain promptly",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "Give Airbus sufficient and timely access to information, personnel, assets, Contracts and Business Information relating to the Airbus Business for purposes of completing the divestiture.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall provide Airbus, solely for purposes of completing the divestiture of the Airbus Assets, sufficient and timely access to all information related to the Airbus Assets, and Airbus Business",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Divest the Subang Assets as an ongoing business, absolutely and in good faith, to CTRM within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest the Subang Assets, absolutely and in good faith, as an ongoing business, to CTRM",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)-rescind",
+   "summary": "If the Commission notifies at finalization that CTRM is not acceptable, rescind the Subang divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "CTRM is not acceptable as the acquirer of the Subang Assets, then Respondents shall rescind the divestiture within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that CTRM is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "III.B(1)-divest",
+   "summary": "In that event, divest the Subang Assets no later than 180 days from issuance, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall divest the Subang Assets no later than 180 days from the date this Order is issued, as an ongoing business, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Obtain, at Respondents' sole expense, all Governmental Authorizations needed to transfer the Subang Assets and operate the Subang Business no later than the applicable Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the applicable Divestiture Date and at their sole expense, all Governmental Authorizations that are necessary to effect the complete transfer and divestiture of the Subang Assets to CTRM",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "applicable Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "Before the Acquisition Date, use reasonable best efforts to obtain third-party consents on material contracts needed for the Subang transfer, without being required to spend more than de minimis amounts.",
+   "category": "affirmative_act",
+   "who": "Spirit",
+   "quote": "Prior to the Acquisition Date, Spirit shall use reasonable best efforts to obtain any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date (before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: prior to the Acquisition Date."
+  },
+  {
+   "clause": "III.F",
+   "summary": "Give CTRM sufficient and timely access to Spirit AeroSystems Malaysia Sdn. Bhd. and related personnel, assets and information to help satisfy the conditions of the Subang Divestiture Agreement.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall provide CTRM, solely for purposes of assisting CTRM in satisfying all of the conditions required under the Subang Divestiture Agreement prior to the divestiture of the Subang Assets, sufficient and timely access",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Do not modify or amend the Divestiture Agreements after issuance without prior Commission approval, except as the Commission Rules allow.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreements after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until all Business Information is transferred, keep it maintained and updated and give the Acquirer access to untransferred records and knowledgeable employees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until Respondents have transferred all Business Information included in the Divestiture Assets, Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of all Business Information included in the Divestiture Assets",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B-C",
+   "summary": "At the Acquirer's option, provide Transitional Assistance at the price in the Divestiture Agreement (or no more than Direct Cost) for a period sufficient to meet the Order's requirements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirer, Respondents shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Divestiture Assets to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "period sufficient to meet the requirements of Section V",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C-proviso",
+   "summary": "Within 10 business days after an Acquirer's request, file with the Commission a request for prior approval to extend the Transitional Assistance term as reasonably necessary.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "within 10 business days after a request by the Acquirer, Respondents shall file with the Commission a request for prior approval to extend the term for providing Transitional Assistance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "request by the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Allow the Acquirer to terminate Transitional Assistance in whole or part on commercially reasonable notice and without penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance provisions of the Divestiture Agreement upon commercially reasonable notice and without penalty.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Do not cease providing Transitional Assistance other than because of an uncured material breach by the Acquirer.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transitional Assistance other than as a result of an uncured material breach by the Acquirer of the Divestiture Agreement.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.F",
+   "summary": "Give the Monitor and Commission staff, within one day, a copy of any notice to an Acquirer of the suspension or potential suspension of Transitional Assistance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall provide to the Monitor and the Commission staff within one day a copy of any notice Respondents provide to an Acquirer of the suspension or the potential suspension of any Transitional Assistance.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "notice to an Acquirer of suspension"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.G",
+   "summary": "Give the Monitor and Commission staff, within 5 days of receipt, a copy of any notice of breach in service received from an Acquirer.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall provide to the Monitor and the Commission staff within 5 days of receipt of a copy of any notice of breach in service received from an Acquirer.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "receipt of a notice of breach in service"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Until 6 months after the applicable Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to any Divestiture Business Employee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until 6 months after the applicable Divestiture Date, Respondents shall cooperate with and assist the Acquirer of the Divestiture Assets to evaluate independently and offer employment to any Divestiture Business Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "applicable Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(1)",
+   "summary": "Within 5 days of an Acquirer request, provide a list of all Divestiture Business Employees and Employee Information for each.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 5 days after a request from the Acquirer, provide a list of all Divestiture Business Employees and provide Employee Information for each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(2)",
+   "summary": "Within 5 days of an Acquirer request, provide an opportunity to privately interview Divestiture Business Employees and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 5 days after a request from the Acquirer, provide the Acquirer an opportunity to privately interview any of the Divestiture Business Employees",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(3)-(6)",
+   "summary": "Remove impediments to employees joining the Acquirer, continue compensation and benefits through the Divestiture Date, provide incentives to stay, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Divestiture Business Employees from accepting employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "applicable Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Covers items 3 to 6 of VI.B; no period is stated for most items, and item 4 runs through the applicable Divestiture Date."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "For 6 months after the applicable Divestiture Date, do not solicit or induce Acquirer employees to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of 6 months following the applicable Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed by the Acquirer to terminate his or her employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "applicable Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Do not enforce any noncompete or non-solicit provision against a Spirit employee tied to the Airbus or Subang business within three years before the Acquisition Date who seeks or obtains a position with that Divestiture Business.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not enforce any noncompete or non-solicit provision or agreement against any Spirit employee whose job responsibilities relate or related, within three years prior to the Acquisition Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Until the assets are fully transferred, operate and maintain the Divestiture Assets in the ordinary course and preserve their viability, operations and relationships.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "ensure that the Divestiture Assets are operated and maintained in the ordinary course of business consistent with past practices until such assets are fully transferred to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Assets are fully transferred to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Do not disclose or use Confidential Information relating to the Divestiture Business or Assets, except as permitted by the Orders, legal proceedings or law.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including to Respondents’ employees) or (y) use for any reason or purpose, any Confidential Information received or maintained by Respondents relating to the Divestiture Business or Divestiture Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Limit permitted use or disclosure of Confidential Information to what is required, to those who need it, and only after they sign a confidentiality agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall only use or disclose the Confidential Information (1) to the extent required, (2) to those employees or Persons who require such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Enforce the confidentiality terms and take steps such as access and data controls and training to ensure employees and others comply.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VIII and take necessary actions to ensure that their employees and other Persons receiving Confidential Information comply",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(1)",
+   "summary": "Cooperate with and assist the Monitor, including full access to personnel, information and facilities.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under Sections II-VIII of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II-V and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Pay the Monitor's fees and expenses under a Commission-approved agreement or, if none, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II-V and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring necessary rights and powers to the Trustee.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement that, subject to the prior approval of the Commission, transfers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "X.E(3)",
+   "summary": "Cooperate with any Divestiture Trustee and do not interfere with or impede the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "XI",
+   "summary": "Do not acquire any leasehold, ownership or other interest in the Divestiture Assets.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold ownership interest, or any other interest, in whole or in part, in the Divestiture Assets.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No separate period stated; the Order term is used."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Provide Continued Support to Third-Party Prime Contractors for all Prime/SDAB Contracts and Follow-On Contracts, including staffing, data access, capacity and timely responses to requests.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall provide Continued Support to Third-Party Prime Contractors for all Prime/SDAB Contracts and Follow-On Contracts, including:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(9)",
+   "summary": "Respond to commercially reasonable purchase orders, RFPs, bids or solicitations for Defense Aerostructure Services in a timely and commercially reasonable manner and no later than 90 business days, unless more time is allowed.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Responding to any commercially reasonable (a) purchase orders, (b) Requests for Proposals, (c) bids, or (d) other solicitations for Defense Aerostructure Services",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "business_days",
+    "event": "receipt of the request"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For new Spirit Defense Aerostructure Business, do not Discriminate against Third-Party Prime Contractors in Competitive Pursuits or for Competitive Military Aircraft, including non-discriminatory responses, offers, staffing and technology access.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not Discriminate in providing Defense Aerostructures or Defense Aerostructure Services with respect to a Competitive Pursuit or a Competitive Military Aircraft.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)a",
+   "summary": "Respond to commercially reasonable requests from Third-Party Prime Contractors in no event later than 90 business days, unless a longer period is specified or agreed.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Responding to any commercially reasonable requests in a timely and commercially reasonable manner and in no event later than 90 business days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "business_days",
+    "event": "receipt of the request"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)b",
+   "summary": "Enter commercially reasonable confidentiality agreements with Third-Party Prime Contractors within 60 business days.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Party Prime Contractors within 60 Business Days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "business_days",
+    "event": "request from the Third-Party Prime Contractor"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The clause does not name its trigger."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Maintain the full financial viability and competitiveness of the NBDB as reasonably necessary to perform current or future contracts with Third-Party Prime Contractors, including equipment, resources, staffing, funds and investment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents will maintain the full financial viability and competitiveness of the NBDB, as is reasonably necessary to perform Spirit Defense Aerostructure Business’ obligations under current or future contracts with a Third-Party Prime Contractor",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.D(1)",
+   "summary": "Within 60 days of the Acquisition Date, Boeing's independent auditor provides a written review of NBDB financials to the Compliance Officer and DSW Designee.",
+   "category": "assessment",
+   "who": "Respondent Boeing",
+   "quote": "Within 60 days of the Acquisition Date, Respondent Boeing’s independent auditor will provide a written review of NBDB’s financials to the Compliance Officer and DSW Designee.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty of Respondent Boeing's independent auditor, arranged by Boeing."
+  },
+  {
+   "clause": "XIII.D(2)",
+   "summary": "Boeing's independent auditors annually review NBDB's financials and create an addendum to the audit for the Compliance Officer and DSW Designee.",
+   "category": "assessment",
+   "who": "Respondent Boeing",
+   "quote": "Respondent Boeing’s independent auditors will annually review NBDB’s financials and create an addendum to the audit, solely for the use of the Compliance Officer and the DSW Designee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Within 10 days of Spirit Defense Aerostructure Business receiving a written request from a Third-Party Prime Contractor interested in procuring Defense Aerostructure Services, notify the Commission and Compliance Officer of it.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "within 10 days of Spirit Defense Aerostructure Business receiving a written request from a Third-Party Prime Contractor indicating an interest in procuring Defense Aerostructures or Defense Aerostructure Services",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt by SDAB of a written request from a Third-Party Prime Contractor"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Take all actions necessary to prevent access to, or disclosure or use of, Nonpublic Military Aircraft Information or Nonpublic Defense Aerostructure Information by unauthorized persons, including Boeing Military Aircraft Personnel.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall take all actions as are necessary and appropriate to prevent access to, or the disclosure or use of, any Nonpublic Military Aircraft Information or Nonpublic Defense Aerostructure Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B(2)",
+   "summary": "Where Spirit supports more than one Prime Contractor in the same competition or Directly Related Program, establish and maintain Firewalled Spirit Defense Aerostructure Customer Teams for each Third-Party Prime Contractor's aircraft.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "establish and maintain Firewalled Spirit Defense Aerostructure Customer Teams for each Third-Party Prime Contractor’s Military Aircraft.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B(2)a",
+   "summary": "For pre-Acquisition contracts, submit to the Compliance Officer a roster of all personnel on each Firewalled team no later than 15 days after the Acquisition Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit a roster of all personnel on each Firewalled Spirit Defense Aerostructure Customer Team to the Compliance Officer no later than 15 days after the Acquisition Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Compliance Officer",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B(3)-(8)",
+   "summary": "Train and bind Firewalled team personnel by non-disclosure agreements, separate and limit access to nonpublic information, and bar team members from supporting Boeing in the same Competitive Pursuit.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Spirit Defense Aerostructure Business personnel assigned to a Firewalled Spirit Defense Aerostructure Customer Team shall sign appropriate non-disclosure or equivalent agreements",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Groups items 3 to 8 of XV.B (training, non-disclosure agreements, data separation, participation bar, cooling-off period, no transfers between teams); the transfer-notice duty in XV.B(8)(c) is recorded separately."
+  },
+  {
+   "clause": "XV.B(8)c",
+   "summary": "Notify the Commission and Compliance Officer within 15 days of any transfer of a Firewalled team member to another team.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify the Commission and Compliance Officer of any such transfers within 15 days of the transfer;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "transfer of a team member"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Firewalled teams must not disclose a Third-Party Prime Contractor's Nonpublic Military Aircraft Information to Boeing Military Aircraft Personnel or other teams, or use it for purposes other than that contractor's Offer, absent written consent.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Disclose any of that Third-Party Prime Contractor’s Nonpublic Military Aircraft Information to Boeing Military Aircraft Personnel",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XV.D",
+   "summary": "For each Firewalled team, take all reasonably necessary steps to keep a Prime Contractor's Nonpublic Military Aircraft Information confidential and protected from unauthorized disclosure and use.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents, as to each separate Firewalled Spirit Defense Aerostructure Customer Team, shall take all steps reasonably necessary to ensure that a Prime Contractor’s Nonpublic Military Aircraft Information is kept confidential",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.F",
+   "summary": "No later than 15 days after the Acquisition Date, submit a detailed plan for complying with Section XV for all current and future Military Aircraft Programs to the Commission and the Compliance Officer.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "No later than 15 days after the Acquisition Date, Respondents shall submit a detailed plan for complying with the provisions of this Section XV with respect to all current and future Military Aircraft Programs to the Commission and the Compliance Officer.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.F-I",
+   "summary": "Timely comply with the Compliance Officer's reasonable requests, assist the Compliance Officer, and not interfere with or impede the Compliance Officer's work.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall cooperate with the Compliance Officer and shall take no action to interfere with or to impede the performance of the Compliance Officer in satisfaction of his or her responsibilities.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B(4)-(5)",
+   "summary": "Bear the reasonable cost of Third-Party Advisors retained by the Compliance Officer, and contract with identified Advisors by a deadline set by the Compliance Officer.",
+   "category": "payment",
+   "who": "Respondent Boeing",
+   "quote": "Retaining, at the reasonable cost and expense of Boeing, such consultants, accountants, and other advisors",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Described as a power of the Compliance Officer; recorded as the resulting cost duty on Boeing. Amount not stated."
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "Develop and implement written procedures and protocols and maintain access and data controls, with the Compliance Officer's advice, to comply with the Order.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall develop and implement written procedures and protocols and maintain a system of access and data controls, with the advice and assistance of the Compliance Officer",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B(1)",
+   "summary": "Design, maintain and operate a Compliance Program, including designating an officer to supervise it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall design, maintain, and operate a Compliance Program to assure compliance with the requirements and prohibitions of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B(2)a",
+   "summary": "Within 30 days of the date the Order becomes final, distribute a copy of the Order to members of Firewalled teams and Boeing Military Aircraft Personnel preparing to compete.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Distributing a copy of this Order to all members of (i) a Firewalled Spirit Defense Aerostructure Customer Team; or (ii) the Boeing Military Aircraft Personnel",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "'Becomes final' is read as the effective anchor; the text does not state a date."
+  },
+  {
+   "clause": "XVII.B(2)b",
+   "summary": "Annually within 30 days of the anniversary of the date the Order becomes final, redistribute the Order to those personnel until the Order terminates.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "b. Annually within 30 days of the anniversary of the date this Order becomes final until this Order terminates;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B(3)",
+   "summary": "Train all members of Firewalled teams and Boeing Military Aircraft Personnel preparing to compete on the requirements of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Training of the requirements of this Order for all members of (i) a Firewalled Spirit’s Defense Aerostructure Customer Team",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B(4)",
+   "summary": "Retain documents and records sufficient to record compliance with Section XVII obligations.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "The retention of documents and records sufficient to record Respondents’ compliance with its obligations under this Section XVII.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No retention period stated."
+  },
+  {
+   "clause": "XVII.C-D",
+   "summary": "Respondents bear all their own compliance costs (excluding salaries of US government employees) and may not charge those costs to the DoW.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents shall bear all of their costs of complying with this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.A",
+   "summary": "Notify the Commission, DoW and Monitor of the Acquisition Date no later than 5 days after it.",
+   "category": "notice",
+   "who": "Respondent Boeing",
+   "quote": "Respondent Boeing shall notify the Commission and its staff, the DoW, and the Monitor, if one is appointed pursuant to Section IX, of the Acquisition Date no later than 5 days after the Acquisition Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.B(1)",
+   "summary": "Notify Commission staff by email of each Divestiture Date no later than 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify Commission staff via email at bccompliance@ftc.gov of each Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.B(2)",
+   "summary": "Submit each complete Divestiture Agreement to the Commission no later than 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "submit each complete Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.C(1)a",
+   "summary": "File verified interim compliance reports on Sections XII-XVII at 30 days, 3 months, 6 months and 9 months after issuance.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim compliance reports 30 days after this Order is issued, 3 months after this Order is issued, 6 months after this Order is issued, and 9 months after this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Reports also due at 3, 6 and 9 months after issuance."
+  },
+  {
+   "clause": "XVIII.C(1)b",
+   "summary": "File interim compliance reports every 90 days during any active Competitive Pursuit.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim compliance reports every 90 days during any active Competitive Pursuit",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the active Competitive Pursuit",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.C(1)c",
+   "summary": "File annual compliance reports on Sections XII-XVII one year after issuance and annually for the term of the Order.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual compliance reports one year after the date this Order is issued, and annually for the term of this Order on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.C(1)d",
+   "summary": "File additional compliance reports on Sections XII-XVII as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional compliance reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.D(1)a",
+   "summary": "File interim Compliance Reports 30 days after issuance and every 30 days after until Sections II, III and V are fully complied with.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall file interim Compliance Reports 30 days after this Order is issued and every 30 days thereafter until Respondents have fully complied with the provisions of Sections II, III, and V of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents have fully complied with Sections II, III, and V",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.D(1)b",
+   "summary": "File annual Compliance Reports on Sections II-XI one year after issuance and annually for the term of the Order.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall file annual Compliance Reports one year after the date this Order is issued, and annually for the term of this Order on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.D(1)c",
+   "summary": "File additional Compliance Reports on Sections II-XI as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall file additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.E",
+   "summary": "For 5 years after filing a compliance report, retain material written communications and internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a compliance report, each Respondent shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each compliance report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.G",
+   "summary": "Provide a copy of each compliance report to the DoW and the Compliance Officer.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "In addition, Respondents shall provide a copy of each compliance report to the DoW and the Compliance Officer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "DoW and Compliance Officer",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIX",
+   "summary": "Do not sell, license or otherwise convey any part or all of NBDB without prior approval of the Commission and DoW.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not sell, license, or otherwise convey through subsidiaries or otherwise, without the prior approval of the Commission and DoW, any part or all of NBDB",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XXI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of The Boeing Company, or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before the change."
+  },
+  {
+   "clause": "XXII",
+   "summary": "On written request and 5 business days' notice, permit Commission representatives to inspect and copy records and facilities and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 business days’ notice to the relevant Respondent, made to its principal place of business as identified in this Order, registered office of its United States subsidiary, or its headquarters office, the notified Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XXIV",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Long order with defense-contractor firewall and non-discrimination protections not in the standard divestiture template. Sections XII to XVII are grouped by sub-topic rather than one obligation per numbered item; reviewers should check XII.A, XIII.A-C, XV.B(3)-(8) groupings. The DoW Compliance Officer's own powers (Section XVI) are not recorded as Respondent duties except those placed on Respondents. 'Order becomes final' in XVII.B(2) is mapped to the 'effective' anchor; the order does not define it."
+ }
+}

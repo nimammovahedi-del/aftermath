@@ -1,0 +1,304 @@
+{
+ "order_id": "ftc-2023092-google-llc-iheartmedia-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Google LLC and iHeartMedia, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Google-LLC-Decision-and-Order_0.pdf",
+ "source_sha256": "c9cda3f460fe4ace58adbddbaa658e205d6d3c2a717b795531c6e91222d6fd74",
+ "source_doc_id": "08e62ea9ee-google-llc-decision-and-order",
+ "text_path": "data/text/ftc/2023092-google-llc-iheartmedia-inc-matter/08e62ea9ee-google-llc-decision-and-order.txt",
+ "catalog_timeline_date": "2023-02-09",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4783"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2023-02-08",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Google LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1600 Amphitheatre Parkway, Mountain View, California 94043",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not misrepresent that an Endorser has owned or used a Covered Product, or misrepresent an Endorser's experience with it.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any misrepresentation, expressly or by implication: A. That an Endorser has owned or used the Covered Product; or B. About an Endorser’s experience with the Covered Product.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must cooperate fully with the Commission in related investigations and cases, provide truthful and complete information, and make personnel available on reasonable notice.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must fully cooperate with representatives of the Commission in any investigation or case related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Respondent must submit to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 10 years Respondent must deliver a copy of the Order to principals, officers, directors, managers, relevant employees and successor entities; current personnel within 10 days of the effective date, others before assuming duties.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery to current personnel is due within 10 days of the effective date; later personnel before they assume responsibilities, for 10 years after issuance."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Respondent must obtain a signed and dated acknowledgment of receipt of the Order from each person it delivered it to, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "From each individual or entity to which Respondent delivered a copy of this Order, Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery; anchor recorded as event."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Respondent must submit a sworn compliance report 270 days after issuance and each year after, for 3 years.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Two hundred seventy days after the issuance date of this Order, and each year thereafter, for 3 years, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 270,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 10 years Respondent must submit a sworn compliance notice within 14 days of any change in its point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in: (a) any designated point of contact; or (b) the structure of Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Respondent must notify the Commission of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "For 10 years Respondent must create, and retain for 5 years, specified records including accounting, personnel, complaints, compliance, training and Endorser records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 10 days of a written Commission request, Respondent must submit additional sworn compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Respondent must permit Commission representatives to interview anyone affiliated with it who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order covers Google LLC only (caption also names iHeartMedia, which has its own order). Effective date is publication on ftc.gov, not printed. Compliance report recurs annually for 3 years after 270 days."
+ }
+}

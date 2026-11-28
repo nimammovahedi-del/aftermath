@@ -1,0 +1,104 @@
+{
+ "order_id": "ftc-2110040-biglari-holdings-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Biglari Holdings Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Biglari-Final-Judgment-signed.pdf",
+ "source_sha256": "eb94a246b962189e2806d3a8dca51b64121fb9979463f3b05b34ad3c2f29a644",
+ "source_doc_id": "5647bade7c-final-judgment",
+ "text_path": "data/text/ftc/2110040-biglari-holdings-inc/5647bade7c-final-judgment.txt",
+ "catalog_timeline_date": "2022-10-05",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "Civil Action No. 1:21-cv-03331-TSC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-10-05"
+ },
+ "term": {
+  "anchor": "event",
+  "event": "payment in full of the civil penalty",
+  "until_event": true,
+  "quote": "This Final Judgment will expire upon payment in full by the Defendant ofthe civil\npenalty required by Section II ofthis Final Judgment."
+ },
+ "respondents": [
+  {
+   "name_as_written": "BIGLARI HOLDINGS INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States Department of Justice",
+   "amount_usd": 1374190,
+   "judgment_usd": 1374190,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Interest at 18% per annum accrues from the date of any default or delay in payment.",
+   "clause": "II",
+   "summary": "Defendant must pay a civil penalty of $1,374,190 by wire transfer or cashier's check, in full within thirty days of entry of the Final Judgment.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant must pay the full amount ofthe civil penalty within thirty (30) days ofentry of\nthis Final Judgment."
+  },
+  {
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Contingent on a successful enforcement effort; no amount stated.",
+   "clause": "IV.C",
+   "summary": "In connection with a successful effort by the United States to enforce the Final Judgment, Defendant must reimburse the United States for attorneys' fees, expert fees and other costs.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant agrees to\nreimburse the United States for the fees and expenses ofits attorneys, as well as all other costs\nincluding experts' fees, incurred in connection with that enforcement effort"
+  },
+  {
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "payment in full of the civil penalty",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "clause": "V",
+   "summary": "The Final Judgment expires upon Defendant's payment in full of the civil penalty.",
+   "category": "term",
+   "who": "Defendant",
+   "quote": "This Final Judgment will expire upon payment in full by the Defendant ofthe civil\npenalty required by Section II ofthis Final Judgment."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Single defendant. Judge's date line at the end is garbled in the text, so entry date left null; only the clerk's Filed 10/05/22 header is shown (anchor_dates.filed)."
+ }
+}

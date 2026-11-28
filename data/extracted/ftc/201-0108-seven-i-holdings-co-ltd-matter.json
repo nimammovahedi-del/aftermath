@@ -1,0 +1,863 @@
+{
+ "order_id": "ftc-201-0108-seven-i-holdings-co-ltd-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Seven & i Holdings Co., Ltd., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/2010108c4748sevenmarathonorder.pdf",
+ "source_sha256": "9b1154c57702a2a902262d2c1fc9f8db087d2fa6c3ccae09cd8a9c45f817a194",
+ "source_doc_id": "571651acb1-decision-and-order",
+ "text_path": "data/text/ftc/201-0108-seven-i-holdings-co-ltd-matter/571651acb1-decision-and-order.txt",
+ "catalog_timeline_date": "2021-11-10",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4748"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2021-11-08",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate November 8, 2031."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Seven & i Holdings, Co., Ltd",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "8-8 Nibancho, Chiyoda-Ku, Tokyo, Japan 102-8452",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "7-Eleven, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "3200 Hackberry Road, Irving, Texas 75063",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Marathon Petroleum Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "539 South Main Street, Findlay, Ohio 45840",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A(1)",
+   "summary": "Respondents must divest Group A Locations to Anabi Oil in stages: at least 20 percent within 90 days of the Acquisition Date, further 20 percent at 120 and 150 days, and all within 180 days.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Divest the Retail Fuel Assets related to the Group A Locations, as ongoing Retail Fuel Businesses, absolutely and in good faith, to Anabi Oil as follows:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Staged: 20% by 90 days, additional 20% by 120 and 150 days, all by 180 days. Final deadline recorded; 30-day extensions possible under proviso."
+  },
+  {
+   "clause": "II.A(2)",
+   "summary": "Respondents must divest Group B Locations to CrossAmerica Partners on the same staged schedule, all within 180 days of the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Divest the Retail Fuel Assets related to the Group B Locations, as ongoing Retail Fuel Businesses, absolutely and in good faith, to CrossAmerica Partners as follows:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Staged schedule as for Group A; final deadline recorded."
+  },
+  {
+   "clause": "II.A(3)",
+   "summary": "Respondents must divest Group C Locations to Jacksons Food Stores on the same staged schedule, all within 180 days of the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Divest the Retail Fuel Assets related to the Group C Locations, as ongoing Retail Fuel Businesses, absolutely and in good faith, to Jacksons Food Stores as follows:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Staged schedule as for Group A; final deadline recorded."
+  },
+  {
+   "clause": "II.B",
+   "summary": "If assets were divested before the order became final and the Commission finds an Acquirer unacceptable, Respondents must rescind within 5 days of notification and re-divest within 180 days of issuance to a Commission-approved buyer.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall rescind the divestiture to that Acquirer within 5 days of notification, and shall divest the relevant Retail Fuel Assets no later than 180 days",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Respondents must obtain, no later than each Divestiture Date and at their expense, all third-party Consents and Governmental Authorizations needed for the transfer and operation.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date for the particular Retail Fuel Assets divested on that particular Divestiture Date and at their sole expense, all Consents from third parties and all Governmental Authorizations",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Within 60 days of the Acquisition Date, Respondents must obtain additional leasehold interests for the leased locations on specified terms, with the Acquirer's agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 60 days of the Acquisition Date, in consultation with the respective Acquirer and the Monitor, and with the agreement of the respective Acquirer, Respondents shall obtain, at their sole expense",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Respondent 7-Eleven must not hold a leasehold interest or operate a retail fuel business at the Lancaster, Marysville and Reno Locations after the stated dates.",
+   "category": "prohibition",
+   "who": "Respondent 7-Eleven",
+   "quote": "Respondent 7-Eleven shall not hold a leasehold interest or operate a retail fuel business at:",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2021-09-30"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Fixed dates: Reno after 2021-09-30; Marysville after 2021-11-28; Lancaster after 2022-01-30. Earliest recorded."
+  },
+  {
+   "clause": "II.F",
+   "summary": "Respondents must assist each potential Acquirer's due diligence, giving timely access to information, personnel and assets.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist each potential Acquirer to conduct a due diligence investigation of the Retail Fuel Assets such Acquirer seeks to purchase",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "II.G",
+   "summary": "At the request of an Acquirer, Respondents must petition the Commission for an extension of time to divest the Retail Fuel Assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the request of the Acquirer, Respondents shall petition the Commission for an extension of time to divest the Retail Fuel Assets.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "request of the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No time period stated."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondents must not modify or amend the Divestiture Agreements after issuance without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreements after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until Business Information and Retail Fuel Assets are transferred, Respondents must maintain and update Business Information and give the Acquirer access to it and to knowledgeable employees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business and shall provide the relevant Acquirer with access to that Business Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of all Business Information and Retail Fuel Assets to the relevant Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "At each Acquirer's option, Respondents must provide Transitional Assistance for up to 12 months after the last Divestiture Date for that Acquirer, at the agreed price or Direct Cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Retail Fuel Assets to the Acquirer and",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 12,
+    "unit": "months",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Period set in IV.C.4."
+  },
+  {
+   "clause": "IV.C(4)",
+   "summary": "Within 15 days after an Acquirer request, Respondent 7-Eleven must file with the Commission a request for prior approval to extend the term of Transitional Assistance.",
+   "category": "reporting",
+   "who": "Respondent 7-Eleven",
+   "quote": "within 15 days after a request by the Acquirer, Respondent 7-Eleven shall file with the Commission a request for prior approval to extend the term for providing Transitional Assistance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "request by the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D-E",
+   "summary": "Respondents must let each Acquirer terminate Transitional Assistance on reasonable notice without penalty and must not stop providing it due to an Acquirer breach.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow each Acquirer to terminate, in whole or part, any Transitional Assistance of a Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 12,
+    "unit": "months",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until one year after the last Divestiture Date for each Acquirer, Respondents must cooperate with the Acquirer in evaluating and offering employment to Relevant Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until one year after the last Divestiture Date for each Acquirer, Respondents shall cooperate with and assist each Acquirer to evaluate independently and offer employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)-(2)",
+   "summary": "Until 90 days after the last Divestiture Date, within 10 days of an Acquirer request Respondents must provide a list of Relevant Employees with Employee Information and an opportunity to interview them privately.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from an Acquirer, provide a list of the requested Relevant Employees and provide Employee Information for each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from an Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "V.B.2 interview access carries the same 10-day deadline."
+  },
+  {
+   "clause": "V.B(3)-(6)",
+   "summary": "Until 90 days after the last Divestiture Date, Respondents must remove impediments to employees joining the Acquirer, continue benefits, provide retention incentives, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with an Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C(1)",
+   "summary": "For 90 days after the last Divestiture Date for each Acquirer, Respondents must not solicit that Acquirer's store-level employees to leave.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 90 days after the last Divestiture Date for each Acquirer, directly or indirectly, solicit or otherwise attempt to induce any Person employed at the store level",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(2)",
+   "summary": "For 180 days after the last Divestiture Date for each Acquirer, Respondents must not solicit that Acquirer's employees above the store level to leave.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 180 days after the last Divestiture Date for each Acquirer, directly or indirectly, solicit or otherwise attempt to induce any Person employed above the store level",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Respondent 7-Eleven must not enforce any noncompete against any person seeking employment from or doing business with any Retail Fuel Assets.",
+   "category": "prohibition",
+   "who": "Respondent 7-Eleven",
+   "quote": "Respondent 7-Eleven shall not enforce any noncompete provision or noncompete agreement against any Person seeking employment from or otherwise doing business with any Retail Fuel Assets.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Before the Acquisition Date Marathon must designate Gary Michniewicz as Asset Maintenance Manager, and designate a substitute within 5 days of written notice if he resigns or cannot serve.",
+   "category": "affirmative_act",
+   "who": "Respondent Marathon",
+   "quote": "Prior to the Acquisition Date, Respondent Marathon shall designate Gary Michniewicz, Division Director, Speedway LLC, as the Asset Maintenance Manager.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Asset Maintenance Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is before the Acquisition Date. Substitute designation within 5 days of receipt of notice (VI.A.5)."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "During the Asset Maintenance Period, Respondents must operate the Retail Fuel Business in the ordinary course and preserve the economic viability and competitiveness of the Retail Fuel Assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Operate the Retail Fuel Business relating to the Retail Fuel Assets in the ordinary course of business consistent with past practices and take all actions necessary to maintain the full economic viability",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Asset Maintenance Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondents must not disclose or use Confidential Information except as permitted, must limit access to those who need it, and must enforce confidentiality controls.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including to Respondents’ employees) or (y) use for any reason or purpose, any Confidential Information received or maintained by",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "From the Acquisition Date until the last divestiture, Respondents must establish a Divestiture Pricing Team and firewall Divestiture and Non-Divestiture Pricing Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than the Acquisition Date and until the last divestiture to an Acquirer pursuant to",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "last divestiture to an Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote taken from start of VII.D (Paragraph VI.D in text)."
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Respondents must cooperate with the Monitor (The Claro Group, LLC), provide access, pay the Monitor's fees and expenses, and indemnify the Monitor.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents satisfied Sections II, IV and VI and Monitor files final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Not later than 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement transferring the necessary rights and powers.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "If a Divestiture Trustee is appointed, Respondents must give full access and cooperation and not interfere.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X.A",
+   "summary": "For 5 years from issuance, 7-Eleven must not acquire any interest in the Retail Fuel Assets or the 7-Eleven Commission Franchise Location without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent 7-Eleven",
+   "quote": "For a period of 5 years from the date this Order is issued, Respondent 7-Eleven shall not, without prior approval of the Commission, acquire directly or indirectly, through subsidiaries or otherwise",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B-C",
+   "summary": "Respondent 7-Eleven must give the Commission advance written notification at least 30 days before acquiring interests in fuel assets at Prior Notice Locations or entering price-control contracts there.",
+   "category": "notice",
+   "who": "Respondent 7-Eleven",
+   "quote": "Respondent 7-Eleven shall not, without providing advance written notification to the Commission (“Notification”):",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notification at least 30 days before consummation (X.C.3)."
+  },
+  {
+   "clause": "XI.A(1)",
+   "summary": "Within 60 days of the Acquisition Date Respondents must submit an Acquirer-approved schedule of anticipated Divestiture Dates, and within 5 days of any modification submit the modified schedule.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Within 60 days of the Acquisition Date, submit a schedule of anticipated Divestiture Dates by Location that has received prior written approval by the relevant Acquirer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Modified schedules are due within 5 days of the modification."
+  },
+  {
+   "clause": "XI.A(2)",
+   "summary": "Respondents must notify Commission staff of the Acquisition Date and each Divestiture Date no later than 5 days after each.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and of each Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same 5-day period applies after each Divestiture Date."
+  },
+  {
+   "clause": "XI.A(3)",
+   "summary": "Respondents must submit each complete Divestiture Agreement to the Commission no later than 30 days after the last Divestiture Date for each Acquirer.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit each complete Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the last Divestiture Date for each Acquirer.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "last Divestiture Date for each Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(a)",
+   "summary": "Respondents must submit interim verified compliance reports 30 days after issuance and every 60 days thereafter until they have complied with Sections II, IV and VI.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, and every 60 days thereafter until Respondents have complied fully with Sections II, IV, and VI of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "full compliance with Sections II, IV and VI",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(b)",
+   "summary": "Respondents must submit annual compliance reports one year after issuance and annually for the next 9 years, and additional reports on request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(3)",
+   "summary": "For 5 years after filing each compliance report each Respondent must retain material written communications and non-privileged internal compliance documents and provide copies on request.",
+   "category": "recordkeeping",
+   "who": "Each Respondent",
+   "quote": "For a period of 5 years after filing a Compliance Report, each Respondent shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Each Respondent must notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "each Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Advance notice of 30 days."
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request and 5 days' notice, Respondents must permit Commission representatives access to facilities and records and interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days notice to the relevant Respondent, made to its principal place of business as identified in this",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The order terminates November 8, 2031.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate November 8, 2031.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Public version; appendices (location lists, nonpublic divestiture agreements) not extracted. Divestitures are staged (20% at 90/120/150 days, all by 180 days); final 180-day deadline recorded. Term is fixed date Nov 8, 2031 = 10 years from issuance. Section numbers inferred from internal cross-references because heading numerals are missing in the text."
+ }
+}

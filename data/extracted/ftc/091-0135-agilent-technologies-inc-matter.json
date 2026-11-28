@@ -1,0 +1,629 @@
+{
+ "order_id": "ftc-091-0135-agilent-technologies-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Agilent Technologies, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/06/100629sgilentvdo.pdf",
+ "source_sha256": "125786f0595d542876714b10c474573008314c3e5abfe05068b37ff5f7db6698",
+ "source_doc_id": "46359debeb-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/091-0135-agilent-technologies-inc-matter/46359debeb-decision-and-order-redacted-public-version.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4292"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2010-06-25",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2020-06-25",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 25, 2020."
+ },
+ "respondents": [
+  {
+   "name_as_written": "AGILENT TECHNOLOGIES, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5301 Stevens Creek Boulevard, Santa Clara, California 95051",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Within 10 days of the Acquisition Date, divest the Micro GC business and assign its contracts to Inficon in good faith.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Within ten (10) days of the Acquisition Date, Respondent Agilent shall divest the Agilent Micro GC Business and assign the Micro GC Contracts, absolutely and in good faith, to Inficon",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs from the Acquisition Date (date the Varian acquisition is consummated)."
+  },
+  {
+   "clause": "II.B",
+   "summary": "At the Micro GC Acquirer's option, grant it a fully paid-up, royalty-free license to shared Micro GC intellectual property.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, at the Micro GC Acquirer’s option, grant to the Micro GC Acquirer a fully paid-up, irrevocable, royalty-free license to the Shared Micro GC Intellectual Property in the Micro GC field of use.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "At the Micro GC Acquirer's option, enter a Commission-approved manifold supply agreement with specified terms.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, at the Micro GC Acquirer’s option, enter into a Manifold Supply Agreement absolutely and in good faith, to supply the Micro GC Acquirer with the manifold plates",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "At the Micro GC Acquirer's option, enter Commission-approved transition services agreements by the Micro GC Effective Date and not end them early.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, not later than the Micro GC Effective Date and at the Micro GC Acquirer’s option, enter into one or more transition services agreements for the provision of services",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due not later than the Micro GC Effective Date (amount 0 from that event)."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Within 3 days of the Micro GC Effective Date, notify distributors that Agilent waives exclusivity, and for 1 year do not sell through them.",
+   "category": "notice",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within three (3) days of the Micro GC Effective Date, (1) notify all parties to Micro GC Sales and Distribution Contracts that Agilent waives any and all rights to exclusivity",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Both clocks run from the Micro GC Effective Date; the 1-year no-sale period is part (2) of II.E."
+  },
+  {
+   "clause": "II.F",
+   "summary": "If the Commission finds the acquirer or manner unacceptable, rescind the agreement and divest the Micro GC business to an approved acquirer within 120 days of the order becoming final.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within one-hundred-twenty (120) days from the date this Order becomes final, divest the Agilent Micro GC Business and assign the Micro GC Contracts",
+   "deadline": {
+    "anchor": "service",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional duty. Order becomes final upon service per the consent agreement; anchor chosen as service."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 10 days of the Acquisition Date, divest the Varian Triple Quad business and assign its contracts to Bruker in good faith.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Within ten (10) days of the Acquisition Date, Respondent Agilent shall divest the Varian Triple Quad Business and assign the Triple Quad Contracts absolutely and in good faith, to Bruker",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs from the Acquisition Date."
+  },
+  {
+   "clause": "III.B",
+   "summary": "At the Triple Quad Acquirer's option, grant it a fully paid-up, royalty-free license to shared Triple Quad intellectual property.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, at the Triple Quad Acquirer’s option, grant to the Triple Quad Acquirer a fully paid-up, irrevocable, royalty-free license to the Triple Quad Shared Intellectual Property in the Triple Quad field of use.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "At the Triple Quad Acquirer's option, enter Commission-approved laboratory GC and vacuum pump supply agreements with specified terms and not end them early.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, at the Triple Quad Acquirer’s option, enter into a Triple Quad Laboratory GC Supply Agreement and a Triple Quad Vacuum Pump Supply Agreement, absolutely and in good faith",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "At the Triple Quad Acquirer's option, enter Commission-approved transition agreements by the Triple Quad Effective Date and not end them early.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, not later than the Triple Quad Effective Date and at the Triple Quad Acquirer’s option, enter into one or more transition agreements",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due not later than the Triple Quad Effective Date (amount 0 from that event)."
+  },
+  {
+   "clause": "III.E",
+   "summary": "Within 3 days of the Triple Quad Effective Date, notify distributors that Agilent waives exclusivity, and for 1 year do not sell through them.",
+   "category": "notice",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within three (3) days of the Triple Quad Effective Date: [...] notify all parties to the Triple Quad Sales and Distribution Contracts that Agilent waives any and all rights to exclusivity",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Both clocks run from the Triple Quad Effective Date."
+  },
+  {
+   "clause": "III.F",
+   "summary": "If the Commission finds Bruker or the manner unacceptable, rescind and divest the Triple Quad business to an approved acquirer within 120 days of the order becoming final.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within one-hundred-twenty (120) days from the date this Order becomes final, divest the Varian Triple Quad Business and assign the Triple Quad Contracts",
+   "deadline": {
+    "anchor": "service",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional duty. Order becomes final upon service per the consent agreement; anchor chosen as service."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 10 days of the Acquisition Date, divest the Varian ICP-MS business and assign its contracts to Bruker in good faith.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Within ten (10) days of the Acquisition Date, Respondent Agilent shall divest the Varian ICP-MS Business and assign the ICP-MS Contracts, absolutely and in good faith, to Bruker",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs from the Acquisition Date."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "At the ICP-MS Acquirer's option, grant it a fully paid-up, royalty-free license to shared ICP-MS intellectual property.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, at the ICP-MS Acquirer’s option, grant to the ICP-MS Acquirer a fully paid-up, irrevocable, royalty-free license to the ICP-MS Shared Intellectual Property in the ICP-MS field of use.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Enter rotary pump and turbo pump supply agreements with the ICP-MS Acquirer with specified terms and do not end them early.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall enter into an ICP-MS Rotary Pump Supply Agreement and an ICP-MS Turbo Pump Supply Agreement with the ICP-MS Acquirer absolutely and in good faith.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "At the ICP-MS Acquirer's option, enter Commission-approved transition services agreements by the ICP-MS Effective Date and not end them early.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, not later than the ICP-MS Effective Date and at the ICP-MS Acquirer’s option, enter into one or more transition services agreements",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due not later than the ICP-MS Effective Date (amount 0 from that event)."
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Within 3 days of the ICP-MS Effective Date, notify distributors that Agilent waives exclusivity, and for 1 year do not sell through them.",
+   "category": "notice",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within three (3) days of the ICP-MS Effective Date (1) notify all parties to the ICP-MS Sales and Distribution Contracts that Agilent waives any and all rights to exclusivity",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Both clocks run from the ICP-MS Effective Date."
+  },
+  {
+   "clause": "IV.F",
+   "summary": "If the Commission finds Bruker or the manner unacceptable, rescind and divest the ICP-MS business to an approved acquirer within 120 days of the order becoming final.",
+   "category": "divestiture",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, within one-hundred-twenty (120) days from the date this Order becomes final, divest the Varian ICP-MS Business",
+   "deadline": {
+    "anchor": "service",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional duty. Order becomes final upon service per the consent agreement; anchor chosen as service."
+  },
+  {
+   "clause": "V",
+   "summary": "Do not disclose or use confidential business information about the divested businesses, except as the divestiture agreements allow.",
+   "category": "prohibition",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall not provide, disclose or otherwise make available any Confidential Business Information Relating To the Agilent Micro GC Business, the Varian Triple Quad Business, or the Varian ICP-MS Business",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Within 1 day of the Acquisition Date, transfer to the Monitor all rights, powers and authorities needed to perform the Monitor's duties.",
+   "category": "assessment",
+   "who": "Respondent Agilent",
+   "quote": "No later than one (1) day after the Acquisition Date, Respondent Agilent shall, pursuant to the Monitor Agreement, transfer to the Monitor all rights, powers, and authorities necessary",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Give the Monitor full access to personnel, records and facilities, cooperate with reasonable requests, and do not impede monitoring.",
+   "category": "cooperation",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall cooperate with any reasonable request of the Monitor and shall take no action to interfere with or impede the Monitor’s ability to monitor Respondent Agilent’s compliance with the Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "If a Divestiture Trustee is appointed, execute a trust agreement within 10 days and cooperate with the trustee.",
+   "category": "cooperation",
+   "who": "Respondent Agilent",
+   "quote": "Not later than ten (10) days after the appointment of a Divestiture Trustee, Respondent Agilent shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on appointment of a Divestiture Trustee; clock runs from the appointment. VII.D.3 also requires access and cooperation."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Until 90 days after each Effective Date, facilitate employee interviews, do not interfere with hiring, and lift restrictions so designated employees can join the acquirers.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Beginning no later than the Acquisition Date until ninety (90) days after each of the Micro GC Effective Date, the Triple Quad Effective Date, and the ICP-MS Effective Date, Respondent Agilent shall, in a manner consistent with local labor laws",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty begins no later than the Acquisition Date and ends 90 days after each Effective Date."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 2 years after each Effective Date, do not solicit designated employees or acquirer employees to leave the acquirers.",
+   "category": "prohibition",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall not, for a period of two (2) years following the Micro GC Effective Date, Triple Quad Effective Date, and ICP-MS Effective Date, respectively, directly or indirectly, solicit, induce, or attempt to solicit or induce",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs from each business's Effective Date."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "For 10 years after the order becomes final, do not acquire the divested assets without Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent Agilent",
+   "quote": "for a period of ten (10) years from the date this Order becomes final: [...] Respondent Agilent shall not, without the prior approval of the Commission, acquire, directly or indirectly, any assets divested pursuant to this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "service",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order becomes final upon service."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, give the Commission 30 days' advance notice before acquiring interests or assets in Micro GC, Triple Quad or ICP-MS businesses, with specified exceptions.",
+   "category": "notice",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall not, without providing advance written notification to the Commission in the manner described in this Paragraph IX.B., directly or indirectly, acquire",
+   "deadline": null,
+   "duration": {
+    "anchor": "service",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due at least 30 days before consummating the transaction."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 30 days after the order becomes final and every 60 days until divestitures are complete, file a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondent Agilent",
+   "quote": "Within thirty (30) days after the date this Order becomes final, and every sixty (60) days thereafter until Respondent Agilent has fully complied with Paragraphs II, III, IV, and VIII.A. of this Order, Respondent Agilent shall submit to the Commission a verified written report",
+   "deadline": {
+    "anchor": "service",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Starting 12 months after the order becomes final and annually for the next 9 years, file a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondent Agilent",
+   "quote": "Beginning twelve (12) months after the date this Order becomes final, and annually thereafter on the anniversary of the date this Order becomes final, for the next nine (9) years, Respondent Agilent shall submit to the Commission a verified written report",
+   "deadline": {
+    "anchor": "service",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Until each business is divested, maintain its viability, marketability and competitiveness and do not impair it.",
+   "category": "affirmative_act",
+   "who": "Respondent Agilent",
+   "quote": "Until the Effective Date of a Divested Business, Respondent Agilent shall take such actions as are necessary to maintain the full economic viability, marketability and competitiveness of the Divested Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs until the Effective Date of each Divested Business. XI.B-E add related maintenance duties (retain rights, ordinary-course operations, workforce, employee incentives)."
+  },
+  {
+   "clause": "XII",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent Agilent",
+   "quote": "IT IS FURTHER ORDERED that Respondent Agilent shall notify the Commission at least thirty (30) days prior to any proposed: [...] dissolution of the Respondent Agilent;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days before the proposed event."
+  },
+  {
+   "clause": "XIII",
+   "summary": "On request and 5 days' notice, allow Commission representatives to inspect facilities and records and interview personnel.",
+   "category": "cooperation",
+   "who": "Respondent Agilent",
+   "quote": "Respondent Agilent shall, without restraint or interference, permit any duly authorized representative(s) of the Commission: [...] access, during business office hours of Respondent Agilent and in the presence of counsel, to all facilities",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "The order terminates on June 25, 2020.",
+   "category": "term",
+   "who": "Respondent Agilent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 25, 2020.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2020-06-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Redacted public version; confidential exhibits omitted. Merger divestiture order (Varian acquisition). Confusing internal cross-references: VII.E and VII.G refer to Paragraph VI/V instead of VII/VI. Order text issued date June 25, 2010 (batch lists 2010-06-29). Deadlines anchored to the Acquisition Date or Effective Dates use anchor event."
+ }
+}

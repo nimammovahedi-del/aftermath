@@ -1,0 +1,332 @@
+{
+ "order_id": "ftc-2023057-burgerim-us-v--oren-loni",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "BurgerIM, U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/burgerim_oren_order_permanent_injunction_money_judgments.pdf",
+ "source_sha256": "20790a6516e338f157847ff2c69b102bbf7bb338b2c315fc58e55b5fd2f75a69",
+ "source_doc_id": "6e7b685335-order-for-permanent-injunction-and-monetary-judg",
+ "text_path": "data/text/ftc/2023057-burgerim-us-v/6e7b685335-order-for-permanent-injunction-and-monetary-judg.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "CV 22-825-DMG (PDx)",
+  "2:22-cv-00825-DMG-PD"
+ ],
+ "catalog_timeline_date": "2023-11-20",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-11-20",
+  "signing": "2023-11-20",
+  "filed": "2023-11-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Oren Loni",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Oren Loni is permanently barred from advertising, marketing, offering or selling any franchise in the United States, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Individual Defendant",
+   "quote": "Individual Defendant is permanently\nrestrained and enjoined from advertising, marketing, promoting, offering for sale,\nor selling, or assisting others in the advertising, marketing, promoting, offering for\nsale, or selling, of any franchise",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Individual Defendant is permanently barred from misrepresenting refund and cancellation terms and, for franchises and business opportunities, income, earnings, purchasers, training, assistance or other material facts.",
+   "category": "prohibition",
+   "who": "Individual Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others\nin misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $5,000,000 is entered in favor of the United States against Individual Defendant as a civil penalty.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "Judgment in the amount of $5,000,000 is entered in favor of Plaintiff\nagainst Individual Defendant as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 5000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspended in part after the $1,000 payment (III.C), subject to Section IV."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Judgment of $38,849,351 is entered in favor of the United States against Individual Defendant for consumer redress.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "Judgment in the amount of $38,849,351 is entered in favor of Plain-\ntiff against Individual Defendant for consumer redress.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 38849351,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspended in part after the $1,000 payment (III.C), subject to Section IV."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Individual Defendant pays $1,000 to the Treasurer of the United States by electronic transfer within 7 days of entry; the remainder of both judgments is then suspended.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "Individual Defendant is ordered to pay to Plaintiff, by making pay-\nment to the Treasurer of the United States, One Thousand Dollars ($1,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 1000,
+   "judgment_usd": 43849351,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "judgment_usd is the sum of III.A ($5,000,000) and III.B ($38,849,351)."
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "Suspension of the judgments is lifted if the Court finds a material omission or misstatement in the financial representations; the full amounts then become due, less payments, plus interest.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "If the suspension of the judgment is lifted, the judgment becomes im-\nmediately due in the amount specified in Subsections III.A and III.B above",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Conditional on a court finding; nothing further payable now."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Individual Defendant submits to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Individual Defendant",
+   "quote": "Individual Defendant, within 7 days of entry of this Order, must sub-\nmit to the Commission an acknowledgment of receipt of this Order sworn under\npenalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years, for any business he owns or controls, Individual Defendant delivers a copy of the Order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days, others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Individual Defendant",
+   "quote": "Delivery must occur within 7 days of entry of\nthis Order for current personnel.  For all others, delivery must occur before they\nassume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Individual Defendant obtains a signed and dated acknowledgment of receipt from each person to whom he delivered the Order, within 30 days.",
+   "category": "notice",
+   "who": "Individual Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed\nand dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry Individual Defendant submits a sworn compliance report covering contact points, businesses, activities, residences, roles and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Individual Defendant",
+   "quote": "One year after entry of this Order, Individual Defendant must submit\na compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years Individual Defendant submits a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Individual Defendant",
+   "quote": "submit a compliance notice, sworn under penalty of perjury, within 14 days of any\nchange in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in contact point, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Individual Defendant notifies the Commission of any bankruptcy, insolvency or similar proceeding by or against him within 14 days of filing.",
+   "category": "notice",
+   "who": "Individual Defendant",
+   "quote": "Individual Defendant must submit to the Commission notice of the\nfiling of any bankruptcy petition, insolvency proceeding, or similar proceeding by\nor against Individual Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For businesses he owns or controls, Individual Defendant creates specified records for 20 years after entry and retains each for 5 years: accounting, personnel, complaints and refund requests, compliance records, advertisements and Franchise Disclosure Documents.",
+   "category": "recordkeeping",
+   "who": "Individual Defendant",
+   "quote": "Individual Defendant must create certain\nrecords for 20 years after entry of the Order and retain each such record for 5\nyears.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Individual Defendant submits sworn additional reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Individual Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative\nof the Commission or Plaintiff, Individual Defendant must:  submit additional\ncompliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Individual Defendant permits Commission and Plaintiff representatives to communicate directly with him and to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Individual Defendant",
+   "quote": "Defendant must\npermit representatives of the Commission and Plaintiff to interview any employee\nor other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Individual Defendant Oren Loni; Corporate Defendants Burgerim Group USA, Inc. and Burgerim Group, Inc. are not covered by this document. Judge's dated signature 'DATED: November 20, 2023'. No sunset clause. III.C judgment_usd is the sum of III.A and III.B ($43,849,351 total entered)."
+ }
+}

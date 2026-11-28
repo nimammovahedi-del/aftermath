@@ -1,0 +1,373 @@
+{
+ "order_id": "ftc-carecom-inc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Care.com, Inc., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/care.com_entered_order.pdf",
+ "source_sha256": "f7ac035c367cdbc7841c9d7c92f45f3c574a2c1da0ca7becd89f70d3579186b2",
+ "source_doc_id": "62d64daab4-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/carecom-inc-ftc-v/62d64daab4-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-08-30",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of Texas",
+ "docket_numbers": [
+  "1:24-cv-987",
+  "1:24-cv-00987-RP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-08-30",
+  "signing": "2024-08-30",
+  "filed": "2024-08-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "CARE.COM, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Care.com and those acting with it are permanently barred from making earnings claims unless non-misleading and supported by competent and reliable evidence; posted pay rates may suffice for statements of posted rates.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from making any Earnings Claim, expressly or by implication, unless the representation is",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Care.com and those acting with it are permanently barred from claiming a specified number of jobs is available on the Platform unless all were posted by users permitted to communicate with users who can apply.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "misrepresenting, expressly or by implication that a specified number of jobs is available on the Platform unless all such jobs were posted by Platform users",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For offers with a Negative Option Feature, Care.com may not say a user can apply to a job posting without first clearly disclosing any material limitation on communications between users, before obtaining Billing Information.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "representing that a Platform user can apply to a job posting without Clearly and Conspicuously disclosing, before obtaining the Platform user",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Care.com must provide a simple mechanism to cancel a Negative Option Feature that is easy to find, at least as easy as sign-up, and offered through the same medium the consumer used to consent.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "must provide a simple mechanism for the consumer to cancel the Negative Option Feature, avoid being Charged for the product or service, and immediately stop any subsequent or recurring Charge.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $8,500,000 is entered in favor of the Commission against Care.com as monetary relief.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Eight Million Five Hundred Thousand Dollars ($8,500,000) is entered in favor of the Commission against Defendant, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 8500000.0,
+   "judgment_usd": 8500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Care.com must pay the Commission $8,500,000 by electronic fund transfer within 7 days of entry of the Order.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 8500000.0,
+   "judgment_usd": 8500000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Care.com must provide customer information the Commission requests in writing for consumer redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, Care.com must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 3 years, Care.com must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 7 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 3 years after entry of this Order, Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Care.com must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Care.com must submit a sworn compliance report covering contacts, businesses, activities including earnings claims and cancellation mechanisms, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, Care.com must submit a sworn compliance notice within 14 days of any change in its point of contact or in its structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Care.com must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Care.com must create specified records for 10 years after entry (revenues, personnel, complaints, refund requests, compliance records, earnings and job-count materials and substantiation, cancellation flows and cancellation difficulty data) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, Care.com must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Care.com must permit Commission representatives to interview any affiliated employee or person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line dated 30 August 2024 ('SIGNED this 30th day of August, 2024'). No sunset clause: permanent injunction with 3- and 10-year acknowledgment, reporting and recordkeeping periods. Defendant's counsel signature date blank in text; order is signed by the judge."
+ }
+}

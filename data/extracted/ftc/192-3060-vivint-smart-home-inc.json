@@ -1,0 +1,505 @@
+{
+ "order_id": "ftc-192-3060-vivint-smart-home-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Vivint Smart Home, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/de3-1_stipulated_order_for_permanent_injuction_and_civil_penalty_judgment.pdf",
+ "source_sha256": "1963525029927cdce9bf6aa2e0d464dd11c1d86d4d91ad39059a914d47e148bb",
+ "source_doc_id": "aaa4c8d740-stipulated-order-for-permanent-injunction-and-ci",
+ "text_path": "data/text/ftc/192-3060-vivint-smart-home-inc/aaa4c8d740-stipulated-order-for-permanent-injunction-and-ci.txt",
+ "catalog_timeline_date": "2021-04-29",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Utah",
+ "docket_numbers": [
+  "2:21-cv-00267-TS"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-04-29"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Vivint Smart Home, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those in active concert are permanently barred from failing to establish and maintain a written Identity Theft Prevention Program meeting the Red Flags Rule, including periodic covered-account assessments, board approval and consideration of Appendix A guidelines.",
+   "category": "affirmative_act",
+   "who": "Defendant and persons in active concert",
+   "quote": "establish and maintain a written Identity Theft Prevention Program (\u201cITP Program\u201d) that is designed to detect, prevent, and mitigate identity theft",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break in the source; shortened."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant and those in active concert are barred from obtaining consumer reports without a permissible purpose, from selling or placing for collection debt it knows or has reason to believe arose through white paging or impermissible co-signing, and from furnishing information about such debt to CRAs.",
+   "category": "prohibition",
+   "who": "Defendant and persons in active concert",
+   "quote": "(1) obtaining Consumer Reports from CRAs without a permissible purpose in contravention of Section 604(f) of the FCRA",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 30 days of entry Defendant must establish, and maintain for five years, a Customer Service Task Force Program: a coordinator, debt verification, identity theft web page, 60-day collection suspension, investigations, corrections and certifications.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "within thirty (30) days of entry of this Order, Defendant must establish and maintain for five years, a Customer Service Task Force Program.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order says maintain for five years without naming the anchor; read as from entry/establishment. Sub-deadlines include 60-day collection suspension and 60-day investigation (III.D-E)."
+  },
+  {
+   "clause": "IV",
+   "summary": "Beginning 30 days after entry Defendant must not promote or offer any good or service unless it has established and maintains a written employee-monitoring program preventing employees from obtaining consumer reports without a permissible purpose.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "beginning 30 days after entry of this Order, must not promote or offer for sale any good or service unless it establishes and implements, and thereafter maintains, an employee-monitoring program",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Maintenance is continuing; no end date stated."
+  },
+  {
+   "clause": "V.initial",
+   "summary": "Defendant must obtain an initial independent third-party assessment of the programs for the first 180 days after issuance, completed within 60 days after that period, and submit it to the FTC within 10 days after completion.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Each Assessment must be completed within 60 days after the end of the reporting period to which the Assessment applies.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the initial reporting period (first 180 days after the issuance date)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Initial assessment covers the first 180 days after the issuance date and must be completed within 60 days after that period. Submission to FTC within 10 days after completion."
+  },
+  {
+   "clause": "V.biennial",
+   "summary": "Defendant must obtain biennial independent third-party assessments covering each two-year period for 20 years after issuance, retain them until the order terminates, and provide them to the FTC within 10 days of request.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "each two-year period thereafter for 20 years after issuance of the Order for the biennial Assessments.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For each Assessment Defendant must give the Associate Director for Enforcement of the FTC Bureau of Consumer Protection the name and affiliation of the proposed Assessor, whom the Associate Director may approve in his or her sole discretion.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For each Assessment, Defendant must provide the Associate Director for Enforcement for the Bureau of Consumer Protection at the Federal Trade Commission with the name and affiliation of the person selected to conduct the Assessment",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "In connection with any Assessment Defendant must give the Assessor all relevant non-privileged information, disclose all material facts, and not misrepresent any material fact to the Assessor.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner, expressly or by implication, any fact material to the Assessor\u2019s:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendant must employ a Chief Compliance Officer with a reporting line to the Audit Committee, who must report to the Board or a committee at least every fiscal quarter on FCRA and identity theft compliance.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant will employ a Chief Compliance Officer, who will have a reporting relationship to the Audit Committee of the Board",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": "Board of Directors",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quarterly report to the Board or a committee."
+  },
+  {
+   "clause": "VIII",
+   "summary": "For twenty years, starting one year after the issuance date and annually, Defendant must give the Commission a certification from its CEO (Todd Pedersen or successor) that it has established and maintained the order requirements and is not aware of uncorrected, undisclosed material noncompliance.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "For a total of twenty years and commencing one year after the issuance date of this Order, and each year thereafter, Defendant must provide the Commission with a certification",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote spans one page; Pedersen named in the next lines."
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendant must pay a $15,000,000 civil penalty to the Treasurer of the United States within seven days of entry by electronic fund transfer.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, fifteen million dollars ($15,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 15000000,
+   "judgment_usd": 15000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Civil penalty judgment IX.A and payment IX.B recorded once."
+  },
+  {
+   "clause": "X",
+   "summary": "Defendant must pay $5,000,000 within seven days of entry to the Treasurer of the United States, as equitable monetary relief that may fund consumer redress.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, five million dollars ($5,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 5000000,
+   "judgment_usd": 5000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Equitable monetary relief judgment X.A and payment X.B recorded once."
+  },
+  {
+   "clause": "XII",
+   "summary": "Defendant and those in active concert must provide customer information needed for consumer redress, in the form the Commission prescribes, within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Defendant and persons in active concert",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within seven days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within seven days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For ten years after entry Defendant must deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents; within seven days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Delivery must occur within seven days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it delivered a copy.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor of the 30 days not named; read as from delivery."
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "One year after entry Defendant must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For ten years after entry Defendant must submit a sworn compliance notice within 14 days of any change in points of contact or corporate structure that may affect compliance.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "For ten years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in covered information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Defendant must notify the Commission of the filing of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "For ten years after entry Defendant must create, and retain for five years, accounting, personnel, complaint and refund, employee training and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for ten years after entry of the Order, and retain each such record for five years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff Defendant must submit sworn compliance reports or information, appear for depositions and produce documents; discovery may be taken without leave.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "Defendant must permit Commission and Plaintiff representatives to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with Defendant",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order filed with the complaint as Document 3-1; the judge's \"SO ORDERED this ___ day of ___, 2021\" line is blank and the FTC signature page is not legible in the text, so is_proposed_or_unsigned is true. Plaintiff is the United States on notification from the FTC. Binds the single defendant. No sunset clause (assessments and certifications run 20 years, recorded as their own durations; no overall term). Some clocks use \"issuance date\" as the text does even though it is a court order; the anchor is recorded as written. Findings, definitions, waivers and retention of jurisdiction skipped. Payments IX and X are recorded once each with the judgment figure."
+ }
+}

@@ -1,0 +1,5 @@
+beautifulsoup4>=4.12
+pypdf>=4.0
+# AES-encrypted PDFs (common on agency sites) need this for pypdf to decrypt
+cryptography>=42
+pytest>=8

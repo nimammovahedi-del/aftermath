@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Orders | Aftermath{% endblock %}
+{% block main %}
+<h1>Orders</h1>
+<p>{{ counts.orders }} orders, newest first. The date is the issuance or entry date printed in the order, or the FTC case page date where the order prints none.</p>
+{% include "_order_table.html" with context %}
+{% if page_urls | length > 1 %}
+<nav><p>Pages:
+{% for u in page_urls %}{% if loop.index == page %} {{ loop.index }}{% else %} <a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
+</p></nav>
+{% endif %}
+{% endblock %}

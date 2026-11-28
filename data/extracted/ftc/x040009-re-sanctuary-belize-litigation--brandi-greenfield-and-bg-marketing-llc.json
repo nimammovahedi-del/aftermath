@@ -1,0 +1,606 @@
+{
+ "order_id": "ftc-x040009-re-sanctuary-belize-litigation--brandi-greenfield-and-bg-marketing-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "In re Sanctuary Belize Litigation",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/x040009_greenfield_bg_marketing_order_entered.pdf",
+ "source_sha256": "c03aceff7447947f772877c2f2799cd336c2b210ec649df151bf30a9c795065d",
+ "source_doc_id": "9769addb45-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/x040009-re-sanctuary-belize-litigation/9769addb45-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland, Southern Division",
+ "docket_numbers": [
+  "18-cv-3309-PJM",
+  "1:18-cv-03309-PJM"
+ ],
+ "catalog_timeline_date": "2020-01-08",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-01-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Brandi Greenfield",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BG Marketing, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendants are permanently barred from telemarketing, directly or through an intermediary, including by consulting, brokering, planning, investing or advising.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants are permanently restrained and enjoined from Telemarketing, whether directly or through an intermediary, including by consulting, brokering, planning, investing, or advising.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset."
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendants and those in active concert are permanently barred from misrepresenting, in selling any good or service, the risk of a no-debt model, use of funds, completion dates, features, appreciation, resale market, defendant involvement or other material facts.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $144,000,000 is entered against Settling Defendants, jointly and severally, as equitable monetary relief; the remainder is suspended after the transfers in III.B-E.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Judgment in the amount of one hundred forty four million dollars ($144,000,000) is entered in favor of the Commission against Settling Defendants, jointly and severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 24332.03,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment figure only; amount payable now is $24,332.03 under III.B (recorded in III.B.1 and III.B.2)."
+  },
+  {
+   "clause": "III.B.1",
+   "summary": "Within 15 days of receiving notice of the Order, Voya Financial must transfer to the Commission all funds held for Settling Defendants, including Account No. XXX8334 (approximate surrender value $6,284.03).",
+   "category": "payment",
+   "who": "Voya Financial (and its parent, subsidiaries, principals and agents)",
+   "quote": "Within fifteen (15) days of receiving notice of this Order, Voya Financial, its parent corporation, subsidiaries, principals, and agents must transfer to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "Voya Financial receiving notice of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 6284.03,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Duty of a non-party financial institution. Amount is the approximate surrender value stated; III.B total of $24,332.03 equals this plus the $18,048 in III.B.2."
+  },
+  {
+   "clause": "III.B.2",
+   "summary": "Settling Defendant Greenfield must pay the Commission $18,048, held in escrow by her counsel, within 14 days of entry by electronic transfer.",
+   "category": "payment",
+   "who": "Settling Defendant Greenfield",
+   "quote": "Settling Defendant Greenfield is ordered to pay to the Commission eighteen-thousand and forty-eight dollars ($18,048), which as Settling Defendant Greenfield stipulates, her undersigned counsel holds in escrow",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 18048,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "14-day deadline is in the following page's sentence of the same subparagraph."
+  },
+  {
+   "clause": "III.C(1)",
+   "summary": "Settling Defendant Greenfield must liquidate the stock listed in her financial statement within 14 days of entry.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant Greenfield",
+   "quote": "Settling Defendant Greenfield is also ordered to liquidate all stock identified in",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote shortened to clean text; the order names Item 10 of her Financial Statement executed November 16, 2018."
+  },
+  {
+   "clause": "III.C(2)",
+   "summary": "Settling Defendant Greenfield must notify the FTC of each stock liquidation within one day of completing it.",
+   "category": "notice",
+   "who": "Settling Defendant Greenfield",
+   "quote": "She shall give notice to the FTC of each liquidation within one (1) day of completing it.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "completing each stock liquidation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(3)",
+   "summary": "Settling Defendant Greenfield must pay the Commission any proceeds of the stock liquidations within 28 days of entry by electronic transfer.",
+   "category": "payment",
+   "who": "Settling Defendant Greenfield",
+   "quote": "Settling Defendant Greenfield is ordered to pay to the Commission the proceeds of these liquidations, if any, within twenty-eight (28) days of entry of this Order by electronic funds transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 28,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount depends on proceeds; not stated."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Settling Defendant Greenfield must liquidate and turn over all funds in four named Bank of America accounts held in her name.",
+   "category": "payment",
+   "who": "Settling Defendant Greenfield",
+   "quote": "Settling Defendant Greenfield is also ordered to liquidate and turn over all funds, if any, in the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "No deadline stated; amount depends on balances (order also records that funds were withdrawn under DE 102)."
+  },
+  {
+   "clause": "III.E",
+   "summary": "Settling Defendants must permanently transfer to the Receiver all rights in any lot in a development previously owned or operated by a Corporate Defendant, including Greenfield's WWV lot at Sanctuary Belize.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants shall also permanently transfer, assign, or relinquish to the Receiver all rights they may have in lot in any development previously owned or operated by any Corporate Defendant",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "III.H-I",
+   "summary": "The suspension is lifted, and the full judgment less payments plus interest becomes due, if the Court finds a Settling Defendant omitted or misstated a material asset or misused the 529 Accounts.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "if, upon motion by the Commission, the Court finds that a Settling Defendant failed to disclose any material asset",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 144000000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Conditional; amount_usd null because payable amount depends on a future finding."
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Receiver must file the first request for compensation no more than 60 days after entry.",
+   "category": "reporting",
+   "who": "Receiver",
+   "quote": "with the first such request filed no more than sixty (60) days after the date of entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty of the Receiver (Robb Evans & Associates LLC), not of the Settling Defendants."
+  },
+  {
+   "clause": "IX",
+   "summary": "The Receiver must complete all duties within 270 days after entry, unless the Court extends the term for good cause.",
+   "category": "assessment",
+   "who": "Receiver",
+   "quote": "the Receiver must complete all duties within 270 days after entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 270,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty of the Receiver."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Settling Defendants must give the Commission customer information needed for redress within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendants must provide it, in the form prescribed by the Commission, within I 4 days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The text file reads 'within I 4 days' (OCR); the quote is copied as extracted."
+  },
+  {
+   "clause": "X.B",
+   "summary": "Settling Defendants must not disclose, use or benefit from customer information obtained before entry.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Settling Defendants must destroy that customer information within 30 days after written direction from the Commission, unless a government agency or law requires retention.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Settling Defendants must fully cooperate with the Commission, provide truthful and complete information and testimony, and appear on 5 days' written notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Each Settling Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 20 years each Settling Defendant must deliver the Order to principals, managerial and sales personnel, payment processors and successor entities: within 7 days for current personnel, otherwise before they assume duties.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Delivery must occur within seven (7) days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Each Settling Defendant must obtain a signed and dated acknowledgment from each recipient of the Order within 30 days.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to that recipient"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "One year after entry, each Settling Defendant must submit a sworn compliance report covering contacts, businesses, activities, residences, roles and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 20 years each Settling Defendant must submit a sworn compliance notice within 14 days of any change in point of contact, controlled entities, name, residence or business role.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, controlled entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Each Settling Defendant must notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.D(1)",
+   "summary": "Settling Defendants must notify the Commission of any withdrawal from the 529 Accounts within 14 days of the withdrawal.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must submit to the Commission notice of the withdrawal of any amount from the 529 Accounts within 14 days of the withdrawal.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "withdrawal from a 529 Account"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.D(2)",
+   "summary": "On written notice from the Commission, Settling Defendants must provide within 7 days documentation supporting a 529 withdrawal as a qualified educational expense.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "Upon written notice from a representative of the Commission, Settling Defendants must provide within 7 days all documentation supporting the specified withdrawal as a qualified educational expense.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "For 20 years after entry, each Settling Defendant must create and retain accounting, personnel, complaint, compliance and advertising records, each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must create certain records for twenty (20) years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Records retained 5 years each."
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 14 days of a written request, each Settling Defendant must submit sworn additional reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Each Settling Defendant must permit Commission representatives to interview any employee or affiliated person of an entity either owns or controls who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any entity either",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Settling Defendants Brandi Greenfield and BG Marketing, LLC; the other Individual and Corporate Defendants and the Relief Defendants named in the definitions are not bound by this order. Clerk header shows Filed 01/08/20 (Document 788) with an earlier stamp 'Filed 01/04/20' (Document 774); the judge's 'SO ORDERED, this 8 day of JAN' is garbled in the text and has no printed year, so entry is left null and filed is 2020-01-08. Text is OCR with errors (for example 'I 4 days'); the stated deadline is 14 days. Judgment $144,000,000 with $24,332.03 payable now (Voya Financial approx. $6,284.03 plus Greenfield $18,048); remainder suspended. Receiver (Robb Evans & Associates LLC) duties recorded only for fee request timing (VIII) and term (IX). No sunset clause."
+ }
+}

@@ -1,0 +1,807 @@
+{
+ "order_id": "ftc-222-3067-cerebral-inc-kyle-robertson-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cerebral, Inc. and Kyle Robertson, U.S. v.",
+ "catalog_timeline_date": "2024-04-15",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/cerebral_joint_stipulation_order_permanent_injunction.pdf",
+ "source_sha256": "3d3f1ebd85d4fa5893e0c4618e116e84fbc21e92c7072fdde00fb93e85e5854e",
+ "source_doc_id": "09ec6c5b99-joint-stipulation-for-order-for-permanent-injunc",
+ "text_path": "data/text/ftc/222-3067-cerebral-inc-kyle-robertson-us-v/09ec6c5b99-joint-stipulation-for-order-for-permanent-injunc.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "24-cv-21376-KING/REID",
+  "1:24-cv-21376-JLK"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-04-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Cerebral, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Cerebral and its officers, agents and employees are permanently barred from using or disclosing Covered Information to any third party for Defined Advertising Purposes or for any third party's purposes.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from using or disclosing to any third party Covered Information for Defined Advertising Purposes or for any third party\u2019s purposes.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant and those in active concert are permanently barred from disclosing a consumer's Covered Information to any Outside Party without first obtaining the consumer's Affirmative Express Consent.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from failing to obtain a consumer\u2019s Affirmative Express Consent prior to disclosing that consumer\u2019s Covered Information to any Outside Party.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendant and those in active concert are permanently barred from misrepresenting the privacy, security, collection, use, disclosure or deletion of Covered Information, or any other material fact about a product or service.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, in any manner, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "For products with a Negative Option Feature, Defendant and those in active concert are permanently barred from misrepresenting cancellation, costs, charges, free or trial status, authorization, refund terms, or any other material fact.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication: A. That the consumer can cancel anytime;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 60 days of entry, each Covered Business must establish, implement and maintain a written comprehensive privacy and information security program with specified safeguards, risk assessments, testing and board reporting.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "must, within 60 days of entry of this Order, establish and implement, and thereafter maintain, a comprehensive privacy and information security program (\u201cProgram\u201d) that protects the privacy, confidentiality, security, availability, and integrity of Covered Information",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Annual and 30-day post-incident risk assessments, four-monthly vulnerability testing and other sub-items are parts of one program duty."
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendant must obtain an initial and then biennial independent third-party assessment of the privacy and security program for 20 years, each completed within 60 days after its reporting period and submitted to the Commission within 10 days; the Associate Director approves the assessor.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Defendant must obtain initial and biennial assessments (\u201cAssessments\u201d):",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Initial assessment covers the first 180 days after the program is in place; biennial periods run 20 years after entry. Timing: completion within 60 days after each reporting period, submission within 10 days after completion (VI.F)."
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendant, its personnel and each Covered Business must give the Assessor all relevant information and must not misrepresent material facts to the Assessor.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Provide or otherwise make available to the Assessor(s) all information and material in their possession, custody, or control that is relevant to the Assessment for which there is no reasonable claim of privilege",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "One year after entry and annually after, Defendant must give the Commission a senior-manager certification of compliance, disclosure of any uncorrected material noncompliance, and a description of any Covered Incident.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, and each year thereafter, provide the Commission with a certification from a senior corporate manager",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX.1",
+   "summary": "Within 30 days of discovering a Covered Incident, Defendant must submit a report to the Assessor and the Commission, updated every 30 days until investigation and remediation are complete.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must submit a report within 30 days of Defendant\u2019s discovery of a Covered Incident, and subsequently updated every 30 days until the Covered Incident is fully investigated and any remediation efforts are fully implemented",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "discovery of a Covered Incident"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.2",
+   "summary": "Within 45 days of verifying a Covered Incident, Defendant must publish a public version of the incident report on its websites and apps and keep it posted for two years.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Within 45 days of Defendant\u2019s verification or confirmation of a Covered Incident, Defendant must publish on its websites and apps a public version of each Covered Incident report",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "verification or confirmation of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "publication of the report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.1",
+   "summary": "Within 14 days of entry, Defendant must post an exact copy of the Exhibit A notice clearly and conspicuously where consumers first access its products, and keep it posted for two years.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "within 14 days of entry of this Order, Defendant must post Clearly and Conspicuously on any screen of its websites, apps, or other platforms where consumers first access or encounter Defendant\u2019s products or services, an exact copy of the notice attached hereto as Exhibit A",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "posting of the Notice"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.2",
+   "summary": "Defendant must email the Exhibit A notice, or send it through its primary means of communication, to all consumers who provided Covered Information between October 2019 and March 1, 2023.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must also email the Notice to all consumers that provided Covered Information to it between October 2019 and March 1, 2023",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No separate deadline stated for this email; the 14-day clock in the same section is written for the posting."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within seven days of entry, Defendant must document and follow a retention schedule for Covered Information, with purposes, business needs, deletion timeframes (never indefinite, never beyond 10 years) and explanations.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within seven days of entry of this Order, Defendant must document and adhere to a retention schedule for Covered Information in compliance with this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Within 60 days of entry, Defendant must delete all Covered Information and Data Products not collected or used for Treatment, Payment or Health Care Operations, unless it first obtains Affirmative Express Consent to retain it.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 60 days of entry of this Order, Defendant shall Delete all Covered Information in all forms, including hashed or encrypted Covered Information, and any Data Product in its possession, custody, or control that has",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Within 60 days of entry, Defendant must post a clear link on its home page and initial login page to a form for requesting access to or deletion of Covered Information, and respond to each request within 30 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 60 days of entry of this Order, Defendant must provide a Clear and Conspicuous link on the home page or screen and initial login page of Defendant\u2019s websites and apps directing individuals to an online form",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each request must be answered within 30 days, extendable once by 30 days (same clause); recorded within this obligation."
+  },
+  {
+   "clause": "XI.E",
+   "summary": "Within 30 days of entry, Defendant must identify all third parties that received Covered Information and the types disclosed, and submit that list and its methodology to the Commission.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Additionally, within 30 days of entry of this Order, Defendant must: 1. Identify all third parties that received Covered Information from Defendant in any form, including in hashed or encrypted form;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.F",
+   "summary": "Within 60 days of entry, Defendant must send the Complaint and Order to those third parties and instruct them to delete Covered Information received; it must give the Commission all instructions and responses within 5 days of receipt.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 60 days of entry of this Order, Defendant must provide a copy of the Complaint in this case and this Order to all third parties identified pursuant to this Section, and instruct those third parties to Delete all Covered Information received from Defendant",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 5-day forwarding of instructions and responses has a different clock (5 days after receipt) and is part of the same clause."
+  },
+  {
+   "clause": "XI.G",
+   "summary": "Defendant may not disclose any Covered Information to a third party until it receives written confirmation that the third party received the deletion instructions.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Defendant shall not disclose any Covered Information in any form, including hashed or encrypted Covered Information, to any third party until Defendant receives written confirmation from the third party of the third party\u2019s receipt of the instructions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "written confirmation from the third party of receipt of the instructions",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "In offering products with a Negative Option Feature, Defendant is permanently barred from making free or trial offers, or taking Billing Information, without required adjacent disclosures, and from failing to send a Subscription Confirmation (by email immediately, or within 2 days for mail or phone orders).",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from: A. Representing directly or indirectly, expressly or by implication, that any product or service that includes a Negative Option Feature is being offered on a free, trial, no obligation, reduced, or discounted basis",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Sub-items XII.A to XII.C are one set of disclosure and confirmation requirements; the 2-day clock applies only to mail and telephone orders."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Defendant is permanently barred from using Billing Information for a Negative Option product without first obtaining express informed consent by check box or signature for written offers, or clear oral disclosure and unambiguous oral confirmation for oral offers.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from using, or assisting others in using, Billing Information to obtain payment from a consumer, unless Defendant first obtains the express informed consent of the consumer to do so.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "For telemarketing transactions, Defendant must keep an unedited voice recording of the entire transaction for 3 years from the transaction date, retrievable by date and consumer identifiers.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "For transactions conducted through Telemarketing, Defendant shall maintain for 3 years from the date of each transaction an unedited voice recording of the entire transaction",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date of each transaction"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "For Negative Option products, Defendant is permanently barred from failing to provide a simple, easy-to-find cancellation mechanism that stops recurring charges without unnecessary steps or dark patterns, through the same channel as signup.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from: A. Failing to provide a simple mechanism for the consumer to: (1) avoid being Charged, or Charged an increased amount, for a product or service and (2) immediately stop any recurring Charge.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Defendant must pay $5,087,252.89 to the Treasurer of the United States within 7 days of entry by electronic fund transfer, as monetary relief held in escrow by its counsel.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 5087252.89,
+   "judgment_usd": 5087252.89,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": "XV.A enters the same monetary relief judgment; recorded once."
+  },
+  {
+   "clause": "XV.D",
+   "summary": "Defendant must pay $2,000,000 toward a $10,000,000 civil penalty judgment within 7 days of entry; the remainder is suspended subject to the accuracy of its financial statements.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, Two Million Dollars ($2,000,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 2000000,
+   "judgment_usd": 10000000,
+   "suspended": true,
+   "confidence": 0.93,
+   "notes": "XV.B enters the civil penalty judgment of $10,000,000; recorded once here. Suspension may be lifted under XV.F and G if the financial representations are materially wrong."
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Defendant gives up all rights in assets transferred under the order and may not seek their return.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant relinquishes dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Paragraph marker lost in text; clause letters follow paragraph order."
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "If the Commission notifies Defendant that redress is practicable, Defendant must give the Administrator the information needed to identify Eligible Customers within 7 days, and any further requested information within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 7 days of receipt of a written notification from a representative of the Commission that redress to consumers is practicable, Defendant must provide the Administrator with all information necessary to identify all Eligible Customers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "receipt of written notification that redress is practicable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Administrator",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Additional-information requests carry a 14-day clock in the same paragraph."
+  },
+  {
+   "clause": "XVII.D",
+   "summary": "Defendant must fully cooperate with and assist the redress Administrator, including providing information the Administrator deems necessary.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must fully cooperate with and assist the Administrator.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Administrator",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.E",
+   "summary": "Defendant is responsible for all costs and fees invoiced by the Administrator and for the provision of consumer redress; these may not be paid from the Section XV payments.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is responsible for all costs and fees invoiced by the Administrator for its services, and the provision of consumer redress.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No dollar amount stated."
+  },
+  {
+   "clause": "XVIII.A",
+   "summary": "Defendant must submit a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.B",
+   "summary": "For 10 years Defendant must deliver a copy of the order to principals, officers, managers, relevant employees and agents, and each Covered Business; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, for all Covered Businesses and any business that Defendant, individually or collectively with any other Defendant, is the majority owner or controls directly or indirectly, Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt of the order from each recipient within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "XIX.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report with contact points, businesses, activities, privacy and security changes since March 1, 2023, compliance description and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XIX.B",
+   "summary": "For 20 years Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or in the structure of Defendant, a Covered Business or related entity.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 20 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the listed matters"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "XIX.C",
+   "summary": "Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XX",
+   "summary": "For 20 years Defendant must create accounting, personnel, complaint and refund, compliance and advertising records for its health and Negative Option marketing, and keep each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XXI.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "XXI.B",
+   "summary": "Defendant must permit the Commission and Plaintiff to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XXII",
+   "summary": "Defendant must fully cooperate with Plaintiff and the Commission in this case and related investigations, provide truthful information, and produce its officers and employees on 5 days' written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant Cerebral, Inc. must fully cooperate with representatives of Plaintiff and the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Defendant Cerebral, Inc.; the caption reads 'CEREBRAL, INC., a corporation, et al.' and the title references Kyle Robertson, who is not covered by this stipulation. Document is a Joint Stipulation for an order as filed (docket header shows entered on FLSD docket 04/15/2024): the judge's signature line and day-of-April date are blank and the defendant's signature date lines are blank, so is_proposed_or_unsigned is true and no entry date is given. FTC attorney signature dated February 27, 2024 (not used as an anchor). No sunset clause; term null. The Exhibit A notice and sub-items of V and XII are treated as part of single duties. Clause letters for XVI and XVIII, XIX follow paragraph order because markers were lost in the text."
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0003",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Columbus McKinnon Corp., et al.",
+   "civil_action_numbers": [
+    "1:26-cv-00266"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2026-02185",
+   "order_id": "doj-2026-02185",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/02/03/2026-02185/united-states-v-columbus-mckinnon-corp-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2026-02185.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "1b3769b94565126764316b6e2eff2a4aa39b26da487c83f29dfaa2a337b681f2",
+   "slug": "columbus-mckinnon-2026",
+   "status": "proposed",
+   "text_length": 97977,
+   "text_path": "data/text/doj/2026-02185.txt",
+   "timeline_date": "2026-02-03",
+   "title": "United States v. Columbus McKinnon Corp., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States et al. v. Constellation Energy Corporation et al.",
+   "civil_action_numbers": [
+    "1:25-cv-04235"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2025-23298",
+   "order_id": "doj-2025-23298",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2025/12/18/2025-23298/united-states-et-al-v-constellation-energy-corporation-et-al-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2025-23298.json",
+   "parties_note": null,
+   "related": [
+    "2026-08095"
+   ],
+   "sha256": "4d474af80ce19b9427d89ec74eb97e230ba755a841282c2ddfc5bae536221c0f",
+   "slug": "constellation-energy-2025",
+   "status": "proposed",
+   "text_length": 134972,
+   "text_path": "data/text/doj/2025-23298.txt",
+   "timeline_date": "2025-12-18",
+   "title": "United States et al. v. Constellation Energy Corporation et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 232949
+}

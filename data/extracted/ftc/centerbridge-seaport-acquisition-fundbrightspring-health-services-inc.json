@@ -1,0 +1,876 @@
+{
+ "order_id": "ftc-centerbridge-seaport-acquisition-fundbrightspring-health-services-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Centerbridge Seaport Acquisition Fund/BrightSpring Health Services, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2510060C4829SevitaFinalOrder.pdf",
+ "source_sha256": "ab9c50ca2cb8d93c82a5f76480143536aaa04da1d83d47b89d7e0ba784ea27df",
+ "source_doc_id": "97ede443c6-decision-and-order",
+ "text_path": "data/text/ftc/centerbridge-seaport-acquisition-fundbrightspring-health-services-inc/97ede443c6-decision-and-order.txt",
+ "catalog_timeline_date": "2026-06-10",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4829"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-06-10",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Centerbridge Seaport Acquisition Fund, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "375 Park Avenue, 11th Floor, New York, New York 10152",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "National Mentor Holdings, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "6600 France Avenue South, Edina, Minnesota 55435",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BrightSpring Health Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "805 N Whittington Pkwy Louisville, Kentucky 40222",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Divest the Divestiture Facility Assets as an ongoing business, absolutely and in good faith, to Dungarvin within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondent Sevita",
+   "quote": "No later than 10 days after the Acquisition Date, Respondent Sevita shall divest the Divestiture Facility Assets as an ongoing business, absolutely and in good faith, to Dungarvin.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)-rescind",
+   "summary": "If the Commission notifies at finalization that the Acquirer is not acceptable, rescind the divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondent Sevita",
+   "quote": "then Respondent Sevita shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that the Acquirer is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.B(1)-divest",
+   "summary": "In that event, the Divestiture Trustee is to divest the relevant assets no later than 180 days from issuance, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Divestiture Trustee appointed by the Commission",
+   "quote": "the Divestiture Trustee appointed by the Commission shall divest the relevant Divestiture Facility Assets no later than 180 days from the date this Order is issued, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional duty; the clause names the Divestiture Trustee as the actor, with Respondent Sevita bound to cooperate under Section IX."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Do not consummate the Acquisition until approvals are obtained for assignment to the Acquirer of each Divestiture Facility real property lease.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall not consummate the Acquisition until it has obtained, for all the Divestiture Facilities, all approvals for the assignment to the Acquirer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "consummation of the Acquisition (obtain before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Release, and do not exercise, rights or causes of action against relevant landlords under leases of transferred facilities, for matters accruing on or after transfer.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall release, and shall not exercise, any right or cause of action against any relevant landlord that is provided to Respondent Sevita by a lease agreement",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Assist the Acquirer's due diligence by giving timely access to information, personnel, assets, Contracts and Business Information.",
+   "category": "cooperation",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall assist the Acquirer to conduct a due diligence investigation of the Divestiture Facility Assets the Acquirer seeks to purchase",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "At the Acquirer's option and on each Divestiture Date, assign included contracts or help obtain third-party approval or a new contract.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "With respect to all contracts included in the Divestiture Facility Assets, at the Acquirer’s option and on the Divestiture Date of each Divestiture Facility, Respondent Sevita shall:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date of each Divestiture Facility"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "Assist the Acquirer in obtaining all licenses, permits, authorizations or certifications needed to operate the Divestiture Facility Assets.",
+   "category": "cooperation",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall assist the Acquirer in obtaining all licenses, permits, authorizations, or certifications related to or necessary for the operation of the Divestiture Facility Assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not modify or amend the Divestiture Agreement after issuance without prior Commission approval, except as the Commission Rules allow.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall not modify or amend the terms of the Divestiture Agreement after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all assets are divested and Business Information transferred, keep Business Information maintained and updated and give the Acquirer access to it and to employees who hold it.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Until Respondent Sevita has transferred all Business Information and divested all Divestiture Facility Assets to the Acquirer, Respondent Sevita shall ensure that the Business Information is maintained and updated",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of all Business Information and divestiture of all Divestiture Facility Assets",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "At the Acquirer's option, provide Transitional Assistance at the price in the Divestiture Agreement (or Direct Cost) for a period sufficient to meet the Order's requirements.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "At the option of the Acquirer, Respondent Sevita shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Divestiture Facility Assets to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Allow the Acquirer to terminate Transitional Assistance in whole or part on commercially reasonable notice and without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance of the Divestiture Agreement upon commercially reasonable notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Do not stop providing Transitional Assistance because of an Acquirer breach, and do not limit damages the Acquirer could receive for Respondent Sevita's breach.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall not cease providing Transitional Assistance due to a breach by the Acquirer of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until one year after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to any Divestiture Facility Employee.",
+   "category": "cooperation",
+   "who": "Respondent Sevita",
+   "quote": "Until one year after the Divestiture Date, Respondent Sevita shall cooperate with and assist the Acquirer to evaluate independently and offer employment to any Divestiture Facility Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 10 days of an Acquirer request, provide a list of requested Divestiture Facility Employees and Employee Information, until 90 days after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "No later than 10 days after a request from the Acquirer, provide a list of the requested Divestiture Facility Employees and provide Employee Information for each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Within 10 days of an Acquirer request, provide an opportunity to privately interview Divestiture Facility Employees and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "No later than 10 days after a request from the Acquirer, provide an opportunity to privately interview any of the Divestiture Facility Employees outside the presence or hearing of any employee or agent of Respondent Sevita",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)-(6)",
+   "summary": "Until 90 days after the Divestiture Date, remove impediments to employees joining the Acquirer, keep benefits and incentives in place, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Remove any impediments within the control of Respondent Sevita that may deter Divestiture Facility Employees from accepting employment with the Acquirer, including removal of any non-compete or confidentiality provisions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Covers items 3 to 6 of V.B, which share one 90-day period."
+  },
+  {
+   "clause": "V.C(1)",
+   "summary": "For 90 days after the Divestiture Date, do not solicit or induce Facility-level employees of the Acquirer to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "For a period of 90 days after Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed at the Facility level by the Acquirer to terminate his or her employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(2)",
+   "summary": "For 180 days after the Divestiture Date, do not solicit or induce employees above Facility level of the Acquirer to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "For a period of 180 days after the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed above the Facility level by the Acquirer to terminate his or her employment with the Acquirer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until the assets are fully transferred, operate the Divestiture Facility Assets in the ordinary course and maintain their viability, staffing, relationships and condition.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Operate the Divestiture Facility Assets in the ordinary course of business consistent with past practices, and take all actions necessary to maintain the full economic viability, marketability, and competitiveness of the Divestiture Facility Assets;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondent Sevita fully transfers each of the Divestiture Facility Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Do not disclose or use Confidential Information relating to any Divestiture Facility, except as permitted by the Orders, legal proceedings or law.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including to Respondents’ employees) or (y) use for any reason or purpose, any Confidential Information received or maintained by Respondents relating to any Divestiture Facility",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Limit permitted disclosure of Confidential Information to the extent required, to those who need it, and only after they sign a confidentiality agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall limit such disclosure or use (1) only to the extent such information is required; (2) only to those employees or Persons who require such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Enforce the confidentiality terms and take steps such as access and data controls and training to ensure employees and others comply.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VII and take necessary actions to ensure that its employees and other Persons comply with the terms of this Section VII",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(1)",
+   "summary": "Cooperate with and assist the Monitor, including full access to personnel, information and facilities.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II, IV, and VI, and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(3)",
+   "summary": "Pay the Monitor's fees and expenses under a Commission-approved agreement or, if none, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II, IV, and VI, and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring necessary rights and powers to the Trustee.",
+   "category": "affirmative_act",
+   "who": "Respondent Sevita",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondent Sevita shall execute a trust agreement that, subject to the prior approval of the Commission, transfers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Cooperate with any Divestiture Trustee and do not interfere with or impede the divestitures.",
+   "category": "cooperation",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "X.A",
+   "summary": "For 10 years from issuance, give the Commission advance written notice before acquiring any interest in an ICF/IDD in the same CBSA as a Divestiture Facility.",
+   "category": "notice",
+   "who": "Respondent Sevita",
+   "quote": "For a period of 10 years from the date this Order is issued, Respondent Sevita shall not, without providing advance written notification to the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Provide the notification at least 30 days before consummating the transaction, and wait 30 days after supplying any additional information requested.",
+   "category": "notice",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall provide the Notification required under Paragraph X.A to the Commission at least 30 days prior to consummating the transaction",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "consummation of the transaction (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before consummation."
+  },
+  {
+   "clause": "XI",
+   "summary": "For 10 years from issuance, do not acquire any leasehold, ownership or other interest in any Divestiture Facility.",
+   "category": "prohibition",
+   "who": "Respondent Sevita",
+   "quote": "for a period of 10 years from the date this Order is issued, Respondent Sevita shall not acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(1)",
+   "summary": "Notify Commission staff by email of the Acquisition Date and the Divestiture Date within 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondent Sevita",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date; Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(2)",
+   "summary": "Submit the Divestiture Agreement to the Commission no later than 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondent Sevita",
+   "quote": "Submit the Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)a",
+   "summary": "File verified Interim Compliance Reports 30 days after issuance and every 60 days after until Section II is fully complied with.",
+   "category": "reporting",
+   "who": "Respondent Sevita",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, and every 60 days thereafter until Respondent Sevita has complied fully with Section II",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondent Sevita has complied fully with Section II",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)b",
+   "summary": "File verified Annual Compliance Reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent Sevita",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)c",
+   "summary": "File additional Compliance Reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondent Sevita",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(3)",
+   "summary": "For 5 years after filing each Compliance Report, retain material written communications and internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent Sevita",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondent Sevita shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Notify the Commission at least 30 days before dissolution or acquisition, merger or consolidation of National Mentor Holdings, Inc., or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent Sevita",
+   "quote": "Respondent Sevita shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before the change."
+  },
+  {
+   "clause": "XIV",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and facilities and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent Sevita",
+   "quote": "upon written request and 5 days notice to Respondent Sevita, made to its principal place of business as identified in this Order, registered office of its United States subsidiary, or its headquarters office, Respondent Sevita shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondent Sevita",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Public version; divestiture agreement and retained-assets appendices redacted. Most duties bind 'Respondent Sevita' (Centerbridge Seaport Acquisition Fund and National Mentor Holdings); BrightSpring is bound by the confidentiality and monitor duties as part of 'Respondents'. Backward-running notice deadlines are noted in the event."
+ }
+}

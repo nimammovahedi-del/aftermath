@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0008",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Neenah Enterprises, Inc., et al.",
+   "civil_action_numbers": [
+    "1:21-cv-02701"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-23189",
+   "order_id": "doj-2021-23189",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/10/25/2021-23189/united-states-v-neenah-enterprises-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2021-23189.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "8716f2aed7a990e27f4ff8c95d64d84116d1909f3d156c38994e948b3ae81eb5",
+   "slug": "neenah-enterprises-2021",
+   "status": "proposed",
+   "text_length": 144572,
+   "text_path": "data/text/doj/2021-23189.txt",
+   "timeline_date": "2021-10-25",
+   "title": "United States v. Neenah Enterprises, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Wieneberger AG, et al.",
+   "civil_action_numbers": [
+    "1:21-cv-02555"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-23205",
+   "order_id": "doj-2021-23205",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/10/25/2021-23205/united-states-v-wieneberger-ag-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2021-23205.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "31c229b5e8cf79f2468348a9d376f85f1b15a35f8cee287ba3f52ed0d9139675",
+   "slug": "wieneberger-2021",
+   "status": "proposed",
+   "text_length": 114213,
+   "text_path": "data/text/doj/2021-23205.txt",
+   "timeline_date": "2021-10-25",
+   "title": "United States v. Wieneberger AG, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 258785
+}

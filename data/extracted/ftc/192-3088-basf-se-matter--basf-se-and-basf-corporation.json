@@ -1,0 +1,368 @@
+{
+ "order_id": "ftc-192-3088-basf-se-matter--basf-se-and-basf-corporation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "BASF SE, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/192_3088_basf_se_basf_order_final.pdf",
+ "source_sha256": "25ea3c98bb1fdb05e7d8636bf03e1fcdbf194b7b5d2e9913673b85e3a6245564",
+ "source_doc_id": "92f70685f5-decision-and-order-as-to-respondents-basf-se-and",
+ "text_path": "data/text/ftc/192-3088-basf-se-matter/92f70685f5-decision-and-order-as-to-respondents-basf-se-and.txt",
+ "catalog_timeline_date": "2021-06-01",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4744"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": "2021-05-25",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "BASF SE",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "Ludwigshafen, Germany",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BASF Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "100 Park Avenue, Florham Park, New Jersey 07932",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Do not claim a Covered Product reduces liver fat in NAFLD or cures, mitigates or treats any disease unless non-misleading and backed by randomized, double-blind, placebo-controlled human clinical testing.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make, expressly or by implication, including through the use of a product or program name, endorsement, depiction, or illustration, any representation that such product reduces liver fat in adults or children with Non-alcoholic Fatty Liver Disease (NAFLD)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Do not make other health, efficacy, safety or side-effect claims about a Covered Product without competent and reliable scientific evidence.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "about the health benefits, performance, efficacy, safety, or side effects of any Covered Product, unless the representation is non-misleading, and, at the time of making such representation, they possess and rely upon competent and reliable scientific evidence",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not misrepresent that a Covered Product is clinically proven, or misrepresent the existence, contents, results or interpretation of any test or study.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not misrepresent, in any manner, expressly or by implication, including through the use of any product or program name, endorsement, depiction, or illustration:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Secure and preserve underlying data and documents for any human clinical test relied on to substantiate a claim, and keep participant personal information protected.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "with regard to any human clinical test or study (“test”) upon which Respondents rely to substantiate any claim covered by this Order, Respondents must secure and preserve all underlying or supporting data and documents",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Pay $259,596 to the Commission by electronic fund transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $259,596, which Respondents stipulate their designated agent, Wilmington Trust, holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 259596,
+   "judgment_usd": 259596,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Respondent submits an acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Deliver a copy of the Order to principals, officers, managers and relevant employees and successor entities; current personnel within 10 days of the effective date, others before they assume duties.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "10-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person who was delivered a copy.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Submit a sworn compliance report one year after issuance covering contacts, businesses, activities, compliance and acknowledgments.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury,",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against a Respondent within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years create, and retain each record for 5 years, accounting, personnel, complaint, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 30 days of a written Commission request, submit additional compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Each Respondent",
+   "quote": "Within 30 days of receipt of a written request from a representative of the Commission, each Respondent must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondents and to interview affiliated persons who agree to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal-court complaint alleging an Order violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order as to BASF SE and BASF Corporation only (DIEM respondents have a separate order). Captioned docket C-4744. Effective date is publication on ftc.gov. Compliance monitoring response is 30 days in this order. BASF SE address given only as 'multi-national corporation based in Ludwigshafen, Germany'."
+ }
+}

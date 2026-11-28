@@ -1,0 +1,507 @@
+{
+ "order_id": "ftc-101-0137-hertz-global-holdings-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Hertz Global Holdings, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2013/07/130711hertzdo.pdf",
+ "source_sha256": "6dda8d7add087e3a61ea0d7ae18b185e7d2d865ee6f8752a6ad2dadde34066c1",
+ "source_doc_id": "6b724873d0-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/101-0137-hertz-global-holdings-inc-matter/6b724873d0-decision-and-order-redacted-public-version.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4376"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2013-07-10",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2023-07-10",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on July 10, 2023."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Hertz Global Holdings, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "225 Brae Boulevard, Park Ridge, NJ 07656 1888",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A.1",
+   "summary": "Divest Advantage and the Advantage Assets To Be Divested to an Acquirer as an ongoing business by the later of 15 days after the Effective Date or December 12, 2012.",
+   "category": "divestiture",
+   "who": "Respondent Hertz",
+   "quote": "no later than the later of fifteen (15) days after the Effective Date or December 12, 2012, divest Advantage and the Advantage Assets To Be Divested to an Acquirer, absolutely, and in good faith",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the Effective Date, defined as the date Respondent Hertz acquires a majority of the DTAG Shares. Deadline is the later of 15 days after that date or 2012-12-12."
+  },
+  {
+   "clause": "II.A.2",
+   "summary": "Divest the DTAG Assets To Be Divested as ongoing businesses pursuant to the Divestiture Agreements.",
+   "category": "divestiture",
+   "who": "Respondent Hertz",
+   "quote": "divest, absolutely, and in good faith, pursuant to and in accordance with the applicable Divestiture Agreements as on-going businesses the DTAG Assets To Be Divested",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No separate time stated in this subparagraph; Time Of Divestiture is set by the order and agreements."
+  },
+  {
+   "clause": "II.A.3",
+   "summary": "Within 60 days after signing the Consent Agreement, submit for Commission approval a signed Divestiture Agreement for the Additional Assets To Be Divested.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "within sixty (60) days after the date Respondent Hertz signed the Agreement Containing Consent Orders in this matter submit for the Commission\u2019s prior approval a proposed Divestiture Agreement",
+   "deadline": {
+    "anchor": "signing",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchor is the date Respondent signed the Agreement Containing Consent Orders."
+  },
+  {
+   "clause": "II.A.4",
+   "summary": "Within six months (nine for Airport Y Concessions) after the Effective Date, divest the Additional Assets To Be Divested to one or more Acquirers with Commission approval.",
+   "category": "divestiture",
+   "who": "Respondent Hertz",
+   "quote": "within six (6) months or, in the case of the Airport Y Concessions, nine (9) months after the Effective Date, divest the Additional Assets To Be Divested to one or more Acquirers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the Effective Date, defined as the date Respondent Hertz acquires a majority of the DTAG Shares. Nine months for Airport Y Concessions."
+  },
+  {
+   "clause": "II.A.5",
+   "summary": "Make Support Payments to the Acquirer of the Additional Assets, half at divestiture and half on the first anniversary.",
+   "category": "payment",
+   "who": "Respondent Hertz",
+   "quote": "Make all Support Payments to the Acquirer of the Additional Assets To Be Divested according to the timing provided in Paragraph I.CCC.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amounts are in Confidential Appendix C (not public); amount_usd not stated in public text."
+  },
+  {
+   "clause": "II.C",
+   "summary": "If Hertz has not acquired DTAG majority by the Expiration Date or has no letter of intent within 180 days, notify the Commission in five days and sell its DTAG Shares on the NYSE within six months.",
+   "category": "divestiture",
+   "who": "Respondent Hertz",
+   "quote": "shall divest on the New York Stock Exchange absolutely and in good faith all its interest in DTAG Shares within six (6) months from the earlier of the (i) Expiration Date or (ii) Withdrawal Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional duty. Event: earlier of the Expiration Date (one year from Commission acceptance of Consent Agreement for comment) or the Withdrawal Date; notification due within five days."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Place no use restrictions on divested assets, obtain Airport Authority approvals for the Acquirer by the Time Of Divestiture, and assign leases and contracts.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "no later than the applicable Time Of Divestiture, Obtain For The Acquirer All The Necessary Airport Authority Approvals for each Appendix A Airport Concession",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Due no later than the Time Of Divestiture of each asset."
+  },
+  {
+   "clause": "II.E",
+   "summary": "For each Car Rental Facility divested, give the Acquirer contact details for Insurers and Suppliers by the Time Of Divestiture and not object to sharing of their contract terms.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "no later than the Time Of Divestiture of each such Car Rental Facility, provide to the applicable Acquirer contact information about Insurers and Suppliers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due no later than the Time Of Divestiture of each Car Rental Facility."
+  },
+  {
+   "clause": "II.F",
+   "summary": "Until 60 days after each Time Of Divestiture, facilitate Acquirer interviews with Employees, do not interfere with hiring, waive restrictions, and pay accrued benefits.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "not prevent, prohibit or restrict or threaten to prevent, prohibit or restrict any Employee from being employed by the applicable Acquirer, and shall not offer any incentive",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Period runs from signing of the Consent Agreement (Advantage Employees) or Effective Date (DTAG Employees) until 60 days after each Time Of Divestiture."
+  },
+  {
+   "clause": "II.G",
+   "summary": "For two years after each Time Of Divestiture, do not solicit Employees of an Acquirer to leave, subject to exceptions for general ads and certain hires.",
+   "category": "prohibition",
+   "who": "Respondent Hertz",
+   "quote": "For a period of two (2) years following the Time Of Divestiture of each Asset To Be Divested, Respondent Hertz shall not directly or indirectly, solicit, induce, or attempt to solicit or induce any Employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Runs from the Time Of Divestiture of each Asset To Be Divested."
+  },
+  {
+   "clause": "II.H",
+   "summary": "For 18 months after divesting each listed DTAG Airport Concession, do not seek an Airport Concession Agreement for the DTAG brands at those airports, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall not directly or indirectly attempt to obtain an Airport Concession Agreement for the DTAG brand or brands identified at those airports",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 18,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Runs from the Time Of Divestiture of each DTAG Airport Concession listed in Confidential Appendix E."
+  },
+  {
+   "clause": "II.I",
+   "summary": "Do not disclose Confidential Business Information relating to divested assets to anyone but the Acquirer, and after divestiture do not use it and destroy records, subject to exceptions.",
+   "category": "prohibition",
+   "who": "Respondent Hertz",
+   "quote": "not, except to the extent required by applicable law or otherwise by any Airport Authority, disclose Confidential Business Information relating exclusively to any of the Assets To Be Divested",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "At each Time Of Divestiture, give the Acquirer manuals, instructions and specifications sufficient to access and use the divested information.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "provide the applicable Acquirer with manuals, instructions, and specifications sufficient for such Acquirer to access and use any information:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due at the Time Of Divestiture of each Asset To Be Divested."
+  },
+  {
+   "clause": "II.K",
+   "summary": "Give the Acquirer a non-exclusive right to use Licensed Intangible Property where required and the Acquirer cannot obtain equivalent rights elsewhere.",
+   "category": "affirmative_act",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall convey to the applicable Acquirer the non-exclusive right to use any Licensed Intangible Property",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.L",
+   "summary": "Do nothing to prevent or discourage Suppliers from continuing to supply divested Car Rental Facilities.",
+   "category": "prohibition",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall do nothing to prevent or discourage Suppliers that, prior to the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.M",
+   "summary": "Do not terminate the Transition Services Agreement before the approved term without the Acquirer's written agreement and 30 days' notice, or 60 days' notice after dispute resolution.",
+   "category": "prohibition",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall not terminate the Transition Services Agreement attached to the Purchase Agreement as Exhibit D",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "No later than one day after the Effective Date, transfer to the Monitor the rights, powers and authorities needed to perform its duties.",
+   "category": "cooperation",
+   "who": "Respondent Hertz",
+   "quote": "No later than one (1) day after the Effective Date, Respondent Hertz shall, pursuant to the Monitor Agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: the Effective Date, defined as the date Respondent Hertz acquires a majority of the DTAG Shares."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Cooperate with the Monitor: give full access to personnel, books, records and facilities, report to the Monitor, pay the Monitor's expenses and indemnify it.",
+   "category": "cooperation",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall cooperate with any reasonable request of the Monitor and shall take no action to interfere with or impede the Monitor\u2019s ability to monitor",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor serves as long as needed to monitor compliance (III.D.3)."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "If a Divestiture Trustee is appointed, execute a trust agreement within ten days, cooperate with the trustee, and pay trustee costs.",
+   "category": "cooperation",
+   "who": "Respondent Hertz",
+   "quote": "Within ten (10) days after appointment of a Divestiture Trustee, Respondent Hertz shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: appointment of a Divestiture Trustee. Cooperation duties in IV.E.3."
+  },
+  {
+   "clause": "V.B",
+   "summary": "FSNA/Macquarie may not sell or convey any divested asset for three years from finality without Commission approval, with stated exceptions.",
+   "category": "prohibition",
+   "who": "FSNA/Macquarie",
+   "quote": "FSNA/Macquarie shall not, for a period of three (3) years from the date this Order becomes final, sell or otherwise convey, directly or indirectly, to any Person without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Binds FSNA/Macquarie as acquirer, not the named respondent."
+  },
+  {
+   "clause": "V.C",
+   "summary": "For three years FSNA/Macquarie must staff all Key Employee positions, replace any Key Employee within 30 days, and give 30 days' prior notice of removals.",
+   "category": "affirmative_act",
+   "who": "FSNA/Macquarie",
+   "quote": "Shall maintain and staff all Key Employee positions, and shall provide thirty (30) days prior notice, or such prior notice as is practicable under the circumstance, to the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Binds FSNA/Macquarie as acquirer, not the named respondent. Lasts three years or until sale of substantially all assets."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Beginning 30 days after the Order becomes final and every 30 days until divestiture duties are met, submit a verified compliance report to the Commission and Monitor.",
+   "category": "reporting",
+   "who": "Respondent Hertz",
+   "quote": "Beginning thirty (30) days after the date this Order becomes final, and every thirty (30) days thereafter until Respondent Hertz has fully complied with Paragraphs II.A through II.K of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Beginning 12 months after finality and annually for four more years, submit verified compliance reports.",
+   "category": "reporting",
+   "who": "Respondent Hertz",
+   "quote": "Beginning twelve (12) months after the date this Order becomes final, and annually thereafter on the anniversary of the date this Order becomes final, for the next four (4) years",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Notify the Commission at least 30 days before any dissolution, acquisition, merger, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall notify the Commission at least thirty (30) days prior to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "On written request and reasonable notice, permit Commission representatives to access facilities and records and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent Hertz",
+   "quote": "Respondent Hertz shall permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Interviews on five days\u2019 notice."
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates on July 10, 2023.",
+   "category": "term",
+   "who": "Respondent Hertz",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on July 10, 2023.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2023-07-10"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Final Decision and Order [Redacted Public Version], issued July 10, 2013; confidential appendices omitted. Many clocks run from the defined 'Effective Date' (date Hertz acquires a majority of DTAG Shares), 'Time Of Divestiture' or 'Closing' events; these are given as event anchors. Section V binds Acquirers (Adreca, FSNA/Macquarie), not the respondent; V.B and V.C are captured with who set to the party named, V.A omitted. Monitor and trustee appointment mechanics (III, IV) are Commission-triggered; respondent duties captured."
+ }
+}

@@ -1,0 +1,549 @@
+{
+ "order_id": "ftc-hr-block-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "H&R Block, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/HRBlock-DecisionandOrder.pdf",
+ "source_sha256": "69ca8bea3892de3b1ac19e2340d5059f58c082d5d0dd4e58111757fcfe78c17c",
+ "source_doc_id": "0231f3b95e-decision-and-order",
+ "text_path": "data/text/ftc/hr-block-matter/0231f3b95e-decision-and-order.txt",
+ "catalog_timeline_date": "2025-01-08",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9427"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-07",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "H&R Block Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MO",
+   "address": "One H&R Block Way, Kansas City, Missouri 64105",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "HRB Digital LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One H&R Block Way, Kansas City, MO 64105",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "HRB Tax Group, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MO",
+   "address": "One H&R Block Way, Kansas City, MO 64105",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "From January 15, 2025 until the Section I.H requirements are met, Respondents must provide a clear and conspicuous notice in the Upgrade prompt that downgrading later will not save the consumer's information.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Effective January 15, 2025, and until such time as the requirements of Section I.H. are met, failing to provide consumers within the Upgrade prompt the following Clear and Conspicuous notice",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2025-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.B",
+   "summary": "From January 15, 2026 Respondents must provide a clear and conspicuous notice in the Upgrade prompt that a consumer who returns to the current product can pick up where they left off, but a downgrade requires reentering information other than Taxpayer Data.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "ffective January 15, 2026, failing to provide consumers within the Upgrade prompt Clear and Conspicuous notice that if the consumer returns to their current product they can pick up where they left off",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.C",
+   "summary": "From January 15, 2025 Respondents must allow Downgrades wherever Upgrades are allowed.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "ffective January 15, 2025, failing to allow Downgrades where Upgrades are allowed.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2025-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.D",
+   "summary": "From February 15, 2025, until I.E is met, Respondents must provide a chatbot or similar automated process to effectuate a Downgrade.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "ffective February 15, 2025, failing to provide a chatbot or similar automated process to effectuate a Downgrade until such time as the requirements of Section",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2025-02-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.E",
+   "summary": "From January 15, 2026 Respondents must provide an automated, persistently available and easily noticeable means to effectuate a Downgrade within DIY Online Products.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "ffective January 15, 2026, failing to provide an automated means to effectuate a Downgrade that is persistently available to the consumer within the DIY Online",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.F",
+   "summary": "From February 15, 2025 Respondents must not require a customer service agent or telephone IVR system as the sole method to effectuate a Downgrade or Upgrade.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Effective February 15, 2025, requiring any assistance or participation of a customer service agent and/or telephonically accessed IVR system as the sole method to effectuate a Downgrade or Upgrade;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2025-02-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.G",
+   "summary": "From January 15, 2025 Respondents must provide clear, easily noticeable instructions on how to effectuate a Downgrade, in the same location as other DIY Online Product instructions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Effective January 15, 2025, failing to provide clear instructions in language understandable to ordinary consumers on how to effectuate a Downgrade",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2025-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "I.H",
+   "summary": "From January 15, 2026 Respondents must retain a consumer's Taxpayer Data, and information entered before the most recent Upgrade, after a Downgrade.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Effective January 15, 2026, failing to retain certain information after a consumer effectuates a Downgrade",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2026-01-15"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Prohibition begins on the stated fixed date and runs for the Order's term."
+  },
+  {
+   "clause": "II",
+   "summary": "Effective 30 days from entry, Respondents must not represent a DIY Online Product as Free unless it is free to all consumers or the advertisement clearly discloses the percentage of taxpayers who qualify and all terms and conditions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "effective 30 days from entry of this Order, Respondents, Respondents\u2019 officers, agents, employees, and attorneys",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order uses 'entry' although an administrative order; anchor follows the text. Quote shortened to avoid a page break."
+  },
+  {
+   "clause": "III",
+   "summary": "Respondents are permanently restrained and enjoined from misrepresenting any material fact about any DIY Online Product, including price, total cost, refund policy, restrictions or performance.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by implication, any material fact concerning any DIY Online Product",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Respondents pay $7,000,000 to the Commission by electronic fund transfer within 30 days of the effective date.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $7,000,000.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 7000000.0,
+   "judgment_usd": 7000000.0,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondents provide customer information requested in writing by the Commission for redress, in the prescribed form, within 14 days or another agreed time.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests in writing any information related to redress",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Subject to applicable law; the time may be varied by agreement."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Respondent submits to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years Respondents deliver a copy of the Order to relevant principals, officers and managers, within 7 days of the effective date for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "For 5 years after the issuance date of this Order, Respondents must deliver a copy of this Order to: (1) all principals and officers who have responsibilities related to the subject matter of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Respondents obtain a signed and dated acknowledgment of receipt of the Order from each recipient within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry Defendants submit a sworn compliance report with contact points, business details and a description of compliance.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after entry of this Order, Defendants must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years after entry Defendants submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For 20 years after entry of this Order, Defendants must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure of Defendants"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendants notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against them.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Defendants must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry Defendants create, and retain for 5 years, revenue, personnel, complaint, compliance and advertising records for DIY Online Products.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "For 3 years after entry, within 10 days of a written Commission request, Defendants submit sworn reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "within 10 days of receipt of a written request from a representative of the Commission, or such other time as is reasonably necessary to provide such information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants permit Commission representatives to interview any employee or affiliated person under their control who has agreed to an interview; counsel may be present.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with Defendants under Defendants\u2019 control who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation of the Order, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Administrative consent order (Docket 9427, withdrawn from adjudication) that uses court-style terms: 'entry of this Order', 'Defendants'. Entry anchor used where text says entry; effective anchor where text says effective date (order effective on publication on ftc.gov). Provision I items start on fixed dates printed in the text. Amount judgment listed as $7,000,000 as written. Provisions V (additional monetary terms) not recorded as separate duties."
+ }
+}

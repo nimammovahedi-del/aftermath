@@ -1,0 +1,381 @@
+{
+ "order_id": "ftc-202-3179-resident-home-llc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Resident Home LLC, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023179C4767ResidentHomeOrder.pdf",
+ "source_sha256": "389252efa5e5a0d67b15e1a35314a6ecf70e151025b8904c43b66e4f93879c0f",
+ "source_doc_id": "eaa749ca2d-decision-and-order",
+ "text_path": "data/text/ftc/202-3179-resident-home-llc-matter/eaa749ca2d-decision-and-order.txt",
+ "catalog_timeline_date": "2022-06-22",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4767"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-06-21",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2042-06-21",
+  "quote": "This Order will terminate June 21, 2042, or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "RESIDENT HOME LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "340 South Lemon Avenue #9599; Walnut, CA 91789",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAN RESKE",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": "340 South Lemon Avenue #9599; Walnut, CA 91789",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Must not claim a product is Made in the United States unless the stated conditions are met: final assembly, significant processing and virtually all components are U.S., or a clear qualification is adjacent, or the assembled-in-U.S. conditions are met.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, that a product is Made in the United States unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-06-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration taken from the fixed termination date in Provision XI."
+  },
+  {
+   "clause": "II",
+   "summary": "Must not make country-of-origin representations unless non-misleading and supported by a reasonable basis the Respondents possess and rely upon.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, regarding the country of origin of any product or service unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-06-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Pay $753,300 to the Commission by electronic funds transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $753,300, which Respondents stipulate their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 753300,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 753300
+  },
+  {
+   "clause": "V",
+   "summary": "Provide customer information, including identification of resellers, to enable redress; give requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondents must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A-C",
+   "summary": "Identify purchasers of DreamCloud mattresses in the two stated periods and notify each by mail or email in the Attachment A form within 30 days after issuance, and later-identified customers within 30 days of identification.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents must notify all Affected Customers within 30 days after the issuance date of this Order and any Affected Customers identified thereafter within 30 days of their identification.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Eligibility period runs 1 year after issuance; later-identified customers have a 30-day clock from identification."
+  },
+  {
+   "clause": "VI.D.1",
+   "summary": "Submit a sworn report on the customer notification program within 60 days of entry of the Order and at the conclusion of the program.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit a report within 60 days of entry of this Order and at the conclusion of the program summarizing its compliance to date.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Text says 'entry of this Order'; this is an administrative order with an ISSUED date, so the anchor may be read as issuance."
+  },
+  {
+   "clause": "VI.D.2",
+   "summary": "Submit program information, including underlying customer data, within 10 days of a Commission request.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests any information regarding the program, including any of the underlying customer data, Respondents must submit it within 10 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Respondent submits a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers, and relevant employees and agents; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person who was given a copy of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after issuance, each Respondent submits a sworn compliance report; the Individual Respondent adds personal contact and business details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Within 14 days of a change in contact point, corporate structure, or (for the individual) name, residence or business role, submit a sworn compliance notice.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of any change in: (a) any designated point of contact; or (b) the structure of Corporate Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated contact, structure, or Individual Respondent's name, residence or role"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against a Respondent.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Create and retain for 5 years accounting, personnel, complaint, compliance, advertising and substantiation records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Retention period of 5 years per record is stated in the clause."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 10 days of a written request, submit additional sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, each Respondent must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Permit Commission representatives to communicate directly with each Respondent and to interview anyone affiliated who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-06-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Order terminates June 21, 2042, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate June 21, 2042, or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-06-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Two respondents: corporate Resident Home LLC (d/b/a several brands) and Ran Reske individually. Commissioners Phillips and Wilson dissented. Fixed termination date is printed in text. Duty X.D (consumer reporting agency) is not a duty of respondent and is skipped."
+ }
+}

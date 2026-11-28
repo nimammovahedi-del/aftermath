@@ -1,0 +1,616 @@
+{
+ "order_id": "ftc-2423052-general-motors-llc-et-al-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "General Motors LLC., et al., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423052c4828gmlexisfinalorder.pdf",
+ "source_sha256": "0ed6db19a58fc288bab418815fe4359d8ea9b9b84d8bef1a9123b4b873a8dd9d",
+ "source_doc_id": "0485607082-decision-and-order",
+ "text_path": "data/text/ftc/2423052-general-motors-llc-et-al-matter/0485607082-decision-and-order.txt",
+ "catalog_timeline_date": "2026-01-14",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4828"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-01-13",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "GENERAL MOTORS LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "300 Renaissance Center in Detroit, Michigan 48243",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GENERAL MOTORS HOLDINGS LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "300 Renaissance Center in Detroit, Michigan 48243",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ONSTAR, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "400 Renaissance Center in Detroit, Michigan 48243",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "For five years from entry of the Order, do not disclose Covered Driver Data to any person acting as a Consumer Reporting Agency.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not disclose Covered Driver Data to any person when that person is acting in the capacity of a Consumer Reporting Agency, for five years from the entry of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Within 180 days of the effective date, obtain the consumer's Affirmative Express Consent, separately for each service or feature, before collecting, using or disclosing to a Third Party Covered Driver Data, subject to listed exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must obtain the relevant U.S. consumer’s Affirmative Express Consent prior to collecting, using, or disclosing to a Third Party such consumer’s Covered Driver Data.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not limit a consumer's ability to withhold or withdraw consent for collection or use of Covered Driver Data, such as by degrading a product or service, unless the data is technically necessary.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not limit a U.S. consumer’s ability to withhold or withdraw Affirmative Express Consent for the collection or use of Covered Driver Data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Do not collect more Covered Driver Data than reasonably necessary for the specific purpose, and use, disclose or retain it only for that purpose or as Provision II allows.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents must refrain from collecting more Covered Driver Data than reasonably necessary to fulfill the specific purpose for which it was collected",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 180 days of the effective date, document and adhere to a retention schedule for Covered Driver Data stating purposes, business needs and deletion timeframes.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "document and adhere to a retention schedule for Covered Driver Data, setting forth: (1) the purpose(s) for which each type of Covered Driver Data is collected",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Within 180 days of the effective date, document, adhere to and publish from a link on Apps or the website home page a retention schedule stating purposes and deletion timeframes.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within 180 days of the effective date of this Order, document, adhere to, and make publicly available from a link on the Respondents’ Apps or the home page of their website(s)",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 180 days of entry, provide the Commission a written statement describing the retention schedules.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Within 180 days of the entry of this Order, Respondents shall provide a written statement to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Before collecting or using any new type of Covered Driver Data not collected as of entry, update the retention schedules.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must update their retention schedules created pursuant to and in compliance with Provisions V.A. & B. of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 180 days of the effective date, delete or destroy all prior-retained Covered Driver Data, except for listed purposes; Respondents may within 90 days request Affirmative Express Consent and must delete if consent is absent, there is no response within 30 days, or the data is not Deidentified.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "except when Covered Driver Data is retained for and necessary to fulfill the following purposes: (a) litigation holds",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Optional consent request within 90 days of the effective date; deletion follows if consent not given, no response within 30 days, or data not Deidentified."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Within 180 days of the effective date, provide a written statement to the Commission confirming prior-retained data has been deleted or destroyed.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Within 180 days of the effective date of this Order, provide a written statement to the Commission, pursuant to Provision XIII.E., confirming that all such information has been Deleted or destroyed.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Maintain a simple, easily located means for U.S. consumers to request a copy of their Covered Driver Data and to request its deletion, subject to legal exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "for all U.S. consumers to request a copy of their Covered Driver Data and to request that Respondents Delete their Covered Driver Data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Request that Third Parties with whom Covered Driver Data was shared delete it, except when subject to legal or regulatory requirements.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Request from Third Parties with whom Respondents shared Covered Driver Data to Delete such data, except when subject to legal or regulatory requirements",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Do not sell or share data with any Third Party that previously received Covered Driver Data until that Third Party confirms receipt of the deletion instructions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not sell or share data with any Third Party with whom Respondents previously shared Covered Driver Data until that Third Party confirms receipt of the instructions requesting it to Delete all Covered Driver Data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Allow consumers to disable the collection of Location Data from their Vehicles where equipped, such as through a toggle, subject to listed exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must allow consumers to disable the collection of Location Data from their Vehicles to the extent the Vehicle is equipped with the necessary technology",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Allow consumers who decline to enroll or unenroll in OnStar to disable remote collection of all data from their Vehicles, subject to listed exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must allow consumers to disable the Respondents’ remote collection of all data from their Vehicles if consumers decline to enroll or unenroll in OnStar",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Do not misrepresent the extent or purposes of collecting, using, disclosing or deleting vehicle-originated consumer data, or consumer control over it.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not misrepresent, in any manner, expressly or by implication: A. The extent to which Respondents collect, use, disclose, or Delete any information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 10 days after the effective date, each Respondent submits to the Commission an acknowledgment of receipt sworn under penalty of perjury.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 20 years after issuance, deliver a copy of the Order to principals, managers, relevant employees and agents and successor entities, within 10 days of the effective date for current personnel and before others assume their responsibilities.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For 20 years after the issuance date of this Order, each Respondent must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Ten days runs from the effective date for current personnel; for others delivery is before they assume responsibilities."
+  },
+  {
+   "clause": "XII.C",
+   "summary": "From each recipient of the Order, obtain within 30 days a signed and dated acknowledgment of receipt.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "One year after issuance, each Respondent submits a sworn compliance report with contact details, businesses, Covered Driver Data practices, compliance description and acknowledgments.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "each Respondent must submit a compliance report, sworn under penalty of perjury, in which each Respondent must:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing by or against a Respondent within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Create records for 20 years after issuance and retain each for 5 years: revenue, personnel, complaints, law enforcement communications, privacy representations, consent records and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Create for 20 years; retain each record for 5 years."
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn additional compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "each Respondent must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with a Respondent who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order Effective Date is publication on ftc.gov (effective anchor; date not printed in text). The 5-year consumer reporting agency prohibition runs from 'entry', a term the order does not separately date; the printed ISSUED date is January 13, 2026. No monetary payment. Definitions exclusions and exceptions in Provisions II, VI, IX and X are not separate obligations."
+ }
+}

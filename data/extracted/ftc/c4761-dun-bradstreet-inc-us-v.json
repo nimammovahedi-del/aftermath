@@ -1,0 +1,208 @@
+{
+ "order_id": "ftc-c4761-dun-bradstreet-inc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Dun & Bradstreet, Inc., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/dun_bradstreet_proposed_order.pdf",
+ "source_sha256": "1358e56a9985c98a188da658d628fa959bb74b17c2b4aa87a5ccd2242d8b9798",
+ "source_doc_id": "7459523b32-proposed-stipulated-order-for-civil-penalty-mone",
+ "text_path": "data/text/ftc/c4761-dun-bradstreet-inc-us-v/7459523b32-proposed-stipulated-order-for-civil-penalty-mone.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Jacksonville Division",
+ "docket_numbers": [
+  "3:25-cv-01158-MMH-SJH"
+ ],
+ "catalog_timeline_date": "2025-09-29",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2025-09-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Dun & Bradstreet, Inc., d/b/a D&B",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B",
+   "summary": "Pay a $2,063,090 civil penalty to the Treasurer of the United States by electronic fund transfer within 14 days of entry. On default, the unpaid amount with interest becomes immediately due.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within fourteen (14) days of entry of this Stipulated Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 2063090,
+   "judgment_usd": 2063090,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D(1)",
+   "summary": "Satisfy the $2,785,786 equitable monetary judgment by notifying and refunding Eligible Customers (auto-renewed above list price, or purchased on a telesales call after April 6, 2022) within 180 days after the issuance date, with refunds by card or mailed check and letter in the specified form.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant must notify and refund Eligible Customers within 180 days",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Eligible Customers",
+   "amount_usd": null,
+   "judgment_usd": 2785786,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $2,785,786 is satisfied through refunds; amount payable depends on the Eligible Customers identified (refund caps $1,210,376.29 and $2,500,000 stated in III.B), so amount_usd is null. Total refund target of $3,710,376.29 is stated in III.H."
+  },
+  {
+   "clause": "III.D(2)",
+   "summary": "Notify and refund any Eligible Customers identified after that period within 30 days of their identification, up to one year after the issuance date (the Redress Period).",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "and any Eligible Customers identified thereafter",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "identification of an Eligible Customer"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Eligible Customers",
+   "amount_usd": null,
+   "judgment_usd": 2785786,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Same judgment as III.D(1); not an additional sum. Quote is the end of a sentence that continues on the next page; the 30-day period appears on the next page. Redress Period defined in III.C.2."
+  },
+  {
+   "clause": "III.F",
+   "summary": "Report on the notification and refund program under penalty of perjury within 45 days of the end of the program, summarizing customers identified, refunds calculated and issued, checks mailed and cashed, and funds not distributed.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must report on the notification and refund program under penalty of perjury within forty-five (45) days of the end of the notification and refund",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "end of the notification and refund program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff or Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F(2)",
+   "summary": "On request from the Plaintiff or Commission, provide information about the refund program, including underlying customer data, within 10 days of the request.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must submit it, in the form prescribed by the Plaintiff or Commission, within 10 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from a representative of the Plaintiff or Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff or Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.H",
+   "summary": "If Defendant does not disburse $3,710,376.29 in customer refunds, pay any remainder to the Plaintiff by electronic fund transfer within 45 days of the end of the refund program, to be deposited to the U.S. Treasury as an additional civil penalty.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "any remainder must be paid to the Plaintiff within forty-five (45) days of the end of the refund program by electronic fund transfer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "end of the refund program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": 2785786,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amount is whatever remains of $3,710,376.29 after refunds; cannot be stated from the text. Not a separate judgment."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission or Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Permit representatives of the Commission and Plaintiff to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Marked [PROPOSED]; judge's date and signature lines are blank, so treated as proposed or unsigned. Filed date 09/30/25 from page header. Plaintiff is the United States acting for the FTC. Defendant is the respondent in the 2022 FTC Decision and Order C-4761; this order does not itself restate that order's duties. Order has no order-acknowledgment, compliance-reporting or recordkeeping sections and no sunset clause. Judgments: civil penalty $2,063,090 and equitable monetary judgment $2,785,786 (satisfied through refunds)."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "batch": "batch-0004",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 1,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. UnitedHealth Group Incorporated, et al.",
+   "civil_action_numbers": [
+    "1:24-cv-03267"
+   ],
+   "court": "District of Maryland",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2025-15486",
+   "order_id": "doj-2025-15486",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2025/08/14/2025-15486/united-states-et-al-v-unitedhealth-group-incorporated-et-al-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2025-15486.json",
+   "parties_note": null,
+   "related": [
+    "2025-20311"
+   ],
+   "sha256": "c1e8119e4f8828bec0d5cc091cd8f657cd2110438aecf2d56a640433005d30b7",
+   "slug": "unitedhealth-2025",
+   "status": "proposed",
+   "text_length": 262218,
+   "text_path": "data/text/doj/2025-15486.txt",
+   "timeline_date": "2025-08-14",
+   "title": "United States, et al. v. UnitedHealth Group Incorporated, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 262218
+}

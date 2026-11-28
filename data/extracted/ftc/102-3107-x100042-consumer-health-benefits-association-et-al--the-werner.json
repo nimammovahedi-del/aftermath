@@ -1,0 +1,442 @@
+{
+ "order_id": "ftc-102-3107-x100042-consumer-health-benefits-association-et-al--the-werner",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Consumer Health Benefits Association, et al.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/516-endorsedWernerFinalOrder.pdf",
+ "source_sha256": "bc0d40b3339b358c3a1683018c871fdc57128bb4f4fb1681576169733ee3204a",
+ "source_doc_id": "9e8078dbdd-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/102-3107-x100042-consumer-health-benefits-association-et-al/9e8078dbdd-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2023-11-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of New York",
+ "docket_numbers": [
+  "1:10-cv-03551-ILG-CLP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-05-04",
+  "signing": null,
+  "filed": "2023-05-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Ron Werner",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Rita Werner",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The Werner Defendants are permanently banned from advertising, marketing or selling healthcare-related benefits or discount programs, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Werner Defendants",
+   "quote": "the Werner Defendants are permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "For activities that are not the business of insurance regulated by state law, the Werner Defendants must not violate the Telemarketing Sales Rule, including its refund-policy, misrepresentation and call-identification provisions.",
+   "category": "prohibition",
+   "who": "Werner Defendants",
+   "quote": "are permanently restrained and enjoined from violating any provision of the Telemarketing Sales Rule, 16 C.F.R.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In promoting any other good or service, the Werner Defendants must not misrepresent savings, refund terms or other material facts.",
+   "category": "prohibition",
+   "who": "Werner Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(1)",
+   "summary": "The Werner Defendants must relinquish all right, title and interest in funds held by the Escrow Agent (including for several named entities) in favor of the FTC.",
+   "category": "affirmative_act",
+   "who": "Werner Defendants",
+   "quote": "The Werner Defendants shall relinquish any and all right, title, and interest they",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(2)",
+   "summary": "The Escrow Agent must transfer $601,590.32 to the Commission within 10 days of entry, from seven listed escrow accounts, toward a $1,100,000.00 judgment satisfied in full by the transfers in IV.B.",
+   "category": "payment",
+   "who": "Escrow Agent",
+   "quote": "The Escrow Agent shall, within 10 days of entry of this Order by electronic fund",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 601590.32,
+   "judgment_usd": 1100000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amount is the sum of the seven transfers in IV.B(2)(a)-(g). Judgment of $1,100,000.00 is entered in IV.A; IV.B states the transfers are in full satisfaction."
+  },
+  {
+   "clause": "IV.B(3)",
+   "summary": "Synovus Bank must transfer $260,947.34 to the Commission within 10 days of entry, from an account in the Werner Defendants' names, toward the $1,100,000.00 judgment.",
+   "category": "payment",
+   "who": "Synovus Bank",
+   "quote": "Synovus Bank shall, within 10 days of entry of this Order by electronic fund",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 260947.34,
+   "judgment_usd": 1100000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds a non-party bank named in the order."
+  },
+  {
+   "clause": "IV.B(4)",
+   "summary": "Valley National Bank must transfer $237,462.34 to the Commission within 10 days of entry, from a certificate of deposit account in the Werner Defendants' names, toward the $1,100,000.00 judgment.",
+   "category": "payment",
+   "who": "Valley National Bank",
+   "quote": "Valley National Bank shall, within 10 days of entry of this Order by electronic",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 237462.34,
+   "judgment_usd": 1100000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds a non-party bank named in the order."
+  },
+  {
+   "clause": "IV.H",
+   "summary": "If the amount due is not paid in full when due, the Werner Defendants must cooperate in collection, provide tax returns for 2 years and complete a new financial disclosure form within 10 business days of a request.",
+   "category": "cooperation",
+   "who": "Werner Defendants",
+   "quote": "the Werner Defendants must cooperate fully with the Commission and their representatives in all attempts to",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of a request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty applies only if payment is not made in full when due."
+  },
+  {
+   "clause": "IV.I",
+   "summary": "Within 14 days of a written Commission request, the Werner Defendants must take the steps needed (such as IRS Form 4506 or 8821) for the IRS to give tax information directly to the Commission.",
+   "category": "cooperation",
+   "who": "Werner Defendants",
+   "quote": "the Werner Defendants must take all necessary steps (such as filing a completed IRS Form 4506 or 8821)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "The Werner Defendants must not disclose, use or benefit from customer information obtained before entry in connection with healthcare-related benefit or discount programs.",
+   "category": "prohibition",
+   "who": "Werner Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "The Werner Defendants must destroy such customer information within 30 days after entry of a stipulated final order against the last remaining Defendant or receipt of written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Werner Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after entry of a stipulated final order against the last remaining Defendant or receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "entry of a stipulated final order against the last remaining Defendant or receipt of written direction to do so from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 7 days of entry, the Werner Defendants must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Werner Defendants",
+   "quote": "The Werner Defendants, within 7 days of entry of this Order, must submit to the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 3 years, each Werner Defendant must deliver a copy of the order to principals, officers, managers and relevant employees of businesses he or she controls, within 7 days for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "Werner Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each Werner Defendant must obtain, within 30 days, a signed and dated acknowledgment of the order from each person to whom it was delivered.",
+   "category": "notice",
+   "who": "Werner Defendants",
+   "quote": "that Werner Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Werner Defendant must submit a sworn compliance report covering contact details, business activities, and how he or she complies with each Section.",
+   "category": "reporting",
+   "who": "Werner Defendants",
+   "quote": "One year after entry of this Order, each Werner Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, each Werner Defendant must submit a sworn compliance notice within 14 days of any change in name, residence, role, point of contact or entity structure.",
+   "category": "notice",
+   "who": "Werner Defendants",
+   "quote": "For 5 years after entry of this Order, each Werner Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the matters listed in VII.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Werner Defendant must notify the Commission of any bankruptcy or insolvency filing by or against him or her within 14 days of the filing.",
+   "category": "notice",
+   "who": "Werner Defendants",
+   "quote": "Each Werner Defendant must submit to the Commission notice of the filing of any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Each Werner Defendant must create and retain accounting, personnel, complaint, compliance and advertising records for 5 years after entry.",
+   "category": "recordkeeping",
+   "who": "Werner Defendants",
+   "quote": "the Werner Defendants must create certain records for 5",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 30 days of a written Commission request, each Werner Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Werner Defendants",
+   "quote": "Within 30 days of receipt of a written request from a representative of the Commission,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "The Werner Defendants must permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Werner Defendants",
+   "quote": "The Werner Defendants must permit representatives of the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binding only Ron Werner and Rita Werner (the Werner Defendants; covers_only_some_parties true); other defendants have separate orders. Judge's printed date 'SO ORDERED this 4th day of May, 2023'; header shows filed 05/08/23. Judgment of $1,100,000.00 is satisfied by transfers from escrow and two banks (Synovus Bank, Valley National Bank, non-party) that bind those payers; payment amounts listed per payer. TSR prohibition applies only to activities not constituting the business of insurance regulated by state law. Attachment A (TSR) not extracted. No sunset clause. No separate cooperation section."
+ }
+}

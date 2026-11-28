@@ -1,0 +1,907 @@
+{
+ "order_id": "ftc-191-0110-e-j-gallo-wineryconstellation-brands-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "E & J Gallo Winery/Constellation Brands, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/gallo-cbi_decision_and_order_final_201107.pdf",
+ "source_sha256": "56ec74eda7e36934ce80d358366e95bf826b6a8b4a66555c256e63d5d37d215c",
+ "source_doc_id": "b13ee7529b-final-decision-and-order",
+ "text_path": "data/text/ftc/191-0110-e-j-gallo-wineryconstellation-brands-matter/b13ee7529b-final-decision-and-order.txt",
+ "catalog_timeline_date": "2021-04-05",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "E. & J. Gallo Winery",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "CA",
+   "address": "600 Yosemite Boulevard, Modesto, California 95354",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dry Creek Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "600 Yosemite Boulevard, Modesto, California 95354",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Constellation Brands, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "207 High Point Drive, Building 100, Victor, New York 14564",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "CBI must divest the Brandy and Concentrate Divestiture Assets to Sazerac and Vie-Del and license related IP, within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondent CBI",
+   "quote": "No later than 10 days after the Acquisition Date, Respondent CBI shall: 1. Divest, absolutely and in good faith, the Divestiture Assets related to the Brandy Business to Sazerac,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Gallo must divest the Dessert Wine Divestiture Assets to Precept and license related IP, within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondent Gallo",
+   "quote": "No later than 10 days after the Acquisition Date, Respondent Gallo shall: 1. Divest, absolutely and in good faith, the Divestiture Assets related to the Dessert Wine Business to Precept,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "If the Commission finds an Acquirer unacceptable, the Respondent must rescind that divestiture and divest to a Commission-approved person no later than 180 days from issuance, at no minimum price.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall immediately rescind the divestiture to that Acquirer, and shall divest the relevant Divestiture Assets no later than 180 days from the date this Order is issued,",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on divestiture before the Order is final and Commission notification."
+  },
+  {
+   "clause": "II.D",
+   "summary": "If the Commission finds an Acquirer needs Excluded Assets to operate the business, Respondents must divest them to the Acquirer.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Respondents shall divest, absolutely and in good faith, such Excluded Assets to the Acquirer.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Triggered by a Commission determination within one year after issuance."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Obtain, at Respondents' expense and no later than the Divestiture Date, each Consent needed to transfer and operate the Divestiture Assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at their sole expense, each Consent that is necessary to effect the complete transfer and divestiture",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Each Divestiture Agreement is incorporated into the Order; Respondents must comply with it, and the Order controls where they conflict.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Each Divestiture Agreement shall be incorporated by reference into this Order and made a part hereof,",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not modify or amend a Divestiture Agreement after issuance without Commission prior approval, except as Rule 2.41(f)(5) allows.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of a Divestiture Agreement after the Commission issues this Order without the prior approval of the Commission,",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until Business Information is transferred, keep it maintained and updated and give the Acquirer access to it and to employees who hold it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until Respondents have transferred Business Information included in the Divestiture Assets to the Acquirers, Respondents shall ensure that this Business Information is maintained and updated",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of Business Information to the Acquirers",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "At the Acquirer's option, provide Transitional Services at the Divestiture Agreement price or Direct Cost for a period sufficient to meet the requirements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirer, Respondents shall provide Transitional Services sufficient to efficiently transfer the Divestiture Business and Divestiture Assets to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of period sufficient for Acquirer to operate the business",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "At the Dessert Wine Acquirer's option, Gallo must produce and supply Dessert Wine Products until the Acquirer begins Commercial Production.",
+   "category": "affirmative_act",
+   "who": "Respondent Gallo",
+   "quote": "At the option of the Acquirer of the Dessert Wine Assets, Respondent Gallo shall, on terms and conditions and at the price set forth in the relevant Divestiture Agreement, produce and supply Dessert Wine Products,",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Acquirer begins Commercial Production of the Dessert Wine Products",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "At the Concentrate Acquirer's option, CBI must produce and supply Concentrate Products until Commercial Production begins and the Acquirer independently produces 100% of products sold for six months.",
+   "category": "affirmative_act",
+   "who": "Respondent CBI",
+   "quote": "At the option of the Acquirer of the Concentrate Assets, Respondent CBI shall, on terms and conditions and at the price set forth in the relevant Divestiture Agreement, produce and supply Concentrate Products,",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commercial Production begins and Acquirer independently produces 100% of products for six months",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Until 90 days after CBI stops supplying concentrate, CBI and Gallo must not induce customers to reduce grape concentrate purchases from the Concentrate Acquirer, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents CBI and Gallo",
+   "quote": "Respondent CBI shall take no action to, directly or indirectly, induce any person to discontinue or reduce grape concentrate purchases from the Acquirer of the Concentrate Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Respondent CBI ceases to supply products under Paragraph IV.D"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F-G",
+   "summary": "Allow Acquirers to terminate Transitional Services without cost, and do not stop services or supply because of an Acquirer breach.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow each Acquirer to terminate, in whole or part, any agreement to provide Transitional Services at any time upon commercially reasonable notice and without cost or penalty.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Services and supply",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Until each Divestiture Business is transferred, operate and maintain it in the ordinary course, preserve its viability and relationships, and provide working capital.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "until Respondents fully transfer a Divestiture Business and related Divestiture Assets to an Acquirer, Respondents shall, subject to their obligations under the Order to Maintain Assets, ensure",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "full transfer of each Divestiture Business to an Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(1)-(7)",
+   "summary": "Until the Employee Hiring Period ends, cooperate with the Acquirer to evaluate and hire Divestiture Business Employees, remove impediments, continue compensation and not interfere.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until termination of the Employee Hiring Period for an Acquirer, Respondents shall: 1. Cooperate with and assist the Acquirer to evaluate independently and offer employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "termination of the Employee Hiring Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(2)",
+   "summary": "Within 10 days of an Acquirer's request, provide a list of Divestiture Business Employees with Employee Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide to the Acquirer a list of all relevant Divestiture Business Employees,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "termination of the Employee Hiring Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(3)",
+   "summary": "Within 10 days of an Acquirer's request, give the Acquirer an opportunity to meet privately with Divestiture Business Employees and make offers.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide the Acquirer an opportunity to meet, outside the presence or hearing of any employee or agent of any Respondent,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "termination of the Employee Hiring Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(8)",
+   "summary": "During the Employee Hiring Period, do not solicit Divestiture Business Employees to reject an Acquirer's offer or leave the Acquirer, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not directly or indirectly, solicit or otherwise attempt to induce a Divestiture Business Employee to reject a written offer of employment from an Acquirer,",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "termination of the Employee Hiring Period",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Do not disclose or use Confidential Information solely related to the Divestiture Businesses except as permitted, and enforce confidentiality controls.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (i) disclose (including to Respondents’ employees) or (ii) use for any reason or purpose, any Confidential Information solely related to one or more Divestiture Businesses",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Until 4 years after entry of the Order, CBI must not terminate the Sparkling Wine Business and must maintain its viability.",
+   "category": "affirmative_act",
+   "who": "Respondent CBI",
+   "quote": "Until 4 years after the entry of this Order, Respondent CBI shall not terminate the operations of the Sparkling Wine Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 4,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'entry of this Order'; the text prints no entry date."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondents must not use Concentrate Divestiture or Excluded Assets, or the Mission Bell Facility, to produce grape concentrate, except as the Order or Divestiture Agreement requires.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, except as required to comply with this Order or the Divestiture Agreement with the Acquirer of the Concentrate Business:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "CBI must not sell, transfer or lease the Mission Bell Facility or Assets to Gallo without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent CBI",
+   "quote": "Respondent CBI shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, without the prior approval of the Commission, sell, transfer, convey or lease to",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Gallo must not acquire or lease the Mission Bell Facility or Assets without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondent Gallo",
+   "quote": "Respondent Gallo shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, without the prior approval of the Commission, acquire or lease the Mission Bell Facility,",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.E",
+   "summary": "Within 2 days after the Concentrate Business Divestiture Date, Gallo must create and maintain the MegaNatural.com website as specified.",
+   "category": "affirmative_act",
+   "who": "Respondent Gallo",
+   "quote": "No later than 2 days after the Divestiture Date for the Concentrate Business, Respondent Gallo shall create and maintain a website with the URL MegaNatural.com.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "days",
+    "event": "Divestiture Date for the Concentrate Business"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.F",
+   "summary": "Gallo must not use or retain information about third parties who select the Color Concentrates button on MegaNatural.com.",
+   "category": "prohibition",
+   "who": "Respondent Gallo",
+   "quote": "Gallo shall not use or retain information regarding any third party who selects the Color Concentrates button on the MegaNatural.com website.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.G",
+   "summary": "Until the earlier of 5 years after issuance or 2 years after CBI ceases concentrate supply, Gallo must not link polyphenolics sites to competing sites or use certain MegaNatural domain names.",
+   "category": "prohibition",
+   "who": "Respondent Gallo",
+   "quote": "Starting on the Divestiture Date for the Concentrate Business until the earlier of 5 years after issuance of this Order or 2 years after Respondent CBI ceases to supply products",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "issuance of this Order (or 2 years after CBI ceases supply, if earlier)"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Duration is the earlier of 5 years after issuance or 2 years after CBI ceases supply under IV.D; only one clock can be recorded."
+  },
+  {
+   "clause": "VIII.H",
+   "summary": "Gallo must not interfere with Vie-Del's use of 'MegaNatural' through exclusive arrangements on advertising words, links or domain names.",
+   "category": "prohibition",
+   "who": "Respondent Gallo",
+   "quote": "Respondent Gallo shall not interfere with Vie-Del’s ability to use “MegaNatural,” or any other derivation or variant thereof,",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "No later than one day after the Order to Maintain Assets issues, Respondents must confer on the Monitor the rights and powers needed to monitor compliance.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than one day after the Commission issues the Order to Maintain Assets, Respondents shall: 1. Confer on the Monitor all rights, power, and authorities",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "Commission issues the Order to Maintain Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D-G",
+   "summary": "Provide the Monitor full access to information and facilities, cooperate, indemnify the Monitor, and do not require disclosure of the Monitor's communications with the Commission.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall (i) provide the Monitor full and complete access to all information and facilities, and, as necessary, make such arrangements with third parties,",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Monitor's service ends (30 days after Divestiture Agreement services expire, or as the Commission determines)",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.H(2)",
+   "summary": "Within 5 days after the Commission appoints a substitute Monitor, enter into an agreement with the substitute Monitor.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 5 days after the Commission appoints a substitute Monitor, Respondents shall enter into an agreement with the substitute Monitor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission appoints a substitute Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "If the Commission or Attorney General sues under Section 5(l), Respondents must consent to appointment of a Divestiture Trustee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action to divest the relevant assets in accordance with the terms of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement transferring needed rights and powers.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement that, subject to the prior approval of the Commission,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A(1)",
+   "summary": "Notify Commission staff of the Acquisition Date and each Divestiture Date within 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and each Divestiture Date no later than 5 days after the occurrence of each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date or each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A(2)",
+   "summary": "Submit each Divestiture Agreement to the Commission within 30 days after the relevant Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit each Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the relevant Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "relevant Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(a)",
+   "summary": "File verified interim compliance reports 30 days after issuance and every 30 days until Paragraphs II, IV, V and VI are complied with, then every 90 days until VIII.A is complied with.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "Interim compliance reports 30 days after this Order is issued, every 30 days thereafter until Respondents have fully complied with the provisions of Paragraphs II, IV, V and VI of this Order,",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Reporting moves to every 90 days after full compliance with II, IV, V and VI until VIII.A is complied with."
+  },
+  {
+   "clause": "XI.B(1)(b)",
+   "summary": "File verified annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "Annual compliance reports one year after the date this Order is issued and annually thereafter for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(c)",
+   "summary": "File additional compliance reports when the Commission or its staff request them.",
+   "category": "reporting",
+   "who": "Each Respondent",
+   "quote": "Additional compliance reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(3)",
+   "summary": "Retain all material written communications with parties named in compliance reports and non-privileged internal compliance memoranda, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents shall retain all material written communications with each party identified in its compliance report and all non-privileged internal memoranda,",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Each Respondent must notify the Commission at least 30 days before dissolution, acquisition, merger, or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Each Respondent",
+   "quote": "each Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the proposed change"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives access to facilities and records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days’ notice to the relevant Respondent, made to its principal place of business as identified in this",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text has blank 'ISSUED:' line and blank 'Docket No. C-' so no issuance date or docket printed; is_proposed_or_unsigned set true on that basis although the catalog lists it as entered (file name says final). Appendices (divestiture agreements) are non-public and not in text. Order to Maintain Assets not included in this document."
+ }
+}

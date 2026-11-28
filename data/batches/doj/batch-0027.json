@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0027",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Westinghouse Air Brake Technologies Corp., Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:16-cv-02147"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2016-26781",
+   "order_id": "doj-2016-26781",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2016/11/07/2016-26781/united-states-v-westinghouse-air-brake-technologies-corp-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2016-26781.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "ac862b64a2f709c500b59c463e26f48ec3061a3f397d7247fa89add6fa9b7c97",
+   "slug": "westinghouse-air-brake-technologies-2016",
+   "status": "proposed",
+   "text_length": 107668,
+   "text_path": "data/text/doj/2016-26781.txt",
+   "timeline_date": "2016-11-07",
+   "title": "United States v. Westinghouse Air Brake Technologies Corp., Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Nexstar Broadcasting Group Inc., et al.",
+   "civil_action_numbers": [
+    "1:16-cv-01772 (JDB)"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2016-22086",
+   "order_id": "doj-2016-22086",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2016/09/14/2016-22086/united-states-v-nexstar-broadcasting-group-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2016-22086.json",
+   "parties_note": null,
+   "related": [
+    "2014-28585"
+   ],
+   "sha256": "41d9b0f5ca901d2f23fa39830fcf7d8a3ab3516347b36e4b917455b7e9dd3688",
+   "slug": "nexstar-broadcasting-2014",
+   "status": "proposed",
+   "text_length": 99618,
+   "text_path": "data/text/doj/2016-22086.txt",
+   "timeline_date": "2016-09-14",
+   "title": "United States v. Nexstar Broadcasting Group Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 207286
+}

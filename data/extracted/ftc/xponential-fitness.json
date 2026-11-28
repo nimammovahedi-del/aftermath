@@ -1,0 +1,444 @@
+{
+ "order_id": "ftc-xponential-fitness",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Xponential Fitness",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/XPO-StipOrder.pdf",
+ "source_sha256": "3bb8aaeb875a2c084334b7be7052b7f77f64e7f0334d85f92547fbb60399e08b",
+ "source_doc_id": "e321bdb26d-stipulation-as-to-entry-of-order-for-permanent-i",
+ "text_path": "data/text/ftc/xponential-fitness/e321bdb26d-stipulation-as-to-entry-of-order-for-permanent-i.txt",
+ "catalog_timeline_date": "2026-03-18",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "8:26-CV-00610"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2026-03-06",
+  "filed": "2026-03-18"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Xponential Fitness, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Xponential Fitness LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "XPOF Assetco, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AKT Franchise, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AKT Franchise SPV, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Cyclebar Franchising, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Cyclebar Franchising SPV, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PB Franchising, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PB Franchising SPV, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Yoga Six Franchise, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Yoga Six Franchise SPV, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Not to misrepresent, or help others misrepresent, material facts to franchisees or prospective franchisees, including officer details, litigation and bankruptcy history, time to open, and franchisee counts and contacts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication, any material fact, including:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset clause."
+  },
+  {
+   "clause": "II",
+   "summary": "Not to violate the Franchise Rule, including by failing to give each prospective franchisee a complete and accurate disclosure document.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from violating, or assisting others in violating, any provision of the Franchise Rule, including, but not limited to, failing to provide each prospective franchisee with a complete and accurate disclosure document",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset clause."
+  },
+  {
+   "clause": "III.B.1",
+   "summary": "Pay $5,000,000 to the Commission within 7 days of entry of the order, by electronic fund transfer (part of a $17,000,000 joint and several judgment).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission Five Million Dollars ($5,000,000) within 7 days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5000000,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $17,000,000 entered in III.A; paid in four installments; unpaid balance becomes due if a payment is missed (III.B.5)."
+  },
+  {
+   "clause": "III.B.2",
+   "summary": "Pay $4,000,000 to the Commission within 4 months of entry of the order, by electronic fund transfer (part of a $17,000,000 joint and several judgment).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission an additional Four Million Dollars ($4,000,000) within 4 months of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 4,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 4000000,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $17,000,000 entered in III.A; paid in four installments; unpaid balance becomes due if a payment is missed (III.B.5)."
+  },
+  {
+   "clause": "III.B.3",
+   "summary": "Pay $4,000,000 to the Commission within 8 months of entry of the order, by electronic fund transfer (part of a $17,000,000 joint and several judgment).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission an additional Four Million Dollars ($4,000,000) within 8 months of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 4000000,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $17,000,000 entered in III.A; paid in four installments; unpaid balance becomes due if a payment is missed (III.B.5)."
+  },
+  {
+   "clause": "III.B.4",
+   "summary": "Pay $4,000,000 to the Commission within 12 months of entry of the order, by electronic fund transfer (part of a $17,000,000 joint and several judgment).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission an additional Four Million Dollars ($4,000,000) within 12 months of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 4000000,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $17,000,000 entered in III.A; paid in four installments; unpaid balance becomes due if a payment is missed (III.B.5)."
+  },
+  {
+   "clause": "V",
+   "summary": "Provide, in the form the Commission prescribes and within 30 days of a written request, franchisee information needed to administer redress.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "redress, Defendants must provide it, in the form prescribed by the Commission, within 30 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Deliver a copy of the order to principals, officers, directors, managers, and relevant employees and agents, for 5 years; current personnel within 7 days of entry, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day delivery applies to current personnel; later personnel before they assume responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person who was given a copy.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant submits a sworn compliance report one year after entry, covering contacts, businesses, activities, and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in designated point of contact or in the structure of a Defendant or entity it controls.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the Defendant.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create certain records (accounting, personnel, complaints and refund requests, compliance, advertising, disclosure documents) for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Each Defendant",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document is the stipulation as filed (Doc. 3) with the proposed order text and Attachment A (16 CFR Part 436); no judge's signature or entry date is printed, so is_proposed_or_unsigned is true. Signing date is the defendants' March 6, 2026 signature date. Order is permanent with no sunset clause, so term is null. Judgment of $17,000,000 is paid in four installments; III.B.5 acceleration not recorded separately. Franchise-rule attachment skipped. Clause letters are partly lost in text, ids follow the order's structure."
+ }
+}

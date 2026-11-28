@@ -1,0 +1,90 @@
+{
+ "batch": "batch-0032",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 3,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Continental AG and Veyance Technologies, Inc.",
+   "civil_action_numbers": [
+    "1:14-cv-02087"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2014-29862",
+   "order_id": "doj-2014-29862",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2014/12/22/2014-29862/united-states-v-continental-ag-and-veyance-technologies-inc-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2014-29862.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "8b61c27e2c61eb43ede3f2722f29839b958a0e81ac399c799aacad29dd5718ea",
+   "slug": "continental-2014",
+   "status": "proposed",
+   "text_length": 109228,
+   "text_path": "data/text/doj/2014-29862.txt",
+   "timeline_date": "2014-12-22",
+   "title": "United States v. Continental AG and Veyance Technologies, Inc.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Nexstar Broadcasting Group, Inc., Mission Broadcasting, Inc., Communications Corporation of America and Silver Point Capital Fund, L.P.",
+   "civil_action_numbers": [
+    "1:14-cv-02007"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2014-28585",
+   "order_id": "doj-2014-28585",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2014/12/05/2014-28585/united-states-v-nexstar-broadcasting-group-inc-mission-broadcasting-inc-communications-corporation",
+   "out_path": "data/extracted/doj/2014-28585.json",
+   "parties_note": null,
+   "related": [
+    "2016-22086"
+   ],
+   "sha256": "c3f3696f2a256ccc48edf2fc85aa6327f5dca7660d0e2c001fd521b61e5eefa0",
+   "slug": "nexstar-broadcasting-2014",
+   "status": "proposed",
+   "text_length": 87233,
+   "text_path": "data/text/doj/2014-28585.txt",
+   "timeline_date": "2014-12-05",
+   "title": "United States v. Nexstar Broadcasting Group, Inc., Mission Broadcasting, Inc., Communications Corporation of America and Silver Point Capital Fund, L.P.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Media General, Inc. and Lin Media LLC",
+   "civil_action_numbers": [
+    "1:14-cv-01823",
+    "14-50"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2014-26886",
+   "order_id": "doj-2014-26886",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2014/11/13/2014-26886/united-states-v-media-general-inc-and-lin-media-llc-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2014-26886.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "dccade2303ec12b66a9ff92f5b9cb1c29bf7a1b03a49cefbad19abb93cb8dd30",
+   "slug": "media-general-2014",
+   "status": "proposed",
+   "text_length": 93914,
+   "text_path": "data/text/doj/2014-26886.txt",
+   "timeline_date": "2014-11-13",
+   "title": "United States v. Media General, Inc. and Lin Media LLC; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 290375
+}

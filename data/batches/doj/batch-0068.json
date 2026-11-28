@@ -1,0 +1,38 @@
+{
+ "batch": "batch-0068",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 1,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States v. Sinclair Broadcast Group, Inc., et al.",
+   "civil_action_numbers": [
+    "1:18-cv-2609"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2018-26201",
+   "order_id": "doj-2018-26201",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2018/12/06/2018-26201/united-states-v-sinclair-broadcast-group-inc-et-al-proposed-final-judgments-and-competitive-impact",
+   "out_path": "data/extracted/doj/2018-26201.json",
+   "parties_note": null,
+   "related": [
+    "2019-00555",
+    "2019-17987"
+   ],
+   "sha256": "69b4bf4909e86ad890d71d74ff32134f0b7938fc950a1cdb96e1abb5c3533a13",
+   "slug": "sinclair-broadcast-2018",
+   "status": "proposed",
+   "text_length": 281478,
+   "text_path": "data/text/doj/2018-26201.txt",
+   "timeline_date": "2018-12-06",
+   "title": "United States v. Sinclair Broadcast Group, Inc., et al.; Proposed Final Judgments and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 281478
+}

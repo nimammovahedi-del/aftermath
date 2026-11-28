@@ -1,0 +1,352 @@
+{
+ "order_id": "ftc-132-3225-132-3224-132-3223-x140034-mdk-media-inc--thompson",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "MDK Media, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/242_thompson_stip_0.pdf",
+ "source_sha256": "858d6fccf9b5ea96b0d3205a3679a1d169e0440f302ab034dbc9f073c13834a0",
+ "source_doc_id": "6c8bded956-stipulation-for-order-for-permanent-injunction-a",
+ "text_path": "data/text/ftc/132-3225-132-3224-132-3223-x140034-mdk-media-inc/6c8bded956-stipulation-for-order-for-permanent-injunction-a.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:14-cv-05099-JFW-MRWx"
+ ],
+ "catalog_timeline_date": "2023-11-15",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-11-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Fraser Robert Thompson",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ocean Tactics, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendants are permanently barred from billing, submitting for billing, or helping others bill, charges to any telephone bill.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants are permanently\nrestrained and enjoined from billing, submitting for billing, or assisting or\nfacilitating the billing or submitting for billing, charges to any telephone bill",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendants and those in active concert are permanently barred from making false or misleading representations about any product or service, including cost, performance or consumers' obligation to pay.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from making, or assisting others in making,\nexpressly or by implication, any false or misleading representation",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Settling Defendants and those in active concert are permanently barred from causing a consumer to be billed without first obtaining the consumer's express informed consent and keeping a record of it.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from causing any consumer to be billed for\nany product or service without having previously obtained the consumer’s express\ninformed consent, and having created and maintained a record of such consent.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Settling Defendants and those in active concert are permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with charges on mobile phone bills.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including\nthe name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Exception for disclosure requested by a government agency or required by law, regulation or court order."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Settling Defendants must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "failing to destroy such customer information in all forms in their\npossession, custody, or control within 30 days after receipt of written direction to\ndo so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Settling Defendants must cooperate fully with the Commission, give truthful and complete information, and appear for interviews, hearings and other proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate\nwith representatives of the Commission in this case and in any investigation or\nlitigation related to or associated with the transactions or the occurrences that are\nthe subject of the First Amended Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Settling Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must\nsubmit to the Commission an acknowledgment of receipt of this Order sworn\nunder penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 3 years after entry, the Individual and Corporate Settling Defendants must deliver a copy of the Order to principals, officers, managers and relevant personnel within 7 days of entry for current personnel, and before new personnel assume their responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For 3 years after entry of this Order, each Individual Settling\nDefendant for any business involved with placing charges on phone bills that such\nDefendant, individually or collectively with any other Defendants, is the majority\nowner or controls directly or indirectly, and each Corporate Settling Defendant,\nmust deliver a copy of this Order to",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery within 7 days of entry applies to current personnel; for all others, before they assume their responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Settling Defendants must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom they delivered a copy.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "that Settling Defendant must obtain, within 30 days,\na signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Settling Defendant must submit a sworn compliance report covering contact points, businesses, a description of compliance with each Section, and copies of acknowledgments; the Individual Settling Defendant must add personal and business details.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, each Settling Defendant must\nsubmit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 3 years after entry, each Settling Defendant must submit a sworn compliance notice within 14 days of any change in contact point or in the structure of an affiliated entity; the Individual Settling Defendant must also report changes in name, residence, title or role.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For 3 years after entry of this Order, each Settling Defendant must\nsubmit a compliance notice, sworn under penalty of perjury, within 14 days of any\nchange in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure of an entity"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Settling Defendant must notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against that Defendant.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the\nfiling of any bankruptcy petition, insolvency proceeding, or similar proceeding by\nor against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 3 years after entry, Settling Defendants must create, and retain each record for 2 years, accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must create certain\nrecords for 3 years after entry of the Order, and retain each such record for 2 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission, each Settling Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Commission, each Settling Defendant must:  submit additional compliance\nreports or other requested information, which must be sworn under penalty of\nperjury; appear for depositions; and produce documents for inspection and\ncopying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Settling Defendants must permit Commission representatives to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendant must\npermit representatives of the Commission to interview any employee or other\nperson affiliated with any Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "This document is the parties' Stipulation for entry of an order (page header Filed 11/15/23), which sets out the full order terms the Settling Defendants agree to; the separate entered order and any monetary judgment are not in this text, and the text shows no judge's signature, so is_proposed_or_unsigned is true. Covers only the Settling Defendants named here: Fraser Robert Thompson and Ocean Tactics, LLC; other defendants in FTC v. MDK Media Inc. are not covered. Signature page is partly garbled OCR, so no signing date recorded. No sunset clause; injunctions are permanent; reporting 3 years, recordkeeping 3 years from entry."
+ }
+}

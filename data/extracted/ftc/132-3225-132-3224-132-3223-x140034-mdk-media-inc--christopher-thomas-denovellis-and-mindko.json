@@ -1,0 +1,406 @@
+{
+ "order_id": "ftc-132-3225-132-3224-132-3223-x140034-mdk-media-inc--christopher-thomas-denovellis-and-mindko",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "MDK Media, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/150506mdkmindkontrolorder.pdf",
+ "source_sha256": "477833e0de5896f7377f045877f67292fbf682dbb1ea49c7a948c50e00d20453",
+ "source_doc_id": "4f1cf85567-final-order-for-permanent-injunction-and-monetar",
+ "text_path": "data/text/ftc/132-3225-132-3224-132-3223-x140034-mdk-media-inc/4f1cf85567-final-order-for-permanent-injunction-and-monetar.txt",
+ "catalog_timeline_date": "2015-05-06",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:14-cv-05099-JFW (MRWx)"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2015-05-06",
+  "signing": null,
+  "filed": "2015-05-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Christopher Thomas DeNovellis",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Mindkontrol Industries LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from billing, or assisting in billing, charges to any telephone bill.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from billing, submitting for billing, or assisting or facilitating the billing or submitting for billing, charges to any telephone bill",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Barred from making false or misleading representations in connection with marketing or selling any product or service.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from making, or assisting others in making, expressly or by implication, any false or misleading representation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Barred from causing any consumer to be billed without prior express informed consent and a maintained record of that consent.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from causing any consumer to be billed for any product or service without having previously obtained the consumer\u2019s express informed consent",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Pay the stated sum to the Commission by electronic transfer; on payment the remainder of the judgment is suspended, subject to the accuracy of the financial statements.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants are ordered to pay to the Commission Forty-Five Thousand Dollars ($45,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 45000,
+   "judgment_usd": 572000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "IV.A enters the full judgment, recorded once here. Remainder suspended on payment (IV.B); suspension may be lifted on court finding of material misstatement or omission in financial representations (IV.D-E)."
+  },
+  {
+   "clause": "V.G",
+   "summary": "If full payment is not made when due, cooperate in collection, provide tax returns and new financial disclosure forms within 10 business days of a request.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "If any Settling Defendant fails to pay fully the amount due at the time specified, Settling Defendants must cooperate fully with the Commission and their representatives in all attempts to collect the judgment.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receiving a request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on failure to pay."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Provide customer information needed for consumer redress, in the form the Commission prescribes, within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry in connection with charges on mobile phone bills.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Destroy such customer information within 30 days after written direction from the Commission, except where a government agency or law requires retention or disclosure.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Cooperate fully with the Commission in related investigations and litigation, give truthful information and testimony, and appear when reasonably requested.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with representatives of the Commission in this case and in any investigation or litigation related to or associated with the transactions or the occurrences",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Settling Defendant submits a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 3 years, deliver a copy of the Order to principals, officers, directors, managers, and relevant employees; current personnel within 7 days of entry, others before they assume responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members; (2) all employees, agents, and representatives who participate in the placement of charges on phone bills",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline applies to current personnel; for others delivery is before they assume their responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom the Order was delivered.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "that Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact details, business descriptions and a description of compliance with each Section.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 3 years, submit a sworn compliance notice within 14 days of any change in points of contact or corporate structure (and, for the individual, name, residence or business role).",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For 3 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the reported information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "For 3 years, notify the Commission within 14 days of filing of any bankruptcy or insolvency proceeding by or against a Defendant.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Create specified business records for 3 years after entry and retain each for 2 years: accounting, personnel, complaints and refunds, compliance, advertisements.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "must create certain records for 3 years after entry of the Order, and retain each such record for 2 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, submit further sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Settling Defendant must:  submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final order binds only Settling Defendants Christopher Thomas DeNovellis and Mindkontrol Industries LLC; the case against other defendants (MDK Media Inc. et al.) is not covered. Judgment of $572,000 partly suspended after payment of $45,000. No sunset clause. Entry date from judge's printed 'Dated: May 6, 2015'."
+ }
+}

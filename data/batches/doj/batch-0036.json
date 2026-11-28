@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0036",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Cinemark Holdings, Inc., et al.",
+   "civil_action_numbers": [
+    "1:13-cv-727",
+    "1:13-cv-00727"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2013-12762",
+   "order_id": "doj-2013-12762",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2013/05/30/2013-12762/united-states-et-al-v-cinemark-holdings-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2013-12762.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "0ebf7df6c81e3453ae80d0c0ac3073809cbb4397eb3113d9344d6efc511f6f66",
+   "slug": "cinemark-2013",
+   "status": "proposed",
+   "text_length": 107828,
+   "text_path": "data/text/doj/2013-12762.txt",
+   "timeline_date": "2013-05-30",
+   "title": "United States, et al. v. Cinemark Holdings, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Anheuser-Busch InBev SA/NV, Grupo Modelo S.A.B de C.V.",
+   "civil_action_numbers": [
+    "1:13-CV-00127",
+    "13-127 (RWR)"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2013-11832",
+   "order_id": "doj-2013-11832",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2013/05/22/2013-11832/united-states-v-anheuser-busch-inbev-sanv-grupo-modelo-sab-de-cv-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2013-11832.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "df7a8b85aee67b25652a12825f3b66f2333bc799453b837bf5a5c6ff5efa0397",
+   "slug": "anheuser-busch-inbev-2013",
+   "status": "proposed",
+   "text_length": 166212,
+   "text_path": "data/text/doj/2013-11832.txt",
+   "timeline_date": "2013-05-22",
+   "title": "United States v. Anheuser-Busch InBev SA/NV, Grupo Modelo S.A.B de C.V.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 274040
+}

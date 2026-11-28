@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Aftermath</h1>
+<p>A public ledger of what enforcement orders require. Each order is broken into its separate duties, each duty quotes the order's own words, and each due date is worked out from the order's text.</p>
+<p>It currently covers {{ counts.orders }} Federal Trade Commission orders ({{ counts.administrative }} administrative, {{ counts.federal_court }} federal court), with {{ counts.obligations }} duties.</p>
+<p><a href="/method/">How the data is made and what the statuses mean</a>.</p>
+<h2>Latest orders</h2>
+{% include "_order_table.html" with context %}
+<p><a href="/orders/">All orders</a> | <a href="/deadlines/">Recent and upcoming due dates</a> | <a href="/exports/v1/manifest.json">Data export</a></p>
+{% endblock %}

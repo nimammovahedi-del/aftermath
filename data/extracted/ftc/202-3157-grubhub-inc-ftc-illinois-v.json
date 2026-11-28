@@ -1,0 +1,609 @@
+{
+ "order_id": "ftc-202-3157-grubhub-inc-ftc-illinois-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Grubhub Inc., FTC and Illinois v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf",
+ "source_sha256": "989506f9d01fb397127b230b392afb6b8ffbc810c4351cb0f0f174e89f04a9af",
+ "source_doc_id": "a6e0fc4580-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/202-3157-grubhub-inc-ftc-illinois-v/a6e0fc4580-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-12-31",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Illinois",
+ "docket_numbers": [
+  "1:24-cv-12923"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-12-31",
+  "signing": "2024-12-31",
+  "filed": "2024-12-31"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "GRUBHUB INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GRUBHUB HOLDINGS INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Grubhub and those acting with it are permanently barred from misrepresenting delivery prices, fees, free or discounted delivery, subscription cancellation deadlines, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from: A. Misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Grubhub must clearly disclose, on any page referencing the cost to place a delivery order at a restaurant, the amount, percentage or range of any additional fee the consumer must incur, excluding government charges and optional tips.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to disclose, Clearly and Conspicuously, on any page on the Grubhub Platform that references, expressly or by implication, the specific cost to place a delivery order at a particular restaurant",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Whenever selections are displayed, Grubhub must clearly disclose all fees the consumer will incur, the nature and amount of each, and the total amount payable.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "all fees the consumer will incur based on those selections, including the nature or purpose of each fee, the amount of each fee, and the total amount a consumer must pay based on the selections;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Before obtaining billing information for a Negative Option Feature, Grubhub must clearly disclose all material terms immediately adjacent to the means of recording express informed consent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Obtaining Billing Information from a consumer for a good or service with a Negative Option Feature, without first disclosing Clearly and Conspicuously",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(1)",
+   "summary": "Grubhub must not Block a consumer account holding stored value without simultaneously notifying the consumer in writing, explaining the reason, effects and how to challenge, and providing a dispute mechanism with document upload and live-agent access.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Placing a Block on a consumer’s account, without simultaneously notifying the consumer, including by:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(2)",
+   "summary": "Within 48 hours of receiving a dispute or supporting materials about a Block, Grubhub must review them, document a written Final Report, and give it to the consumer through at least two means.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "within 48 hours of receiving a dispute and/or supporting materials under Subsection A(1)(iii):",
+   "deadline": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "days",
+    "event": "receiving a dispute or supporting materials about a Block (stated in the text as 48 hours)"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The text states 48 hours; the allowed clock units do not include hours, so the deadline is recorded as 2 days with the event; see quote."
+  },
+  {
+   "clause": "II.A(3)",
+   "summary": "If a review or Final Report finds a Block inappropriate, Grubhub must lift it within 12 hours, restore access and the full gift card balance, and notify the consumer through at least two means.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "lift the Block within 12 hours, fully restore the consumer’s access to the account and the full amount of any gift card balance",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The text sets a 12-hour period, which the allowed clock units cannot express, so no deadline is recorded; see quote."
+  },
+  {
+   "clause": "II.A(4)",
+   "summary": "Grubhub must promptly refund the total remaining gift card balance in the account where it has failed to comply with Subsections A(1) to A(3).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Failing to promptly refund to a consumer the total value of any gift card balance remaining in the consumer’s account",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "failure to comply with Subsections A(1)-A(3)"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Grubhub must not charge a consumer under a Negative Option Feature while the account is Blocked, or allow a gift card to be loaded onto a Blocked account.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Charging a consumer in connection with a Negative Option Feature while the consumer’s account is Blocked; or",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Grubhub is permanently barred from selling perishable goods or restaurant goods and services from unaffiliated vendors on its platform, and from misrepresenting any affiliation with unaffiliated vendors.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "any perishable good from any Unaffiliated Vendor; or",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Grubhub and those acting with it are permanently barred from misrepresenting Delivery Worker earnings, hourly rates, tips, expenses or other material facts about the opportunity to earn money.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "A. That Delivery Workers are likely to earn a set hourly rate;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Grubhub may make a Delivery Worker earnings representation only if the earnings are typical, backed by competent and reliable evidence, and a written explanation of a reproducible calculation method is available to the FTC and to any Delivery Worker on request.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from making any representation regarding Delivery Worker earnings, or assisting others in making any representation regarding Delivery Worker earnings",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Grubhub must provide a simple mechanism to cancel a Negative Option Feature and stop recurring charges that is at least as easy to find and use as the consent method and available through the same medium.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to provide a simple mechanism for the consumer to cancel to avoid being Charged, or Charged an increased amount, for a good or service",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Grubhub must give consumers charged under a Negative Option Feature a reminder at least annually identifying the service, charge frequency and amount, and how to cancel, by email, text message or similar.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "a reminder, at least annually, identifying the good or service, the frequency and amount of the Charge, and instructions on the ways to cancel",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Judgment of $140,000,000 is entered in favor of Plaintiffs against Grubhub Inc. and Grubhub Holdings Inc., jointly and severally, as monetary relief; all but the amount paid under VIII.B is suspended.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of One Hundred Forty Million Dollars ($140,000,000) is entered in favor of Plaintiffs against Defendants, jointly and severally, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 140000000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount payable now is stated in VIII.B and VIII.F."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Defendants must pay the Commission $24,800,000 by electronic fund transfer within 7 days of entry of the Order; the remainder of the judgment is then suspended.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission $24,800,000",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 24800000.0,
+   "judgment_usd": 140000000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D-E",
+   "summary": "The suspension of the judgment will be lifted as to any Defendant if, on motion, the Court finds a material misstatement or omission in the financial representations; the judgment then becomes immediately due, less payments, plus interest.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "The suspension of the judgment will be lifted as to any Defendant if, upon motion by the Commission or Plaintiff State of Illinois, the Court finds that any Defendant failed to",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 140000000.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Quote ends at a page break; the clause continues on the next page."
+  },
+  {
+   "clause": "VIII.F",
+   "summary": "Within 7 days of entry, Defendants must pay $200,000 by wire transfer to the State of Illinois as a voluntary contribution to the Attorney General Court Ordered and Voluntary Compliance Payment Projects Fund.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Within 7 days of entry of this Order, Defendants shall pay Two Hundred Thousand Dollars ($200,000) to the People of the State of Illinois",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "People of the State of Illinois",
+   "amount_usd": 200000.0,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Separate from the $140,000,000 judgment."
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants must provide customer, vendor or Delivery Worker information the Commission requests in writing for consumer redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 15 years, each Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 7 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 15 years after entry of this Order, each Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contacts, businesses, activities, earnings representations, negative option features, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 15 years, each Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or in its structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 15 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Defendants must create specified records for 15 years after entry (revenues, personnel, complaints and refund requests, compliance records, advertisements and substantiation of Delivery Worker earnings claims) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 15 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Within 14 days of a written request from the Commission or the State of Illinois, each Defendant must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff State of Illinois, each Defendant must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff State of Illinois"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "Defendants must permit Commission representatives to interview any affiliated employee or person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line dated 31 December 2024 ('SO ORDERED this 31st day of December, 2024'). Plaintiffs are the FTC and the People of the State of Illinois. No sunset clause: permanent injunction with 15-year acknowledgment, reporting and recordkeeping periods. The $140,000,000 judgment is partially suspended after payment of $24,800,000; a separate $200,000 voluntary payment goes to Illinois. Two deadlines are stated in hours (48 and 12), which the clock units do not allow; they are recorded as 2 days (48 hours) and left null (12 hours), so the quotes carry the real period. The text of the financial-representations list is truncated to one item (VIII.C.1) in the source."
+ }
+}

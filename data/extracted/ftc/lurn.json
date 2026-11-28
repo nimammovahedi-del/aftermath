@@ -1,0 +1,384 @@
+{
+ "order_id": "ftc-lurn",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lurn",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/LurnandSingalProposedOrder.pdf",
+ "source_sha256": "2a9a55ea28d8c7618fab27a99d9bad69f538630c079663c7a0e663217a1af926",
+ "source_doc_id": "0dfd907ea8-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/lurn/0dfd907ea8-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-09-27",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "8:23-cv-02622-AAQ"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-09-27"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "LURN, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ANIK SINGAL",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "May not make Earnings Claims unless non-misleading, with a reasonable basis and written substantiation, typical results disclosed where specific performers are cited, and earnings lawfully achieved.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "are permanently restrained and enjoined from making any Earnings Claims or assisting others in making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "May not misrepresent the description, past performance, testimonials, earnings, risk, credentials, experience or time required, scarcity, refund terms, or other material facts about goods or services.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In telemarketing, may not misrepresent earnings, Investment Opportunities or product characteristics, make false statements to induce payment, or violate the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "are permanently restrained and enjoined from: A. Misrepresenting earnings potential or profitability;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans the lead-in and first item; list items are line-separated in the source."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Pay the Commission $2,500,000 within 7 days of entry; the remainder of the $14,077,121 judgment is suspended upon payment, subject to the accuracy of financial attestations.",
+   "category": "payment",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "$2,500,000.00, which, as they stipulate, their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 2500000.0,
+   "judgment_usd": 14077121.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment is joint and several; suspension may be lifted on the Commission's motion if the financial statements were materially inaccurate."
+  },
+  {
+   "clause": "VI",
+   "summary": "Provide sufficient customer information to administer redress; give requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "requests in writing any information related to redress, Corporate Defendant and Defendant Singal must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, email the Attachment A notice to all purchasers of Lurn goods or services between May 1, 2019 and entry.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "within 7 days of entry of this Order, Corporate Defendant and Defendant Singal shall email notice in the form shown in Attachment A to all persons who purchased goods or services",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 15 days of entry, mail the Attachment A notice by first-class mail to recipients whose email delivery failed.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Within 15 days of entry of this Order, Corporate Defendant and Defendant Singal shall mail the form shown in",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Fully cooperate with the Commission, provide truthful and complete information, and appear for interviews, discovery and proceedings on 5 days written notice, without subpoena.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Each submits a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "within 7 days of entry of this Order, must each submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, deliver the order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days of entry, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Operative sentence is split across a page break; quote taken from the page 15 portion."
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, each submits a sworn compliance report covering contact points, businesses, activities, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "One year after entry of this Order, Corporate Defendant and Defendant Singal must each submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 10 years, each submits a sworn compliance notice within 14 days of any change in contact points or entity structure affecting compliance (plus personal changes for Singal).",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must each submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change reportable under Section X.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the Defendant.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "For 10 years after entry, create and retain for 5 years accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must create certain records for ten years after entry of the Order and retain each such record for 5",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends mid-sentence at a line break in the source."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents; Commission may use discovery tools.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Corporate Defendant and Defendant Singal must: submit additional compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (Doc 9-1 filed 09/27/23); judge's signature and date blank, so unsigned. Binds only Lurn, Inc. and Anik Singal; co-defendants Tyrone Cohen and David Kettner have separate orders. No sunset clause; term null. Attachment B (TSR) is not in the text; Attachment A notice form not extracted as separate duty. Prohibitions have no stated duration."
+ }
+}

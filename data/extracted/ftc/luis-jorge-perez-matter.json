@@ -1,0 +1,62 @@
+{
+ "order_id": "ftc-luis-jorge-perez-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Luis Jorge Perez, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/609036_-_11.30.2023_order.pdf",
+ "source_sha256": "b1e597c27fb60464d6c803cada8195c2fa6aa3df220cc299cffc42d47a201aa8",
+ "source_doc_id": "a13c3911db-order",
+ "text_path": "data/text/ftc/luis-jorge-perez-matter/a13c3911db-order.txt",
+ "catalog_timeline_date": "2023-11-30",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9420"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2023-11-30",
+  "filed": "2023-11-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Luis Jorge Perez",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "ORDERED",
+   "summary": "Appellant must submit, by 10:00 a.m. on December 4, 2023, a statement of the arbitrator's facts he seeks to contest at an evidentiary hearing and why they are material.",
+   "category": "affirmative_act",
+   "who": "Appellant",
+   "quote": "it is hereby ORDERED that, no later than 10:00 a.m. on December 4, 2023, Appellant shall submit a statement of the facts found by the Arbitrator that Appellant seeks to contest",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-12-04"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Administrative Law Judge",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "One-time procedural order in an appeal of HISA sanctions; not an enforcement order with ongoing duties."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Procedural order of the Chief Administrative Law Judge in an appeal under the Horseracing Integrity and Safety Act, not a final entered enforcement order; one short duty, no sunset. Appellant recorded as respondent role."
+ }
+}

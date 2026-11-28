@@ -1,0 +1,80 @@
+{
+ "answer_key_count": 28,
+ "extracted_count": 26,
+ "matched": 25,
+ "missed": [
+  {
+   "clause": "II.A provisos",
+   "what": "Conditional duty: if the Commission so notifies (no DTAG majority within 180 days), Hertz may not acquire DTAG shares without prior approval of Acquirer, and must divest within 10 days of Effective Date; plus 5-business-day rescission and 6-month divestiture if an Acquirer is rejected; no seeking divestiture of Additional Assets to anyone but Adreca for 30 days",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.B",
+   "what": "Failure to comply with the Divestiture Agreements is a failure to comply with the Order (incorporation by reference)",
+   "severity": "minor"
+  },
+  {
+   "clause": "III.C",
+   "what": "Within 10 days after appointment of a substitute Monitor, execute an agreement conferring its powers; 10 days to oppose a proposed Monitor",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [
+  {
+   "clause": "V.B",
+   "why": "Binds FSNA/Macquarie (an acquirer), not the respondent Hertz; rule 2 excludes non-respondent duties. Reader included it while omitting V.A, which is inconsistent."
+  },
+  {
+   "clause": "V.C",
+   "why": "Same: duty of FSNA/Macquarie, not Hertz. Ambiguity noted: informative to readers but outside the guide's scope."
+  }
+ ],
+ "errors": [
+  {
+   "clause": "II.C",
+   "field": "deadline",
+   "problem": "Merges the 5-day notice to the Commission with the 6-month NYSE divestiture of DTAG shares; structured deadline shows only 6 months. Category 'divestiture' hides the notice.",
+   "should_be": "split: notice within 5 days (event: Withdrawal Date); divestiture within 6 months",
+   "severity": "minor"
+  },
+  {
+   "clause": "VI.B",
+   "field": "duration",
+   "problem": "Annual reports run for four years after the first report; duration is null though summary and notes say 'four more years'.",
+   "should_be": "duration 4 years from the first report (event/issuance) or note",
+   "severity": "minor"
+  },
+  {
+   "clause": "VI.A",
+   "field": "duration",
+   "problem": "Reports continue until Hertz has complied with II.A-II.K; duration null, no note of end condition in structured fields (summary has it).",
+   "should_be": "note the end event",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.D",
+   "field": "deadline",
+   "problem": "Single row merges four duties (no restrictions, airport approvals by Time of Divestiture, lease assignment, contract assignment at Acquirer's option); deadline 0 days event is a placeholder. Defensible merge.",
+   "should_be": "event anchor with notes (present)",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.M",
+   "field": "summary",
+   "problem": "Notice recipients unclear: 30 days notice goes to the Commission, 60 days notice after dispute resolution (recipient unstated); summary reads as notice to the Acquirer.",
+   "should_be": "say 30 days' prior notice to the Commission; 60 days' notice after dispute resolution",
+   "severity": "minor"
+  },
+  {
+   "clause": "duration",
+   "field": "duration",
+   "problem": "Respondent duties lack the order-term duration (ends July 10, 2023) used only in the IX term row; inconsistent with other orders.",
+   "should_be": "consistent policy",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "ISSUED July 10, 2013 printed; term fixed 2023-07-10 correct. Order is final and signed; Commissioner Wright not participating. Many clocks run from Effective Date (DTAG majority acquisition), Time of Divestiture or consent signing, all correctly marked as events; 'order becomes final' anchored to issuance, which is a guide-consistent choice. Confidential appendices redacted, so support payment amounts unavailable: amount_usd null is right. Section V acquirer duties were disclosed in notes. Deadlines checked: 15 days/Dec 12 2012, 60 days from signing, 6/9 months, 1 day, 10 days, 2 years, 18 months, 30 days, annual for 4 years all match text.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "101-0137-hertz-global-holdings-inc-matter"
+}

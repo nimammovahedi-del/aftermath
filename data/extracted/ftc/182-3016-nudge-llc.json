@@ -1,0 +1,383 @@
+{
+ "order_id": "ftc-182-3016-nudge-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Nudge, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/1823016-nudge-graziosi-permanent-injunction-order.pdf",
+ "source_sha256": "853bd169a2fa431f772e837d57a3473923fc268a0e06bcf7a350a44fd113ea26",
+ "source_doc_id": "48a258adb2-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/182-3016-nudge-llc/48a258adb2-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-05-22",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Utah",
+ "docket_numbers": [
+  "Case No. 2:19-cv-00867-DBB-DAO"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-04-24",
+  "signing": "2023-04-24",
+  "filed": "2023-04-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Dean R. Graziosi",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendant and those in active concert are permanently barred from misrepresenting income, program availability, use of financial information, material connections, endorsements, or other material facts when marketing any good or service.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from making or assisting others in making any misrepresentations, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendant is permanently barred from substantially assisting anyone he knows or should know is misrepresenting goods or services or engaged in deceptive, unfair or abusive practices under the FTC Act or TSR.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "permanently restrained and enjoined from providing substantial assistance or support to any individual or entity that they know, or should know, is engaged in:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III(1)",
+   "summary": "Judgment of $1,250,000 is entered in favor of the Commission against the Settling Defendant.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of One Million Two Hundred and Fifty Thousand Dollars ($1,250,000) is entered in favor of the Commission against the Settling Defendant as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 1250000,
+   "judgment_usd": 1250000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same sum as III(2); recorded once as the judgment, payment duty in III(2)."
+  },
+  {
+   "clause": "III(2)",
+   "summary": "Settling Defendant must pay $1,250,000 to the Commission within 7 days of entry, by electronic fund transfer, from funds held in escrow by his counsel.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1250000,
+   "judgment_usd": 1250000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "On written request from the Commission, Settling Defendant must provide redress-related customer information within 14 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, the Settling Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Settling Defendant must not disclose, use or benefit from customer information obtained before entry in connection with the Nudge Defendants' real estate training programs.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Settling Defendant must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Settling Defendant must fully cooperate with the Commission, provide truthful information and testimony, and appear for interviews, discovery, hearings and trials on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "The Settling Defendant must appear for interviews, discovery, hearings, trials, and any other proceedings that a Commission representative may reasonably request upon 5 days written notice,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(1)",
+   "summary": "Settling Defendant must submit a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "The Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(2)",
+   "summary": "For 5 years after entry, Settling Defendant must deliver a copy of the Order to principals, managers, relevant employees and agents of businesses he controls, and successor entities; current personnel within 7 days, others before they start.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(3)",
+   "summary": "Settling Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each recipient of the Order.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "that Settling Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor is delivery, not a defined term."
+  },
+  {
+   "clause": "VIII(1)",
+   "summary": "One year after entry, Settling Defendant must submit a sworn compliance report with contact details, business involvement, and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, the Settling Defendant must submit a compliance report, sworn under penalty of perjury and:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII(2)",
+   "summary": "For 10 years after entry, Settling Defendant must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name or residence, or business role.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 10 years after entry of this Order, the Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed items"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII(3)",
+   "summary": "Settling Defendant must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of its filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against the Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry, Settling Defendant must create specified records (accounting, personnel, complaints and refund requests, compliance) for businesses he controls and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "the Settling Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, Settling Defendant must submit additional compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, the Settling Defendant must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Settling Defendant must permit Commission representatives to interview any consenting employee or affiliated person.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "The Settling Defendant must permit representatives of the Commission to interview any employee or other person affiliated with the Settling Defendant",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Settling Defendant Dean R. Graziosi (caption: Dean R. Graziosi); other defendants not covered. Bullets in source are unlettered; clause ids numbered by position. No sunset clause (permanent injunction). Judge signed 'April 24, 2023'. TSR attachment text not present."
+ }
+}

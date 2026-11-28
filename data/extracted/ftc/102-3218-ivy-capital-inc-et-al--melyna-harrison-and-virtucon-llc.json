@@ -1,0 +1,258 @@
+{
+ "order_id": "ftc-102-3218-ivy-capital-inc-et-al--melyna-harrison-and-virtucon-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ivy Capital, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2013/01/130117ivycapitalorder-mharrison.pdf",
+ "source_sha256": "f9166f5120c6cb118f5ce302ff5ab34cdc9c79f14850a9c6c9e235fe89e4431e",
+ "source_doc_id": "fde3671afb-stipulated-final-judgment-and-order-for-monetary",
+ "text_path": "data/text/ftc/102-3218-ivy-capital-inc-et-al/fde3671afb-stipulated-final-judgment-and-order-for-monetary.txt",
+ "catalog_timeline_date": "2013-01-17",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "2:11-cv-00283-JCM-GWF"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2012-12-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Melyna Harrison",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Virtucon, LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The settling defendants must cooperate in good faith with the FTC and other agencies, appear for interviews and discovery on reasonable request, and give truthful testimony without a subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "the settling defendants shall, in connection with this action or any subsequent investigations related to, or associated with, the transactions or the occurrences that are the subject of the complaint, cooperate in good faith with the FTC",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II(1)",
+   "summary": "Judgment of $812,301.60 is entered against Mrs. Harrison; it is suspended once she completes the surrender and delivery steps in II.A, II.C and II.E.",
+   "category": "payment",
+   "who": "Relief Defendant Melyna Harrison",
+   "quote": "judgment is hereby entered in favor of the commission and against Mrs. Harrison in the amount of eight hundred twelve thousand, three hundred one dollars, and sixty cents",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 812301.6,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "The digit figure is garbled in the source; $812,301.60 is taken from the words (eight hundred twelve thousand, three hundred one dollars, and sixty cents) and matches the $926,141.40 reinstatement total (812,301.60 + 113,839.80). Suspension conditioned on II.A, II.C and II.E; Section III allows reinstatement (combined $926,141.40 less amounts turned over) if financial statements were materially inaccurate. Amount payable now not stated."
+  },
+  {
+   "clause": "II(2)",
+   "summary": "Judgment of $113,839.80 is entered against Virtucon, LLC; it is suspended once it completes the surrender and delivery steps in II.B, II.C and II.E.",
+   "category": "payment",
+   "who": "Relief Defendant Virtucon, LLC",
+   "quote": "Judgment is further entered in favor of the commission and against Virtucon [...] ($113,839.80); provided, however, that subject to the provisions of Section",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 113839.8,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Suspension conditioned on II.B, II.C and II.E; Section III allows reinstatement if financial statements were materially inaccurate. Amount payable now not stated."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Effective on entry, Mrs. Harrison surrenders to the FTC all control, title and interest in credit union and PayPal account funds and three listed vehicles.",
+   "category": "payment",
+   "who": "Relief Defendant Melyna Harrison",
+   "quote": "Effective upon the entry ofthis order, Mrs. Harrison shall surrender to the FTC all control, title, dominion, and interest in the following assets",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Effective on entry, Virtucon surrenders to the FTC all control, title and interest in funds held at Credit Union 1 including the account ending in 2308.",
+   "category": "payment",
+   "who": "Relief Defendant Virtucon, LLC",
+   "quote": "Effective upon the entry of this order, Virtucon shall surrender to the FTC all control, [...] dominion, and interest in all funds held by Credit Union 1",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Immediately on entry, the settling defendants must deliver the listed vehicles to the receiver, help the receiver sell them, and not encumber them.",
+   "category": "divestiture",
+   "who": "Settling Defendants",
+   "quote": "Immediately upon entry of this order, the settling defendants shall deliver possession [...] to the receiver of the assets",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "The settling defendants must furnish their taxpayer identifying number and social security number to the FTC unless already done.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "the settling defendants are hereby required, [...] unless they have done so already, to furnish to the commission their taxpayer [...] identifying number and social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.K",
+   "summary": "The settling defendants must not claim a tax deduction, refund or other favorable treatment for any payment made under the order.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "submit to [...] any federal or state tax authority any return, amended return, or other official [...] document that takes a deduction for, or seeks a tax refund or other favorable [...] treatment",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Each settling defendant must submit to the FTC a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Within seven (7) days of entry of this order, each settling defendant must submit to the commission an acknowledgment of receipt of this order sworn under penalty of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written FTC request, each settling defendant must submit additional sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "each settling defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents, for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is garbled at the 14-day lead-in ('ofreceipfofa Written request'); 14 days read from that line."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "The settling defendants must permit FTC representatives to interview any employee or other person affiliated with a settling defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "The settling defendants must permit representatives of the commission to interview any employee or other person affiliated with any settling defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated Final Judgment and Order for Monetary Relief; binds only the relief defendants Virtucon, LLC and Melyna Harrison (the 'settling defendants'). Document 373 'Filed 12/20/12' and 'December 20, 2012' stamped on the signature page, but the judge's DATED line is blank, so entry is left null and the filed date recorded. No injunction and no sunset clause. Receiver provisions (V-VI) are not respondent duties and are omitted. Clause ids 'II(1)' (Mrs. Harrison) and 'II(2)' (Virtucon) are the two separate judgments stated in the opening paragraphs of Section II."
+ }
+}

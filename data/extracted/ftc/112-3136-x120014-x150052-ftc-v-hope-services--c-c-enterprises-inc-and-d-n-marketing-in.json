@@ -1,0 +1,249 @@
+{
+ "order_id": "ftc-112-3136-x120014-x150052-ftc-v-hope-services--c-c-enterprises-inc-and-d-n-marketing-in",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "FTC v HOPE Services",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/lake_142_default_judgment_against_cce_and_dnm.pdf",
+ "source_sha256": "86751d03b5e7538b8e15c63006d4dcf895e789e36fb98c5dae593661e308b042",
+ "source_doc_id": "e3ff73d3b8-entry-of-default-judgment-and-final-order-for-pe",
+ "text_path": "data/text/ftc/112-3136-x120014-x150052-ftc-v-hope-services/e3ff73d3b8-entry-of-default-judgment-and-final-order-for-pe.txt",
+ "catalog_timeline_date": "2016-05-31",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "Case No. SACV 15-00585-CJC (JPRx)"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2016-05-31",
+  "signing": "2016-05-31",
+  "filed": "2016-05-31"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "C.C. Enterprises, Inc. (also d/b/a HOPE Services, Trust Payment Center, and Retention Divisions)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "D.N. Marketing, Inc. (also d/b/a HAMP Services and Trial Payment Processing)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Corporate Defendants are permanently barred from advertising, marketing, offering or selling any secured or unsecured debt relief product or service, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "Corporate Defendants are permanently restrained and\nenjoined from advertising, marketing, promoting, offering for sale, or selling, or\nassisting others in the advertising, marketing, promoting, offering for sale, or\nselling, of any secured or unsecured debt relief product or service.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "II",
+   "summary": "Corporate Defendants are permanently barred from advertising, marketing, offering or selling any credit-related financial product or service, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "sale, or selling, or assisting others in the advertising, marketing, promoting, offering for\nsale, or selling, of any credit-related financial product or service.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "III",
+   "summary": "Corporate Defendants are permanently barred from engaging or participating in telemarketing, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "engaging or participating in telemarketing, directly or\nthrough an intermediary",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "IV",
+   "summary": "In selling any product or service, Corporate Defendants and those in active concert must not misrepresent refund policies, affiliations, testimonials, legal representation, or other material facts.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "in connection with the advertising, marketing, promoting, offering for\nsale, or selling of any product, service, plan, or program, are permanently\nrestrained and enjoined from misrepresenting, or assisting others in\nmisrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Corporate Defendants must pay the Commission the $2,349,885.00 judgment by electronic fund transfer within seven days of entry; any holder of their frozen assets must also transfer them to the Commission within seven days.",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Corporate Defendants are ordered to pay the Commission the\njudgment amount in Subsection A within seven days of the entry of this Order by\nelectronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 2349885.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment (V.A) is entered jointly and severally with all other Defendants; the same sum is recorded once here. Frozen assets transferred by others are credited toward it per the text.",
+   "judgment_usd": 2349885.0
+  },
+  {
+   "clause": "V.C",
+   "summary": "Corporate Defendants must take all steps to assist transfer of frozen assets and sign any needed documents within three days of a Commission request.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "Corporate Defendant shall execute such documents within three days of a\nrequest from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "V.H",
+   "summary": "Corporate Defendants must submit their Taxpayer Identification Numbers to the Commission, which may use them to collect and report any delinquent amount.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "Taxpayer Identification Numbers (such as\nEmployer Identification Numbers), which Corporate Defendants must submit to\nthe Commission",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated.",
+   "judgment_usd": null
+  },
+  {
+   "clause": "V.J",
+   "summary": "Within 14 days of a written Commission request, Corporate Defendants must take steps (such as IRS Form 4506 or 8821) to have the tax authority give tax information directly to the Commission.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission, Corporate Defendants must take all necessary steps (such as filing a\ncompleted IRS Form 4506 or 8821)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Corporate Defendants and those in active concert are permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with mortgage assistance relief or debt relief.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including\nthe name, address, telephone number, email address, Social Security Number,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Corporate Defendants and those in active concert must destroy such customer information in all forms within 10 days after entry, except as requested by a government agency or required by law.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "failing to destroy such customer information in all forms in their\npossession, custody, or control within 10 days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 7 days of entry, each Corporate Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Each Corporate Defendant",
+   "quote": "each Corporate Defendant, within 7 days\nof entry of this Order, must submit to the Commission an acknowledgment of\nreceipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Corporate Defendants C.C. Enterprises, Inc. and D.N. Marketing, Inc. in FTC v. Denny Lake, et al. (individual and relief defendants not covered). This is a default judgment granted on the FTC's motion, not a stipulated order. Judge Carney's 'IT IS SO ORDERED, this 31st day of May, 2016' is printed. No sunset clause; injunctions are permanent. Retention of jurisdiction omitted. The order has no compliance-reporting or recordkeeping sections."
+ }
+}

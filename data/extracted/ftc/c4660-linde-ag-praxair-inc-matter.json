@@ -1,0 +1,867 @@
+{
+ "order_id": "ftc-c4660-linde-ag-praxair-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Linde AG and Praxair, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/c4660_decision_and_ordermodified_593725_public_redacted.pdf",
+ "source_sha256": "7ad319e81912f6b839accdf253de12b352ffecf0313add695028f06677b50e03",
+ "source_doc_id": "f81b26c2bd-modified-decision-and-order-redacted-public-vers",
+ "text_path": "data/text/ftc/c4660-linde-ag-praxair-inc-matter/f81b26c2bd-modified-decision-and-order-redacted-public-vers.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4660"
+ ],
+ "catalog_timeline_date": "2019-02-28",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2019-02-26",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2029-02-26",
+  "quote": "this Order shall terminate on February 26, 2029."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Linde AG",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "Klosterhofstrasse 1, 80331 Munich, Germany",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Praxair, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "10 Riverview Drive, Danbury, Connecticut 06810",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Linde PLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "The Priestley Centre, 10 Priestley Road, The Surrey Research Park, Guildford, Surrey GU2 7XY, United Kingdom",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Respondents must divest the Industrial Gases and Helium Assets, HyCO SMR Assets, HyCO Clear Lake Assets and HyCO La Porte Assets as going concerns, at no minimum price, to the named acquirers or other Commission-approved persons, no later than March 1, 2019.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than March 1, 2019, Respondents shall divest the:",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2019-03-01"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Named acquirers: Messer, Matheson, Celanese, Lyondell, or another Person the Commission approves."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Respondents must grant each acquirer a license under the relevant Engineering IP, no later than the date of the divestiture, sufficient to operate the divested business.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "grant a License to such Acquirer under the Engineering IP relating to the Industrial Gases Business sufficient to operate the business",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "date Respondents divest the relevant Gases Assets to an Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "II.B.1 to II.B.4 cover the industrial gases, HyCO SMR, HyCO Clear Lake/La Porte and Messer helium licenses with the same no-later-than-divestiture timing."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Where intellectual property relates to more than one HyCO business, Respondents must divest it to the HyCO SMR acquirer with a license to the other acquirer, or give both acquirers the rights needed to operate.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Respondents shall divest such Intellectual Property to the Acquirer of the HyCO SMR Assets subject to the grant of a License to the Acquirer of the HyCO Clear Lake Assets",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.E.1-2",
+   "summary": "At the acquirer's option, Respondents must provide transitional services for up to 24 months, supply RemainCo products for up to 36 months and purchase DivestCo products for up to 36 months after divestiture, on terms sufficient to run the business.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "provide assistance to the Acquirer as set forth below for up to the specified period of time after divestiture:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 36,
+    "unit": "months",
+    "event": "divestiture of the relevant Gases Assets"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Periods differ by assistance type: Transitional Services 24 months; Supply RemainCo Products 36 months; Purchase DivestCo Products 36 months."
+  },
+  {
+   "clause": "II.E.3",
+   "summary": "Respondents must not sell or provide Laser Gases produced at pre-merger Linde facilities to anyone in the United States other than the Laser Gases Acquirer, for up to 5 years.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not sell or provide Laser Gases produced at any facility owned or operated by Linde prior to the Merger Date to any Person in the United States",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "divestiture of the Laser Gases Assets"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Order text says 'during the period of such sales to the Laser Gases Acquirer, up to 5 years'; start of the 5 years is not stated."
+  },
+  {
+   "clause": "II.E.4",
+   "summary": "Respondents must deposit the funds set out in Non-Public Appendix E into a Commission-administered escrow account (Construction Fund) within 30 days of divesting the Laser Gases Assets.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date Respondents divest the Laser Gases Assets, deposit funds as set forth in Non-Public Appendix E into a Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date Respondents divest the Laser Gases Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Amount is in redacted Non-Public Appendix E; reimbursement of the acquirer is capped at $12 million."
+  },
+  {
+   "clause": "II.E.4(c)",
+   "summary": "If the Laser Gases Acquirer does not begin construction or renovation of a Laser Gases Plant within 12 months, Respondents must rescind the divestiture within 5 days of that failure and continue to operate the business.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Respondents shall rescind the divestiture of the Laser Gases Assets within 5 days of the failure to meet the 12 month deadline",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "failure of the Laser Gases Acquirer to begin construction or renovation within 12 months of the divestiture"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.E.5",
+   "summary": "Respondents must provide EP&C assistance to complete construction of industrial gas plants in Keyes, California; Claymont, Delaware; and Adel, Georgia.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Provide (i) EP&C Assistance to complete the construction of industrial gas plants located in Keyes, California; Claymont, Delaware; and Adel, Georgia",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Respondents must obtain all governmental authorizations and third-party consents needed to transfer the Gases Assets no later than the divestiture date, and otherwise assist the acquirer or substitute equivalent assets with Commission approval.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain all Governmental Authorizations and Consents from any Person that are necessary to transfer any of the Gases Assets",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "date the Gases Assets are divested"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "For 2 years after divestiture, Respondents must not solicit multi-product, multi-location or laser gases customers to leave or reduce purchases from an acquirer, or solicit active employees who accepted an acquirer's offer to terminate that employment.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 2 years after divestiture of any of the Gases Assets, Respondents shall not solicit or induce any:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "divestiture of any of the Gases Assets"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Respondents must submit to the Commission for prior approval the manner in which they will comply with paragraph II, in one or more agreements with acquirers.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall set forth and submit to the Commission for prior approval the manner in which they will comply with Paragraph II. of this Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondents must comply with all terms of any approved Divestiture Agreement, which is incorporated into the order; the order controls where they conflict.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall comply with all terms of any Divestiture Agreement, which shall be incorporated by reference into this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Respondents must not modify, replace or extend a Divestiture Agreement without prior Commission approval, except as Commission Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify, replace, or extend the terms of a Divestiture Agreement without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Respondents must cooperate and assist with an acquirer's due diligence investigation of the Gases Assets and Gases Business, including access to personnel, properties, contracts and documents.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall cooperate and assist with an Acquirer’s due diligence investigation of any of the Gases Assets and Gases Business",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "From the start of negotiations until 6 months after divestiture, Respondents must help an acquirer identify and hire active employees, not interfere with recruitment, provide retention incentives, and preserve retirement benefits.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall cooperate and assist the Acquirer to identify and hire any Active Employee whose responsibilities relate in any way to the Gases Assets to be divested",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "divestiture of the Gases Assets to that Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(1)",
+   "summary": "Respondents must give an acquirer all information on relevant active employees, including personnel records and private interviews, no later than 10 days after the acquirer's request.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the request of an Acquirer, Respondents shall provide all information of any relevant Active Employee",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request of an Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Respondents must not disclose or use any Confidential Information relating to the Gases Assets, Gases Business and post-divestiture business, except as the order, the hold separate order or a Divestiture Agreement permits or as law requires.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall (i) not disclose (including as to Respondents’ employees) and (ii) not use for any reason or purpose, any Confidential Information received or maintained by Respondents relating to the Gases Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B-C",
+   "summary": "Where disclosure is permitted, Respondents must limit it to those who need it and have signed confidentiality agreements, and must enforce paragraph V, including access and data controls and employee training.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Paragraph V. as to its employees or any other Person",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(1)",
+   "summary": "Respondents must enter into an agreement with the Monitor, subject to Commission approval, effective no later than one day after the Commission appoints the Monitor.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enter into an agreement with the Monitor, subject to the prior approval of the Commission, that (i) shall become effective no later than one (1) day after the date the Commission appoints the Monitor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days",
+    "event": "the date the Commission appoints the Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(2)",
+   "summary": "Respondents must give the Monitor full access to personnel, books, records and facilities, cooperate with the Monitor, and not interfere with the Monitor's duties.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall (i) ensure that the Monitor has full and complete access to all Respondents’ personnel, books, records, documents, and facilities relating to compliance with this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(3)-(4)",
+   "summary": "Respondents must bear the Monitor's costs and expenses, including advisors, and indemnify the Monitor against losses arising from the Monitor's duties, except for gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Monitor (i) shall serve at the expense of Respondents, without bond or other security [...] Respondent shall indemnify the Monitor and hold him harmless against any",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.F(2)",
+   "summary": "If the Commission appoints a substitute Monitor, Respondents must enter into an agreement with the substitute Monitor within 5 days of the appointment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall, no later than five (5) days after the Commission appoints a substitute Monitor, enter into an agreement with the substitute Monitor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "the Commission appoints a substitute Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "If the Commission or Attorney General brings an enforcement action, Respondents must consent to the appointment of a Divestiture Trustee in that action to divest the relevant assets under the order.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action to divest the relevant assets in accordance with the terms of this",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement, subject to Commission approval, giving the trustee the rights and powers needed to divest.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 10 days after appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.E(3)",
+   "summary": "Respondents must give a Divestiture Trustee full access to personnel, books, records and facilities, develop requested financial information, cooperate, and not interfere with the divestiture.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.E(4)",
+   "summary": "Where the trustee receives offers from more than one approved acquirer, Respondents must select the acquirer within 5 days of notice of the Commission's approval.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall select such entity within 5 days of receiving",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "receiving notification of the Commission's approval of more than one acquiring entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.E(5)-(6)",
+   "summary": "Respondents must bear the Divestiture Trustee's costs and expenses and indemnify the trustee against losses arising from its duties, except for gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "The Divestiture Trustee shall serve, without bond or other security, at the cost and expense of Respondents",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "If Messer acquires the Industrial Gases and Helium Assets, Messer Group must not reduce its shareholding in Messer to 50 percent or less, and CVC and Messer Group must not sell all their combined interest in Messer to a third party, without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Messer Group and CVC",
+   "quote": "Messer Group shall not sell or otherwise convey, directly or indirectly, any of its interest in Messer that would result in Messer Group having a shareholding of 50 percent or less without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Binds CVC and Messer Group, who are not named respondents; applies only if Messer acquires the assets."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "CVC and Messer Group must each submit a certification of compliance with paragraph VIII.A one year after the order is issued and annually thereafter, verified under 28 U.S.C. 1746.",
+   "category": "reporting",
+   "who": "CVC and Messer Group",
+   "quote": "CVC and Messer Group shall each submit a certification that it has complied with Paragraph VIII.A. of this Order one year after the date this Order is issued and annually thereafter on the anniversary of that date.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Binds CVC and Messer Group, who are not named respondents."
+  },
+  {
+   "clause": "IX.A(1)",
+   "summary": "Respondents must notify the Commission by email of the Merger Date no later than 5 days after it.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 5 days after the Merger Date, notify the Commission via email at bccompliance@ftc.gov of the Merger Date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Merger Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(2)",
+   "summary": "Respondents must notify the Commission of each divestiture closing date and submit the complete Divestiture Agreement within 10 days after the divestiture is completed.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the divestiture of any of the Gases Assets has been completed, (a) notify the Commission of the date such divestiture closed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completion of the divestiture of any of the Gases Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B(1)(a)",
+   "summary": "Respondents must submit verified interim compliance reports 30 days after issuance, every 30 days until the divestitures in II.A-B are complete, then every 90 days until II.E obligations are complete.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, every 30 days thereafter until Respondents have fully complied with the provisions of Paragraphs II.A.-B. of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Interval is 30 days, then 90 days after II.A-B are fully complied with."
+  },
+  {
+   "clause": "IX.B(1)(b)",
+   "summary": "Respondents must submit annual compliance reports one year after issuance and annually for the next nine years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued and annually thereafter for the next nine years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B(1)(c)",
+   "summary": "Respondents must submit additional compliance reports when the Commission or its staff request them.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B(2)-(3)",
+   "summary": "Each compliance report must contain enough information to let the Commission determine compliance independently, with a full description of measures taken and of divestiture contacts and negotiations.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each Compliance Report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondents are in compliance with the Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B(4)",
+   "summary": "Respondents must retain for 3 years copies of material written communications with divestiture counterparties and non-privileged internal memoranda about completing their obligations, and provide them to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents shall retain copies of all material written communications to and from such parties, as well as all non-privileged internal memoranda, reports, and recommendations concerning completing their obligations under this Order for a period of 3 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "retention period for each record, from creation"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Respondents must verify each compliance report under 28 U.S.C. 1746 by the CEO or an authorized officer, file an original and 2 copies with the Commission, and give a copy to the Monitor.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall verify each Compliance Report in the manner set forth in 28 U.S.C. § 1746 by the Chief Executive Officer or other officer or employee specifically authorized to perform this function.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Linde PLC must notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation, or other change that might affect compliance obligations.",
+   "category": "notice",
+   "who": "Linde PLC",
+   "quote": "Respondent Linde PLC shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the proposed change (notice due at least 30 days before)"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "On written request and 5 days' notice, a Respondent must permit Commission representatives to access facilities, inspect and copy records, and interview officers, directors or employees about compliance.",
+   "category": "cooperation",
+   "who": "Each Respondent",
+   "quote": "upon written request and 5 days’ notice to the relevant Respondent, made to its principal place of business as identified in this Order, registered office of its United States subsidiary, or its headquarters office, the notified Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The order terminates on February 26, 2029.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate on February 26, 2029.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2029-02-26"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Modified Decision and Order, redacted public version; Non-Public Appendices B, C and E are redacted. Large divestiture order: II.D (customer contract retention) and Commission/Monitor/Trustee powers (VI.C-E, VII.A, VII.C, VII.E other than listed) are not recorded as respondent duties. Paragraph VIII binds CVC and Messer Group, who are not named respondents. The text uses line-end hyphenation, so quotes were taken from stretches without hyphenated breaks. Interim report intervals and per-business divestiture parties summarized, not itemized."
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "order_id": "ftc-2123141-us-v-lithionics-battery-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "U.S. v. Lithionics Battery, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Proposed%20Stipulated%20Order%20for%20Permanent%20Injunction%20and%20Civil%20Penalty%20Judgement.pdf",
+ "source_sha256": "a642c71caa403838de624da83a297b867544af2be328546546c4f48c746d0ed6",
+ "source_doc_id": "b55e138563-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/2123141-us-v-lithionics-battery-llc/b55e138563-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida",
+ "docket_numbers": [
+  "8:22-cv-00868-KKM-AEP"
+ ],
+ "catalog_timeline_date": "2022-04-12",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-04-12"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "LITHIONICS BATTERY, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "STEVEN TARTAGLIA",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not represent that a good or service is Made in the United States unless final assembly and all significant processing occur in the U.S. and all or virtually all components are U.S.-made, or a clear and conspicuous qualification is placed adjacent to the claim, or the assembly-claim conditions are met.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from representing or assisting others in representing, expressly or by implication, that a good or service is Made in the United States unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants may not make any country-of-origin representation unless it is non-misleading, including that they possess and rely on a reasonable basis for it when made.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from making any representation, expressly or by implication, regarding the country of origin of any product or service unless the representation is non-misleading",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $105,319.56 is entered against the Individual Defendant and the Corporate Defendant, jointly and severally, as a civil penalty.",
+   "category": "payment",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "Judgment in the amount of $105,319.56 is entered in favor of Plaintiff against the Individual Defendant and the Corporate Defendant, jointly and severally, as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 105319.56,
+   "judgment_usd": 105319.56,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants must pay $105,319.56 to the Treasurer of the United States within 7 days of entry by electronic fund transfer.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, $105,319.56",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 105319.56,
+   "judgment_usd": 105319.56,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Defendants must take all necessary steps, such as filing IRS Form 4506 or 8821, so the IRS or another tax authority provides tax information directly.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendants must take all necessary steps (such as filing a completed IRS Form 4506 or 8821)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendants must identify all consumers who bought any Lithionics product between August 13, 2021 and August 30, 2021 (Affected Customers), including those identified later during a one-year eligibility period, to the extent contact information is in their possession.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must identify all consumers who purchased any Lithionics product between August 13, 2021 and August 30, 2021 (\u201cAffected Customers\u201d).",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "No separate deadline stated for identification; eligibility period runs for 1 year after entry."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Defendants must email the Attachment A notice to all Affected Customers within 30 days after entry, and to later-identified Affected Customers within 30 days of identification.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants must notify all Affected Customers within 30 days after the date the Order was entered, and any Affected Customers identified thereafter within 30 days of their identification.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": "Later-identified customers: 30 days from identification."
+  },
+  {
+   "clause": "V.D.1",
+   "summary": "Defendants must submit a sworn report summarizing compliance with the customer notification program within 60 days of entry and again at the conclusion of the program.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit a report within 60 days of entry of this Order and at the conclusion of the program summarizing its compliance to date.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D.2",
+   "summary": "If the Plaintiff or Commission requests information about the notification program, including underlying customer data, Defendants must submit it within 10 days of the request.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants must submit it within 10 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Plaintiff or Commission about the notification program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after entry, the Individual Defendant (for businesses he owns or controls) and the Corporate Defendant must deliver a copy of the Order to principals, officers, managers, relevant employees and agents, and successor entities; current personnel within 7 days.",
+   "category": "notice",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": "7 days applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Each Defendant",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities, how it complies with each Section, and acknowledgments; the Individual Defendant must add residence and business-interest details.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or in structure that may affect compliance; the Individual Defendant must also report changes of name, residence or business role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, the Corporate Defendant and the Individual Defendant (for businesses he owns or controls) must create, and retain for 5 years, accounting, personnel, complaint and refund, compliance, and Made in USA advertising records.",
+   "category": "recordkeeping",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Defendant must submit additional compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit Commission or Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission or Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed copy (filed 04/12/22 as Document 5-1): caption case number blank and \"SO ORDERED this day of , 202_\" blank; case number taken from page header. The data folder also holds a later document, \"order granting consent judgment\" (filed 05/04/22), which this extraction does not use. Order contains no sunset clause. Plaintiff is the United States acting for the FTC. Attachment A is a notice form, not a separate duty. Section IX.D (consumer reporting agencies) and sections stating Commission rights are not recorded as Defendant duties."
+ }
+}

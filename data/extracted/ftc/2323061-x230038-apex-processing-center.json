@@ -1,0 +1,422 @@
+{
+ "order_id": "ftc-2323061-x230038-apex-processing-center",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Apex Processing Center",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/x230038apexordermanzi.pdf",
+ "source_sha256": "1d5ab4e535be8e7498f0d378e5b982ade7b0bc9f53a02eb1333649d65dbdd47b",
+ "source_doc_id": "7f16f4ba35-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2323061-x230038-apex-processing-center/7f16f4ba35-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-04-16",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "8:23-CV-01495-SB-JDE"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-03-15",
+  "signing": "2024-03-15",
+  "filed": "2024-03-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Marco Manzi",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendant is permanently barred from advertising, marketing, offering or selling any secured or unsecured debt relief product or service, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, whether directly\nor indirectly, is permanently restrained and enjoined from:\nA. Advertising, marketing, promoting, offering for sale, or selling any\nSecured or Unsecured Debt Relief Product or Service",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendant is permanently barred from participating in telemarketing, including consulting, brokering, planning, investing or advising others about it, with a carve-out for licensed insurance sales regulated by a state.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "is permanently restrained and enjoined from participating in\nTelemarketing and including by consulting, brokering, planning, investing,\nor advising others regarding Telemarketing.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In selling any product or service, Settling Defendant and those acting with him must not misrepresent refund terms, affiliations, credit-improvement ability, savings or other material facts, or create remotely created payment orders.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from engaging in, or assisting\nothers engaged in, the following:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Settling Defendant must not make benefit, performance or efficacy claims for any product or service unless non-misleading and supported by competent and reliable evidence when made.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from making any representation or\nassisting others in making any misrepresentation, expressly or by\nimplication, about the benefits, performance, or efficacy of any product or\nservice",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Settling Defendant must not make false statements to obtain consumer financial information, or otherwise violate the Gramm-Leach-Bliley Act.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Making any false, fictitious, or fraudulent statement or representation to\nany Person to obtain or attempt to obtain information of a Consumer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "The Receiver continues as permanent receiver over the Receivership Entities and is directed to wind up the entities and liquidate all assets within 365 days after entry, with remaining assets turned over to the FTC.",
+   "category": "assessment",
+   "who": "Receiver",
+   "quote": "The Receiver is\ndirected to wind up the Receivership Entities and liquidate all assets within\n365 days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 365,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty of the court-appointed Receiver rather than the Settling Defendant; term may be extended by the Court for good cause."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Judgment of $7,403,445 is entered against Settling Defendant; it is satisfied in part by the transfer of Robinhood holdings, and the remainder is suspended subject to the accuracy of his sworn financial statements.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of SEVEN MILLION, FOUR HUNDRED\nTHREE THOUSAND, FOUR HUNDRED FORTY-FIVE Dollars\n($7,403,445) is entered in favor of the FTC against Settling Defendant",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Amount payable now is not stated; the unsuspended part is satisfied by liquidating and transferring holdings, and the remainder is suspended.",
+   "judgment_usd": 7403445
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Robinhood Markets, Inc. must liquidate and transfer all holdings in the name of Marco Manzi to the FTC within 10 days of receiving a copy of the Order.",
+   "category": "payment",
+   "who": "Robinhood Markets, Inc.",
+   "quote": "Robinhood Markets, Inc. shall, within 10 days of receipt of a copy\nof this Order, liquidate and transfer to the FTC or its designated\nagent all holdings in the name of Marco Manzi;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a copy of the Order by Robinhood Markets, Inc."
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "Binds a third party; value of the holdings is not stated. Same judgment as VII.A, not an additional sum.",
+   "judgment_usd": 7403445
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "On written request from the FTC, Settling Defendant must provide customer information related to redress, in the prescribed form, within 14 days.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "representative of the FTC requests in writing any information related to\nredress, Settling Defendant must provide it, in the form prescribed by the\nFTC, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Settling Defendant must not disclose, use or benefit from customer information obtained before entry in connection with debt relief marketing or sales, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including\nthe name, address, telephone number, email address, social security\nnumber, FSA ID",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Settling Defendant must destroy that customer information in all forms within 30 days after receiving written direction from the FTC.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their\npossession, custody, or control within 30 days after receipt of written\ndirection to do so from a representative of the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Settling Defendant must fully cooperate with the Commission in this case and related investigations, provide truthful and complete information, and appear for interviews, hearings and trials on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must provide\ntruthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Settling Defendant must submit a sworn acknowledgment of receipt of the Order to the FTC within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to\nthe FTC an acknowledgment of receipt of this Order sworn under penalty\nof perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 20 years after entry, the Settling Individual Defendant (for businesses he controls) and each Corporate Defendant must deliver a copy of the Order to principals, managers, relevant employees and agents; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Settling Individual Defendant and each Corporate Defendant",
+   "quote": "For 20 years after entry of this Order, Settling Individual Defendant for\nany business that Settling Defendant, individually or collectively with\nany other Defendants, is the majority owner or controls directly or\nindirectly, and each Corporate Defendant, must deliver a copy of this\nOrder to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Settling Defendant must obtain a signed and dated acknowledgment of receipt from each person who received a copy of the Order, within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a\nsigned and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each person."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, Settling Defendant must submit a sworn compliance report (contacts, businesses, activities, how he complies with each Section, acknowledgments, plus personal addresses and business involvement).",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 20 years after entry, Settling Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure, and report changes of name, residence or business role.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 20 years after entry of this Order, Settling Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any\nchange in the following:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Settling Defendant must notify the FTC of any bankruptcy or insolvency filing by or against him within 14 days of the filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must submit to the FTC notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or\nagainst Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For businesses he controls, Settling Defendant must create accounting, personnel, complaint, compliance and advertising records for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create\ncertain records for 20 years after entry of the Order, and retain each such\nrecord for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request from the FTC, Settling Defendant must submit additional sworn reports, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nFTC, Settling Defendant must:  submit additional compliance reports or\nother requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Settling Defendant must permit FTC representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must permit\nrepresentatives of the FTC to interview any employee or other Person\naffiliated with Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only the Settling Defendant, Marco Manzi (case FTC v. Intercontinental Solutions LLC, et al.; other defendants include Intercontinental Solutions LLC, Express Enrollment LLC, Robert Kissinger, Ivan Esquivel, not parties to this order). Signed \"Dated: March 15, 2024\" by Judge Blumenfeld. No sunset clause. Judgment partly suspended; amount payable now not stated. Receiver duty (VI) and Robinhood transfer (VII.B) bind non-parties as written."
+ }
+}

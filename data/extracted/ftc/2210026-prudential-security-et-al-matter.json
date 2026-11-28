@@ -1,0 +1,408 @@
+{
+ "order_id": "ftc-2210026-prudential-security-et-al-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Prudential Security, et al., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2210026prudentialsecurityproposedorder.pdf",
+ "source_sha256": "a8cded48b393b2130cf70113f661b08f533998192b5aee4cb1617264720665d7",
+ "source_doc_id": "a9c85c5f67-proposed-decision-and-order",
+ "text_path": "data/text/ftc/2210026-prudential-security-et-al-matter/a9c85c5f67-proposed-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-01-04",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "this Order shall terminate 20 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Prudential Security, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MI",
+   "address": "20600 Eureka Road, Suite 900 Taylor, MI 48180",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Prudential Command Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MI",
+   "address": "20600 Eureka Road, Suite 900 Taylor, MI 48180",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Greg Wier",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Matthew Keywell",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Cease entering into, maintaining or enforcing noncompete agreements with employees, or telling employees or employers that an employee is subject to one.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "shall cease and desist from entering or attempting to enter into, maintaining or attempting to maintain, enforcing or attempting to enforce, or threatening to enforce a Noncompete Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Deliver the Appendix A letter and a copy of the Order to each employee who had a noncompete agreement in the prior two years, by mail or email with read-receipt.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 60 days from the date this Order is issued, either directly or through a third party, deliver to each Employee who is or was party to a Noncompete Agreement",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Post a clear and conspicuous notice that employment is not subject to a noncompete in documentation given to new employees on hire.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, and for a period of 10 years from the date this Order is issued, post a clear and conspicuous notice",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Void and nullify existing noncompete agreements, notify Commission staff in writing once done, and not require repayment or penalize employees.",
+   "category": "affirmative_act",
+   "who": "Each Respondent",
+   "quote": "take all steps necessary to void and nullify all of its existing Noncompete Agreements and notify Commission staff in writing that all existing Noncompete Agreements are voided and nullified",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Provide a copy of the Order and Complaint to directors, officers and employees with hiring and recruitment responsibility.",
+   "category": "affirmative_act",
+   "who": "Each Respondent",
+   "quote": "For the duration of this Order, provide a copy of this Order and the Complaint to each of Respondent’s directors, officers, and employees with responsibility for hiring and recruitment.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Provide the Order and Complaint to any new director, officer or hiring employee within 30 days of starting.",
+   "category": "affirmative_act",
+   "who": "Each Respondent",
+   "quote": "provide such copies within 30 days of the commencement of such Person’s employment or term as a director or officer.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "commencement of such Person’s employment or term as a director or officer"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Require each person given the Order to sign and submit an acknowledgment within 30 days of receipt.",
+   "category": "recordkeeping",
+   "who": "Each Respondent",
+   "quote": "sign and submit to the Respondent within 30 days of the receipt thereof a statement or written electronic acknowledgment",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Retain documents and records sufficient to record compliance with Section IV.",
+   "category": "recordkeeping",
+   "who": "Each Respondent",
+   "quote": "Retain documents and records sufficient to record the Respondent’s compliance with its obligations under Section IV of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "File an interim compliance report 30 days after issuance and every 90 days thereafter for one year.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after the date this Order is issued, and every 90 days thereafter for a period of one year;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next nine years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "File additional compliance reports when the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Retain for five years after each compliance report the written communications and internal records concerning compliance, and provide copies on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a Compliance Report, the Respondent shall retain all of its material written communications",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or other changes in a Corporate Respondent that might affect compliance.",
+   "category": "notice",
+   "who": "Corporate Respondents",
+   "quote": "shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Notify the Commission of a change in principal address within 20 days.",
+   "category": "notice",
+   "who": "Each Individual Respondent",
+   "quote": "shall notify the Commission of any change in his, her, or their respective principal address within 20 days of such change in address.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "change in principal address"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Permit Commission representatives to inspect facilities and records and interview directors, officers or employees, on 5 days' notice.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "upon written request and upon 5 days’ notice to any Respondent, such Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The Order terminates 20 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 20 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed Decision and Order; docket C-XXXX, ISSUED date and signature blank, so is_proposed_or_unsigned true. Order-delivery (III.A) and acknowledgment (IV.D) kept separate."
+ }
+}

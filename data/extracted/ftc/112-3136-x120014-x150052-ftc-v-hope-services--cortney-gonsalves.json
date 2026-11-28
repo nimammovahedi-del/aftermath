@@ -1,0 +1,179 @@
+{
+ "order_id": "ftc-112-3136-x120014-x150052-ftc-v-hope-services--cortney-gonsalves",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "FTC v HOPE Services",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/151251household_gonsalvesstip.pdf",
+ "source_sha256": "5f0c99e8b3a42ccc275ee9458404456f18a3cfb22d4a4d6c3a7ec820f0b72b7e",
+ "source_doc_id": "8b612f5c00-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/112-3136-x120014-x150052-ftc-v-hope-services/8b612f5c00-stipulated-final-order-for-permanent-injunction.txt",
+ "catalog_timeline_date": "2015-12-15",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "SACV 15-00585-CJC(JPRx)",
+  "8:15-cv-00585-CJC-JPR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2015-12-04",
+  "signing": null,
+  "filed": "2015-12-04"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Cortney Gonsalves",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B",
+   "summary": "Transfer frozen assets (three Wells Fargo accounts) to the Receiver within 7 days of entry, then the balance goes to the Commission; judgment is $218,768.",
+   "category": "payment",
+   "who": "Relief Defendant",
+   "quote": "must transfer those assets to the Receiver in accordance with the Receiver\u2019s instructions, within seven days of the entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 218768,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "I.A enters the judgment of $218,768; the order does not state a dollar amount payable from the frozen assets and contains no suspension, so amount_usd is null. The transfer duty is also addressed to any entity or person holding the assets."
+  },
+  {
+   "clause": "I.C",
+   "summary": "Take all steps needed to help transfer frozen assets and sign any needed transfer documents within 3 days of a Commission request.",
+   "category": "affirmative_act",
+   "who": "Relief Defendant",
+   "quote": "Relief Defendant shall execute such documents within three days of a request from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.J",
+   "summary": "Within 14 days of a written request, take steps (such as IRS Form 4506 or 8821) so tax authorities provide tax information directly to the Commission.",
+   "category": "cooperation",
+   "who": "Relief Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Relief Defendant must take all necessary steps (such as filing a completed IRS Form 4506 or 8821)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Cooperate fully with the Commission in related investigations, give truthful information and testimony, and appear on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Relief Defendant",
+   "quote": "Relief Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Relief Defendant",
+   "quote": "Relief Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 14 days of a written request, submit requested sworn information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Relief Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Relief Defendant must:  submit the requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Relief Defendant",
+   "quote": "Relief Defendant must permit representatives of the Commission to interview any employee or other person affiliated with her who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binds only Relief Defendant Cortney Gonsalves; the case FTC v. Denny Lake et al. has other defendants not covered. Order contains no conduct injunction, only monetary, cooperation, acknowledgment and monitoring terms. No sunset clause. Entry date from the printed 'this 4th day of December, 2015'."
+ }
+}
