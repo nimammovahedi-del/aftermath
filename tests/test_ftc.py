@@ -209,6 +209,13 @@ def test_case_documents_dedupe_and_stable_ids():
     ("(Unsealed) Complaint for Permanent Injunction and Other Equitable Relief", "complaint"),
     ("United States’ Explanation of Consent Decree Procedures", "other"),
     ("Order of United States Court of Appeals for the Eleventh Circuit Affirming Judgment of the District Court", "other"),
+    # a party name must not trip a procedural word
+    ("Stipulated Final Judgment and Order for Permanent Injunction as to Defendants Crystal Ewing, David Ewing, "
+     "Consumer Direct Enterprises, LLC, Top Choice, Inc., Classic Productions, LLC, and Response Processing, LLC", "order"),
+    ("Decision and Orders as to Residual Pumpkin Entity LLC and Planet Art LLC", "order"),
+    ("Order Granting Summary Judgment as to Defendant Jones", "other"),
+    ("Temporary Restraining Order against Response Processing, LLC", "other"),
+    ("Order Denying Motion to Dismiss as to Defendant Smith", "other"),
 ])
 def test_classify(label, kind):
     assert classify(label) == kind

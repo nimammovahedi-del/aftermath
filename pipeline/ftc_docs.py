@@ -75,7 +75,29 @@ REQUESTER = _R(r"\b(petition|request|application|motion)\b")
 APPROVAL = _R(r"approv\w* (of )?(the )?(proposed )?(divest|application|appointment|monitor|acqui|buyer|sale|transfer)")
 
 
+# the party clause of a label: "... as to Defendants X, Response Processing, LLC"
+PARTY_TAIL = _R(r"\s(as to|against)\s+(?!(the )?(entry|motion|order)\b).*$")
+ORDER_KINDS = ("order", "proposed_order", "order_modification", "interim_order")
+
+
 def classify(label: str) -> str:
+    """Map a document label to one of KINDS.
+
+    A party name can trip a procedural word ("Response Processing, LLC", "Residual
+    Pumpkin Entity"), so a label that reads as `other` is classified again without
+    its party clause, and the result is kept when it is an order kind.
+    """
+    k = _classify(label)
+    if k == "other":
+        core = PARTY_TAIL.sub("", label or "")
+        if core != (label or ""):
+            k2 = _classify(core)
+            if k2 in ORDER_KINDS:
+                return k2
+    return k
+
+
+def _classify(label: str) -> str:
     """Map a document label to one of KINDS. Rule order matters."""
     s = re.sub(r"\s+", " ", label or "").strip()
     s = re.sub(r"^(\((?![^)]*proposed)[^)]*\)|\[(?![^\]]*proposed)[^\]]*\])\s*", "", s, flags=re.I)  # "(Unsealed) Complaint ..." / "[Seal Lifted] ..."
