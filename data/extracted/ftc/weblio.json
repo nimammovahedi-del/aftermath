@@ -1,0 +1,427 @@
+{
+ "order_id": "ftc-weblio",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Weblio",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/weblio_perm_inj_and_judgment_re_s.j._smith.pdf",
+ "source_sha256": "1c3df48d75ab4751699214cd21c3031c1cfb77dc2969b22fc61dc8c3c2ae33ae",
+ "source_doc_id": "55c6d12fc3-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/weblio/55c6d12fc3-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2024-05-31",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Pennsylvania",
+ "docket_numbers": [
+  "2:23-cv-04848-GAM",
+  "23cv4848-GAM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-05-31",
+  "signing": "2024-05-31",
+  "filed": "2024-05-31"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Samuel J. Smith, also d/b/a Weblio, a/k/a Weblio Squeeze",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Smith is permanently barred from creating, advertising, selling or assisting others with any Money-Making Method, providing the means for such sales, or holding an ownership interest in a business that does so.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "Creating, advertising, marketing, promoting, offering for sale, or selling, or\nAssisting Others in creating, advertising, marketing, promoting, offering for sale, or selling any\nMoney-Making Method",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Smith is permanently barred from initiating or assisting outbound calls that deliver prerecorded messages (including ringless voicemail), from using prerecorded messages to answer inbound calls, and from owning businesses that do so, subject to stated provisos.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "Initiating, causing others to initiate, or Assisting Others in initiating any\nOutbound Telephone Call that plays or delivers a prerecorded message, including a Ringless\nVoicemail.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Smith and those acting with him must not misrepresent any material fact in promoting any good or service, including earnings claims, costs, restrictions, refund terms and investment opportunity risk.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "Misrepresenting or Assisting Others in misrepresenting, expressly or by\nimplication, any material fact",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Smith must not make or assist any claim about likely revenue, earnings, profit or income unless non-misleading and supported by competent and reliable written evidence when made.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "about likely revenue, earnings, profit, or income unless the representation is non-\nmisleading, including that, at the time such representation is made, Mr. Smith possesses and\nrelies upon competent and reliable written evidence",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Smith and those acting with him must not violate, cause others to violate, or assist others in violating the Telemarketing Sales Rule, 16 C.F.R. Part 310.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "are permanently restrained and enjoined from\nviolating, causing others to violate, or Assisting Others in violating the Telemarketing Sales\nRule, 16 C.F.R. Part 310, attached as Appendix A.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A-C",
+   "summary": "Judgment of $7,506,218.54 is entered against Smith; Zions Bank, N.A. is to transfer $3,000 from his account to the FTC within 7 days of entry in partial satisfaction, and the remainder is suspended subject to his financial statements being accurate.",
+   "category": "payment",
+   "who": "Samuel J. Smith",
+   "quote": "Judgment in the amount of $7,506,218.54 is entered in favor of the FTC against\nSamuel J. Smith as monetary relief.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 3000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Letter markers are missing in the text; clauses V.A-C inferred. The $3,000 transfer is made by Zions Bank, N.A. from Account XXXXX6254 within 7 days of entry; suspension of the remainder lifts if the Court finds material misstatement or default.",
+   "judgment_usd": 7506218.54
+  },
+  {
+   "clause": "V.M",
+   "summary": "Smith must cooperate with the FTC on the asset freeze, take steps to assist the $3,000 transfer, and execute requested transfer documents within three days of a written request from the FTC.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "If requested to execute appropriate documents to transfer the $3,000 identified in\nSubsection B, Mr. Smith must execute such documents within three days within a written request\nfrom a representative of the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Letter marker inferred. Text reads \"within a written request\" (as printed)."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "On written request from the FTC, Smith must provide customer information related to redress, in the prescribed form, within 14 days.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "If a representative of the FTC requests in writing any\ninformation related to redress, Mr. Smith must provide it, in the form prescribed by the FTC,\nwithin 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Smith must not disclose, use or benefit from customer information obtained by any Defendant before entry in connection with marketing or selling any good or service, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Samuel J. Smith",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name,\naddress, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Smith must destroy that customer information in all forms within 30 days after receiving written direction from the FTC.",
+   "category": "affirmative_act",
+   "who": "Samuel J. Smith",
+   "quote": "Failing to destroy such customer information in all forms in their possession,\ncustody, or control within 30 days after receipt of written direction to do so from a representative\nof the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Smith must fully cooperate with the FTC in this case and related investigations, provide truthful and complete information, and appear for interviews, hearings and trials on 5 days written notice or other reasonable notice, and consents to provider disclosure of communications.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "Mr. Smith must provide truthful and\ncomplete information, evidence, and testimony.  Mr. Smith must appear for interviews,\ndiscovery, hearings, trials, and any other proceedings that an FTC representative may reasonably\nrequest upon 5 days written notice, or other reasonable notice",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Smith must execute any forms or documents evidencing his consent to disclosure by electronic communications and remote computing service providers within 5 days of an FTC request.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "Smith further agrees to execute, within\n5 days of a request from the FTC, any forms or other documents evidencing his consent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Smith must submit a sworn acknowledgment of receipt of the Order to the FTC within 7 days of entry.",
+   "category": "notice",
+   "who": "Samuel J. Smith",
+   "quote": "Mr. Smith, within 7 days of entry of this Order, must submit to the FTC an",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years after entry, Smith must deliver a copy of the Order to principals, managers, relevant employees and agents of any business he majority owns or controls; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Samuel J. Smith",
+   "quote": "For 10 years after entry of this Order, Mr. Smith for any business that he is the\nmajority owner of or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Smith must obtain a signed and dated acknowledgment of receipt from each person who received a copy of the Order, within 30 days.",
+   "category": "notice",
+   "who": "Samuel J. Smith",
+   "quote": "Mr. Smith must obtain, within 30 days, a signed and dated acknowledgment of receipt of this\nOrder.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each person."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Smith must submit a sworn compliance report covering addresses, business activities and involvement, points of contact, how he complies with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Samuel J. Smith",
+   "quote": "One year after entry of this Order, Mr. Smith must submit a compliance report,\nsworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, Smith must submit a sworn compliance notice within 14 days of any change in name, point of contact, business role, or structure of entities he owns or controls that may affect compliance.",
+   "category": "notice",
+   "who": "Samuel J. Smith",
+   "quote": "For 10 years after entry of this Order, Mr. Smith must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Smith must notify the FTC of any bankruptcy or insolvency filing by or against him within 14 days of the filing.",
+   "category": "notice",
+   "who": "Samuel J. Smith",
+   "quote": "Mr. Smith must submit to the FTC notice of the filing of any bankruptcy petition,\ninsolvency proceeding, or similar proceeding by or against him within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For businesses he majority owns or controls, Smith must create accounting, personnel, complaint, compliance, advertising and customer-file records for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Samuel J. Smith",
+   "quote": "Samuel J. Smith must create certain records for 10 years\nafter entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the FTC, Smith must submit additional sworn reports, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "Within 14 days of receipt of a written request from a representative of the FTC,\nMr. Smith must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Smith must permit FTC representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Samuel J. Smith",
+   "quote": "Mr. Smith must permit representatives of the FTC to interview any employee or\nother Person affiliated with Mr. Smith who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only Defendant Samuel J. Smith. The case caption also names Robert William Shafer, Charles Joseph Garis, Jr. and Business Revolution Group Inc., who are not bound by this order. Dated \"this 31st day of May, 2024\" with /s/ signature of Judge McHugh. No sunset clause; injunctions permanent. Judgment $7,506,218.54 partly suspended; $3,000 payable by Zions Bank, N.A. from his account. Section letters are missing in the text, clause letters in V are inferred. Appendix A (TSR) not extracted as separate duties."
+ }
+}

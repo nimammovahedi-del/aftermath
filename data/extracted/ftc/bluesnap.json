@@ -1,0 +1,512 @@
+{
+ "order_id": "ftc-bluesnap",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "BlueSnap",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2223008bluesnapordersigned.pdf",
+ "source_sha256": "da3133d4c39dc7f62ce56097cc377d12cb5c61da7d3253a72e60f1aa0b089dcc",
+ "source_doc_id": "902d891f12-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/bluesnap/902d891f12-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-05-01",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Georgia, Atlanta Division",
+ "docket_numbers": [
+  "1:24-CV-1898-MHC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-05-01",
+  "signing": "2024-05-01",
+  "filed": "2024-05-01"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "BLUESNAP, INC., a corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BLUESNAP PAYMENT SERVICES LTD, a corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RALPH DANGELMAIER, individually and as an officer of BLUESNAP, INC.",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "TERRY MONTEITH, individually and as an officer of BLUESNAP, INC.",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from payment processing, or assisting others in it, for any person selling debt collection, counseling, settlement, relief or consolidation, or listed on the Mastercard MATCH list for specified reasons.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are each permanently restrained and enjoined from Payment\nProcessing, and from assisting others engaged in Payment Processing, whether\ndirectly or through an intermediary, for any Person:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those acting with them are permanently barred from credit card laundering or assisting others in it.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are each permanently restrained and enjoined from Credit Card\nLaundering, and from assisting others engaged in Credit Card Laundering",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not make false or misleading statements to obtain payment processing services, or use tactics to avoid fraud or risk monitoring programs (volume splitting, shell companies, multiple accounts, misrepresenting telemarketing).",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "any\nfalse or misleading statement, or providing any false or misleading information, in\norder to obtain Payment Processing services",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants must not give substantial assistance or support to any person they know or should know is engaged in deceptive or unfair practices, unauthorized charging, or violations of Section 5 or the TSR.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from providing substantial assistance or\nsupport to any Person that they know, or should know, is engaged in:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Before providing payment processing, ISO or referral services to a prospective High Risk Client, Defendants must complete reasonable screening, including policies, collecting business information, and verifying it; they must not process for clients found engaged in listed practices.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Payment Processing or acting as an\nISO or Referral Agent for any prospective High Risk Client without first engaging\nin a reasonable screening of the prospective High Risk Client",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Defendants must monitor current clients to identify High Risk Clients and complete the Section V screening for newly designated or onboarded High Risk Clients within 90 days after the effective date of the Order.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to complete the\nreasonable screening process described in Section V of the Order within ninety (90) days after the\neffective date of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The order uses \"effective date\" without defining it separately; anchor recorded as effective."
+  },
+  {
+   "clause": "VI.B-C",
+   "summary": "Defendants must monitor each High Risk Client's transactions for deceptive or unfair practices, credit card laundering, concealment and evasion of fraud monitoring, including regular website, chargeback, complaint and search-result reviews.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to monitor each High Risk Client's transactions to determine\nwhether the High Risk Client is engaged in practices that are deceptive or unfair in\nviolation of Section 5 of the FTC Act or the TSR.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Defendants must calculate and update each High Risk Client's chargeback rate at least monthly, per account and in aggregate.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to calculate and update at least on a monthly basis for each\nHigh Risk Client the Chargeback Rate.",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.E",
+   "summary": "Defendants must immediately conduct a reasonable investigation of any High Risk Client with a monthly chargeback rate above 1% and more than 50 chargebacks in two of the past six months.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to immediately conduct a reasonable investigation of any High\nRisk Client who, in two of the past six months, had a monthly Chargeback Rate in\nexcess of one percent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "a High Risk Client exceeding the chargeback thresholds in two of the past six months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.F",
+   "summary": "Defendants must stop processing and close all accounts of a High Risk Client investigated under VI.E within 60 days of starting the investigation, unless a written report clearly demonstrates its practices are not deceptive, unfair or in violation of the TSR.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to stop processing sales transactions and close all\nprocessing accounts for any High Risk Client investigated pursuant to Subsection E, above,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "commencement of the investigation of the High Risk Client"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 60-day period appears at the start of the next page; quote is the clean preceding text."
+  },
+  {
+   "clause": "VI.G",
+   "summary": "Defendants must immediately stop processing and close all accounts of any High Risk Client they know or should know is using tactics to avoid fraud or risk monitoring programs.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to immediately stop processing sales transactions and close all\nprocessing accounts for any High Risk Client that Defendants know or should know is\nengaged in tactics to avoid Fraud Monitoring or Risk\nMonitoring Programs",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Defendants know or should know the High Risk Client is engaged in such tactics"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C.1",
+   "summary": "Corporate Defendants must pay $5,000,000 to the Commission within 7 days of entry, as the first installment of a $10,000,000 judgment against Corporate Defendants (joint and several with a $5,000,000 judgment against Individual Defendants).",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Five Million Dollars ($5,000,000) within 7 days of entry of this\nOrder",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 10000000
+  },
+  {
+   "clause": "VII.C.2",
+   "summary": "Corporate Defendants must pay the remaining $5,000,000 (the Deferred Payment) by no later than two years after entry; if there is a Sale of the Corporate Defendants within two years it is due by the earlier of 30 days after closing or two years after entry.",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Five Million Dollars ($5,000,000) by no later than two years after\nthe date this Order is entered.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 2,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Accelerated to the earlier of 30 days after closing of a Sale of the Corporate Defendants or two years after entry (VII.E). Individual Defendants judgment of $5,000,000 is joint and several within the same $10,000,000.",
+   "judgment_usd": 10000000
+  },
+  {
+   "clause": "VII.D",
+   "summary": "While the Deferred Payment is outstanding, Corporate Defendants must not pay dividends or other equity distributions without the Commission's prior written consent, except ordinary expense reimbursement and repurchases from former employees.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "for so long as the payment\nspecified in Subsection C.2 above (the \"Deferred Payment\") remains outstanding,\nthe Corporate Defendants shall not pay any dividends, distributions, or other\npayments in respect of their equity securities",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "payment of the Deferred Payment",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "On written request from the Commission, Defendants must provide customer information related to redress, in the prescribed form, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related\nto redress, Defendants must provide it, in the form prescribed by the Commission,\nwithin 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to\nthe Commission an acknowledgment of receipt of this Order sworn under penalty",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 5 years after entry, each Individual Defendant (for businesses he controls) and each Corporate Defendant must deliver a copy of the Order to principals, managers, relevant employees and agents; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Each Individual Defendant and each Corporate Defendant",
+   "quote": "For 5 years after entry of this Order, each Individual Defendant for\nany business that such Defendant, individually or collectively with any other\nDefendants, is the majority owner or controls directly or indirectly, and each\nCorporate Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt from each person who received a copy of the Order, within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated\nacknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each person."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report (contacts, businesses, activities, how it complies with each Section, acknowledgments); Individual Defendants must add personal addresses and business involvement.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure; Individual Defendants must also report changes of name, residence or business role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "notice, sworn under penalty of perjury, within 14 days of any change\nin the following:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of\nany bankruptcy petition, insolvency proceeding, or similar proceeding by or\nagainst such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Corporate Defendants (for payment processing) and each Individual Defendant (for businesses he controls) must create accounting, personnel, complaint, client-file and compliance records for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for\n10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit additional sworn reports, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Commission, each Defendant must: submit additional compliance reports or\nother requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit\nrepresentatives of the Commission to interview any employee or other Person\naffiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Signed by Judge Mark H. Cohen \"this 1st day of May, 2024\". All four defendants bound. No sunset clause; injunctions permanent. Section VII judgments: $10,000,000 against Corporate Defendants and $5,000,000 against Individual Defendants jointly and severally with it; recorded once as installments under VII.C. The order attaches the TSR (Attachment A) and a Subordination Agreement (Attachment B); neither was extracted as duties of Defendants here."
+ }
+}

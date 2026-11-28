@@ -1,0 +1,390 @@
+{
+ "order_id": "ftc-252-3159-touchtunes-music-company-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Touchtunes Music Company, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/TouchTunes-StipulatedOrder.pdf",
+ "source_sha256": "21bf9b1cff0c95c1783ae8777094917fed12ff1ecd47ba3906512b8fb73c608f",
+ "source_doc_id": "0d605065b9-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/252-3159-touchtunes-music-company-ftc-v/0d605065b9-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-05-05",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of New York",
+ "docket_numbers": [
+  "1:26-cv-03015"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-04-15",
+  "signing": "2026-04-15",
+  "filed": "2026-04-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "TouchTunes Music Company, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred from claiming a good or service is Made in the United States unless it meets the all-or-virtually-all standard, carries a clear qualification, or meets the assembly standard.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from representing or assisting others in representing, expressly or by implication, that a good or service is Made in the United States unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant may make a country-of-origin representation only if it is non-misleading and Defendant has and relies on a reasonable basis for it when made.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "unless the representation is non-misleading, including that, at the time such representation is made, Defendant possesses and relies upon a reasonable basis for the representation.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendant pays $625,000 to the Commission by electronic transfer within 7 days of entry; the sum is held in escrow by its counsel for that purpose.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to the Commission, by making payment to the Treasurer of the United States, $625,000, which, as Defendant stipulates, its undersigned counsel holds in escrow",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 625000,
+   "judgment_usd": 625000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $625,000 entered at III.A; no part suspended."
+  },
+  {
+   "clause": "V",
+   "summary": "Defendant provides customer information, including reseller identification, sufficient for redress to purchasers of Made in the United States products between Feb. 8, 2024 and June 4, 2025; on written request, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A-B",
+   "summary": "Defendant identifies customers who bought certain dartboard products between Feb. 8, 2024 and June 4, 2025 and sends each a notice in the form of Attachment A by email or first-class mail.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must notify all identified Affected Customers, via electronic mail or First-Class postage pre-paid mail, by sending each a notice in the form shown in Attachment A.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "VI.C: 60 days after entry for customers identified by then; customers identified later within 30 days of identification (see VI.C-later). Product names: Arachnid 360, Galaxy 3, G3, Spider360."
+  },
+  {
+   "clause": "VI.C-later",
+   "summary": "Defendant notifies any Affected Customer identified after the first 60 days within 30 days of identification.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "and any Affected Customers identified thereafter within 30 days of their identification.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "identification of the Affected Customer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends mid-sentence; the clause begins with the 60-day notice in VI.C."
+  },
+  {
+   "clause": "VI.D(1)",
+   "summary": "Defendant submits a sworn report on its customer notification program within 90 days of entry and again at the conclusion of the program.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must submit a report within 90 days of entry of this Order and at the conclusion of the program summarizing its compliance to date.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D(2)",
+   "summary": "On written Commission request, Defendant submits information about the notification program, including Affected Customer data, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests any information in writing regarding the program, including any of the underlying Affected Customer data, Defendant must submit it within 14 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Defendant submits to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years, Defendant delivers a copy of the order to principals, officers, managers, and relevant employees, agents and representatives; within 7 days of entry for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 5 years after entry of this Order, Defendant must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendant obtains a signed and dated acknowledgment of receipt from each person or entity it delivered the order to, within 30 days of their receipt.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days of their receipt, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of the Order by the recipient"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, Defendant submits a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 7 years, Defendant submits a sworn compliance notice within 14 days of any change in its point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 7 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendant notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendant creates specified records (accounting, personnel, complaints, compliance records, Made in USA marketing copies) for 7 years after entry and retains each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 7 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, Defendant submits sworn reports or information, appears for depositions and produces documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must:  submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendant permits Commission representatives to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Defendant who has agreed",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text is the version entered 15 April 2026 (Doc 9; judge's dated signature printed, judge named in docket as LGS). No sunset clause; prohibitions are permanent. VI.A-B and VI.C-later split the 60-day and 30-day notice deadlines."
+ }
+}

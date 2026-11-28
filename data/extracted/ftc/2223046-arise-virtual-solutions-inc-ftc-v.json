@@ -1,0 +1,416 @@
+{
+ "order_id": "ftc-2223046-arise-virtual-solutions-inc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Arise Virtual Solutions, Inc., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/15-AriseStipulatedOrderEntered.pdf",
+ "source_sha256": "c35a18bbd007da67ba52bee3bfdb96e0c26c69e9079a6b3f9516b137046dd1eb",
+ "source_doc_id": "372a2092c9-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2223046-arise-virtual-solutions-inc-ftc-v/372a2092c9-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-07-08",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida, Fort Lauderdale Division",
+ "docket_numbers": [
+  "24-61152-CIV-SMITH"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-07-03",
+  "signing": "2024-07-03",
+  "filed": "2024-07-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "ARISE VIRTUAL SOLUTIONS INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those acting with it are permanently barred from making earnings claims unless they are true, non-misleading and substantiated in writing, with substantiation available on request.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant and those acting with it are permanently barred from misrepresenting any material fact about any good or service, such as total costs, restrictions or performance.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication, any fact material to consumers concerning any good or service",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "In selling a Business Opportunity, Defendant must give prospective Purchasers specified written disclosures at least seven days before they sign or pay, including an earnings claim statement where earnings claims are made.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Failing to disclose, or disclose adequately, to a prospective Purchaser in writing, material information pertaining to any Business Opportunity at least seven (7) days before the prospective Purchaser either signs a contract",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendant may make an earnings claim in general media only with a reasonable basis, written substantiation, and a statement of the dates and the number and percentage of purchasers who achieved it.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Making any Earnings Claim in the General Media unless the Seller:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $7,000,000 is entered in favor of the Commission against Defendant as monetary relief.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Seven Million Dollars ($7,000,000) is entered in favor of the Commission against Defendant as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 7000000.0,
+   "judgment_usd": 7000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendant must pay the Commission $7,000,000 by electronic fund transfer within seven days of entry of the Order.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to the Commission Seven Million Dollars ($7,000,000) within seven (7) days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 7000000.0,
+   "judgment_usd": 7000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendant must provide customer information the Commission requests in writing for consumer redress within 14 days of the request.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by such representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 21 days of entry, Defendant must post a link to the Attachment A notice on its websites and mobile applications and keep it posted for 180 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall post Clearly and Conspicuously on Defendant’s websites and mobile applications",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 21,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 21 days of entry, Defendant must email the Attachment A notice to each known address of consumers who registered or signed an agreement to provide customer support service from January 1, 2019 to entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant shall send by electronic mail the notice in the form shown in Attachment A to each email address known to Defendant for all consumers who registered to provide customer support service",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 21,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 10 days of entry, Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 10 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years, Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 10 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "From each individual or entity to which Defendant delivered a copy of this Order, Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, Defendant must submit a sworn compliance notice within 14 days of any change in its points of contact or in its structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant must notify the Commission of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendant must create specified records for 10 years after entry (revenues, service-provider records, complaints and refund requests, compliance records, advertisements) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, Defendant must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendant must permit Commission representatives to interview any affiliated employee or person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line dated 3 July 2024 ('SO ORDERED, this 3rd day of July, 2024'); the 8 July 2024 docket-entry header is recorded as filed. No sunset clause: permanent injunction, with 10-year acknowledgment, reporting and recordkeeping periods. Trade names: also d/b/a Arise."
+ }
+}

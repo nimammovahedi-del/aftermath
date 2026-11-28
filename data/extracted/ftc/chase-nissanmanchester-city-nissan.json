@@ -1,0 +1,392 @@
+{
+ "order_id": "ftc-chase-nissanmanchester-city-nissan",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Chase Nissan/Manchester City Nissan",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ManchesterCityNissan-StipulatedOrder.pdf",
+ "source_sha256": "a80230a19e4467882e37854de9d3f7220a997f1ef74ddeb7b329eb017f5a6b14",
+ "source_doc_id": "cc7ec01e8c-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/chase-nissanmanchester-city-nissan/cc7ec01e8c-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-08-20",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Connecticut",
+ "docket_numbers": [
+  "3:24-cv-00012-VDO"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-08-19",
+  "signing": null,
+  "filed": "2026-08-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Chase Nissan LLC, also d/b/a Manchester City Nissan",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Patrick Dibre",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Refaat Soboh, aka Brian Soboh",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Michael Hamadi",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Aiham Alkhatib",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not misrepresent the costs or terms of buying, financing or leasing a vehicle, vehicle availability at an advertised price, certification or warranty, whether charges are optional, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In representing any amount a consumer may pay for a motor vehicle, Defendants must disclose the Total Price clearly and conspicuously as the most prominent item, and state any document fee separately and adjacent to it where required.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "any information relating to any amount a consumer may pay to purchase, finance, or lease a motor vehicle without disclosing the Total Price, Clearly and Conspicuously, as the most prominently displayed item in any visual disclosure.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants may not charge a consumer without having obtained the consumer's Express, Informed Consent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from charging a consumer without having obtained the consumer's Express, Informed Consent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B.1",
+   "summary": "Pay the State $2,000,000 within 7 days of entry, as the first of three payments toward the $4,000,000 judgment.",
+   "category": "payment",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "amount_usd": 2000000,
+   "judgment_usd": 4000000,
+   "notes": "Judgment of $4,000,000 entered in favor of the State against Defendants, jointly and severally.",
+   "quote": "The first payment of $2,000,000.00 must be made within 7 days of entry of this Order",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "IV.B.2",
+   "summary": "Pay the State $1,000,000 within 5 months of entry as the second installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "months"
+   },
+   "amount_usd": 1000000,
+   "judgment_usd": 4000000,
+   "notes": "Source says 'in 5 months of entry'.",
+   "quote": "two equal payments of $1,000,000.00 in 5 months of entry of this Order",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "IV.B.3",
+   "summary": "Pay the State $1,000,000 within 10 months of entry as the final installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "months"
+   },
+   "amount_usd": 1000000,
+   "judgment_usd": 4000000,
+   "notes": "Source says '10 months of entry'.",
+   "quote": "two equal payments of $1,000,000.00 in 5 months of entry of this Order and 10 months of entry of this Order.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "V",
+   "summary": "On written request from the State, Defendants must provide customer information related to redress, in the form the State prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a State representative"
+   },
+   "quote": "Defendants must provide it, in the form prescribed by the State, within 14 days.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant must submit to Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "unit": "days",
+    "amount": 7
+   },
+   "reports_to": "Plaintiffs",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after entry, the Corporate Defendant and each Individual Defendant must deliver a copy of the Order to principals, officers, directors, managers and relevant employees, within 7 days for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "unit": "days",
+    "amount": 7
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "notes": "7-day deadline applies to current personnel.",
+   "quote": "and the Corporate Defendant, must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of the Order from each person to whom it delivered a copy.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact details, businesses, activities, how it complies with each Section, and acknowledgments; Individual Defendants add personal details.",
+   "category": "reporting",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiffs",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 6 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or relevant business structure; Individual Defendants also report name, residence and role changes.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiffs",
+   "quote": "For 6 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must notify Plaintiffs of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of proceeding"
+   },
+   "reports_to": "Plaintiffs",
+   "quote": "Each Defendant must submit to Plaintiffs notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Defendants must create specified accounting, personnel, complaint, compliance, advertising and deal-worksheet records for 6 years after entry and retain each record for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "quote": "must create certain records for 6 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from Plaintiffs, each Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "reports_to": "Plaintiffs",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Plaintiffs, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit Plaintiffs' representatives to interview any employee or other person affiliated with Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Plaintiffs to interview any employee or other person affiliated with Defendant who has agreed to such an interview. The person interviewed may have counsel present.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds Chase Nissan LLC (d/b/a Manchester City Nissan), Patrick Dibre, Refaat Soboh, Michael Hamadi and Aiham Alkhatib. Caption also names Matthew Chmielinski and Fred Mojica, who are not within the defined Defendants; order covers only some parties. Entry date taken from 'SO ORDERED this 19th day of August' (month/year partly garbled in text); Filed header 08/20/26. No sunset clause. Judgment $4,000,000 in favor of State; paid in three installments."
+ }
+}

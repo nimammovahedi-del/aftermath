@@ -1,0 +1,355 @@
+{
+ "order_id": "ftc-disney",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Disney",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Disney-Order.pdf",
+ "source_sha256": "5c5e619474d2d168f2a789c47bc2c115869412adb7451253ebaf56121b573e34",
+ "source_doc_id": "fbaa0c4961-order-for-permanent-injunction-civil-penalty-jud",
+ "text_path": "data/text/ftc/disney/fbaa0c4961-order-for-permanent-injunction-civil-penalty-jud.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California, Western Division",
+ "docket_numbers": [
+  "2:25-cv-08223"
+ ],
+ "catalog_timeline_date": "2025-12-31",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2025-12-23",
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Disney Worldwide Services, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Disney Entertainment Operations LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants must make reasonable efforts to ensure a Parent receives the direct notice required by COPPA Rule 312.4(c) on any covered channel, unless an exception applies.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to make reasonable efforts, taking into account available technology, to ensure that a Parent of a Child receives direct notice as required by Section 312.4(c) of the Rule",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendants must post a prominent, clearly labeled link to an online notice of their children's information practices, unless an exception applies.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to post a prominent and clearly labeled link to an online notice of Defendants' information practices with regard to Children on the home or landing page",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Defendants must obtain Verifiable Parental Consent before collecting, using or disclosing Personal Information from Children, unless an exception applies.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to Obtain Verifiable Parental Consent before any Collection, use, or Disclosure of Personal Information from Children",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Defendants are permanently barred from violating the COPPA Rule, 16 C.F.R. Part 312.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Violating the COPPA Rule, 16 C.F.R. Part 312 (Appendix A).",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Within 180 days of entry, Defendants must establish and implement, and maintain for ten years, a program to review whether each YouTube Video is a Kids Video and designate it Made for Kids, with listed minimum elements.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "to the extent Defendants Publish Video(s) to a channel on the YouTube Platform, must, within one-hundred",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Program not required if certain YouTube platform conditions occur."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Judgment of $10,000,000 is entered as a civil penalty; Defendants must pay $10,000,000 to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within seven (7) days of entry of this Order by electronic fund transfer in accordance with instructions provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 10000000,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 10 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within ten (10) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For five years each Defendant must deliver a copy of the Order to principals, managers, relevant Covered Entity employees and successors; current personnel within 10 days, others before assuming responsibilities.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "Delivery must occur within ten (10) days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Each Defendant must obtain a signed, dated acknowledgment of the Order within 30 days from each person it delivered a copy to.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Anchor not explicit; 30 days runs from delivery."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contacts, Covered Entities, use of Covered Services, compliance description and parental-consent methods.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For ten years each Defendant must submit a sworn compliance notice within 14 days of a change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For ten (10) years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or similar filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "For ten years Defendants must create, and retain each record for five years, accounting, personnel, complaint and compliance records for their use of a Covered Service.",
+   "category": "recordkeeping",
+   "who": "Each Defendant",
+   "quote": "ten (10) years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record is retained for five years."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Defendant must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission or Plaintiff, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission or Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendants must permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission and Plaintiff to interview any employee or other Person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document pages carry a 'PROPOSED ORDER' footer and '[Proposed]' caption, but the text prints a judge's 'SO ORDERED this 23rd day of December, 2025' and a JS-6 stamp; treated as entered. No sunset clause. Plaintiff is the United States on notification by the FTC. Counsel signature blocks are unsigned in text (stipulation consent pages)."
+ }
+}
