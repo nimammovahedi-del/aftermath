@@ -22,7 +22,7 @@ def test_select_order_filters_and_sorting(tmp_path):
     assert [e["order_id"] for e in entries] == ["ftc-c", "ftc-b", "ftc-a"]  # proposed last
     assert stats == {"rows": 5, "no_text": 1, "needs_ocr": 1, "already_v2": 0, "queued": 3}
     e = entries[0]
-    assert e["output_path"].endswith("extracted/ftc/c.json")
+    assert e["out_path"].endswith("extracted/ftc/c.json")
     assert set(e) >= {"order_id", "slug", "title", "order_url", "sha256", "order_doc_id", "text_path",
                       "forum_guess", "timeline_date", "status", "parties_note"}
 

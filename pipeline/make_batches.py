@@ -76,7 +76,7 @@ def reader_entry(r: dict, chars: int) -> dict:
         "timeline_date": r.get("timeline_date"),
         "status": r.get("status"),
         "parties_note": r.get("parties_note"),
-        "output_path": extracted_path(r["order_id"]).replace(os.sep, "/"),
+        "out_path": extracted_path(r["order_id"]).replace(os.sep, "/"),
     }
 
 

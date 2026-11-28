@@ -3,7 +3,7 @@
 You read one order's text file and write one JSON file. Code then checks your file. Nothing publishes unless every quote is found verbatim in the source text, so copy quotes exactly from the text file and never from memory.
 
 ## Output file
-The batch entry gives `output_path`: `data/extracted/ftc/<order_id without the "ftc-" prefix>.json` (for a case with one order that is `<slug>.json`; a second order in the same case is `<slug>--<label>.json`). Use the entry's `order_id`, `title`, `order_url`, `sha256`, `order_doc_id` and `text_path` for the fields below. If the entry's `status` is `proposed`, the text is the proposed or unsigned copy: read it, and set `is_proposed_or_unsigned` from the text as rule 6 says.
+The batch entry gives `out_path`: `data/extracted/ftc/<order_id without the "ftc-" prefix>.json` (for a case with one order that is `<slug>.json`; a second order in the same case is `<slug>--<label>.json`). Use the entry's `order_id`, `title`, `order_url`, `sha256`, `order_doc_id` and `text_path` for the fields below. If the entry's `status` is `proposed`, the text is the proposed or unsigned copy: read it, and set `is_proposed_or_unsigned` from the text as rule 6 says.
 
 ```json
 {
@@ -64,4 +64,4 @@ The batch entry gives `output_path`: `data/extracted/ftc/<order_id without the "
 13. If `covers_only_some_parties` applies (the document settles with only some defendants), set it true and say which in `extraction.notes`.
 
 ## Check your work
-Run `python3 -m pipeline.check_extracted <output_path>` from the repo root. It must print `OK` with every quote verified. Fix and re-run until it does. If a quote cannot be made to verify because the source text is damaged, lower that obligation's confidence, explain in `notes`, and leave it; do not invent text.
+Run `python3 -m pipeline.check_extracted <out_path>` from the repo root. It must print `OK` with every quote verified. Fix and re-run until it does. If a quote cannot be made to verify because the source text is damaged, lower that obligation's confidence, explain in `notes`, and leave it; do not invent text.
