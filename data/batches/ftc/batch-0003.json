@@ -2,7 +2,7 @@
  "batch": "batch-0003",
  "guide": "docs/extraction-guide.md",
  "guide_version": "v2",
- "order_count": 7,
+ "order_count": 3,
  "orders": [
   {
    "forum_guess": "federal_court",
@@ -19,70 +19,6 @@
    "text_path": "data/text/ftc/nuvei/596a4b3203-stipulated-order-for-permanent-injunction-moneta.txt",
    "timeline_date": "2026-09-04",
    "title": "Nuvei"
-  },
-  {
-   "forum_guess": "administrative",
-   "order_doc_id": "6fbb6d2386-final-decision-and-order",
-   "order_id": "ftc-242-3029-cmg-media-corporation-matter",
-   "order_label": "Final Decision and Order",
-   "order_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423029c4838cmgfinalorder.pdf",
-   "out_path": "data/extracted/ftc/242-3029-cmg-media-corporation-matter.json",
-   "parties_note": null,
-   "sha256": "d1d94a99b113af6f7c11ecaf21d9f802868c1a00f06e7d503caa20d364054bd4",
-   "slug": "242-3029-cmg-media-corporation-matter",
-   "status": "entered",
-   "text_length": 15601,
-   "text_path": "data/text/ftc/242-3029-cmg-media-corporation-matter/6fbb6d2386-final-decision-and-order.txt",
-   "timeline_date": "2026-08-27",
-   "title": "CMG Media Corporation, In the Matter of"
-  },
-  {
-   "forum_guess": "administrative",
-   "order_doc_id": "f675f78c8d-final-decision-and-order",
-   "order_id": "ftc-242-3030-mindsift-llc-matter",
-   "order_label": "Final Decision and Order",
-   "order_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/mindsift-do-final.pdf",
-   "out_path": "data/extracted/ftc/242-3030-mindsift-llc-matter.json",
-   "parties_note": null,
-   "sha256": "6e4a4237d7d25eb36ee52086f29597eee13c5f254bf1ea8cc960a04d061a4c40",
-   "slug": "242-3030-mindsift-llc-matter",
-   "status": "entered",
-   "text_length": 15555,
-   "text_path": "data/text/ftc/242-3030-mindsift-llc-matter/f675f78c8d-final-decision-and-order.txt",
-   "timeline_date": "2026-08-27",
-   "title": "MindSift LLC, In the Matter of"
-  },
-  {
-   "forum_guess": "administrative",
-   "order_doc_id": "7554bb1d45-final-decision-and-order",
-   "order_id": "ftc-242-3033-1010-digital-works-llc-matter",
-   "order_label": "Final Decision and Order",
-   "order_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/1010digital-do-final.pdf",
-   "out_path": "data/extracted/ftc/242-3033-1010-digital-works-llc-matter.json",
-   "parties_note": null,
-   "sha256": "d3e8292445ea953c124bb792a7a8eeccf8fefa5dc95a543bf4ec3a021cfadb53",
-   "slug": "242-3033-1010-digital-works-llc-matter",
-   "status": "entered",
-   "text_length": 15675,
-   "text_path": "data/text/ftc/242-3033-1010-digital-works-llc-matter/7554bb1d45-final-decision-and-order.txt",
-   "timeline_date": "2026-08-27",
-   "title": "1010 Digital Works LLC, In the Matter of"
-  },
-  {
-   "forum_guess": "administrative",
-   "order_doc_id": "b9ffee5343-final-decision-and-order-public-version",
-   "order_id": "ftc-251-0093-ascensionamsurg-matter",
-   "order_label": "Final Decision and Order (Public Version)",
-   "order_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2510093c4832ascension_amsurgfinalorder.pdf",
-   "out_path": "data/extracted/ftc/251-0093-ascensionamsurg-matter.json",
-   "parties_note": null,
-   "sha256": "6bf9e469c00082fed8ddb07c069e21940b7452caa35788945acb0add00be3ffe",
-   "slug": "251-0093-ascensionamsurg-matter",
-   "status": "entered",
-   "text_length": 52330,
-   "text_path": "data/text/ftc/251-0093-ascensionamsurg-matter/b9ffee5343-final-decision-and-order-public-version.txt",
-   "timeline_date": "2026-08-25",
-   "title": "Ascension/AMSURG, In the Matter of"
   },
   {
    "forum_guess": "federal_court",
@@ -117,5 +53,5 @@
    "title": "Chase Nissan/Manchester City Nissan"
   }
  ],
- "text_chars": 283938
+ "text_chars": 184777
 }
