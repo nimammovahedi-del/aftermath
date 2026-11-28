@@ -1,0 +1,214 @@
+{
+ "order_id": "ftc-162-3207-x180041-tates-auto-center",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Tate’s Auto Center",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/148_order.pdf",
+ "source_sha256": "2dd1d5d68b111e6a4074498261ca35ddf8f8559b579462b6defa55284571fa07",
+ "source_doc_id": "143511062b-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/162-3207-x180041-tates-auto-center/143511062b-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "CV-18-08176-PCT-DJH",
+  "3:18-cv-08176-DJH"
+ ],
+ "catalog_timeline_date": "2020-09-04",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2020-08-18",
+  "signing": "2020-08-18",
+  "filed": "2020-08-18"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Tate’s Auto Center of Winslow, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tate’s Automotive, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tate Ford-Lincoln-Mercury, Inc., d/b/a Tate’s Auto Center",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tate’s Auto Center of Gallup, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Bryan Perkinson, Chapter 7 Trustee for the Corporate Defendants",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Corporate Defendants must not engage in any business; the Trustee must not seek authority to operate their businesses and must liquidate their assets and wind down and dissolve them.",
+   "category": "prohibition",
+   "who": "Corporate Defendants and Trustee",
+   "quote": "Corporate Defendants shall not engage in any business and Trustee, or any successor trustee appointed in the Bankruptcy Cases, shall not seek authority to operate the businesses of Corporate Defendants",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Judgment of $7,203,227 is entered in favor of the Commission against Corporate Defendants, jointly and severally; the Commission holds an allowed general unsecured claim in the bankruptcy cases for that amount.",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Judgment in the amount of seven million, two hundred three thousand, two hundred twenty-seven Dollars ($7,203,227) is entered in favor of the Commission against Corporate Defendants, jointly and severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 7203227,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Heading reads 'Monetary Judgment and Suspension' but the text contains no suspension language and no payment date; the judgment is satisfied as an allowed unsecured claim in the bankruptcy cases. amount_usd is null because the text does not state an amount payable now."
+  },
+  {
+   "clause": "III.A",
+   "summary": "If the Commission requests redress-related customer information in writing, Corporate Defendants must provide it in the prescribed form, or give access to it, within 14 days.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Corporate Defendants must provide it in the form prescribed by the Commission or provide the Commission with access to such information, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Corporate Defendants are permanently barred from disclosing, using, selling or receiving any benefit from customer information obtained before entry in connection with selling, leasing or financing automobiles.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "disclosing, using, selling, or receiving any benefit from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Corporate Defendants must destroy customer information in all forms within 30 days after the bankruptcy cases close; alternatively the Trustee may transfer the information to the Commission or dispose of it as the Bankruptcy Court orders.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants (Trustee may transfer instead)",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after the closing of the Bankruptcy Cases.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "closing of the Bankruptcy Cases"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Corporate Defendants must cooperate with the Commission and provide truthful and complete information; the Trustee must cause personnel to appear for proceedings on 14 days written notice in Arizona.",
+   "category": "cooperation",
+   "who": "Corporate Defendants and Trustee",
+   "quote": "Corporate Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "The Trustee must make corporate correspondence, email, financial data and other documents and electronic information available to the Commission for inventory and copying, and provide means of access to stored information, subject to stated exceptions.",
+   "category": "cooperation",
+   "who": "Trustee",
+   "quote": "the Trustee shall make available to the Commission, for inventory and copying, all correspondence, email, financial data including tax returns, and any other documents, computer equipment, and electronically stored information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "The Trustee must notify the Commission of any proposed abandonment of corporate books or records and, on the Commission's designation and Bankruptcy Court approval, transfer them to the Commission.",
+   "category": "notice",
+   "who": "Trustee",
+   "quote": "Commission of any proposed abandonment of any corporate books or records of Corporate Defendants, and upon the Commissions’ designation and the Bankruptcy Court’s approval, the Trustee shall transfer such books and records to the Commission.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Settles only with the four Corporate Defendants (in Chapter 7 bankruptcy), by stipulation with Chapter 7 Trustee Bryan Perkinson in his fiduciary capacity; Individual Defendant Richard Berry and Relief Defendant Linda Tate are not covered. Caption names 'Tate’s Auto Center of Winslow Incorporation, et al.'; Corporate Defendants' names are taken from Definition 2. Trustee is listed as a respondent only for his own duties in Sections I, IV and V. Judge's 'Dated this 18th day of August, 2020' is printed. No sunset clause. The Section II.B allowed-claim mechanics and II.C use of funds are not respondent duties."
+ }
+}

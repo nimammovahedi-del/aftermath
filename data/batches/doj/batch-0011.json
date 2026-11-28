@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0011",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Republic Services, Inc., et al. Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:21-cv-00883"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-07224",
+   "order_id": "doj-2021-07224",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/04/08/2021-07224/united-states-et-al-v-republic-services-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2021-07224.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "82c15b764bf162aeed4ef48bfa8ca737a0d37fd1149df13db3adbccfd9596262",
+   "slug": "republic-services-2021",
+   "status": "proposed",
+   "text_length": 171149,
+   "text_path": "data/text/doj/2021-07224.txt",
+   "timeline_date": "2021-04-08",
+   "title": "United States, et al. v. Republic Services, Inc., et al. Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Evangelical Community Hospital, et ano. Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "4:20-cv-01383"
+   ],
+   "court": "Middle District of Pennsylvania",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-04953",
+   "order_id": "doj-2021-04953",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/03/10/2021-04953/united-states-v-evangelical-community-hospital-et-ano-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2021-04953.json",
+   "parties_note": null,
+   "related": [
+    "2021-19800"
+   ],
+   "sha256": "e30d32978f4efe8d25158f3c6fdbd139ff866e8d0bf3d4d598146772dc8b10bc",
+   "slug": "evangelical-community-hospital-2021",
+   "status": "proposed",
+   "text_length": 112420,
+   "text_path": "data/text/doj/2021-04953.txt",
+   "timeline_date": "2021-03-10",
+   "title": "United States v. Evangelical Community Hospital, et ano. Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 283569
+}

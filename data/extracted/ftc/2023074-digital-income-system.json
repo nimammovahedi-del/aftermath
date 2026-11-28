@@ -1,0 +1,357 @@
+{
+ "order_id": "ftc-2023074-digital-income-system",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Digital Income System",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/202_3074_dis.final_order.hedrick.pdf",
+ "source_sha256": "08d5803245ffbebc0587cdc6614f90088437779681a227951df70024b7718352",
+ "source_doc_id": "0a0c4b3071-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/2023074-digital-income-system/0a0c4b3071-stipulated-final-order-for-permanent-injunction.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "1:20-cv-24721-MGC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2021-07-01",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-07-01",
+  "signing": null,
+  "filed": "2021-07-01"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "JENNIFER HEDRICK",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Hedrick is permanently barred from selling or marketing any Business Opportunity or Investment Opportunity, or holding an interest in a business that does.",
+   "category": "prohibition",
+   "who": "Defendant Hedrick",
+   "quote": "Creating, advertising, marketing, promoting, offering for sale, or selling, or assisting others in creating, advertising, marketing, promoting, offering for sale, or selling any Business Opportunity or any Investment Opportunity; and",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Hedrick may not misrepresent expected earnings, that she will find locations, outlets or customers, or any other material fact about goods or services.",
+   "category": "prohibition",
+   "who": "Defendant Hedrick",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Judgment of $217,426 is entered against Hedrick; third-party-held assets (including named Wells Fargo accounts) must be transferred to the Commission within 10 business days of notice, and the remainder is suspended.",
+   "category": "payment",
+   "who": "Defendant Hedrick",
+   "quote": "Within ten (10) business days of receiving notice of this Order, Wells Fargo Bank, its parent corporation, subsidiaries, principals, and agents must transfer to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receiving notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 217426,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Total transferred is not stated in the text, so amount_usd is null. The transfer duty is stated for the bank holding assets in Hedrick's name."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Hedrick may not fail to provide customer information needed for redress; on written request she provides it in the prescribed form within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant Hedrick",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant Hedrick must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Hedrick may not disclose, use, or benefit from customer information obtained before entry of the order, except as a government agency or law requires.",
+   "category": "prohibition",
+   "who": "Defendant Hedrick",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security number, other identifying information,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Hedrick must destroy customer information in all forms within 30 days after entry, unless an agency or law requires otherwise.",
+   "category": "affirmative_act",
+   "who": "Defendant Hedrick",
+   "quote": "Failing to destroy such customer information in all forms in her possession, custody, or control within 30 days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Hedrick fully cooperates with the Commission, provides truthful information and testimony, and appears for interviews, discovery, hearings, and trials on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant Hedrick must provide truthful and complete information, evidence, and testimony. Defendant Hedrick must appear for interviews, discovery, hearings, trials, and any other proceedings",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, Hedrick submits a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant Hedrick, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, Hedrick delivers the order to principals, managers and relevant staff of businesses she majority-owns or controls; current personnel within 7 days, others before they assume duties.",
+   "category": "notice",
+   "who": "Defendant Hedrick",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "From each person given a copy of the order, Hedrick obtains a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant Hedrick must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30 days appears to run from delivery."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, Hedrick submits a sworn compliance report with contact details, business descriptions, and how she complies with each Section.",
+   "category": "reporting",
+   "who": "Defendant Hedrick",
+   "quote": "One year after entry of this Order, Defendant Hedrick must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years after entry, Hedrick submits a sworn compliance notice within 30 days of any change in contact points, entity structure, name, residence, or business role.",
+   "category": "notice",
+   "who": "Defendant Hedrick",
+   "quote": "For 10 years after entry of this Order, Defendant Hedrick must submit a compliance notice, sworn under penalty of perjury, within 30 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "change in a designated point of contact, entity structure, name, residence address, or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Hedrick notifies the Commission within 30 days of the filing of any bankruptcy or insolvency proceeding by or against her.",
+   "category": "notice",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant Hedrick must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 30 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry, Hedrick creates specified records (revenues, personnel, complaints and refunds, compliance, advertisements) and retains each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant Hedrick must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, Hedrick submits additional sworn compliance reports or information, appears for depositions, and produces documents.",
+   "category": "cooperation",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Hedrick permits Commission representatives to interview any employee or affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Defendant Hedrick",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Defendant Jennifer Hedrick (also known as Jennifer Maurer); co-defendants Digital Income System, Inc., Derek Jones Foley, William Foley, Christopher Brandon Frye and Kaitlyn Scott are not bound by this order. Entry date from 'SO ORDERED, this 1st day of July 2021'. No sunset clause. Clauses numbered as printed (the text skips from X to XII)."
+ }
+}

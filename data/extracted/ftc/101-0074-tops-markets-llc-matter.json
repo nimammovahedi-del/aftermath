@@ -1,0 +1,311 @@
+{
+ "order_id": "ftc-101-0074-tops-markets-llc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Tops Markets LLC, In the Matter of",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2011/07/110705topspenndo.pdf",
+ "source_sha256": "e39c29349db64cd1b57f4e259954207cb747463de651b6bcff8d03f250b3e955",
+ "source_doc_id": "6cba24bea8-decision-and-order",
+ "text_path": "data/text/ftc/101-0074-tops-markets-llc-matter/6cba24bea8-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4295"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2011-06-30",
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2021-06-30",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 30, 2021."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Tops Markets LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NY",
+   "address": "6363 Main Street, Williamsville, New York 14221",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Morgan Stanley Capital Partners V U.S. Holdco LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1585 Broadway, Floor 29, New York, New York 10036",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "The Penn Traffic Company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1200 State Fair Boulevard, Syracuse, New York 13221",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Divest the Penn Traffic Supermarket Business Assets within 90 days after the Order Date, at no minimum price, to an Acquirer the Commission approves in advance.",
+   "category": "divestiture",
+   "who": "Respondent Tops",
+   "quote": "Not later than ninety (90) days after the Order Date, Respondent Tops shall divest the Penn Traffic Supermarket Business Assets, absolutely and in good faith, at no minimum price, to an Acquirer or Acquirers in a manner that receives the prior approval of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: the Order Date, defined as the date the Decision and Order becomes final."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Secure all third-party consents and waivers (including landlords) needed for the divestiture and for the Acquirer to keep operating the stores, or certify the Acquirer has done so directly.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall secure all consents and waivers from all Third Parties (including, without limitation, all landlords) that are necessary to permit Respondent Tops to divest the Penn Traffic Supermarket Business Assets to the relevant Acquirer(s)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "For one year from the Closing Date, do not interfere with the Acquirer hiring store employees, remove impediments such as noncompetes, and do not counteroffer to employees holding written offers.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of one (1) year from the Closing Date, Respondents shall, not interfere with the hiring or employing by the Acquirer of the particular Penn Traffic Supermarket Business of the related Supermarket Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "closing",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Until each store's Closing Date, maintain the full economic viability and competitiveness of the Penn Traffic Supermarket Businesses and do not sell, encumber or impair their assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall take such actions as are necessary to maintain the full economic viability, marketability and competitiveness of such Penn Traffic Supermarket Business(es)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Runs until each store's Closing Date."
+  },
+  {
+   "clause": "IV",
+   "summary": "For ten years from the Order Date, Tops must give the Commission 30 days' advance written notice before acquiring supermarket facilities or interests in the relevant geographic markets.",
+   "category": "notice",
+   "who": "Respondent Tops",
+   "quote": "for a period of ten (10) years from the Order Date, Respondent Tops shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, without providing advance written notification to the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: the Order Date, defined as the date the Decision and Order becomes final. Notification at least 30 days before consummating a covered transaction."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 10 days after an Interim Monitor is appointed, execute an agreement giving the monitor the rights and powers needed to monitor compliance.",
+   "category": "assessment",
+   "who": "Respondent Tops",
+   "quote": "Not later than ten (10) days after the appointment of the Interim Monitor, Respondent Tops shall execute an agreement that, subject to the prior approval of the Commission, confers on the Interim Monitor all the rights and powers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: appointment of the Interim Monitor."
+  },
+  {
+   "clause": "V.E-G",
+   "summary": "Give the Interim Monitor full access to personnel, records and facilities, cooperate, do not impede, and bear the monitor's costs and indemnification.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "the Interim Monitor shall have full and complete access to Respondents\u2019 personnel, books, documents, records kept in the normal course of business, facilities and technical information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Cost and indemnity duties in V.F-G fall on Respondent Tops."
+  },
+  {
+   "clause": "VI.B-C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement; give the trustee access, cooperate, do not interfere, and bear the trustee's costs and indemnification.",
+   "category": "divestiture",
+   "who": "Respondent Tops",
+   "quote": "Not later than ten (10) days after the appointment of a Divestiture Trustee, Respondent Tops shall execute a trust agreement that, subject to the prior approval of the Commission, transfers to the Divestiture Trustee all rights and powers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: appointment of the Divestiture Trustee. The order itself names The Food Partners LLC as Divestiture Trustee for assets not divested under II.A."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 30 days after the Order Date and every 30 days after until divestiture and asset-maintenance duties are met, file verified compliance reports on divestiture progress.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Not later than thirty (30) days after the Order Date, and every thirty (30) days thereafter until Respondents have fully complied with the provisions of Paragraphs II.A. and III of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: the Order Date, defined as the date the Decision and Order becomes final."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "One year after the Order Date, annually for nine more years, and when required, file verified reports on compliance with the Order.",
+   "category": "reporting",
+   "who": "Respondent Tops",
+   "quote": "One (1) year from the Order Date, annually for the next nine (9) years on the anniversary of the Order Date, and at other times as the Commission may require, Respondent Tops shall file verified written reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Event: the Order Date, defined as the date the Decision and Order becomes final."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least thirty (30) days prior to: A. any proposed dissolution of a Respondent;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "On written request and five days' notice, permit Commission representatives to access facilities, inspect and copy records, and interview personnel about compliance.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "such Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C-F",
+   "summary": "Include required references and assistance provisions in each Remedial Agreement, do not seek inconsistent dispute-resolution outcomes, and do not amend those agreements without Commission approval.",
+   "category": "affirmative_act",
+   "who": "Respondent Tops",
+   "quote": "Respondent Tops shall not modify or amend any of the terms of any Remedial Agreement without the prior approval of the Commission.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Order terminates on June 30, 2021.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 30, 2021.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2021-06-30"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "ISSUED date in text is June 30, 2011 (batch metadata says 2011-07-05). Many clocks run from 'Order Date' (date the order becomes final), which is not a printed date, so they are anchored as event."
+ }
+}

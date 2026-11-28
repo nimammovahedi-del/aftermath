@@ -1,0 +1,334 @@
+{
+ "order_id": "ftc-2223140-instant-brands-llc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Instant Brands LLC, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2022-11-29-Instant-Pyrex-Order-signature-version.pdf",
+ "source_sha256": "ca714a2802de0c02fbd3dd129755c947bafa9b4fb5dac702ad3b85288e5f9a39",
+ "source_doc_id": "fdd49839d0-agreement-containing-consent-order",
+ "text_path": "data/text/ftc/2223140-instant-brands-llc-matter/fdd49839d0-agreement-containing-consent-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "2223140"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-01-18",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Instant Brands LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3025 Highland Parkway, Suite 700, Downers Grove, Illinois 60515",
+   "identifiers": {
+    "file_no": "2223140"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Not represent a product as Made in the United States unless it meets the stated origin standards, carries a clear and conspicuous qualification, or meets the assembly standard.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any representation, expressly or by implication, that a product is Made in the United States unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Not make any country-of-origin representation unless it is non-misleading and supported by a reasonable basis.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any representation regarding the country of origin of any Product or Service, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Pay $129,416 to the Commission by electronic fund transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission $129,416, which Respondent stipulates its undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 129416,
+   "judgment_usd": 129416,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission within 10 days of the effective date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers, relevant employees and agents, and successor entities; within 10 days for current personnel, before assuming duties for others.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current personnel within 10 days of effective date; others before they assume responsibilities."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient within 30 days.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit a sworn compliance report one year after issuance with contact points, businesses, activities, how it complies, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For 10 years after the issuance date of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Give notice of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Create records for 10 years and retain each for 5 years: accounting, personnel, complaints and refund requests, compliance records, advertisements, and materials relied upon.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn additional reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and interview anyone affiliated who agrees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 20 years after issuance, or 20 years after the latest federal complaint alleging an Order violation, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Includes the standard extension for later federal complaints."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text is the Agreement Containing Consent Order with the attached proposed Decision and Order; docket blank (file no. 2223140), ISSUED and signature lines blank, so is_proposed_or_unsigned true. Effective upon publication on ftc.gov (anchor effective)."
+ }
+}

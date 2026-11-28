@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0019",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Thales S.A. and Gemalto N.V.",
+   "civil_action_numbers": [
+    "1:19-cv-00569"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2019-04293",
+   "order_id": "doj-2019-04293",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2019/03/11/2019-04293/united-states-v-thales-sa-and-gemalto-nv-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2019-04293.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "dc4659da554d8630642136ee37dbcd6f4abd8a691020ec0771de1fdcda326ea8",
+   "slug": "thales-s-a-2019",
+   "status": "proposed",
+   "text_length": 127364,
+   "text_path": "data/text/doj/2019-04293.txt",
+   "timeline_date": "2019-03-11",
+   "title": "United States v. Thales S.A. and Gemalto N.V.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Gray Television, Inc., et al.",
+   "civil_action_numbers": [
+    "1:18-cv-2951 (CRC)"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2019-00556",
+   "order_id": "doj-2019-00556",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2019/02/01/2019-00556/united-states-v-gray-television-inc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2019-00556.json",
+   "parties_note": null,
+   "related": [
+    "2019-11489"
+   ],
+   "sha256": "fee4713d157a2a664ead082970b73489423de4e2b2f212e63b3e274c9cbcabce",
+   "slug": "gray-television-2019",
+   "status": "proposed",
+   "text_length": 124400,
+   "text_path": "data/text/doj/2019-00556.txt",
+   "timeline_date": "2019-02-01",
+   "title": "United States v. Gray Television, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 251764
+}

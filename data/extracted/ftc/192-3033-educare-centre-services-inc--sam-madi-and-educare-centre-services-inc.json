@@ -1,0 +1,428 @@
+{
+ "order_id": "ftc-192-3033-educare-centre-services-inc--sam-madi-and-educare-centre-services-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Educare Centre Services, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/272-3_proposed_order_madi.pdf",
+ "source_sha256": "ddb17515e55550beceed0f392d2797b2935fc73e718d79dfd8346ecc5e642313",
+ "source_doc_id": "85191b289f-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/192-3033-educare-centre-services-inc/85191b289f-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "catalog_timeline_date": "2020-09-22",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Texas",
+ "docket_numbers": [
+  "3:19-cv-00196-KC",
+  "EP-19-CV-196-KC"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-09-21"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Sam Madi",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Educare Centre Services, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The Madi Defendants are permanently barred from advertising, marketing, promoting or offering any debt relief product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Madi Defendants",
+   "quote": "restrained and enjoined from advertising, marketing, promoting, or offering for sale, or  [...] assisting in the advertising, marketing, promoting, or offering for sale of any debt relief  [...] product or service",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "The Madi Defendants are permanently barred from participating in telemarketing to the United States, directly or through an intermediary.",
+   "category": "prohibition",
+   "who": "Madi Defendants",
+   "quote": "restrained and enjoined from participating in telemarketing to the united states, whether  [...] directly or through an intermediary.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "The Madi Defendants, their officers, agents and employees, and those in active concert who receive notice are barred from misrepresenting material facts about goods or services and from making unsubstantiated benefit claims.",
+   "category": "prohibition",
+   "who": "Madi Defendants and persons in active concert",
+   "quote": "are restrained and enjoined from  [...] misrepresenting or assisting others in misrepresenting, expressly or by implication, any  [...] material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "The Madi Defendants and those in active concert are barred from unfair or deceptive acts or practices in violation of the Ohio CSPA and TSSA.",
+   "category": "prohibition",
+   "who": "Madi Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from engaging in unfair or  [...] deceptive acts or practices in violation of the ohio cspa, r.c. 1345.01 et seq. and the  [...] ohio tssa, o.r.c. 4719.01 et seq.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $7,500,000 is entered jointly and severally against the Madi Defendants as equitable monetary relief; payment is suspended on the surrender of assets in V.B and on conditions in V.C-E, and the suspension may be lifted on a finding of material misstatement or omission.",
+   "category": "payment",
+   "who": "Madi Defendants",
+   "quote": "judgment in the amount of seven million five hundred thousand dollars  [...] ($7,500,000.00) is entered in favor of plaintiffs against the madi defendants, jointly and  [...] severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 7500000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount payable now not stated other than surrender of bank assets; amount_usd left null."
+  },
+  {
+   "clause": "V.B",
+   "summary": "On entry the Madi Defendants must surrender to Plaintiffs all control, title and interest in assets held in the named TD Bank accounts of Educare Centre Services, Inc.",
+   "category": "payment",
+   "who": "Madi Defendants",
+   "quote": "effective upon entry of this order. the madi defendants shall surrender to  [...] plaintiffs or their representatives, all control, title, dominion, and interest in all assets  [...] held in the td bank accounts",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Account balance not stated."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "The Madi Defendants must provide customer information needed for consumer redress within 14 days of a written request from the Plaintiffs' representative.",
+   "category": "affirmative_act",
+   "who": "Madi Defendants",
+   "quote": "if plaintiffs' representative requests in writing  [...] any information related to redress, madi defendant must provide it, in the form  [...] prescribed by plaintiffs\u00b7 representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from Plaintiffs' representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Drafted inside a list following a restraint; the 14-day period appears in the next line of the source."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "The Madi Defendants and those in active concert are barred from disclosing, using or benefiting from customer information obtained before entry in connection with marketing credit card interest rate reduction services.",
+   "category": "prohibition",
+   "who": "Madi Defendants and persons in active concert",
+   "quote": "disclosing, using, or benefitting from customer information, including the name,  [...] address, telephone number, email address. social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "The Madi Defendants must destroy covered customer information within 30 days after written direction from the Plaintiffs' representative, unless a government agency or law requires or requests otherwise.",
+   "category": "affirmative_act",
+   "who": "Madi Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession,  [...] custody, or control within thirty (30) days after receipt of written direction to do so from  [...] a representative of the plaintiffs.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from Plaintiffs' representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Madi Defendants must cooperate fully with the Plaintiffs, provide truthful information and testimony, and appear for interviews and proceedings on 10 days written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Madi Defendants",
+   "quote": "must fully cooperate  [...] with representatives of the plaintiffs in this case and in any investigation related to or  [...] associated with the transactions or the occurrences that are the subject of the first",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Each Madi Defendant must submit to the Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Madi Defendant",
+   "quote": "within seven (7) days of entry of this order, must submit  [...] to the plaintiffs an acknowledgment ofreceipt of this order sworn under penalty of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends before \"perjury\" because of source spacing."
+  },
+  {
+   "clause": "X.B",
+   "summary": "For five years, Sam Madi (for businesses he majority-owns or controls) and each Corporate Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant Sam Madi and each Corporate Defendant",
+   "quote": "delivery must occur  [...] within seven (7) days of entry of this order for current personnel. for all others, delivery  [...] must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current-personnel deadline recorded."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Each Madi Defendant must obtain a signed and dated acknowledgment of receipt of the Order from each person to whom it delivered a copy, within 30 days.",
+   "category": "notice",
+   "who": "Each Madi Defendant",
+   "quote": "that defendant must obtain, within thirty (30) days, a signed and dated  [...] acknowledgment of receipt of this order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor of the 30 days not named; read as from delivery."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry each Madi Defendant must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments, and Sam Madi must add personal business details.",
+   "category": "reporting",
+   "who": "Each Madi Defendant",
+   "quote": "one year after entry of this order, each madi defendant must submit a  [...] compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For ten years after entry each Madi Defendant must submit a sworn notice within 14 days of any change in points of contact, entity structure, and (for Sam Madi) name, residence or business role.",
+   "category": "reporting",
+   "who": "Each Madi Defendant",
+   "quote": "each madi defendant must submit a  [...] compliance notice, sworn under penalty of perjury, within fourteen ( 14) days of any  [...] change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in covered information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Madi Defendant must notify the Plaintiffs of the filing of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Madi Defendant",
+   "quote": "notice of the filing of any  [...] bankruptcy petition. insolvency proceeding, or similar proceeding by or against such  [...] defendant within fourteen ( 14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For ten years after entry the Madi Defendants must create, and retain for five years, accounting, personnel, complaint and refund and compliance records for businesses they majority-own or control.",
+   "category": "recordkeeping",
+   "who": "Madi Defendants",
+   "quote": "must create certain  [...] records for ten (10) years after entry of the order, and retain each such record for five (5)  [...] years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request, each Madi Defendant must submit sworn compliance reports or information, appear for depositions and produce documents; the Plaintiffs may take discovery without leave.",
+   "category": "cooperation",
+   "who": "Each Madi Defendant",
+   "quote": "each madi defendant must: submit additional compliance reports or other  [...] requested information, which must be sworn under penalty of perjury; appear for  [...] depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "The Madi Defendants must permit Plaintiffs' representatives to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Madi Defendants",
+   "quote": "madi defendants must permit representatives of the  [...] plaintiffs to interview any employee or other person affiliated with any madi defendant",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (judge signature and date blank). Binds only Defendants Sam Madi and Educare Centre Services, Inc. (\"Madi Defendants\"); other defendants (Tripletel, Prolink Vision, Globex, Souheil, Jalil, Kharouf and others) are not covered. No sunset clause. Educare state NJ taken from caption. Section VIII appoints a receiver whose duties are the receiver's, not the Defendants', and is not recorded. Retention of jurisdiction and credit-report clause skipped."
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "order_id": "ftc-022-3165-x050009-national-urological-group-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "National Urological Group, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/140809natlurologicalorder.pdf",
+ "source_sha256": "3e03048b9bf5086f4d1b63973b9505e65dd387afba4117484dae1320e8a7978b",
+ "source_doc_id": "1737c2c3d9-order",
+ "text_path": "data/text/ftc/022-3165-x050009-national-urological-group-inc-et-al/1737c2c3d9-order.txt",
+ "catalog_timeline_date": "2014-09-08",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of Georgia, Atlanta Division",
+ "docket_numbers": [
+  "1:04-CV-3294-CAP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2014-09-02",
+  "signing": "2014-09-02",
+  "filed": "2014-09-02"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Hi-Tech Pharmaceuticals, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jared Wheat",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Stephen Smith",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "IV (surrender)",
+   "summary": "Jared Wheat and Stephen Smith surrender to the U.S. Marshals Service no later than noon on September 5, 2014, to be held under the court's coercive civil contempt sanction.",
+   "category": "affirmative_act",
+   "who": "Jared Wheat and Stephen Smith",
+   "quote": "ORDERS Jared Wheat and Stephen Smith to voluntarily surrender to the United States Marshal’s Service, [...] no later than noon on September 5, 2014, to be incarcerated.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2014-09-05"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Surrender address omitted from the quote with [...]."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Jared Wheat and Stephen Smith remain subject to incarceration until they establish that four conditions are met: violative products are off retail shelves, a proper recall notice is in use, it has been distributed to retailers, distributors and brokers, and recall links appear on each page of the company website.",
+   "category": "affirmative_act",
+   "who": "Jared Wheat and Stephen Smith",
+   "quote": "the court ORDERS that Wheat and Smith be incarcerated until they can establish that four conditions have been met.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Coercive civil contempt sanction tied to completing the recall required by the earlier Sanctions Order [Doc. No. 650], whose text is not in this document. Conditions are described at pages 29-30; release is by motion and evidentiary hearing."
+  },
+  {
+   "clause": "III.C(1)",
+   "summary": "The defendants file a report, supported by a declaration or affidavit, within 15 days identifying the dates the Lipodrene bottles in Plaintiff's Exhibits 323a and 326a were manufactured and labeled.",
+   "category": "reporting",
+   "who": "Defendants (Hi-Tech, Wheat and Smith)",
+   "quote": "The court ORDERS the defendants to file a report within 15 days identifying the dates that Pl.’s Exs. 323a and 326a were manufactured and",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline runs from the date of this order, September 2, 2014. Quote ends at the page break; the sentence continues on the next page. Footnote 11 requires a declaration or affidavit."
+  },
+  {
+   "clause": "III.C(2)",
+   "summary": "The defendants file a report, supported by a declaration or affidavit, within 15 days identifying the dates they manufactured, labeled and packaged Fastin with the challenged packaging and labels in June 2014.",
+   "category": "reporting",
+   "who": "Defendants (Hi-Tech, Wheat and Smith)",
+   "quote": "a report within 15 days identifying the dates it manufactured, labeled, and packaged Fastin with violative product packaging and labels in June 2014.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline runs from the date of this order, September 2, 2014. Footnote 12 requires a declaration or affidavit."
+  },
+  {
+   "clause": "III.C(3)",
+   "summary": "The defendants institute a document retention policy for Hi-Tech and its business operations, within 120 days of the order, operating in perpetuity and keeping business records, physical and electronic, for at least three years.",
+   "category": "recordkeeping",
+   "who": "Defendants (Hi-Tech, Wheat and Smith)",
+   "quote": "the court ORDERS the defendants to institute a document retention policy for Hi-Tech and its business operations that will operate in perpetuity.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Policy must require business records be maintained for a minimum of three years; duration is stated as in perpetuity so no clock is given."
+  },
+  {
+   "clause": "III.C(3) report",
+   "summary": "After instituting the document retention policy, the defendants file a report detailing it, supported by a declaration or affidavit.",
+   "category": "reporting",
+   "who": "Defendants (Hi-Tech, Wheat and Smith)",
+   "quote": "The court ORDERS the defendants to file a report detailing the document retention policy once it has been instituted.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "the document retention policy has been instituted"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No day count stated; due once the policy is instituted (policy itself due within 120 days). Footnote 13 requires a declaration or affidavit."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "This is a civil contempt order (findings on recall efforts and coercive incarceration) in FTC v. National Urological Group, Inc., et al., not a stipulated order or final judgment; it binds only Hi-Tech Pharmaceuticals, Inc., Jared Wheat and Stephen Smith (Dr. Terrell Mark Wright and the other caption defendants are not subject to the operative paragraphs). Judge's dated signature September 2, 2014 is printed. The underlying recall duty comes from the earlier Sanctions Order [Doc. No. 650], not in this text. Judge's ruling on the motion in limine is not a duty. No sunset clause. Maintainers may wish to treat this as a sanctions order rather than a final order."
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "order_id": "ftc-2023103-american-vehicle-protection-corporation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "American Vehicle Protection Corporation",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Doc-116-Final-Order-re-Kole-signed-by-judge.pdf",
+ "source_sha256": "ace4ead027db03efb702b12c1b80e67c308bb848d715ca2e33de585ebc3a7d22",
+ "source_doc_id": "3254e92426-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2023103-american-vehicle-protection-corporation/3254e92426-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-06-24",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "22-CV-60298-RAR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-06-24",
+  "signing": null,
+  "filed": "2023-06-23"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Daniel Kole",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Kole Consulting Group, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendants are permanently barred from advertising, marketing, offering or selling extended automobile warranties and vehicle service agreements, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in the advertising, marketing, promoting, offering for sale, or selling, of extended automobile warranties and vehicle service agreements.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Settling Defendants are permanently barred from initiating, assisting in, or causing others to initiate outbound telephone calls.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Initiating Outbound Telephone Calls, assisting others in initiating Outbound Telephone Calls, and Causing Others to Initiate Outbound Telephone Calls.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Settling Defendants may not own or control, or hold any ownership interest in, a company engaged in the banned outbound calling, except under 5% of a publicly traded company.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Owning or controlling, or holding any ownership interest, share, or stock, in any company that engages in conduct banned in subsection II.A.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Settling Defendants and those in active concert are permanently barred from misrepresenting refund policies, affiliations, a person's expertise, or other material facts when selling any good or service.",
+   "category": "prohibition",
+   "who": "Settling Defendants and those in active concert or participation with them",
+   "quote": "permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A-B",
+   "summary": "Judgment of $6,500,000 is entered jointly and severally; Settling Defendants pay $500,000 within 7 days of entry, and the remainder is suspended subject to the financial representations.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 500000,
+   "judgment_usd": 6500000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Settling Defendants must provide customer information the Commission requests in writing for redress administration, in the form prescribed, within 14 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendants must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Settling Defendants and those in active concert may not disclose, use, or benefit from customer information obtained before entry of the Order.",
+   "category": "prohibition",
+   "who": "Settling Defendants and those in active concert or participation with them",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, vehicle identification number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Settling Defendants must destroy customer information within 30 days after written direction from the Commission, except where a government agency or law requires retention or disclosure.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants and those in active concert or participation with them",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Settling Defendants must cooperate fully with the Commission, give truthful and complete information and testimony, and appear on 5 days written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must provide truthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Settling Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years after entry, deliver a copy of the Order to principals, officers, directors, managers, and relevant employees and agents: within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Individual Settling Defendant and Corporate Settling Defendant",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Seven-day deadline applies to current personnel; later personnel before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom a copy was delivered.",
+   "category": "affirmative_act",
+   "who": "Each Settling Defendant",
+   "quote": "that Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Six months after entry, each Settling Defendant must submit a sworn compliance report with contact points, businesses, activities, compliance description, and acknowledgments; the individual adds personal details.",
+   "category": "reporting",
+   "who": "Each Settling Defendant",
+   "quote": "Six months after entry of this Order, each Settling Defendant must submit a Compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 15 years after entry, submit a sworn compliance notice within 14 days of any change in points of contact, corporate structure, or the individual's name, residence, or business roles.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "For 15 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Settling Defendant must notify the Commission within 14 days of filing of any bankruptcy, insolvency or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 15 years after entry, create and retain for 5 years records of revenues, personnel, consumer complaints and refund requests, compliance, and each unique advertisement.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "must create certain records for 15 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, submit sworn compliance reports or information, appear for depositions, and produce documents; the Commission may use specified discovery.",
+   "category": "cooperation",
+   "who": "Each Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Settling Defendants must permit the Commission to communicate directly with them and to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only settling defendants Daniel Kole and Kole Consulting Group, Inc.; other defendants in FTC v. American Vehicle Protection Corp. are not covered. No sunset clause; prohibitions are permanent. Docket header says entered 06/23/2023 while judge's printed date is 24 June 2023; entry uses the judge's printed date, filed uses header date. VI.B and the Kole statement of the prohibitions have no stated end."
+ }
+}

@@ -1,0 +1,925 @@
+{
+ "order_id": "ftc-amway",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Amway",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Amway-StipulatedOrder-filed.pdf",
+ "source_sha256": "cc22500992243e3919ea6c69bbb27b1ffc7676fa18756e3e40c627f6e4b5add8",
+ "source_doc_id": "6210eaeaf3-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/amway/6210eaeaf3-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-10-15",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of Washington",
+ "docket_numbers": [
+  "2:26-cv-3474",
+  "2:26-cv-03474-JNW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-10-13",
+  "signing": null,
+  "filed": "2026-10-13"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Amway Corp., also doing business as Amway North America",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "VA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "World Wide Group, L.L.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Leadership Team Development, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NC",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "A Marketing Plan must give Benefits only for Eligible Customer Sales (and limited Unsold Product Purchases), require Eligible Customer Sales to be at least 70 percent of Monthly Product Volume, and reduce Benefits when they are not.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Effective date for I.A, I.B, I.D and I.E is 9 months after entry (clause I.F.1); requirements remain in effect 10 years after entry (I.F.2).",
+   "quote": "The Marketing Plan offers or provides Benefits to a Participant solely for:",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "I.B",
+   "summary": "An Upline Participant may not Enroll a new Participant unless the Upline has made Eligible Customer Sales to at least three different Eligible Customers and completed the required training.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Effective 9 months after entry (I.F.1).",
+   "quote": "No Upline Participant may Enroll a Participant, or otherwise have a Participant placed immediately under that Upline Participant in the plan\u2019s organizational hierarchy, unless: i. The Upline Participant has made Eligible Customer Sales to at least three (3) different Eligible Customers; and ii. The Upline Participant has completed the training required by Section",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "I.C",
+   "summary": "Amway Corp. must require all Participants to complete training within six months of entry, and new Participants within three months of enrollment, covering specified topics.",
+   "category": "affirmative_act",
+   "who": "Amway Corp.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Three-month clock for new Participants after enrollment is not separately encoded.",
+   "quote": "Amway Corp. requires all Participants to successfully complete training conducted by Amway Corp. within six (6) months of entry of this Order and thereafter for new Participants within the three (3) months following their enrollment that includes the following:",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "I.D",
+   "summary": "Participants and former Participants are entitled to a full refund of unopened or currently marketable unsold products bought within the previous twelve months, and Defendants must take effective steps to notify them.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Effective 9 months after entry (I.F.1).",
+   "quote": "Participants and former Participants are entitled to a full refund of the cost, including tax and any fees, of any unopened and unsold products or any currently marketable and unsold products purchased while they were Participants from Defendant Amway Corp. within the previous twelve (12) months.",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "I.E.1",
+   "summary": "A Participant's purchases may not be required as a condition of receiving any Benefits.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Effective 9 months after entry (I.F.1).",
+   "quote": "Purchases by a Participant are not required as a condition of receiving any Benefits; and",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "I.E.2",
+   "summary": "Benefits may not be offered to a Participant for, or conditioned on, activities other than those permitted by Section I.A, such as recruitment or enrollment.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 9,
+    "unit": "months"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "notes": "Effective 9 months after entry (I.F.1).",
+   "quote": "Benefits are not offered to a Participant for, or conditioned in any way on, any activities other than those permitted by Section I.A, such as recruitment or enrollment of Participants.",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "II.A",
+   "summary": "For ten years, Defendants may not instruct or encourage Participants to report an Eligible Customer Sale that has not occurred or to report terms that differ from the actual terms.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Instructing or encouraging Participants to report or cause to be reported an Eligible Customer Sale when such a sale has not occurred or to report or cause to be reported",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "For ten years, Defendants may not instruct or encourage Participants to buy specific amounts of Amway products for purposes other than Eligible Customer Sales.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Instructing or encouraging Participants to purchase specific numerical amounts of Amway products for purposes other than making Eligible Customer Sales;",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "For ten years, Defendants may not collect payments from Participants during their first twelve months, except for purchases of Amway products for permitted purposes.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Collecting payments of any kind, directly or indirectly, from Participants during their first twelve (12) months as Participants",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "For ten years, Defendants may not promote or operate a Marketing Plan that encourages Participants to buy products, or recruit others to buy, for reasons other than genuine demand or sales to non-Participants.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Engaging, participating, or assisting others in the advertising, marketing, promotion, or operation of any Marketing Plan that encourages and incentivizes Participants:",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For ten years, Defendants may not fail to take appropriate corrective action when they know or should know a Participant falsified sales, misreported terms, improperly registered Eligible Customers, or paid customers for purchases.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "restrained and enjoined from failing to take appropriate corrective action under Section VI of this Order or otherwise when Defendants know or should know that a Participant:",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendants may not misrepresent, or assist others in misrepresenting, Participant sales, earnings, time and effort, recruiting prospects, mentor assistance, lifestyle, or other material facts about a Marketing Plan.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants may not make representations about income or profits Participants can expect, or about results of buying Business Support Materials, unless non-misleading and supported by competent and reliable evidence.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "unless the representation is non-misleading and, at the time such representation is made, Defendants possess and rely upon competent and reliable evidence sufficient to substantiate that the representation is true.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants may not represent Participant sales or earnings unless accompanied by a clear and conspicuous disclosure that is truthful, includes medians and expense information, and is approved in advance by Amway Corp.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from making any representation, expressly or by implication, regarding the amount of sales Participants have made or can expect to make, or the payments, revenue, income, earnings, or profits Participants have received or obtained or can expect to receive or obtain, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "For ten years, Amway Corp. must monitor and take all reasonable steps to ensure that officers, employees, contractors and agents, including Participants and Approved Providers, comply with Sections I through V.",
+   "category": "affirmative_act",
+   "who": "Amway Corp.",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to monitor and take all reasonable steps necessary to ensure that Defendants\u2019 officers, employees, independent contractors, and agents, including Participants and Approved Providers, act in compliance with the requirements of Sections I through V",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Amway Corp. must maintain a corrective action program, including prompt investigation of suspected falsified or reimbursed sales and termination, suspension or retraining of Participants and revocation of Approved Providers.",
+   "category": "affirmative_act",
+   "who": "Amway Corp.",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to implement and maintain a corrective action program that deters and corrects behaviors of Participants that are not in compliance with the requirements of this Order, which shall include:",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Amway Corp. and Defendants may not provide any Benefit when they know or should know it is based on claimed transactions that do not meet Section III.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Providing any Benefit to any Participant when Defendants know or should know that such monetary compensation is or would be based on claimed transactions that are not in accordance with the requirements of Section III of this Order.",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Amway Corp. must claw back any Benefit it knows or should know was not provided in accordance with Section I, and may do so by reducing future Benefits.",
+   "category": "affirmative_act",
+   "who": "Amway Corp.",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to claw back any Benefit to any Participant when Amway Corp. knows or should know that such Benefit was not provided or offered in accordance with the requirements of Section I of this Order.",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.E",
+   "summary": "Amway Corp. must accurately collect and maintain in a standardized format specified information on each product purchase, including payment method, quantities, purchaser details and refund data.",
+   "category": "recordkeeping",
+   "who": "Amway Corp.",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to accurately collect and maintain in a standardized format the following information for any product purchased from Amway Corp. or from a Participant,",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.F",
+   "summary": "Amway Corp. must accurately maintain in a standardized format specified information on each Benefit provided to a Participant, including identity, contact details, Downline and the sales that produced the Benefit.",
+   "category": "recordkeeping",
+   "who": "Amway Corp.",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to accurately maintain in a standardized format the following information for any Benefit provided to a Participant in a Marketing Plan operated, offered, or promoted by Amway Corp.:",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.G",
+   "summary": "Defendants must promptly and thoroughly investigate any complaint about compliance with the Order and notify the complainant of the resolution unless legitimate business reasons exist not to.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Failing to promptly and thoroughly investigate any complaint received by Defendants relating to compliance with this Order, and to promptly notify the complainant of the resolution of the complaint and the reason therefor unless legitimate business reasons",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants may not offer or provide any Benefit unless a third-party Auditor is appointed within 120 days of entry; the Auditor reviews Eligible Customer Sales and registration data annually.",
+   "category": "assessment",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Defendants must not offer or provide any Benefit to any Participant in a Marketing Plan unless, within one hundred and twenty (120) days of the entry of this order, a third-party auditor",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "For ten years the Auditor must prepare annual reports and submit them to the Commission and the State, with a copy to Amway Corp., within 60 days after the end of each reporting period.",
+   "category": "assessment",
+   "who": "Auditor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and State",
+   "quote": "For 10 years after entry of the Order, the Auditor shall prepare annual reports [...] within 60 days after the end of the reporting period",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "The Auditor serves at Amway Corp.'s expense, and Amway Corp. may not compensate the Auditor or its personnel outside the scope of the Order.",
+   "category": "payment",
+   "who": "Amway Corp.",
+   "quote": "The Auditor shall serve at the expense of Amway Corp. Amway Corp. must not, directly or indirectly, compensate the Auditor or any of its personnel outside the scope of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.E",
+   "summary": "Amway Corp. must give the Auditor full, real-time access to relevant information and records, make personnel available for interview, and produce documents on request.",
+   "category": "cooperation",
+   "who": "Amway Corp.",
+   "quote": "The Auditor shall have full, real-time access to all information in the possession, custody, or control of Amway Corp. that may be relevant to the Auditor, including all records required to be maintained under Sections VI and XIV of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.H",
+   "summary": "Within thirty days of entry, Amway Corp. must propose three potential auditors to the FTC Associate Director for Enforcement.",
+   "category": "affirmative_act",
+   "who": "Amway Corp.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "quote": "Within thirty (30) days of the entry of this Order, Amway Corp. shall propose three potential auditors to the Associate Director of Enforcement.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Amway Corp. must pay $154,700,000 to the Commission within 7 days of entry by electronic fund transfer.",
+   "category": "payment",
+   "who": "Amway Corp.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "amount_usd": 154700000,
+   "judgment_usd": 154700000,
+   "notes": "Judgment of $154,700,000 entered against Amway Corp.",
+   "reports_to": "Commission",
+   "quote": "Defendant Amway Corp. is ordered to pay to the Commission $154,700,000 [...] Such payment must be made within 7 days of entry of this Order by electronic fund transfer",
+   "duration": null,
+   "recurring": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "World Wide Group, L.L.C. must pay $39,780,000 to the Commission within 7 days of entry; judgment is joint and several with Amway Corp.",
+   "category": "payment",
+   "who": "World Wide Group, L.L.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "amount_usd": 39780000,
+   "judgment_usd": 39780000,
+   "notes": "Additional judgment entered against World Wide Group, L.L.C. and Amway Corp., jointly and severally. 7-day deadline appears on the next page of the source.",
+   "quote": "Defendant World Wide Group, L.L.C. is ordered to pay to the Commission $39,780,000, which, as Defendant World Wide Group L.L.C. stipulates, Kelley Drye & Warren LLP holds in escrow for no purpose other than payment to the Commission.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Leadership Team Development, Inc. must pay $26,520,000 to the Commission within 7 days of entry; judgment is joint and several with Amway Corp.",
+   "category": "payment",
+   "who": "Leadership Team Development, Inc.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "amount_usd": 26520000,
+   "judgment_usd": 26520000,
+   "notes": "Additional judgment entered against Leadership Team Development, Inc. and Amway Corp., jointly and severally.",
+   "quote": "Defendant Leadership Team Development, Inc. is ordered to pay to the Commission $26,520,000 [...] Such payment must be made within 7 days of entry of this Order by electronic",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "VIII.F",
+   "summary": "Defendants must pay Washington State $4,000,000, by check, within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "amount_usd": 4000000,
+   "judgment_usd": 4000000,
+   "reports_to": "State of Washington",
+   "notes": "Judgment of $4,000,000 entered in favor of Washington State against Defendants (paragraph E).",
+   "quote": "Payment referenced in paragraph (E) shall be made no later than 30 days of entry of this Order by valid check",
+   "duration": null,
+   "recurring": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "X",
+   "summary": "On written request, Defendants must provide customer information to administer redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it to the Commission within 14 days.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.1",
+   "summary": "Within 7 days of entry, Amway Corp. must email the Appendix B notice to all U.S. persons who were Participants at any time between January 1, 2021 and entry.",
+   "category": "notice",
+   "who": "Amway Corp.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "quote": "within 7 days of entry of this Order, Amway Corp. shall email notice in the form shown in Appendix B to all persons in the United States who were Participants in Amway Corp.\u2019s Marketing Plan at any time between January 1, 2021",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.2",
+   "summary": "Within 15 days of entry, Amway Corp. must mail the Appendix B notice by first-class mail to the last known address of any intended email recipient whose email delivery fails.",
+   "category": "notice",
+   "who": "Amway Corp.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "quote": "Within 15 days of entry of this Order, Amway Corp. shall mail the form shown in Appendix B via first-class mail, postage prepaid with address forwarding requested, to the last known mailing address of any intended email recipient whose emailed message delivery fails.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 5 years after entry, each Defendant must deliver a copy of the Order to principals, officers, managers, relevant employees, agents and Approved Providers, within 7 days for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "notes": "7-day deadline applies to current personnel; stated in text on the next page.",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers, members, or governors;",
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Each Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of the Order from each person to whom it delivered a copy.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury, where each Defendant must:",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or relevant structure.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in:",
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Each Defendant must notify the Commission and the State of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of proceeding"
+   },
+   "reports_to": "Commission and State",
+   "quote": "Each Defendant must submit to the Commission and the State notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Defendants must create specified accounting, personnel, participant, customer, complaint, Business Support Materials and compliance records for 10 years after entry and retain each record for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 14 days of a written request from the Commission or the State, each Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "reports_to": "Commission and State",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or the State, each Defendant must: submit additional compliance reports or other",
+   "duration": null,
+   "recurring": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Defendants must permit Commission and State representatives to interview any employee or other person affiliated with a Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission and the State to interview any employee or other person affiliated with any Defendant who has agreed to such an interview. The person interviewed may have counsel present.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Plaintiffs are the FTC and the State of Washington; the order binds all three named defendants, though some duties bind only Amway Corp. (VI, VII, XI) and payment clauses bind specific defendants. Monetary sections in the source have displaced paragraph letters; VIII clause letters follow the order of paragraphs (A Amway $154.7M, B WWG $39.78M, C LTD $26.52M, D funds use, E WA $4M, F WA payment, G breach). Entry date from 'SO ORDERED this 13th day of October, 2026'. No overall sunset clause; Sections I, II, III, VI, VII, XIII.B and XIV run 10 years after entry; Section IV, V, X have no stated end. Appendix A and B not read as obligations."
+ }
+}

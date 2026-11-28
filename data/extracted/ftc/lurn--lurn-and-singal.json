@@ -1,0 +1,394 @@
+{
+ "order_id": "ftc-lurn--lurn-and-singal",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lurn",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/LurnandSingal-order.pdf",
+ "source_sha256": "889a289592eb9f55c9af868be87fbce0d8686da934b2d2027d8c2d0947662356",
+ "source_doc_id": "e4eadf86ec-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/lurn/e4eadf86ec-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-10-27",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "8:23-cv-02622-AAQ"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-10-26",
+  "signing": "2023-10-26",
+  "filed": "2023-10-26"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "LURN, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ANIK SINGAL",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Lurn, Inc. and Anik Singal may not make Earnings Claims, or assist others in making them, unless non-misleading, backed by written substantiation, disclosing typical results where applicable, and with substantiation available on request.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "are permanently restrained and enjoined from making any Earnings Claims or assisting others in making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Lurn, Inc. and Anik Singal may not misrepresent, or assist in misrepresenting, the description, earnings potential, risk, testimonials, expertise, limited availability, refund terms or other material facts about any good or service.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In telemarketing, Lurn, Inc. and Anik Singal may not misrepresent earnings potential, Investment Opportunities or material aspects of goods or services, make false or misleading statements to induce payment, or violate the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "in connection with Telemarketing of any goods or services are permanently restrained and enjoined from:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Corporate Defendant and Defendant Singal must pay $2,500,000 to the Commission within 7 days of entry by electronic fund transfer; the remainder of the $14,077,121 judgment is then suspended, subject to the accuracy of their financial attestations.",
+   "category": "payment",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Corporate Defendant and Defendant Singal are ordered to pay to the Commission $2,500,000.00, which, as they stipulate, their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 2500000.0,
+   "judgment_usd": 14077121,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment of $14,077,121 is entered jointly and severally (IV.A). Suspension of the remainder may be lifted on a Commission motion if the Court finds a material misstatement or omission in the Financial Attestations (IV.D, IV.E)."
+  },
+  {
+   "clause": "VI",
+   "summary": "Lurn, Inc. and Anik Singal must give the Commission customer information sufficient to administer redress, in the prescribed form within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Corporate Defendant and Defendant Singal must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(1)",
+   "summary": "Within 7 days of entry, Corporate Defendant and Defendant Singal must email the Attachment A notice to all persons who bought goods or services from Lurn between May 1, 2019 and entry.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "within 7 days of entry of this Order, Corporate Defendant and Defendant Singal shall email notice in the form shown in Attachment A to all persons who purchased goods or services marketed or sold by Corporate Defendant",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII(2)",
+   "summary": "Within 15 days of entry, Corporate Defendant and Defendant Singal must mail the Attachment A notice by first-class mail to the last known address of any intended email recipient whose message delivery failed.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Within 15 days of entry of this Order, Corporate Defendant and Defendant Singal shall mail the form shown in Attachment A via first-class mail, postage prepaid with address forwarding requested",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Lurn, Inc. and Anik Singal must fully cooperate with the Commission in this case and related investigations, providing truthful and complete information and appearing for proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Corporate Defendant and Defendant Singal must each submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must each submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, Singal (for businesses he majority owns or controls) and Lurn, Inc. must deliver the Order to principals, officers, relevant employees, agents and successor entities; current personnel within 7 days, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Seven-day deadline applies to current personnel; others before they assume their responsibilities."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each of Lurn, Inc. and Anik Singal must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered a copy of the Order.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at a page break; the clause continues 'acknowledgment of receipt of this Order.'"
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, each of Lurn, Inc. and Anik Singal must submit a sworn compliance report with contact points, businesses, a detailed account of compliance with each Section, acknowledgments, and further personal details for Singal.",
+   "category": "reporting",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must each submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For ten years after entry, Lurn, Inc. and Anik Singal must each submit a sworn compliance notice within 14 days of any change in contact points, entity structure, or (for Singal) name, residence or business role.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must each submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Lurn, Inc. and Anik Singal must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against them.",
+   "category": "notice",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Lurn, Inc. and Anik Singal must create specified records (revenues, personnel, complaints and refunds, compliance, advertisements) for ten years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must create certain records for ten years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written Commission request, Lurn, Inc. and Anik Singal must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "Corporate Defendant and Defendant Singal must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Lurn, Inc. and Anik Singal must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Corporate Defendant and Defendant Singal",
+   "quote": "must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only some parties: settles with Lurn, Inc. and Anik Singal; Tyrone Cohen and David Kettner are named in the caption and settle in separate orders. Signed 'SO ORDERED this 26 day of October, 2023' by Magistrate Judge Ajmel A. Quereshi. No sunset clause. Money: judgment $14,077,121 joint and several; $2,500,000 due within 7 days; remainder suspended on the stated financial attestations. Attachments A (customer notice) and B (Telemarketing Sales Rule text) are not extracted as duties."
+ }
+}

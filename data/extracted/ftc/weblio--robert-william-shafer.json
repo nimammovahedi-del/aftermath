@@ -1,0 +1,489 @@
+{
+ "order_id": "ftc-weblio--robert-william-shafer",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Weblio",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/weblio_perm_inj._and_judgment_re_r.w._shafer_0.pdf",
+ "source_sha256": "12d84985cce7648e06fe2845dc49e1e08256bd3c505ff1cf796a4b06c7dca12a",
+ "source_doc_id": "bae45fb105-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/weblio/bae45fb105-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2024-08-07",
+ "forum": "federal_court",
+ "court": "United States District Court, Eastern District of Pennsylvania",
+ "docket_numbers": [
+  "23cv4848-GAM",
+  "2:23-cv-04848-GAM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-08-07",
+  "signing": "2024-08-07",
+  "filed": "2024-08-07"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "ROBERT WILLIAM SHAFER",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {
+    "also_d_b_a": "Shafer MM&I, a/k/a MMI"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Shafer is permanently barred from creating, marketing or selling Money-Making Methods, assisting others in doing so, providing the means to do so, or holding an interest in a business that does so.",
+   "category": "prohibition",
+   "who": "Defendant Robert William Shafer",
+   "quote": "IT IS ORDERED that Robert William Shafer is permanently restrained and enjoined from:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Shafer is permanently barred from creating, marketing or selling Investment Opportunities, assisting others or providing the means to do so, or holding an interest in a business that does so, other than a non-controlling interest in a public company.",
+   "category": "prohibition",
+   "who": "Defendant Robert William Shafer",
+   "quote": "IT IS FURTHER ORDERED that Robert William Shafer is permanently restrained and enjoined from:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Shafer is permanently barred from participating in Telemarketing or providing others the means to do so, other than owning a non-controlling interest in a public company.",
+   "category": "prohibition",
+   "who": "Defendant Robert William Shafer",
+   "quote": "permanently restrained and enjoined from participating in Telemarketing, whether directly or through an intermediary",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Shafer and those acting with him are permanently barred from misrepresenting any material fact about goods or services, including costs, restrictions, performance and refund policies.",
+   "category": "prohibition",
+   "who": "Defendant Robert William Shafer",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or Assisting Others in misrepresenting, expressly or by implication, any material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $7,506,218.54 is entered in favor of the FTC against Shafer as monetary relief, joint and several with the judgment against Samuel J. Smith; the part not paid or transferred under this Section is suspended.",
+   "category": "payment",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Judgment in the amount of $7,506,218.54 is entered in favor of the FTC and against Robert William Shafer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 7506218.54,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount payable now is not stated in total; see V.B and V.C."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Shafer must pay the FTC $10,000 by electronic fund transfer within 7 days of entry, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer is ordered to pay to the FTC $10,000",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 10000.0,
+   "judgment_usd": 7506218.54,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 7 days of entry, Bank of America, Ever $ Green Federal Credit Union and ESL Federal Credit Union are ordered to transfer to the FTC all funds in the listed accounts of Shafer, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Financial institutions named in the Order",
+   "quote": "Bank of America, N.A. is ordered to transfer to the FTC all funds held in the following accounts",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": 7506218.54,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "Binds the named banks and credit unions, not Shafer; account balances are not stated. Subsection letters are not printed in the source."
+  },
+  {
+   "clause": "V.D",
+   "summary": "If the FTC moves and the Court finds a material misstatement or omission in Shafer's financial attestations or default on this Section, the suspended judgment is lifted and becomes immediately due, less payments, plus interest.",
+   "category": "payment",
+   "who": "Defendant Robert William Shafer",
+   "quote": "The suspension of the judgment against Mr. Shafer will be lifted if, upon motion by the FTC, the Court finds that",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 7506218.54,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Shafer must cooperate with the FTC on the asset freeze and must execute documents to transfer listed assets within three days of a written request.",
+   "category": "cooperation",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer must fully cooperate with the FTC as to the asset freeze.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "written request from a representative of the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Shafer and those acting with him must provide customer information the FTC requests in writing for redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant Robert William Shafer",
+   "quote": "If a representative of the FTC requests in writing any information related to redress, Mr. Shafer must provide it if within his possession, custody, or control, in the form prescribed by the FTC, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the FTC"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Shafer and those acting with him are permanently barred from disclosing, using or benefitting from customer information obtained before entry.",
+   "category": "prohibition",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Shafer must destroy customer information in all forms within 30 days after receiving written direction from the FTC, unless a government agency or law requires otherwise.",
+   "category": "affirmative_act",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Shafer must cooperate fully with the FTC in this case and related investigations, provide truthful information and testimony, and appear on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Robert William Shafer must fully cooperate with representatives of the FTC in this case and in any investigation related to or associated with the transactions",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, Shafer must submit to the FTC a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer, within 7 days of entry of this Order, must submit to the FTC an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 15 years, for any business he majority-owns or controls, Shafer must deliver a copy of the Order to principals, officers, managers and relevant employees and agents, within 7 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant Robert William Shafer",
+   "quote": "For 15 years after entry of this Order, Mr. Shafer for any business that he is the majority owner of or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Shafer must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom he delivered the Order.",
+   "category": "recordkeeping",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Shafer must submit a sworn compliance report covering his addresses, business activities, contacts, how he complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant Robert William Shafer",
+   "quote": "One year after entry of this Order, Mr. Shafer must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 15 years, Shafer must submit a sworn compliance notice within 14 days of any change in his name, contact points, business roles or entity structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant Robert William Shafer",
+   "quote": "For 15 years after entry of this Order, Mr. Shafer must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in name, point of contact, business role or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Shafer must notify the FTC of any bankruptcy or insolvency filing by or against him within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer must submit to the FTC notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against him within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For any business he majority-owns or controls, Shafer must create specified records for 15 years (revenues, personnel, complaints, compliance records, advertisements, customer files) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Robert William Shafer must create certain records for 15 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, Shafer must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Within 14 days of receipt of a written request from a representative of the FTC, Mr. Shafer must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the FTC"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Shafer must permit FTC representatives to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant Robert William Shafer",
+   "quote": "Mr. Shafer must permit representatives of the FTC to interview any employee or other Person affiliated with Mr. Shafer who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only Defendant Robert William Shafer; the case also names Samuel James Smith, Charles Joseph Garis, Jr. and Business Revolution Group Inc., covered by other orders (Smith by a separate order entered May 31, 2024). Judge's signature dated 7 August 2024. No sunset clause: permanent injunction with 15-year reporting and recordkeeping periods. Money: $7,506,218.54 judgment, joint and several with Smith, suspended except $10,000 and the listed account transfers (amounts not stated)."
+ }
+}

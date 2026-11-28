@@ -1,0 +1,785 @@
+{
+ "order_id": "ftc-2023113-ring-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ring, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/proposed_stipulated_order_ring.pdf",
+ "source_sha256": "488b8e8e4483c70d3aa1d91b075496b326302534984649b675c965c38863372f",
+ "source_doc_id": "281ab5cbbc-proposed-stipulated-order",
+ "text_path": "data/text/ftc/2023113-ring-llc/281ab5cbbc-proposed-stipulated-order.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:23-cv-1549"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-05-31",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-05-31"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RING LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "For twenty years after entry, not misrepresent the extent to which or purposes for which Ring or its contractors access, review or disclose Covered Information, or how it secures products against credential-misuse attacks.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "for twenty years after entry of this Order, Defendant and",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.A(1)",
+   "summary": "Within 30 days of entry, delete or destroy all Pre-March 2018 Covered Recordings, unless prohibited by law.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within thirty (30) days of entry of this Order, delete or destroy all",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(2)",
+   "summary": "Within 90 days of entry, delete or destroy all Face Embeddings collected before March 1, 2018.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within ninety (90) days of entry of this Order, delete or destroy all Face",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A(3)",
+   "summary": "Within 90 days of entry, delete or destroy Affected Work Product, or if technically infeasible, have the Principal Executive Officer give a sworn written statement to the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within ninety (90) days of entry of this Order, delete or destroy any",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Within 90 days of entry, give the Commission a sworn written statement confirming deletion of the recordings, Face Embeddings and Affected Work Product.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must, within ninety (90) days of entry of this Order, provide a written",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 180 days of entry, establish and implement a comprehensive privacy and data security program, and maintain it for 20 years, covering human-review limits, access controls, monitoring, account-security measures and encryption.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "must, within one hundred and eighty (180)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Annual, four-monthly and post-incident cycles within III.B, D, E.2-3, F, G, I are part of this program."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Provide the written program and evaluations to a senior officer at least every 12 months and, after a Covered Incident, within 30 days after response or 60 days after the incident, whichever is sooner.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Provide the written program and any evaluations thereof or updates thereto to a",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Assess and document internal and external privacy and security risks at least every 12 months and after a Covered Incident.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Assess and document, at least once every twelve (12) months and, in the event of a",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E.2",
+   "summary": "Verify at least once every 12 months that access to Covered Home Security Recordings is restricted as required.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Periodically verifying, at least once every twelve (12) months, that the",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E.3",
+   "summary": "Train employees and contractors with access to Covered Information on safeguarding it at least every 12 months.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Training of all employees and contractors whose responsibilities include",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "Assess the sufficiency of safeguards at least every 12 months and after a Covered Incident, and modify the program as needed.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Assess, at least once every twelve (12) months and, in the event of a Covered",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.G.1",
+   "summary": "Conduct vulnerability testing of Ring's networks once every four months and after a Covered Incident.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "network(s) once every four (4) months and, in the event of a Covered Incident, within thirty (30) days after",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 4,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.G.3",
+   "summary": "Conduct penetration testing of the access controls at least once every 12 months and after a Covered Incident.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Subprovision III.E(4) at least once every twelve (12) months and, in the event of a Covered Incident, within thirty (30) days after",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.I",
+   "summary": "Evaluate and adjust the program at least once every 12 months and upon changes in operations or after a Covered Incident.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "At a minimum, Defendant must evaluate the Program at least once every twelve (12) months and modify the",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Obtain an initial and biennial independent third-party assessment of the program; initial period is the first year after entry and biennial periods run for 20 years after entry.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Defendant must obtain initial",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Give the FTC's Associate Director for Enforcement the name, affiliation and qualifications of each proposed Assessor for approval.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For each Assessment, Defendant must provide the Associate Director for",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E(1)",
+   "summary": "Complete each Assessment within 60 days after the end of its reporting period.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Each Assessment must be completed within sixty (60) days after the end of the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period to which the Assessment applies"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E(2)",
+   "summary": "Submit the initial Assessment to the Commission within 10 days after completion; retain later Assessments until the Order ends and provide them within 10 days of request.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must submit the initial",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completion of the initial Assessment"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Cooperate with the Assessor by providing relevant information and access, disclosing all material facts, and not misrepresenting any material fact.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Provide or otherwise make available to the Assessor all information and material",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "One year after entry and each year for 20 years, provide the Commission a certification from the Ring Principal Executive Officer of compliance and no undisclosed material noncompliance.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must provide the Commission with a certification from the Ring",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "For 20 years, submit a report to the Commission within 10 days after first notifying any government entity of a Covered Incident or determining no notice is needed.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "in any event no later than",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Defendant first notifies any government entity of a Covered Incident or determines no notice is needed"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A-B",
+   "summary": "Identify consumers who had Ring accounts before February 1, 2018, and email each the Attachment A notice.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Identify all consumers who had Ring accounts before February 1, 2018",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Deadline from VIII.C."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Notify all eligible customers within 180 days after entry, and any later-identified eligible customers within 30 days of identification.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Notify all eligible customers within 180 days after the entry date of this Order and",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Pay $5,800,000 to the Commission within 7 days of entry by electronic fund transfer; judgment of $5,800,000 is entered.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within seven (7) days of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5800000,
+   "judgment_usd": 5800000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Provide customer information enabling the Commission to administer redress; provide requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "must directly or indirectly provide",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 3 years, deliver a copy of the Order to principals, officers, directors, relevant employees and agents, and successor entities; within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For three (3) years after the entry date of this Order, Defendant must deliver a copy",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current personnel within 7 days of entry; others before assuming responsibilities."
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient within 30 days.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Submit a sworn compliance report one year after entry covering contacts, subsidiaries, activities and compliance with each Provision.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after the entry date of this Order, Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of a change in contact point or structure.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For ten (10) years after entry of this Order, Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Create records for 10 years after entry and retain each for 5 years: accounting, personnel, complaints, advertisements, privacy representations and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "must create certain records for ten (10)",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 14 days of a written Commission request, submit additional reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Permit Commission representatives to communicate directly with Defendant and interview any affiliated person who agrees.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (Document 2-1, filed 05/31/23); judge's SO ORDERED line and defendant signature blank, so is_proposed_or_unsigned true. No sunset clause, so term null; individual duties run 20, 10 or 3 years from entry. The text omits apostrophes (for example 'Defendants officers'); quotes match the text as extracted. Short quotes are used where page headers interrupt clauses."
+ }
+}

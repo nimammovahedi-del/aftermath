@@ -1,0 +1,286 @@
+{
+ "order_id": "ftc-x040009-re-sanctuary-belize-litigation--atlantic-international-bank-limited",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "In re Sanctuary Belize Litigation",
+ "catalog_timeline_date": "2019-09-24",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/x040009_sanctuary_belize_aibl_proposed_stipulated_order_0.pdf",
+ "source_sha256": "47aaebf7de7e4edae69c0d136ab76f897aa99832bade78b73eb1209758a228a5",
+ "source_doc_id": "2ede8d3d3e-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/x040009-re-sanctuary-belize-litigation/2ede8d3d3e-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland, Southern Division",
+ "docket_numbers": [
+  "18-cv-3309-PJM"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2019-09-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Atlantic International Bank Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "AIBL may engage in no business activity other than liquidating AIBL, none at all once the Belizean Liquidation Proceeding is complete, and no one may seek to re-license it.",
+   "category": "prohibition",
+   "who": "AIBL",
+   "quote": "AIBL shall not engage in any business activity other than for the purposes of the liquidation of AIBL",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "completion of the Belizean Liquidation Proceeding",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration of the restriction on liquidation-only activity runs until completion of the liquidation; the bar on re-licensing has no stated end."
+  },
+  {
+   "clause": "II",
+   "summary": "Judgment of $23,000,000 is entered against AIBL in the Commission's favor, satisfied by the transfers to the Receiver in Section IV.",
+   "category": "payment",
+   "who": "AIBL",
+   "quote": "IT IS FURTHER ORDERED that a judgment in the amount of twenty-three million",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": 23000000,
+   "judgment_usd": 23000000,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The dollar figure in Section II is garbled in the text file; $23,000,000 is taken from Section IV (maximum amount of $23,000,000). Transfer deadline of fifteen calendar days from Section IV.B."
+  },
+  {
+   "clause": "IV.B(1)",
+   "summary": "Within fifteen calendar days of entry, AIBL transfers specified cash from its Wells Fargo, Activo and Bancredito accounts to the Receiver, up to $23,000,000.",
+   "category": "affirmative_act",
+   "who": "AIBL",
+   "quote": "Within fifteen calendar days of entry of this Order, and to satisfy the judgment in Section II, AIBL will transfer the following AIBL Assets to the Receiver",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment amount recorded once under clause II."
+  },
+  {
+   "clause": "IV.B(2)",
+   "summary": "If the cash transferred is under $23,000,000, AIBL transfers additional funds within seven calendar days to reach a total of $23,000,000 in cash.",
+   "category": "affirmative_act",
+   "who": "AIBL",
+   "quote": "AIBL will, within seven calendar days, transfer to the Receiver additional funds sufficient to equal a total transfer of $23,000,000.00 in cash.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "the Cash Total transfer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Text does not name the anchor for the seven days; read as running from the first transfer."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Within seven calendar days of entry the Liquidator executes an Assignment of AIBL's loan rights to the Receiver; AIBL will not act to defeat or limit the Assignment.",
+   "category": "affirmative_act",
+   "who": "AIBL and the Liquidator",
+   "quote": "AIBL will not take any action in Belize, the United States, or elsewhere to defeat, subvert or limit the Assignment",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "The sentence stating the seven-day execution duty is garbled in the text file; deadline is taken from the legible portion of the clause heading text ('within seven calendar days of this Order's entry'). Quote is from the same clause."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "The Liquidator cooperates with Commission representatives in this case and in related investigations concerning the Reserved Defendants.",
+   "category": "cooperation",
+   "who": "The Liquidator",
+   "quote": "The Liquidator must cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Belizean Liquidation Proceeding continues, the Liquidator's Mandate continues, or August 1, 2020, whichever comes later",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "AIBL appears for interviews, discovery, hearings, trials and other proceedings on thirty calendar days' written notice or other reasonable notice, to the extent information or individuals are under the Liquidator's control.",
+   "category": "cooperation",
+   "who": "AIBL",
+   "quote": "AIBL must appear for interviews, discovery, hearings, trials, and any other proceedings that a Commission representative may reasonably request upon thirty calendar days written notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Belizean Liquidation Proceeding continues, the Liquidator's Mandate continues, or August 1, 2020, whichever comes later",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "The Liquidator takes reasonable action the Commission or Receiver requests to assist lot purchasers in obtaining title or to facilitate development at Sanctuary Belize.",
+   "category": "cooperation",
+   "who": "The Liquidator",
+   "quote": "the Liquidator will take any reasonable action the Commission or Receiver requests to",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Belizean Liquidation Proceeding continues, the Liquidator's Mandate continues, or August 1, 2020, whichever comes later",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Rest of the sentence is partly garbled in the text file."
+  },
+  {
+   "clause": "VII.D",
+   "summary": "AIBL takes any reasonable position or action the Commission requests in any proceeding, in any forum, needed to preserve the rights the Order provides.",
+   "category": "cooperation",
+   "who": "AIBL",
+   "quote": "AIBL will take any reasonable position that the Commission requests in any litigation, hearing or proceeding",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Belizean Liquidation Proceeding continues, the Liquidator's Mandate continues, or August 1, 2020, whichever comes later",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.E",
+   "summary": "AIBL may not take positions or actions that interfere with, contest or limit its obligations, the Order, or the Commission's or Receiver's rights under it.",
+   "category": "prohibition",
+   "who": "AIBL",
+   "quote": "AIBL may not take any position in any litigation, hearing or proceeding, in this forum or any other forum (in the United States, Belize, or elsewhere), or take or fail to take any reasonable action, that interferes with, attempts to invalidate",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Introductory text of Section VII limits only Subsections A-D to the stated period; E has no stated end."
+  },
+  {
+   "clause": "VII.F",
+   "summary": "The Liquidator gives the Commission thirty calendar days' advance written notice of conclusion of the liquidation, termination of the Mandate, and potential disposal of AIBL's books and records; AIBL transfers records on request before destruction.",
+   "category": "notice",
+   "who": "The Liquidator",
+   "quote": "The Liquidator shall provide the Commission with thirty calendar days advance written notice of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "conclusion of the Belizean Liquidation Proceeding, termination of the Liquidator's Mandate, or potential disposal of AIBL books and records (advance notice)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Thirty days is advance notice before each listed event."
+  },
+  {
+   "clause": "VIII",
+   "summary": "AIBL obtains acknowledgments of receipt of the Order from the Liquidator and other agents or employees and submits them, sworn, within ten calendar days of entry or of the start of employment or agency, whichever comes first.",
+   "category": "notice",
+   "who": "AIBL",
+   "quote": "AIBL must obtain acknowledgments of receipt of this Order from the Liquidator and any other agent or employee of AIBL",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "For later agents or employees the ten days run from when the employment or agency begins."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (judge date line blank; filed 09/24/19, Document 600-1). Binds only defendant Atlantic International Bank Limited (AIBL), acting through its Liquidator; other defendants are Reserved Defendants. Much of the text file has glyph-code garbling in places, including the judgment figure in Section II. Section VII cooperation duties A-D run for as long as the Belizean Liquidation Proceeding continues or the Mandate continues, or August 1, 2020, whichever is later. No sunset clause."
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "batch": "batch-0050",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 1,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "conduct",
+   "case_name": "United States of America, et al. v. RealPage, Inc., et al.",
+   "civil_action_numbers": [
+    "1:24-cv-00710"
+   ],
+   "court": "Middle District of North Carolina",
+   "forum_guess": "federal_court",
+   "is_merger": false,
+   "matter_type": "conduct",
+   "order_doc_id": "2026-19100",
+   "order_id": "doj-2026-19100",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/09/18/2026-19100/united-states-of-america-et-al-v-realpage-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2026-19100.json",
+   "parties_note": null,
+   "related": [
+    "2025-01886",
+    "2025-08464",
+    "2025-17086",
+    "2025-21966",
+    "2026-01009",
+    "2026-02483",
+    "2026-09147",
+    "2026-14345",
+    "2026-22832"
+   ],
+   "sha256": "0abe461f2a4fe31dc94bae879eaaed0225e500e984d90e07828b0aa5a431515f",
+   "slug": "realpage-2025",
+   "status": "proposed",
+   "text_length": 291656,
+   "text_path": "data/text/doj/2026-19100.txt",
+   "timeline_date": "2026-09-18",
+   "title": "United States of America, et al. v. RealPage, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 291656
+}

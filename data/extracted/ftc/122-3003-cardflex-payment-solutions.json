@@ -1,0 +1,75 @@
+{
+ "order_id": "ftc-122-3003-cardflex-payment-solutions",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "CardFlex Payment Solutions",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Cardflex-ContemptOrder.pdf",
+ "source_sha256": "146dea88f15b698bbcdcb1d30bd36098cc6f2fef3493dfcb186e4086407cfd37",
+ "source_doc_id": "df5b57296d-order",
+ "text_path": "data/text/ftc/122-3003-cardflex-payment-solutions/df5b57296d-order.txt",
+ "catalog_timeline_date": "2026-05-19",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "3:14-cv-00397-MMD-CLB"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2026-05-13",
+  "filed": "2026-05-13"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Cardflex, Inc. (N/K/A Cliq Inc.)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Andrew Phillips",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "John Blaugrund",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "VII",
+   "summary": "The court grants the FTC compensatory civil contempt relief of $6.5 million against Defendants; the order states no payment deadline or payee instructions.",
+   "category": "payment",
+   "who": "Defendants (Cardflex, Inc. n/k/a Cliq Inc., Andrew Phillips, John Blaugrund)",
+   "quote": "The Court finds Defendants have violated the Final Order and grants compensatory relief in the amount of $6.5 million.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 6500000,
+   "judgment_usd": 6500000,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Order text does not say who pays what share, when, or to whom (joint or several unclear); amount_usd set to the sanction figure. Sanction relates to the 2015 Final Order (ECF No. 54), not reproduced here."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "This is a contempt and modification ruling by Judge Miranda M. Du (D. Nev.), not a stipulated order or consent decree. It grants compensatory civil contempt sanctions of $6.5 million, denies coercive relief (receiver), denies modification of the 2015 Final Order, and denies Defendants' motion to modify. Only one new duty is imposed; continuing duties under the 2015 Final Order are not restated and are not extracted. Binds the defendants named in the caption/summary (Cardflex, Inc. n/k/a Cliq Inc., Andrew Phillips, John Blaugrund); Phillips and Blaugrund named as 'Defendants' collectively; their roles as individual defendants inferred from the text. Signed 'DATED THIS 13th Day of May 2026' (signing and filed both 2026-05-13)."
+ }
+}

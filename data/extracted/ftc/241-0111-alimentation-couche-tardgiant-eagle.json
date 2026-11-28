@@ -1,0 +1,944 @@
+{
+ "order_id": "ftc-241-0111-alimentation-couche-tardgiant-eagle",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Alimentation Couche-Tard/Giant Eagle",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ACT-DandO.pdf",
+ "source_sha256": "3fa1d30218ebd8a872a55b1a29ca852a932c26adf6320842cba39f3107f56f56",
+ "source_doc_id": "a4acef0053-decision-and-order",
+ "text_path": "data/text/ftc/241-0111-alimentation-couche-tardgiant-eagle/a4acef0053-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4821"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-11-19",
+ "anchor_dates": {
+  "issuance": "2025-11-19",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Alimentation Couche-Tard Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "4204 Industriel Blvd., Laval, Quebec, Canada, H7L 0E3",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Circle K Stores Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "San Antonio, Texas",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Giant Eagle, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "PA",
+   "address": "700 Cranberry Woods Dr., Cranberry Township, Pennsylvania 16066",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Within 20 days after the Acquisition Date, ACT must divest the Retail Fuel Assets as ongoing businesses to Majors Management.",
+   "category": "divestiture",
+   "who": "Respondent ACT",
+   "quote": "No later than 20 days after the Acquisition Date, Respondent ACT shall divest the Retail Fuel Assets as ongoing Retail Fuel Businesses, absolutely and in good faith, to Majors Management.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)",
+   "summary": "If the Commission finds the Acquirer unacceptable before the Order is final, ACT must rescind the divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondent ACT",
+   "quote": "then Respondent ACT shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "event": "notification by the Commission that the Acquirer is not acceptable",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if Respondents divested before the Order became final and the Commission gives the notice described."
+  },
+  {
+   "clause": "II.B(1)(b)",
+   "summary": "In that case ACT must divest to a Commission-approved buyer no later than 180 days from issuance, at no minimum price.",
+   "category": "divestiture",
+   "who": "Respondent ACT",
+   "quote": "shall divest the relevant Retail Fuel Assets no later than 180 days from the date this Order is issued, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on the Commission finding the Acquirer not acceptable."
+  },
+  {
+   "clause": "II.C",
+   "summary": "No later than the Divestiture Date, obtain at ACT's expense all third-party Consents and Governmental Authorizations needed to transfer and operate the assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at its sole expense, all Consents from third parties and all Governmental Authorizations",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Assist the Acquirer's due diligence with timely access to information, personnel, assets, contracts and records.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist the Acquirer to conduct a due diligence investigation of the Retail Fuel Assets the Acquirer seeks to purchase",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Retail Fuel Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "ACT must release and not exercise landlord rights or causes of action accruing on or after transfer of a Retail Fuel Outlet.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall release, and shall not exercise, any right or cause of action against any relevant landlord",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "ACT must not modify or amend the Divestiture Agreement after issuance without prior Commission approval, except as Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall not modify or amend the terms of the Divestiture Agreement after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all Business Information and assets are transferred, keep Business Information maintained and updated and give the Acquirer access to it and to employees who hold it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business and shall provide the Acquirer with access",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Retail Fuel Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "At the Acquirer's option, ACT must provide Transitional Assistance at the price in the Divestiture Agreement or at Direct Cost, for a sufficient period.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "At the option of the Acquirer, Respondent ACT shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Retail Fuel Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No fixed length; period is 'sufficient to meet the requirements of this Section IV'."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "ACT must let the Acquirer end any Transitional Assistance, in whole or part, on commercially reasonable notice without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance of the Divestiture Agreement upon commercially reasonable notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "ACT must not stop providing Transitional Assistance because of an Acquirer breach, and must not limit the Acquirer's damages for ACT's breach.",
+   "category": "prohibition",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall not cease providing Transitional Assistance due to a breach by the Acquirer of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until one year after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to Relevant Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until one year after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment to any Relevant Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 10 days of the Acquirer's request, provide a list of requested Relevant Employees and their Employee Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide a list of the requested Relevant Employees and provide Employee Information for each",
+   "deadline": {
+    "anchor": "event",
+    "event": "request from the Acquirer",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Within 10 days of the Acquirer's request, allow private interviews of Relevant Employees and offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide an opportunity to privately interview any of the Relevant Employees",
+   "deadline": {
+    "anchor": "event",
+    "event": "request from the Acquirer",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)",
+   "summary": "Remove impediments, including non-compete provisions, that may deter Relevant Employees from joining the Acquirer, and make no counteroffer to employees who receive an Acquirer offer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(4)-(5)",
+   "summary": "Continue Relevant Employees' benefits and provide reasonable financial incentives for them to stay in their positions or move to the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Continue to provide Relevant Employees with all employee benefits offered by Respondents, including regularly scheduled or merit raises and bonuses",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(6)",
+   "summary": "Do not interfere with the Acquirer's hiring of Relevant Employees or offer incentives to decline employment with the Acquirer.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not interfere, directly or indirectly, with the hiring, recruiting, or employing by the Acquirer of any Relevant Employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(1)",
+   "summary": "For 90 days after the Divestiture Date, do not solicit the Acquirer's store-level employees to leave.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 90 days after Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed at the store level",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 90,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(2)",
+   "summary": "For 180 days after the Divestiture Date, do not solicit the Acquirer's employees above store level to leave.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 180 days after the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed above the store level",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 180,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until each asset is transferred, operate the Retail Fuel Business in the ordinary course and preserve the economic viability, marketability and competitiveness of the assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Operate the Retail Fuel Business relating to the Retail Fuel Assets in the ordinary course of business consistent with past practices and take all actions necessary to maintain the full economic viability",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Retail Fuel Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Single obligation covering the list of asset-maintenance duties in VI.A through VI.O."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "ACT must not disclose or use Confidential Information, except as the Order or Divestiture Agreement permits or for listed legal and reporting purposes.",
+   "category": "prohibition",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall not (x) disclose (including to Respondent ACT\u2019s employees) or (y) use for any reason or purpose, any Confidential Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Where disclosure is permitted, limit it to what is required, to those who need it, and only after they sign confidentiality agreements.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall limit such disclosure or use (1) only to the extent such information is required",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "ACT must enforce the confidentiality terms, including access and data controls and employee training.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall enforce the terms of this Section VII and take necessary actions to ensure that its employees and other Persons comply",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.E(1)-(2)",
+   "summary": "Cooperate with the Monitor, giving full access to personnel, information and facilities, and do not interfere with the Monitor's work.",
+   "category": "cooperation",
+   "who": "Respondent ACT",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondent ACT\u2019s compliance with its obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "VIII.E(3)",
+   "summary": "Pay the Monitor's fees and expenses under a Commission-approved agreement or, absent one, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondent ACT",
+   "quote": "Pay the Monitor\u2019s fees and expenses as set forth in an agreement approved by the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies if a Monitor is appointed; no dollar figure stated."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "If the Commission or Attorney General brings a Section 5(l) action, ACT must consent to appointment of a Divestiture Trustee.",
+   "category": "cooperation",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall consent to the appointment of a Divestiture Trustee in such action",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if divestiture obligations are not fully complied with and an action is brought."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, ACT must execute a trust agreement transferring needed rights and powers, subject to Commission approval.",
+   "category": "affirmative_act",
+   "who": "Respondent ACT",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondent ACT shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "event": "appointment of a Divestiture Trustee",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Give the Divestiture Trustee full access to personnel, books, records and facilities, develop requested information, cooperate, and not interfere.",
+   "category": "cooperation",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Divestiture Trustee's power terminates",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X.A",
+   "summary": "For 10 years, ACT must give the Commission advance written notice before acquiring any interest in the retail fuel outlets listed in Appendix C.",
+   "category": "notice",
+   "who": "Respondent ACT",
+   "quote": "For a period of 10 years from the date this Order is issued, Respondent ACT shall not, without providing advance written notification to the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Appendix C is nonpublic and redacted."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Give the prior-notice filing at least 30 days before consummating the transaction, and wait 30 days after any additional information is submitted if staff request it.",
+   "category": "notice",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall provide the Notification to the Commission at least 30 days prior to consummating the transaction",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due 30 days before the transaction; no calendar anchor."
+  },
+  {
+   "clause": "XI",
+   "summary": "For 10 years, ACT must not acquire any interest in the divested Retail Fuel Assets.",
+   "category": "prohibition",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall not, acquire directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest, in whole or in part, any of the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(1)(a)",
+   "summary": "Notify Commission staff by email of the Acquisition Date within 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondent ACT",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(1)(b)",
+   "summary": "Notify Commission staff by email of the Divestiture Date within 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondent ACT",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(2)",
+   "summary": "Submit the Divestiture Agreement to the Commission within 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondent ACT",
+   "quote": "Submit the Divestiture Agreement to the Commission at",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(a)",
+   "summary": "File interim verified compliance reports 30 days after issuance and every 60 days afterward until ACT has fully complied with Section II.",
+   "category": "reporting",
+   "who": "Respondent ACT",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, and every 60 days thereafter until Respondent ACT has complied fully with Section",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondent ACT has complied fully with Section II",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(b)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent ACT",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(c)",
+   "summary": "File additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondent ACT",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(2)",
+   "summary": "Each report must have enough documentation to show compliance and describe measures taken for each Section of the Order.",
+   "category": "reporting",
+   "who": "Respondent ACT",
+   "quote": "Each Compliance Report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondent ACT",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(3)",
+   "summary": "For 5 years after each compliance report, retain related communications and non-privileged internal documents, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent ACT",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondent ACT shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "filing a Compliance Report",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change in ACT that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent ACT",
+   "quote": "Respondent ACT shall notify the Commission at",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due 30 days before the change; no calendar anchor."
+  },
+  {
+   "clause": "XIV",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent ACT",
+   "quote": "shall, without restraint or interference, permit any duly authorized representative of the",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Companion Order to Maintain Assets is not in this file. Several quotes are short truncated phrases that start the operative clause across line breaks. Appendix A and C are nonpublic/redacted."
+ }
+}

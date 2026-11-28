@@ -1,0 +1,430 @@
+{
+ "order_id": "ftc-182-3110-position-gurus-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Position Gurus, LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/position_gurus_dkt_9_final_order_cohenbrown_05192020_.pdf",
+ "source_sha256": "1565563494cf48fba13a591acdc7ff5c120c6631696276caf6ef0c2049016525",
+ "source_doc_id": "80fc5f6c13-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/182-3110-position-gurus-llc/80fc5f6c13-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Washington, at Seattle",
+ "docket_numbers": [
+  "2:20-cv-00710-BJR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2020-05-13",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-05-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SAMUEL COHEN BROWN",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from advertising, marketing or selling any Business Coaching Service, related support products, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Defendant is permanently restrained and enjoined from: A. Advertising, marketing, promoting, offering for sale, or selling any Business Coaching Service;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order is permanent; no sunset stated."
+  },
+  {
+   "clause": "II",
+   "summary": "Barred from false or misleading statements about identity, purpose or right to receive Customer Information of a Financial Institution when promoting any product or service.",
+   "category": "prohibition",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "any false or misleading statement about Defendant’s identity, purpose, or right to receive Customer Information of a Financial Institution.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Barred from failing to disclose seller identity, sales purpose and nature of goods in telemarketing calls, and from violating the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "and (3) the nature of those goods and services; and B. Violating any provision of the TSR.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "III.A and III.B combined as one telemarketing prohibition."
+  },
+  {
+   "clause": "IV",
+   "summary": "Barred from misrepresenting the cost, material restrictions or the performance and characteristics of any product or service.",
+   "category": "prohibition",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication: A. The cost of any product or service;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Pay $123,096 to the Commission by electronic fund transfer within seven days of entry, from funds held in counsel's escrow. Judgment of $11,053,852 entered against the Defendant; remainder suspended after payments and asset transfers.",
+   "category": "payment",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Defendant is ordered to pay to the Commission One Hundred Twenty-Three Thousand Ninety-Six Dollars ($123,096.00) which, as Defendant stipulates, his undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 123096.0,
+   "judgment_usd": 11053852.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment entered by V.A is $11,053,852.00; deadline of seven days appears in the next sentence of V.B."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Take steps to sell all interest in the 2014 Porsche Panamera: immediately attempt a fair-market-value sale and, if unsold within 120 days of entry, sell through an online auction, broker or listing service.",
+   "category": "affirmative_act",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "If Defendant has not sold the Vehicle within 120 days of entry of this Order, Defendant shall sell the Vehicle at a fair market value (based on Kelly Blue Book) by advertising it for sale through an online auction service and selling it to the highest bidder",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 11053852.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C.6",
+   "summary": "Within three business days of receiving net proceeds of the Vehicle sale, wire the net proceeds to the Commission and identify the purchaser's name, address and telephone number.",
+   "category": "payment",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Within three (3) business days of receipt of the net proceeds (remaining funds from the sale minus payment on any outstanding loan balances) from the sale of all interest in the Vehicle",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "business_days",
+    "event": "receipt of the net proceeds from the sale of the Vehicle"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 11053852.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Amount payable is the net sale proceeds; no dollar figure stated."
+  },
+  {
+   "clause": "VII",
+   "summary": "Fully cooperate with the Commission, provide truthful information and testimony, and appear for proceedings on five days written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "If requested in writing, provide the Commission customer information needed to administer redress, in the prescribed form, within fourteen days.",
+   "category": "cooperation",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within fourteen (14) days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry of the Order, except as requested by government or required by law.",
+   "category": "prohibition",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Destroy customer information in all forms within thirty days after receiving written direction from a Commission representative, except as requested by government or required by law.",
+   "category": "affirmative_act",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Failing to destroy such customer information in all forms in his possession, custody, or control within thirty (30) days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the Order within seven days of entry.",
+   "category": "notice",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For five years, deliver a copy of the Order to principals, officers, managers and relevant personnel; within seven days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Delivery must occur within seven (7) days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within thirty days from each person to whom a copy was delivered.",
+   "category": "notice",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, submit a sworn compliance report describing contact points, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For ten years, submit a sworn compliance notice within fourteen days of changes in points of contact, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "For ten (10) years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the specified items"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against the Defendant within fourteen days of the filing.",
+   "category": "notice",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Create specified business records for ten years after entry and retain each for five years: accounting, personnel, complaints and refunds, compliance records and advertisements.",
+   "category": "recordkeeping",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "create certain records for ten (10) years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within fourteen days of a written request, submit additional sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant Samuel Cohen Brown",
+   "quote": "must permit representatives of the Commission to interview any employee or other Person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Defendant Samuel Cohen Brown; Position Gurus, LLC, Top Shelf Ecommerce, LLC, Aaron Poysky and Stacy Griego are covered by separate orders. Judge's SO ORDERED line prints 'May, 2019' although the clerk header shows Filed 05/19/20; entry date left null because of the printed year discrepancy. No sunset clause. Vehicle sale steps V.C.1, 3 and 4 not separately listed."
+ }
+}

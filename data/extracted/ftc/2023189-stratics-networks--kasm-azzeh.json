@@ -1,0 +1,435 @@
+{
+ "order_id": "ftc-2023189-stratics-networks--kasm-azzeh",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Stratics Networks",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/4-StipulatedOrderKasmAzzeh.pdf",
+ "source_sha256": "7af1c7c7f3e53bb6571af11d88e77550f6aefcd7cc6204608ce517df6db94478",
+ "source_doc_id": "8037062d39-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2023189-stratics-networks/8037062d39-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of California",
+ "docket_numbers": [
+  "23-cv-0313-BAS-KSC"
+ ],
+ "catalog_timeline_date": "2023-02-17",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-02-23",
+  "signing": "2023-02-23",
+  "filed": "2023-02-23"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Kasm, also d/b/a Kasm, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Kenan Azzeh",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "In promoting or selling any Debt Relief Service, Settling Defendants may not misrepresent the time needed to achieve represented results, or any other fact material to consumers such as price, cost, restrictions or performance.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "in connection with promoting or offering for sale any Debt Relief Service, are permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In connection with Telemarketing, Settling Defendants may not make prerecorded calls without written consent, call people who asked not to be called, call outside 8 a.m. to 9 p.m., omit required disclosures, or otherwise violate the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from engaging in, causing others to engage in, or assisting others engaging in any of the following practices:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(1)",
+   "summary": "Within 90 days of entry, each Settling Defendant must review and determine the methods its existing Lead Generators used to obtain the leads sold to it.",
+   "category": "assessment",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant shall, within ninety (90) days of the date of entry of this Order, review and determine the methods used by Settling Defendant’s existing Lead Generators",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(2)",
+   "summary": "If existing Lead Generators obtained leads by outbound calls that do not comply with the Order, Settling Defendant must immediately stop buying leads from them until it confirms compliance under Section III.B.",
+   "category": "prohibition",
+   "who": "Each Settling Defendant",
+   "quote": "Settling Defendant shall immediately cease purchasing [...] leads from the Lead Generator, if any, unless and until Settling Defendant confirms",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "determination that leads were obtained by a non-compliant Outbound Telephone Call"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "Before purchasing leads from any new Lead Generator, Settling Defendants must review the methods it used to obtain leads, and may not buy leads obtained by calls that do not comply with the Order.",
+   "category": "assessment",
+   "who": "Settling Defendants",
+   "quote": "Prior to purchasing leads from any new Lead Generator, Settling Defendants shall: [...] Review and determine the methods used by the Lead Generator to obtain leads offered for sale to Settling Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "purchasing leads from a new Lead Generator"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "For each Lead Generator reviewed, Settling Defendants must repeat the review quarterly for one year to ensure continued compliance.",
+   "category": "assessment",
+   "who": "Settling Defendants",
+   "quote": "quarterly basis for one (1) year to ensure continued compliance with this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "review of the Lead Generator under Section III.A or III.B(1)"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The one-year period runs from the initial review of each Lead Generator, as the text implies."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Settling Defendants must immediately stop purchasing leads from any Lead Generator that has violated or is violating the TSR.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants will immediately cease purchasing leads from any Lead Generator that has violated or is violating the TSR.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "a Lead Generator having violated or violating the TSR"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Judgment of $3,380,000.00 is entered against Settling Defendants, jointly and severally; they must pay $7,500 to the Commission within 7 days of entry and the remainder is suspended based on their sworn financial statements.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Defendants are ordered to pay to the Commission Seven Thousand Five Hundred Dollars ($7,500), which, as Defendants stipulate, their undersigned counsel holds in escrow for no purpose other than payment to the Commission.  Such payment must be made within 7 days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 7500,
+   "judgment_usd": 3380000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Section IV.A enters the $3,380,000.00 judgment; recorded once here. If the court lifts the suspension under IV.D-E, the full judgment less payments becomes due with interest."
+  },
+  {
+   "clause": "V(1)",
+   "summary": "Settling Defendants must fully cooperate with Plaintiff and the Commission, give truthful and complete information, and make themselves, officers and agents available for interviews, hearings and trials on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with representatives of Plaintiff and the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V(2)",
+   "summary": "Settling Defendants consent to disclosure of their telemarketing and prerecorded call communications and records by service providers, and must sign any required consent forms within 5 days of a request from Plaintiff or the FTC.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants further agree to execute, within five days of a request from Plaintiff or the FTC, any forms or other documents evidencing their consent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "a request from Plaintiff or the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Settling Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 3 years, deliver a copy of the Order to principals, officers, managers, and employees and agents involved in Telemarketing; within 7 days for current personnel, and before others take up their duties.",
+   "category": "notice",
+   "who": "Individual Settling Defendant and Corporate Settling Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 7-day deadline applies to current personnel; later personnel receive the Order before they assume responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain from each recipient of the Order a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "that Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "30 days run from delivery, as the text implies; the starting point is not named explicitly."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Settling Defendant must submit a sworn compliance report with contact details, business descriptions, how each Section is complied with, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Settling Defendant",
+   "quote": "One year after entry of this Order, each Settling Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years, each Settling Defendant must submit a sworn compliance notice within 14 days of any change in a designated contact, entity structure, or (for the individual) name, residence or business role.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "For 10 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in a designated point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Settling Defendant must notify the Commission of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of filing.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create records for 10 years after entry and retain each for 5 years: accounting, personnel, complaint and refund records, compliance records, and each unique advertisement.",
+   "category": "recordkeeping",
+   "who": "Corporate Settling Defendant and Individual Settling Defendant",
+   "quote": "Settling Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record is retained for 5 years."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Settling Defendant must submit sworn additional compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, each Settling Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Settling Defendants Kasm (also d/b/a Kasm, Inc.) and Kenan Azzeh; the other defendants in the Stratics Networks case are covered by separate orders. Plaintiff is the United States on notification from the FTC. Order ends 'DATED: February 23, 2023' above a partly illegible judge signature line; clerk header shows Filed 02/23/23. Caption in this document names Kasm and Kenan Azzeh. No sunset clause. Attachment A (TSR) omitted."
+ }
+}

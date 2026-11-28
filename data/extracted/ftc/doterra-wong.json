@@ -1,0 +1,331 @@
+{
+ "order_id": "ftc-doterra-wong",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "doTERRA - Wong",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023-01-11-ECF-No-7-US-v-Wong-Stipulated-Order.pdf",
+ "source_sha256": "4cf73eba3d88338b24d7348f6d51c4d4051e2a12c483f3cea62df87c6f4b6f75",
+ "source_doc_id": "52e516bc5d-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/doterra-wong/52e516bc5d-stipulated-order-for-permanent-injunction-civil.txt",
+ "catalog_timeline_date": "2023-03-03",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California, Western Division",
+ "docket_numbers": [
+  "No. 2:23-cv-00063-MRW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-01-10",
+  "signing": null,
+  "filed": "2023-01-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Dr. Tina Wong",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred, outside a doctor-patient communication, from claiming a product prevents or reduces infection with or transmission of SARS-CoV-2, reduces COVID-19 severity, counteracts vaccine effects, or cures or treats COVID-19, unless the FDA has specifically approved the claim.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "is permanently restrained and enjoined\nfrom making any representation, other than a Doctor-Patient Communication, that\nsuch product prevents or reduces the likelihood of infection with",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states the bar is permanent; no separate term."
+  },
+  {
+   "clause": "II",
+   "summary": "For covered food, drug and supplement products, Defendant must not claim a product cures, mitigates or treats any disease unless non-misleading and supported at the time by competent and reliable human clinical testing (randomized, double-blind, placebo-controlled).",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "that such product cures, mitigates, or treats any\ndisease, unless the representation is non-misleading, and, at the time of making\nsuch representation, they possess and rely upon competent and reliable scientific\nevidence",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For covered products, Defendant must not make other health-benefit, efficacy, safety or side-effect claims unless non-misleading and supported at the time by competent and reliable scientific evidence.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "about the health benefits, performance, efficacy, safety,\nor side effects of any Covered Product, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "For any human clinical test relied on to substantiate a claim covered by the order, Defendant must secure and preserve all underlying data and documents relevant to assessing the test, including protocols, participant records, raw data, analyses and sponsorship records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must secure and preserve all underlying or supporting data\nand documents generally accepted by experts in the field as relevant to an\nassessment of the test",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendant must not misrepresent that a covered product's performance or benefits are scientifically or clinically proven, or misrepresent the existence, contents, results or interpretation of any test, study or research, outside a doctor-patient communication.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are\npermanently restrained and enjoined from misrepresenting, in any manner,\nexpressly or by implication, outside of a Doctor-Patient Communication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendant must pay a civil penalty of $15,000 to the Treasurer of the United States by electronic fund transfer within 7 days of entry; the amount is held in escrow by her counsel for that purpose.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of\nthis Order by electronic fund transfer in accordance with instructions previously\nprovided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 15000,
+   "judgment_usd": 15000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of\nperjury;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years after entry, Defendant must deliver a copy of the order, for any business she majority-owns or controls, to principals, officers, directors, managers, relevant personnel and successor entities: current personnel within 7 days, others before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "must deliver a\ncopy of this Order to: (1) all principals, officers, directors, and LLC managers and\nmembers;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Within 30 days of delivery, Defendant must obtain a signed and dated acknowledgment of receipt of the order from each recipient.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated\nacknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Ninety days after entry, Defendant must submit a sworn compliance report with contact points, businesses, activities, a description of compliance with each Section, copies of acknowledgments, and personal addresses, business activities and roles.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Ninety days after entry of this Order, Defendant must submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, Defendant must submit a sworn compliance notice within 14 days of any change in her designated contact, controlled entities that may affect compliance, name, residence, or business role.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any change in\nthe following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a change in designated contact, controlled entity, name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against her.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against\nDefendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "the filing of a bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years after entry, for any business she majority-owns or controls, Defendant must create accounting, personnel, complaint and refund, compliance and advertising records, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records\nfor 10 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from Plaintiff or the Commission, Defendant must submit sworn additional compliance reports or information, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Plaintiff or the Commission, Defendant must: submit additional compliance\nreports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from Plaintiff or the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with her who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit\nrepresentatives of the Commission and Plaintiff to interview any employee or other\nperson affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Plaintiff is the United States acting on FTC referral; the sole defendant is Dr. Tina Wong, an individual doTERRA-associated seller. Caption reads '[PROPOSED] ORDER' but the text ends with 'IT IS SO ORDERED. DATED: 01/10/2023' over a United States Magistrate Judge signature line, so treated as entered. Injunctive terms are permanent with no sunset clause. Clause VI (FDA-approved claims) is a carve-out, not a duty."
+ }
+}

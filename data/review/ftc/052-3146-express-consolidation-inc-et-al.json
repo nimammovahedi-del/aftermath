@@ -1,0 +1,41 @@
+{
+ "answer_key_count": 3,
+ "extracted_count": 3,
+ "matched": 3,
+ "missed": [],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "1",
+   "field": "deadline",
+   "problem": "Text says 'within thirty (30) days of January _,2010' (day blank). Extraction invents fixed_date 2010-01-26 borrowed from paragraph 2. Guide rule 5: never compute calendar dates yourself. A reader would see a firm due date the order does not state.",
+   "should_be": "deadline null, or 30 days from an event with notes saying the January 2010 day is blank",
+   "severity": "major"
+  },
+  {
+   "clause": "1",
+   "field": "amount_usd",
+   "problem": "$594,987.90 recorded as 594987 (truncated, not rounded).",
+   "should_be": "594988 (rounded) with $594,987.90 in notes",
+   "severity": "minor"
+  },
+  {
+   "clause": "order",
+   "field": "respondents",
+   "problem": "Debt Management Counseling Center, Inc. is called a non-party in the text yet is given role 'defendant'; it is jointly liable as a Contempt Defendant. Role enum has no better fit.",
+   "should_be": "keep but note non-party status in extraction notes (done) or omit role claim",
+   "severity": "minor"
+  },
+  {
+   "clause": "7",
+   "field": "category",
+   "problem": "Relinquishment of title to disgorged funds categorised 'prohibition'.",
+   "should_be": "affirmative_act or payment",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "Corrected judgment of contempt disgorgement; binds only Contempt Defendants so covers_only_some_parties=true is right. Paragraphs 3-4 and 8 (FTC/Redress Administrator) correctly skipped. Para 2's 'written confirmation' is merged with the transfer duty (defensible). Entry 2010-01-29 comes from the 'Entered on FLSD Docket' header, which is a printed entry date; signing day is garbled so null is right. Batch metadata date mismatch was noted by the reader.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "052-3146-express-consolidation-inc-et-al"
+}

@@ -1,0 +1,605 @@
+{
+ "order_id": "ftc-162-3120-x170014-credit-bureau-center-llc-formerly-known-myscore-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Credit Bureau Center, LLC (formerly known as MyScore LLC)",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/170118myscore_ex_parte_tro_signed.pdf",
+ "source_sha256": "4a1b7cf6a3135e2737ff9cd8df2a78fcfc1e2c674466b3fa7959d2319fe70f81",
+ "source_doc_id": "9e82221329-order",
+ "text_path": "data/text/ftc/162-3120-x170014-credit-bureau-center-llc-formerly-known-myscore-llc/9e82221329-order.txt",
+ "catalog_timeline_date": "2017-01-18",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Illinois, Eastern Division",
+ "docket_numbers": [
+  "17-cv-194",
+  "17C 194"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2017-01-11",
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2017-01-25",
+  "quote": "shall expire on January 25, 2017, at 5:00 p.m. (Central Time), unless within such time, the Order,"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Credit Bureau Center, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Michael Brown",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Danny Pierce",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Andrew Lloyd",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants are temporarily barred from misrepresenting material facts, including that a rental property in an online ad is available or will be shown to consumers who obtain credit reports.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Misrepresenting, or assisting others in misrepresenting, either orally or in writing, expressly or by implication, any material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendants are temporarily barred from failing to disclose adequately material terms of any offer, including automatic enrollment in a negative option continuity plan, charges, cancellation steps and costs.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to disclose, or disclose adequately, material terms and conditions of any offer of any product or service",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Defendants are temporarily barred from violating or assisting others in violating the Restore Online Shoppers' Confidence Act, including charging through a negative option feature without clear disclosure and express informed consent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Violating or assisting others in violating, any provision of ROSCA, 15 U.S.C. §§ 8401 et seq.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Defendants may not operate a website offering free credit reports without displaying, across the top of each relevant page, the disclosure required by the Free Reports Rule about AnnualCreditReport.com.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Operating any website offering free credit reports without displaying across the top of each page that mentions free credit reports",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants are temporarily barred from transferring, spending, concealing or otherwise disposing of assets owned or controlled by any Defendant (asset freeze), subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Transferring, liquidating, converting, encumbering, pledging, loaning, selling, concealing, dissipating, disbursing, assigning, spending, withdrawing",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Any financial institution or other person holding or controlling a Defendant's assets, once served or aware of the Order, must hold those assets and prohibit their withdrawal, transfer or disposal.",
+   "category": "prohibition",
+   "who": "Financial institutions and other persons holding Defendants' assets",
+   "quote": "Hold and retain within its control and prohibit the withdrawal, removal, assignment, transfer, pledge, hypothecation, encumbrance, disbursement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Third parties holding Defendants' assets must give the FTC a sworn statement of accounts, balances and safe deposit boxes within 5 days of service of the Order.",
+   "category": "reporting",
+   "who": "Financial institutions and other persons holding Defendants' assets",
+   "quote": "Provide the FTC, within five (5) days of the date of service of this Order, a sworn statement setting forth:",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Within 5 days of an FTC request, third parties holding Defendants' assets must provide copies of all records pertaining to each such account or asset.",
+   "category": "cooperation",
+   "who": "Financial institutions and other persons holding Defendants' assets",
+   "quote": "Within five (5) days of a request from the FTC, provide the FTC with copies of all records or other documents pertaining to each such account or asset",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "a request from the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Each Defendant must serve on FTC counsel, within 5 business days of service of the Order, a completed sworn financial statement, with tax returns attached.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "each Defendant shall serve upon counsel for the FTC, no later than five (5) business days after service of this Order, a completed financial statement",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendants are temporarily required to make and keep books, records and accounts that accurately reflect their income, disbursements, transactions and use of assets.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Failing to make and keep books, records, accounts, bank statements, current accountants' reports, general ledgers",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendants are temporarily barred from destroying, altering, concealing or disposing of documents relating to the business practices or finances of Defendants and entities they control.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Destroying, erasing, mutilating, concealing, altering, transferring, or otherwise disposing of, in any manner, directly or indirectly, any documents",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Defendants may not create or control any new business entity without first giving the FTC a written statement with its name, contact details, officers and intended activities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Creating, operating, or exercising any control over any new business entity, whether newly formed or previously inactive",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants are temporarily barred from selling, disclosing, benefiting from or using consumers' personal and financial information obtained in connection with the activities alleged in the Complaint, except to law enforcement or as required by law.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Selling, renting, leasing, transferring, or otherwise disclosing the name, address, birth date, telephone number, e-mail address, Social Security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "The Temporary Receiver, Robb Evans & Associates LLC, is directed to take control of the Receivership Defendant, secure and manage its assets and documents, keep accurate records, cooperate with law enforcement including the FTC, and file reports with the Court.",
+   "category": "affirmative_act",
+   "who": "Temporary Receiver",
+   "quote": "IT IS FURTHER ORDERED that the Receiver is directed and authorized to accomplish the following:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "further order of the Court",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Receiver is a court appointee, not a party; summarized as one obligation covering the listed receivership duties."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendants and those in active concert must fully cooperate with and assist the Receiver, including providing information and passwords and telling debtors to pay the Receiver, and may not interfere with the receivership.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "shall fully cooperate with and assist the Receiver.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Immediately on service, or within the period the Receiver permits, Defendants and others must deliver to the Receiver the Receivership Defendant's assets, documents, public-held assets, and keys, codes and passwords.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Immediately upon service of this Order upon them, or within such period as may be permitted by the Receiver, Defendants or any other person or entity shall transfer or deliver possession, custody, and control",
+   "deadline": {
+    "anchor": "service",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.H",
+   "summary": "The Receiver must file with the Clerk a bond of $10,000.00 with sureties approved by the Court.",
+   "category": "affirmative_act",
+   "who": "Temporary Receiver",
+   "quote": "the Receiver shall file with the Clerk of this Court a bond in the sum of $10,000.00 with sureties to be approved by the Court",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Clerk of Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Bond amount is a filing requirement, not a payment to the Commission."
+  },
+  {
+   "clause": "VIII",
+   "summary": "Defendants and the Receiver must allow FTC representatives and the Individual Defendants reasonable access to the Receivership Defendant's business premises to inspect and copy books, records and other property.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "shall allow the FTC's representatives, agents, and assistants, as well as the Receivership Defendant's representatives, and the Individual Defendants themselves, reasonable access",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 3 business days following service, Defendants must take necessary steps to repatriate to the United States all documents and assets held outside it.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within three (3) business days following service of this Order, take such steps as are necessary to repatriate to the territory of the United States of America",
+   "deadline": {
+    "anchor": "service",
+    "amount": 3,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Within 3 business days following service, Defendants must give the FTC a full accounting of documents and assets located outside the United States, including institutions, account numbers and balances.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "provide the FTC with a full accounting of all documents and assets that are located outside of the territory of the United States of America",
+   "deadline": {
+    "anchor": "service",
+    "amount": 3,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Within 3 business days following service, Defendants must give the FTC access to records held abroad by signing and delivering the attached Consent to Release of Financial Records.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "by signing and delivering to FTC counsel the Consent to Release of Financial Records attached to this Order as Attachment A.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 3,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants are temporarily barred from any action that may encumber or dissipate foreign assets or hinder repatriation, including triggering a foreign trust 'duress' event or notifying a foreign trustee of the Order.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are hereby temporarily restrained and enjoined from taking any action, directly or indirectly, which may result in the encumbrance or dissipation of foreign assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiration of the Temporary Restraining Order",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Defendants must immediately give a copy of the Order to their affiliates, officers, employees, agents, attorneys, and others in active concert with them.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall immediately provide a copy of this Order to each of their corporations, subsidiaries, affiliates, partners, divisions, sales entities",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "entry of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Text says 'immediately' without an anchor; entry used as the nearest event."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Within 5 calendar days following service, Defendants must file with the Court and serve on the FTC an affidavit identifying those served with a copy of the Order.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within five (5) calendar days following service of this Order, Defendants shall file with this Court and serve on the FTC an affidavit identifying the name",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court and FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "The Temporary Restraining Order expires on January 25, 2017 at 5:00 p.m. Central Time unless extended for good cause or by a Defendant's consent.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "shall expire on January 25, 2017, at 5:00 p.m. (Central Time), unless within such time, the Order,",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2017-01-25"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Each Defendant must appear before the Court on January 25, 2017 at 9:30 a.m. Central Time to show cause why a preliminary injunction should not issue.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "each Defendant shall appear before this Court on the 25111 day of Jauary, 2017, at 9:30 o'clock a.m.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2017-01-25"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has OCR errors in the date words; January 25, 2017 is consistent with the expiry clause and the first-page minute order."
+  },
+  {
+   "clause": "XV",
+   "summary": "Defendants must file and serve any answering affidavits, pleadings, motions or declarations no later than 4 business days before the preliminary injunction hearing.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall file with the Court and serve on FTC counsel any answering affidavits, pleadings, motions, expert reports or declarations",
+   "deadline": {
+    "anchor": "event",
+    "amount": 4,
+    "unit": "business_days",
+    "event": "hearing on the FTC's request for a preliminary injunction"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court and FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline is 4 business days BEFORE the hearing; clock model has no 'before' offset, so the amount is the lead time."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "This is an ex parte Temporary Restraining Order with asset freeze and receiver, entered January 11, 2017; it is NOT a final order and by its terms expires January 25, 2017 unless extended. Document begins with a minute order signed by Judge Coleman granting the TRO (sealed until 5:00 p.m. January 17, 2017). Text has OCR errors (e.g. 'Defondants'). Receiver duties are included as one obligation; receiver compensation (first request within 60 days) and stay-of-actions provisions were not itemized. Quote for XIV copies OCR text exactly."
+ }
+}

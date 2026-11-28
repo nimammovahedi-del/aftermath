@@ -1,0 +1,517 @@
+{
+ "order_id": "ftc-152-3243-stark-law-llc-dba-stark-recovery",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Stark Law, LLC d/b/a Stark Recovery",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/stark_doc354stipperminjhirshetal_redacted.pdf",
+ "source_sha256": "f0649d230a1c213b0e5c69f699532d93d8813f3c18c6f5a63f979529d6bb4839",
+ "source_doc_id": "0843c31b75-stipulated-final-judgment-and-order-for-permanen",
+ "text_path": "data/text/ftc/152-3243-stark-law-llc-dba-stark-recovery/0843c31b75-stipulated-final-judgment-and-order-for-permanen.txt",
+ "catalog_timeline_date": "2017-11-01",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of Illinois, Eastern Division",
+ "docket_numbers": [
+  "1:16-cv-3463"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2017-10-27"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "STARK LAW, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "STARK LEGAL, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ASHTON ASSET MANAGEMENT, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "CHM CAPITAL GROUP, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "HKM FUNDING, LTD.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "PACIFIC CAPITAL HOLDINGS, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "IL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "HIRSH MOHINDRA",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Stipulating Defendants are permanently barred from participating in debt collection activities and from advertising, marketing, selling, buying or processing payments on any consumer or commercial debt or related consumer information.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants, whether acting directly or through an intermediary, are permanently restrained and enjoined from: A. Participating in debt collection activities",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no sunset."
+  },
+  {
+   "clause": "II.A",
+   "summary": "In connection with financial-related products or services, Stipulating Defendants are permanently barred from misrepresenting any material fact, including loan terms, credit repair, debt relief savings, legal representation, guaranteed outcomes and refund terms.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "are permanently restrained and enjoined from: A. Misrepresenting or assisting others in misrepresenting, expressly or by implication, any material fact, including but not limited to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Stipulating Defendants are permanently barred from advertising, or assisting others in advertising, credit terms other than those actually arranged or offered by a creditor or lender.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Advertising or assisting others in advertising credit terms other than those terms that actually are or will be arranged or offered by a creditor or lender.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $47,220,491.00 is entered jointly and severally against the Stipulating Defendants; the remainder is suspended after the transfers in III.B through III.E are made, subject to the accuracy of their financial statements.",
+   "category": "payment",
+   "who": "Stipulating Defendants",
+   "quote": "Judgment in the amount of forty-seven million, two-hundred twenty thousand, four-hundred ninety-one dollars ($47,220,491.00) is entered in favor of Plaintiffs and against Stipulating Defendants, jointly and severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": 47220491.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Partly suspended under III.F; amount payable now is not stated as a single figure (it depends on the account balances and holdings transferred)."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Hirsh Mohindra must transfer the funds in two named bank accounts, and liquidate and transfer named investment holdings, to the Commission within 7 days of entry.",
+   "category": "payment",
+   "who": "Stipulating Individual Defendant",
+   "quote": "Such transfers must be made within seven (7) days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Dollar amounts held in the accounts and holdings are not stated in the order."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Hirsh Mohindra must, within 7 days of entry, take all steps the Receiver requires to transfer title and possession of the Lake Shore Drive Properties, deliver keys and access means, and not diminish their value.",
+   "category": "affirmative_act",
+   "who": "Stipulating Individual Defendant",
+   "quote": "no later than seven (7) days after entry of this Order, to take all steps that the Receiver may require, including, but not limited to, executing any directions to the land trustee, deeds and other documents",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Section III.C.2 also requires delivery of keys and codes within seven days of entry."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Hirsh Mohindra must, within 7 days of entry, take all steps the Receiver requires to transfer title and possession of the Ambriance Drive Property, deliver access means, and not diminish its value.",
+   "category": "affirmative_act",
+   "who": "Stipulating Individual Defendant",
+   "quote": "no later than seven (7) days after entry of this Order, to take all steps that the Receiver may require, including, but not limited to, executing any directions to the land trustee, deeds and other documents, and providing any necessary documents and information, to transfer to the Receiver possession and conveyance of legal and equitable title to the real property commonly described as 402 Ambriance Drive",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Keys and access means due within 7 days of entry or as otherwise agreed in writing (III.D.2); III.D.6 requires cooperation in proceedings involving the property."
+  },
+  {
+   "clause": "III.E",
+   "summary": "Hirsh Mohindra assigns to the Commission his rights to payments due from named third parties under a guaranty and promissory note, and must promptly execute the documents needed.",
+   "category": "affirmative_act",
+   "who": "Stipulating Individual Defendant",
+   "quote": "Stipulating Individual Defendant shall cooperate fully in this assignment and shall promptly execute all documents and take all actions necessary or appropriate to effect this assignment.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Stipulating Defendants must provide consumer information needed by Plaintiffs to administer redress, in the form they prescribe, within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "If a representative of Plaintiffs requests in writing any information related to redress, Stipulating Defendants must provide it, in the form prescribed by Plaintiffs, within fourteen (14) days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Stipulating Defendants are barred from disclosing, using or benefiting from consumer information obtained before entry in connection with debt collection.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Disclosing, using, or benefiting from consumer information, including the name, address, telephone number, email address, Social Security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Stipulating Defendants must destroy that consumer information within 30 days after written direction from Plaintiffs, except where a government agency requests it or law requires retention.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "Failing to destroy such consumer information in all forms in their possession, custody, or control within thirty (30) days after receipt of written direction to do so from a representative of Plaintiffs.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Stipulating Defendants must fully cooperate with Plaintiffs, provide truthful and complete information, and appear for interviews, discovery, hearings and trials on five days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "must fully cooperate with representatives of Plaintiffs in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Stipulating Defendants must fully cooperate with and assist the Receiver and the Receiver's professionals, provide truthful information, and appear on five days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "must fully cooperate with and assist the Receiver and the Receiver’s professionals in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Stipulating Defendant must submit a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For five years, must deliver a copy of the order to principals, officers, directors and managers, and to employees, agents and representatives involved in financial-related products, within 7 days for current personnel and before new personnel start.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Delivery must occur within seven (7) days of entry of this Order for current personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Seven-day deadline applies to current personnel; others before they assume their responsibilities."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Must obtain a signed and dated acknowledgment of the order from each person to whom it was delivered, within 30 days.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the order to that person"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Stipulating Defendant must submit a sworn compliance report covering contacts, businesses, activities and how it complies with each section.",
+   "category": "reporting",
+   "who": "Stipulating Defendants",
+   "quote": "One (1) year after entry of this Order, each Stipulating Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years, must submit a sworn compliance notice within 14 days of any change in contact point, name, residence, business role or entity structure.",
+   "category": "reporting",
+   "who": "Stipulating Defendants",
+   "quote": "For twenty (20) years after entry of this Order, each Stipulating Defendant must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the reported information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Stipulating Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 20 years, must create and retain for 5 years accounting, personnel, complaint and refund, compliance, advertising and supplier contract records.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendants",
+   "quote": "must create certain records for twenty (20) years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request from any Plaintiff, must submit sworn compliance reports or other information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of any Plaintiff, each Stipulating Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of any Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Must permit Plaintiffs' representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must permit representatives of any Plaintiff to interview any employee or other person affiliated with any Stipulating Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated final judgment brought by the FTC and the State of Illinois. Covers only the seven stipulating defendants listed (Stark Law, LLC d/b/a Stark Recovery; Stark Legal, LLC; Ashton Asset Management, Inc.; CHM Capital Group, LLC; HKM Funding, Ltd.; Pacific Capital Holdings, Inc.; Hirsh Mohindra); Gaurav Mohindra is covered by a separate order and Preetesh Patel by none in this document. Text file has no judge signature or dated \"SO ORDERED\" (final pages carry no text), so entry is null and only the clerk header Filed 10/27/17 is recorded; the document is headed as a Final Judgment with \"THEREFORE, IT IS ORDERED\". Order has no sunset clause (permanent injunction). Section III money terms: partial suspension (III.F), lifting of suspension (III.H, III.I), waivers and receivership completion (XI, Receiver duties) are not recorded as respondent duties. Illinois state of organization taken from the caption (CHM Capital Group and HKM Funding are described as involuntarily dissolved)."
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "order_id": "ftc-182-3183-seed-consulting-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Seed Consulting, LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/dkt_2-1_proposed_stipulated_order.pdf",
+ "source_sha256": "4a797a292d1171c0332f00e6b1e72583a50a5bc42c00f15bdba2b81fc107f64b",
+ "source_doc_id": "6fe8dc480d-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/182-3183-seed-consulting-llc/6fe8dc480d-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "catalog_timeline_date": "2021-01-29",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "2:21-cv-00154"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-01-29"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Seed Consulting, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Credit Navigator, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "NV",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Erik Gantz",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Randy Lang",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from advertising, marketing, promoting or offering any consumer credit service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from advertising, marketing, promoting, or offering for sale, or assisting in the advertising, marketing, promoting, or offering for sale of, any Consumer Credit Service.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those in active concert are barred from misrepresenting customer finances, income, credit effects, use of account information, loan terms or other material facts, and from failing to disclose credit terms clearly and conspicuously.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "are permanently restrained and enjoined from: A. Misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break in the source; shortened."
+  },
+  {
+   "clause": "III",
+   "summary": "In connection with credit repair services, Defendants and those in active concert are barred from fraud or deception, untrue statements about credit standing, omitting CROA disclosures and cancellation forms, taking advance fees, and violating CROA.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Charging or receiving any money or other consideration for the performance of any Credit Repair Service before such Credit Repair Service is fully performed",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants and those in active concert are barred from selling, transferring or disclosing consumer financial account information without the consumer's express informed consent.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "selling, transferring, or  [...] disclosing any consumer's consumer financial account information without the consumer's express informed consent to the sale, transfer, or disclosure.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants and those in active concert are barred from giving substantial assistance to anyone they know or should know is engaged in misrepresentation, unauthorized debiting, or deceptive or abusive practices.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "providing substantial assistance or support to any Person that they know, or should know, is engaged in:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants and those in active concert must not offer contracts or renewals containing review-limiting terms, require acceptance of such terms for pre-order contracts, or attempt to enforce them.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Offer to any prospective customer a contract, or offer to any customer a renewal contract, that includes a Review-Limiting Contract Term;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Judgment of $2,100,000 is entered jointly and severally; Defendants must pay the Commission $2,100,000, held in escrow by their counsel, within 7 days of entry of the Order by electronic fund transfer.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 2100000,
+   "judgment_usd": 2100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Defendants must provide customer information needed for redress, in the form the Commission prescribes, within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Defendants are barred from disclosing, using or benefiting from customer information obtained before entry in connection with their credit card application business.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendants must destroy covered customer information within 30 days after written direction from the Commission, unless a government agency or law requires or requests otherwise.",
+   "category": "affirmative_act",
+   "who": "Defendants and persons in active concert",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendants must cooperate fully with the Commission, provide truthful information and testimony, and appear (or cause officers and employees to appear) on 5 days written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 5 years each Individual Defendant (for businesses he majority-owns or controls) and each Corporate Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Each Individual Defendant and each Corporate Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Current-personnel deadline recorded."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it delivered a copy.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor of the 30 days not named; read as from delivery."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry each Defendant must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments; Individual Defendants must add personal business details.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 10 years after entry each Defendant must submit a sworn compliance notice within 14 days of any change in points of contact, entity structure, and (for Individual Defendants) name, residence or business role.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in covered information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Defendant must notify the Commission of the filing of any bankruptcy, insolvency or similar proceeding by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For 10 years after entry Defendants must create, and retain for 5 years, accounting, personnel, complaint and refund and compliance records for businesses they majority-own or control.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request each Defendant must submit sworn compliance reports or information, appear for depositions and produce documents; the Commission may take discovery without leave.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other Person",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order; the judge's signature and date lines are blank. Binds all four named defendants (Seed Consulting, Credit Navigator, Erik Gantz, Randy Lang). No sunset clause. Judgment of $2,100,000 is payable within 7 days from escrow; recorded once, under VII.B (VII.A enters the same judgment). Attachment A (CROA text) is unreadable glyphs and not recorded. Section II/III prohibition lists are summarised as a single duty each. Findings, definitions, retention of jurisdiction and credit-report clause skipped."
+ }
+}

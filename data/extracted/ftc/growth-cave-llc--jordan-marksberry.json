@@ -1,0 +1,430 @@
+{
+ "order_id": "ftc-growth-cave-llc--jordan-marksberry",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Growth Cave, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/StipOrder-Marksberry.pdf",
+ "source_sha256": "d1f9bfdb47307fa954a21f329a52bb2d95a2e203037569672428fc6e682ea9b8",
+ "source_doc_id": "ddf1cd5fc8-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/growth-cave-llc/ddf1cd5fc8-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:25-cv-01115-DOC-RAO"
+ ],
+ "catalog_timeline_date": "2026-01-27",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2025-08-25"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Jordan Marksberry",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Marksberry may not advertise, market or offer any Business Opportunity, assist others in doing so, or hold an ownership or financial interest in an entity that does.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "IT IS ORDERED that Stipulating Defendant is permanently restrained and enjoined from: A. Advertising, marketing, distributing, promoting, or offering for sale, or Assisting Others in advertising",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Marksberry may not advertise, market or offer any Credit Repair Service, assist others in doing so, or hold an ownership or financial interest in an entity that does.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "IT IS FURTHER ORDERED that Stipulating Defendant is permanently restrained and enjoined from: A. Advertising, marketing, distributing, promoting, or offering for sale, or Assisting Others in the advertising",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Marksberry may not make unsubstantiated earnings claims or false testimonials, or misrepresent income, AI use, timing, or other material facts, when promoting or selling any good or service.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "in connection with promoting or offering for sale any good or service are permanently restrained and enjoined from: A. Making any Earnings Claims, or Assisting Others in making any Earnings Claims",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $48,597,538 is entered against Marksberry as monetary relief; after the $35,000 payment and asset transfers the remainder is suspended, subject to the accuracy of his financial statements.",
+   "category": "payment",
+   "who": "Stipulating Defendant",
+   "quote": "Judgment in the amount of Forty-Eight Million, Five Hundred and Ninety-Seven Thousand, Five Hundred and Thirty-Eight Dollars ($48,597,538) is entered in favor of the Commission against Stipulating Defendant",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Liability is joint and several with other Defendants to the extent subsequently ordered. Suspension (IV.B, IV.D-F) is lifted on motion if the Court finds a material misstatement or omission; then due with interest from entry."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Marksberry must pay the Commission $35,000 by electronic fund transfer within 7 days of entry; upon that payment and the IV.C asset transfers the remainder of the judgment is suspended.",
+   "category": "payment",
+   "who": "Stipulating Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 35000,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Within 7 days of entry, specified J.P. Morgan Chase and Vanguard accounts in Marksberry's name must be transferred to the Commission in partial satisfaction of the judgment; Marksberry must relinquish the assets and take all steps necessary to transfer them.",
+   "category": "payment",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant shall relinquish all legal and equitable right, title, control, and interest in these assets and shall take all steps necessary to transfer possession, custody, and control of the following assets to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 48597538,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Account balances are not stated. The transfer is directed at the banks; Marksberry must take all steps necessary."
+  },
+  {
+   "clause": "V.F",
+   "summary": "Marksberry must cooperate with the Commission on the asset freeze and sign documents to liquidate or transfer frozen assets within 3 days of a written request.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "the Stipulating Defendant must execute such documents within 3 days of a written request from a representative of the Commission or any entity holding Stipulating Defendant’s assets.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "written request from a Commission representative or entity holding assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Marksberry must provide customer information the Commission needs to administer redress, in the prescribed form, within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Stipulating Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Marksberry may not disclose, use or benefit from customer information obtained before entry in connection with the business activities alleged in the Complaint, except as required by a government agency or law.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Marksberry must destroy that customer information in all forms within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Marksberry must cooperate fully with the Commission, giving truthful information and appearing on 5 days' written notice or other reasonable notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Marksberry must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years Marksberry must deliver the Order to principals, managers and relevant staff of businesses he controls: within 7 days for current personnel, otherwise before they take up their duties.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote taken from the second page of the clause to avoid the page break; the 5-year delivery duty and 7-day deadline are in the same paragraph."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Marksberry must obtain a signed, dated acknowledgment of receipt from each person given the Order, within 30 days.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "30 days run from delivery; event anchor used."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, Marksberry must submit a sworn compliance report covering contact points, businesses, his involvement, and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Stipulating Defendant",
+   "quote": "One year after entry of this Order, Stipulating Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years Marksberry must submit a sworn notice within 14 days of any change in his name, residence, business roles, contact point, or structure of entities he owns or controls.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "For 10 years after entry of this Order, Stipulating Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in name, address, business role, contact point or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Marksberry must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against him.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Stipulating Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Marksberry must create specified records (revenues, personnel, complaints and refunds, compliance records, advertisements) for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must create certain records for 10 years after entry of this Order, and retain such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the Commission, Marksberry must submit further sworn reports or information, appear for depositions or testimony, and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Stipulating Defendant must: submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Marksberry must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order as to Defendant Jordan Marksberry only (covers_only_some_parties true): other defendants (Growth Cave, LLC, Apex Mind, LLC, Lucas Lee-Tyson, Osmany Batte, LLT Research LLC) and relief defendant Friendly Solar, Inc. are not bound by this order. Judge David O. Carter's signature block is present but the date is OCR-garbled, so entry is null and only the clerk's filed date (08/25/25) is recorded. 'Stipulating Defendant' is the order's own term for Marksberry. No sunset clause; term null."
+ }
+}

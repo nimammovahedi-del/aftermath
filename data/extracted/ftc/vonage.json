@@ -1,0 +1,431 @@
+{
+ "order_id": "ftc-vonage",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Vonage",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Vonage-Stipulated-Final-Order.pdf",
+ "source_sha256": "d9360f9880515b81febfefc447bb0898c04d0327ee7114d4617e57a454880817",
+ "source_doc_id": "0968ee35a9-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/vonage/0968ee35a9-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2022-11-03",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of New Jersey",
+ "docket_numbers": [
+  "Case No. 3:22-cv-6435"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-11-03"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "VONAGE HOLDINGS CORP.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "VONAGE AMERICA LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "VONAGE BUSINESS, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants must not cause any charge to be billed to a consumer's account without express informed consent; for negative option offers, written offers require an affirmative check box or signature with specified adjacent disclosures, and oral offers require specified disclosures and oral confirmation.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and\nenjoined from causing any Charge to be billed to a consumer's account without the consumer's\nexpress informed consent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states the injunction is permanent; no separate term. Business Transactions with negotiated terms are carved out."
+  },
+  {
+   "clause": "I.C",
+   "summary": "For telemarketing transactions, Defendants must keep an unedited voice recording of the entire transaction for 3 years from the transaction, retrievable by date and by consumer name, phone number or billing information, and provide it on request.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants shall maintain for\n3 years from the date of each transaction an unedited voice recording of the entire transaction",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "the date of each transaction"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must provide a simple mechanism, easy to find and use and free of dark patterns, for consumers to avoid or stop charges for negative option goods or services, through the same channel used to enter the agreement or by phone and postal or email address for oral offers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "failing to provide a simple mechanism for the consumer to: (1) avoid being\nCharged, or Charged an increased amount, for a good or service and (2) immediately stop any\nrecurring Charge.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Defendants must not represent that a negative option offer is free, trial, discounted or for a specific term without clearly disclosing, adjacent to the representation, the actions needed to avoid charges, the total cost and frequency, and the cancellation deadlines.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Representing directly or indirectly, expressly or by implication, that any good or\nservice that includes a Negative Option Feature is being offered on a free, trial, no obligation,\nreduced, upgraded, or discounted basis",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants must not obtain billing information for a negative option transaction without first clearly disclosing, adjacent to where it is entered, seven specified items including cost, initial charge date, seller name and the cancellation mechanism.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Obtaining Billing Information from a consumer for any transaction involving a\ngood or service that includes a Negative Option Feature, without first disclosing Clearly and\nConspicuously",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(1)",
+   "summary": "Immediately after an online order, Defendants must email a written confirmation with the Section III.B disclosures and the subject line \"Order Confirmation\" with the name of the good or service.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Immediately after the consumer's submission of an online order, written\nconfirmation of the transaction by email.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "the consumer's submission of an online order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C(2)",
+   "summary": "Within 2 days after receiving an order by mail or telephone, Defendants must send a written confirmation by email or first-class mail with the Section III.B disclosures, marked \"Order Confirmation\".",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 2 days after receipt of the consumer's order by mail or telephone, a\nwritten confirmation of the transaction, either by email or first class mail.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "days",
+    "event": "receipt of the consumer's order by mail or telephone"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants must not misrepresent costs, charges, free or trial status, billing information use, charge dates, authorization, refund or cancellation terms, or any other material fact in connection with negative option offers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from misrepresenting expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendants must pay the Commission $100,000,000 by electronic fund transfer within 7 days of entry; judgment in that amount is entered jointly and severally.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission One Hundred Million Dollars\n($100,000,000.00). Such payment must be made within 7 days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 100000000,
+   "judgment_usd": 100000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants must not fail to provide customer information sufficient for the Commission to administer redress, and must provide requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If\na representative of the Commission requests in writing any information related to redress,\nDefendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment ofreceipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, each Defendant must deliver a copy of the order to principals, officers, directors, managers, relevant personnel and successor entities: current personnel within 7 days of entry, others before or when they assume their responsibilities.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant, must deliver a copy of\nthis Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Within 30 days of delivery, each Defendant must obtain a signed and dated acknowledgment of receipt of the order from each recipient.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of\nreceipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance\nreport, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 12 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its designated point of contact or in structure that may affect compliance obligations.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 12 years after entry of this Order, each Defendant must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 12,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "the filing of a bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 12 years after entry, Defendants must create accounting, personnel, complaint and refund, compliance, and advertising and website records, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 12 years\nafter entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 12,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit sworn additional compliance reports or information, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission, each Defendant must: submit additional compliance reports or other requested\ninformation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or other person affiliated with a Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to\ninterview any employee or other person affiliated with any Defendant who has agreed to such\nan interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order as filed; the judge's 'SO ORDERED this day of ____' line is blank, so treated as unsigned and entry left null. Stipulation signatures dated Nov 3, 2022 (FTC) and Sept 17 / 23, 2022 (Defendants) are not the order's signing date. All three Vonage defendants are bound; injunctive terms are permanent with no sunset clause. Vonage America LLC also does business as Vonage for Home."
+ }
+}

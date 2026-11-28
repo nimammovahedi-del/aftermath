@@ -1,0 +1,378 @@
+{
+ "order_id": "ftc-1323101-x130047-resort-solution-trust-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Resort Solution Trust, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/140724resortsolutionstip.pdf",
+ "source_sha256": "a671b573dbe97fac014273e922c2ec8bed71e7e1501f1eb3dde0a99c0dd2a23b",
+ "source_doc_id": "813cb94aee-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/1323101-x130047-resort-solution-trust-inc-et-al/813cb94aee-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida, Tampa Division",
+ "docket_numbers": [
+  "8:13-cv-1329-VMC-TBM"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RESORT SOLUTION TRUST, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "FL",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "LINCOLN RENWICK II",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ANTHONY TALAVERA",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": "6801 12th Ave. S #211, Tampa, Florida 33619",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Individual Defendants are permanently banned from telemarketing or assisting others in it.",
+   "category": "prohibition",
+   "who": "Individual Defendants",
+   "quote": "Individual Defendants, whether acting directly or indirectly, are hereby permanently restrained and enjoined from engaging in, participating in, or assisting others in Telemarketing.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Individual Defendants are permanently banned from advertising, marketing or selling timeshare resale services, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Individual Defendants",
+   "quote": "are hereby permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in advertising, marketing, promoting, offering for sale, or selling, any Timeshare Resale Service.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not misrepresent, or assist others in misrepresenting, material facts such as total cost, restrictions, refund terms or performance when marketing any good or service.",
+   "category": "prohibition",
+   "who": "Individual Defendants",
+   "quote": "permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication, any material fact, including, but not limited to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Do not collect or assign the right to collect payment from consumers whose purchase was authorized before entry of the order.",
+   "category": "prohibition",
+   "who": "Individual Defendants",
+   "quote": "from attempting to collect, collecting, or assigning any right to collect payment from any consumer who purchased or agreed to purchase any Defendant's goods or services",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $6,488,856 against Individual Defendants jointly and severally, suspended on transfer of the listed assets and subject to the accuracy of their financial statements.",
+   "category": "payment",
+   "who": "Individual Defendants",
+   "quote": "Judgment in the amount of$6,488,856 is entered in favor of the Commission against Individual Defendants, jointly and severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "Full judgment is $6,488,856. The amount actually payable is the value of the transferred assets (a 2004 BMW X5 and frozen bank accounts), which the text does not state, so amount_usd is null. Suspension can be lifted under V.F-G if the financial statements were materially inaccurate."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 15 days of entry, Renwick must deliver a 2004 BMW X5 to the Receiver and transfer title on request.",
+   "category": "affirmative_act",
+   "who": "Lincoln Renwick II",
+   "quote": "Defendant Lincoln Renwick ll shall deliver to the Receiver, or his designated representative, possession of the 2004 BMW X5 SUV",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Defendant's name has OCR errors ('Lincoln Renwick ll'). V.D also directs Bank of America and Wells Fargo to wire frozen funds to the Commission within 15 days; those are third-party duties and are not extracted."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Provide customer information the Commission requests in writing for redress administration within 14 days.",
+   "category": "cooperation",
+   "who": "Individual Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Individual Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from the written request."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Do not disclose, use or benefit from customer information obtained before entry in connection with timeshare resale services.",
+   "category": "prohibition",
+   "who": "Individual Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information including, but not limited to, the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Exception for government agency requests or legal requirements."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Destroy customer information in all forms within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Individual Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from receipt of the Commission's written direction."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 7 days of entry, each Individual Defendant submits a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Each Individual Defendant, within 7 days of entry of this Final Order, must submit to the Commission an acknowledgment of receipt of this Final Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 15 years, deliver the order to principals, managers and relevant employees of businesses the defendant controls, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "must deliver a copy of this Final Order to: (1) all principals, officers, directors, and managers; (2) all employees, agents, and representatives who participate in timeshare resale services",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day delivery applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Obtain a signed, dated acknowledgment of the order within 30 days from each person who was given a copy.",
+   "category": "recordkeeping",
+   "who": "Individual Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Final Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clock runs from delivery of the order to each recipient."
+  },
+  {
+   "clause": "X.A",
+   "summary": "One year after entry, each Individual Defendant submits a sworn compliance report with specified contact, business and compliance details.",
+   "category": "reporting",
+   "who": "Individual Defendants",
+   "quote": "One year after entry of this Final Order, each Individual Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 15 years, give sworn notice within 14 days of changes in contact points, business structure, name, address or business roles.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "each Individual Defendant must submit a compliance notice, sworn under penalty of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text partly garbled (14-day figure reads 'I 4 days'); clock runs from each change."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the defendant.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Each Individual Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "For 15 years, create and keep for 5 years accounting, personnel, complaint, compliance and advertising records for controlled businesses.",
+   "category": "recordkeeping",
+   "who": "Individual Defendants",
+   "quote": "Individual Defendants must create certain records for 15 years after entry of the Final Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 14 days of a written request, submit sworn reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Individual Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Individual Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents, for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to an interview.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must [...] permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break in the source text."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Text is stamped 'Filed 06/25/14' (Document 50) and ends with party signature blocks; there is no judge's 'SO ORDERED' or entry stamp in the text, so it may be the filed stipulation rather than the entered order (batch lists 2014-07-24). Marked unsigned for that reason. The injunctive provisions bind the Individual Defendants only; the Corporate Defendant is in receivership and is not a stipulating party (covers_only_some_parties true). The retention-of-jurisdiction sentence is cut off. No sunset clause (permanent injunction). OCR noise in places."
+ }
+}

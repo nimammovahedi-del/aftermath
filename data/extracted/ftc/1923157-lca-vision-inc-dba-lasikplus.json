@@ -1,0 +1,361 @@
+{
+ "order_id": "ftc-1923157-lca-vision-inc-dba-lasikplus",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "LCA-Vision Inc. d/b/a LasikPlus",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/lca_decision_and_order.pdf",
+ "source_sha256": "054e999ff0025fbb104ed9f87ab5df9bd2b43bb796559707c7b509fa520db10f",
+ "source_doc_id": "e20c1364a7-decision-and-order",
+ "text_path": "data/text/ftc/1923157-lca-vision-inc-dba-lasikplus/e20c1364a7-decision-and-order.txt",
+ "catalog_timeline_date": "2023-01-19",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "LCA-Vision",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "OH",
+   "address": "7840 Montgomery Road, Cincinnati, OH 45326",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "In advertising or selling a LASIK service offering, Respondent must not misrepresent its price, the average price of LASIK, or material restrictions affecting the price.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. the price of such LASIK service offering from Respondent, including but not limited to the total costs for such LASIK service offering",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "When advertising a LASIK price or discount most consumers likely cannot qualify for, Respondent must clearly disclose near the claim whether the price is per eye, the price most consumers pay per eye, and the qualifying requirements.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must not make any representation, expressly or by implication, about such price or discount without disclosing, Clearly and Conspicuously, and in Close Proximity to that representation:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Respondent must pay the Commission $1,250,000.00 by electronic funds transfer within 8 business days of the effective date.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission One Million Two Hundred Fifty Thousand Dollars ($1,250,000.00)",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1250000.0,
+   "judgment_usd": 1250000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment timing is in III.B: within 8 business days of the effective date."
+  },
+  {
+   "clause": "V(1)",
+   "summary": "Respondent must supply, within 8 days of the effective date, data enabling the Commission to administer redress to consumers who had a LASIK consultation from January 1, 2014 to August 30, 2020, were found eligible, and declined LASIK.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must supply such redress data within 8 days of the effective date of this Order.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V(2)",
+   "summary": "If the Commission requests redress information in writing, Respondent must provide it in the prescribed form within 14 business days.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondent must provide it, in the form prescribed by the Commission representative, within 14 business days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "business_days",
+    "event": "written Commission request for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Respondent must submit a sworn acknowledgment of receipt of the Order to the Commission within 10 business days of entry of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 business days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'entry of this Order' here but 'effective date' elsewhere; anchor follows the text of this clause."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years Respondent must deliver a copy of the Order to principals, officers, directors, managers, relevant employees and successor entities; current personnel within 10 business days of the effective date, others before assuming duties.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 business days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Respondent must obtain a signed and dated acknowledgment of receipt of the Order from each person it delivered it to, within 30 business days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "that Respondent must obtain, within 30 business days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "business_days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 business days runs from delivery; anchor recorded as event."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after issuance, Respondent must submit a sworn compliance report describing contacts, businesses and how it complies with each provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Respondent must submit a sworn compliance notice within 14 business days of any change in its point of contact or structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 business days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "business_days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No separate duration stated; order term used."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Respondent must notify the Commission of any bankruptcy or insolvency filing within 14 business days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 business days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "business_days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 20 years Respondent must create, and retain for 5 years, accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 20 years after the issuance date of this Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 10 business days of a written Commission request, Respondent must submit additional sworn compliance reports or information and produce records.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 business days of receipt of a written request from a representative of the Commission, Respondent must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Respondent must permit Commission representatives to interview anyone affiliated with it who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation of it, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Copy has a blank docket number (C-) and a blank ISSUED date, so it is treated as unsigned/unissued text. Respondent is LCA-Vision d/b/a LasikPlus and Joffe MediCenter. Effective date is publication on ftc.gov, not printed. Payment is held in escrow by counsel per III.A."
+ }
+}

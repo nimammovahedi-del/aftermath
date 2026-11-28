@@ -1,0 +1,475 @@
+{
+ "order_id": "ftc-161-0215-enbridge-spectra-energy",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Enbridge and Spectra Energy",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/170327c4604_decision_and_order_.pdf",
+ "source_sha256": "0b11c71863383cc616858c76fbdd755ad7b47e67404b0609ea8a408d8bdee6e3",
+ "source_doc_id": "dfc1346018-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/161-0215-enbridge-spectra-energy/dfc1346018-decision-and-order-redacted-public-version.txt",
+ "catalog_timeline_date": "2017-03-24",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4604"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2017-03-22",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2037-03-22",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on March 22, 2037."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Enbridge Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "425 – 1st Street S.W., Suite 200, Fifth Avenue Place, Calgary, Alberta, Canada",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Spectra Energy Corp",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5400 Westheimer Court, Houston, TX 77056",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Beginning on the Closing Date, Respondents and Firewalled Individuals may not possess (after 20 days), seek, access, disclose or use Discovery or Williams Confidential Business Information.",
+   "category": "prohibition",
+   "who": "Respondents and Firewalled Individuals",
+   "quote": "Beginning on the Closing Date, Respondents and the Firewalled Individuals shall not, except as expressly permitted by or as necessary to comply with this Order:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Beginning on the Closing Date, Respondents and Firewalled Individuals may not provide Walker Ridge Pipeline Confidential Business Information to Phillips 66, DCP, DPM, Williams, DPS, DGT or Phillips 66 Board Members.",
+   "category": "prohibition",
+   "who": "Respondents and Firewalled Individuals",
+   "quote": "Beginning on the Closing Date, Respondents and the Firewalled Individuals shall not provide, disclose, or otherwise make available, directly or indirectly, any Walker Ridge",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Beginning on the Closing Date, Respondents must prevent unauthorized access to or use of Discovery and Williams confidential information and, with the Monitor's advice, implement procedures including firewalls for Firewalled Individuals and employees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Beginning on the Closing Date, Respondents shall: (1) take all actions as are necessary and appropriate to prevent access to, or the disclosure or use of, Discovery Confidential Business Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D(1)",
+   "summary": "Within 10 days after the Closing Date, Respondents must require employees with access to Discovery or Williams confidential information to sign non-disclosure agreements (or receive e-mail notice for certain staff).",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within ten (10) days after the Closing Date, require all Respondents’ employees who have access to Discovery Confidential Business Information or Williams Confidential Business Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D(2)",
+   "summary": "Within 10 days after the Closing Date, Respondents must send a copy of the Order, Complaint and Analysis to Aid Public Comment to the Phillips 66 Board Members and Williams.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within ten (10) days after the Closing Date, send a copy of the Order, the Complaint, and the Analysis to Aid Public Comment, by first class mail",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D(4)",
+   "summary": "Respondents must distribute information and provide training on the procedures to relevant employees at least annually.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Distribute information and provide training regarding the procedures to all relevant employees referenced in Paragraph II.D.1 of this Order, at least annually",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "No later than 30 days after the Closing Date, Respondents must submit to the Commission a copy of the written procedures and guidelines instituted under Paragraph II.C.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "No later than thirty (30) days after the Closing Date, Respondents shall submit to the Commission a copy of written procedures and guidelines",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Not later than 10 days after the Monitor's appointment, Respondents must confer on the Monitor all rights and powers needed to monitor compliance, under the Monitor Agreement.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Not later than ten (10) days after the appointment of the Monitor, Respondents shall, pursuant to the Monitor Agreement and to this Order, confer on the Monitor all the rights and powers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of the Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Respondents must consent to Monitor terms, give the Monitor full access to personnel, records and facilities, cooperate with reasonable requests, pay the Monitor's expenses, and report to the Monitor; the Monitor serves 5 years after the Closing Date unless the Commission extends.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall cooperate with any reasonable request of the Monitor and shall take no action to interfere with or impede the Monitor’s ability to monitor Respondents’ compliance with this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "Closing Date"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor Robert E. Ogle; term of monitorship is 5 years after Closing Date, extendable by the Commission (III.C)."
+  },
+  {
+   "clause": "III.G",
+   "summary": "Not later than 10 days after a substitute Monitor is appointed, Respondents must execute an agreement conferring on the substitute Monitor the necessary rights and powers, subject to Commission approval.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Not later than ten (10) days after appointment of a substitute Monitor, Respondents shall execute an agreement that, subject to the prior approval of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a substitute Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "For the term of the Order, Respondents may not acquire an ownership interest in any person in the natural gas pipeline business in the Relevant Gulf Producing Areas without advance written notice to the Commission at least 30 days before closing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall not acquire, directly or indirectly, through subsidiaries or otherwise, any Ownership Interest, in whole or in part, in any Person engaged in a Natural Gas Pipeline Business in the Relevant Gulf Producing Areas, without providing advance written notice to the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "consummating any such transaction"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due at least 30 days before consummation (a lead time); extended if the Commission requests more information."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 5 days after the Closing Date, Respondents must submit a letter certifying the date the Merger occurred and their ownership interests in each Firewalled Entity.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Within five (5) days after the Closing Date, Respondents shall submit to the Commission a letter certifying the date on which the Merger occurred",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Closing Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 30 days after the Order becomes final, Respondents must submit a verified written report on how they intend to comply, are complying and have complied with the Order.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Within thirty (30) days after the date this Order becomes final",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the date this Order becomes final"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and, if appointed, the Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Verified report required under V.B; intro text names the report content."
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Every 30 days after the first report, until Respondents fully comply with Paragraphs II.C and II.D.1 and 2, Respondents must submit a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Every thirty (30) days thereafter until Respondents have fully complied with the requirements of Paragraphs II.C. and II.D.1 & 2 of this Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission and, if appointed, the Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)",
+   "summary": "One year from issuance of the Order and annually thereafter until it terminates, and at other times the Commission requests, Respondents must submit a verified compliance report.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One (1) year from the date this Order is issued and annually thereafter until this Order terminates",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and, if appointed, the Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondents must notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation, or other change that might affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least thirty (30) days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the proposed dissolution, acquisition, merger, consolidation or other change"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Lead time of 30 days before the event."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "On written request with reasonable notice, Respondents must give Commission representatives access to facilities and to inspect and copy non-privileged records related to compliance.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Upon 5 days' notice, Respondents must permit Commission representatives to interview officers, directors or employees, who may have counsel present.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Upon five (5) days’ notice to Respondents and without restraint or interference from them, to interview officers, directors, or employees of Respondents, who may have counsel present.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "notice from the Commission"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates on March 22, 2037.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on March 22, 2037.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2037-03-22"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "FTC Decision and Order, Docket C-4604, issued March 22, 2017 (redacted public version). Enbridge is organized under the laws of Canada, so no US state code is given. Anchor 'Closing Date' is treated as an event. 'Becomes final' (V.B.1) is recorded as an event since the text does not define an effective date. Sections II.D(3) and II.D(5) (remedial action, IT controls) are folded into II.C/II.D as part of the procedures program and not separately itemized. Public Appendix A Monitor Agreement not extracted."
+ }
+}

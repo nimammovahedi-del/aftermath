@@ -1,0 +1,505 @@
+{
+ "order_id": "ftc-x040009-re-sanctuary-belize-litigation--order-permanent-injunction-mon",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "In re Sanctuary Belize Litigation",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/1194_amended_final_order_for_permanent_injunction.pdf",
+ "source_sha256": "3c786dc50fb7bff8d2c75df73148eee9cecae46fa9f962271e80a721563de670",
+ "source_doc_id": "97d0601b58-amended-final-order-for-permanent-injunction-and",
+ "text_path": "data/text/ftc/x040009-re-sanctuary-belize-litigation/97d0601b58-amended-final-order-for-permanent-injunction-and.txt",
+ "catalog_timeline_date": "2021-03-24",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "Civil No. PJM 18-3309",
+  "1:18-cv-03309-PJM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-03-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Andris Pukke",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Peter Baker",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Luke Chadwick",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Andris Pukke is permanently barred from advertising, marketing or offering any real estate good or service; Baker and Chadwick are barred from any involvement with Sanctuary Belize, its successors, or the Kanantik development.",
+   "category": "prohibition",
+   "who": "Pukke; Baker; Chadwick",
+   "quote": "Pukke, individually, collectively, or in any combination, is permanently restrained and;enjoined from advertising, marketing, promoting, or offering for sale, or assisting others in the advertising, marketing, promoting, or offering for sale of any Real Estate Good or Service",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote reproduces an OCR artifact (semicolon) from the source text."
+  },
+  {
+   "clause": "II",
+   "summary": "Pukke, Baker and Chadwick are permanently barred from telemarketing or assisting others in telemarketing in any commercial enterprise.",
+   "category": "prohibition",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "permanently restrained and enjoined from Telemarketing or assisting",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Pukke, Baker and Chadwick are barred from making specified misrepresentations (and any other material misrepresentation) in selling any good or service.",
+   "category": "prohibition",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "in connection with advertising, marketing, promoting, or offering for sale any good or service of any nature whatsoever, are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Equitable monetary judgment of $120,200,000 against Pukke and Baker jointly and severally, and $91,902,725.91 against Chadwick jointly and severally with others.",
+   "category": "payment",
+   "who": "Pukke; Baker; Chadwick",
+   "quote": "Judgment in'.the amount of one hundred twenty million, two hundred thousand dollars ($120,200,000) is entered in favor of the FTC against Pukke and Baker, jointly and severally",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 120200000,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Judgment against Chadwick is $91,902,725.91 (jointly and severally with Baker, Usher and the Defaulting Corporate Defendants); one figure recorded. amount_usd null: order requires turnover of assets up to the judgment, not a fixed payment sum."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Pukke, Baker and Chadwick must transfer to the FTC, within 30 days, all assets under their control up to the judgment amount, other than personal-use real estate, each may withhold up to $5,000 on prior sworn notice.",
+   "category": "payment",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall transfer to the FTC within thirty (30) days all",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline text says 'within thirty (30) days' of the Order; later sentence ties the withholding notice to entry."
+  },
+  {
+   "clause": "IV.D(1)",
+   "summary": "Pukke, Baker and Chadwick must take all steps to transfer to the Receiver, within 30 days of entry, assets worth over $2,500 not otherwise transferred to the FTC.",
+   "category": "affirmative_act",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall, within thirty (30) day~ of the entry of this Order, take all steps possible or necessary to transfer to the Receiver all Assets",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D(2)",
+   "summary": "Each of the three must tell the FTC and Receiver, by the end of each calendar month, of total current income and any new asset worth more than $2,500.",
+   "category": "reporting",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall have an ongoing obligation, by the end of each calendar month, to apprise",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": "FTC and Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.D(3)",
+   "summary": "Within 14 days after receiving instructions from an FTC representative, each must transfer, liquidate or dispose of the assets as instructed.",
+   "category": "affirmative_act",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Within fourteen (14) days after receiving instructions from an FTC representative, Pukke, Baker, and Chadwick shall then transfer, liquidate, and/or dispose of the Asset(s)",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receiving instructions from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "The three must cooperate with the FTC and Receiver in turning over assets and must not interfere with, transact business of, or dispose of turnover assets.",
+   "category": "cooperation",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall fully cooperate with and assist the FTC and the Receiver with the turnover of Assets pursuant to this Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 30 days of entry each must complete and submit the sworn Financial Statement of Individual Defendant, then recomplete it every year until notified or the judgment is satisfied.",
+   "category": "reporting",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Within thirty (30) days following the entry of this Order, Defendants Pukke, [...] each shall complete and submit to the FTC and the Receiver the attached Financial Statement of Individual Defendant",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC and Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Pukke, Baker and Chadwick must give the FTC customer information needed to administer redress, and provide requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "If a representative of the FTC requests in writing any information related to redress, Pukke, Baker, and Chadwick each shall provide it, in the form prescribed by the FTC, within fourteen (14) days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from an FTC representative for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry of the Order (exception for government or legal requirements).",
+   "category": "prohibition",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Otherwise disclosing, using, or benefitting from customer information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Must destroy customer information within 30 days after written direction from the FTC.",
+   "category": "affirmative_act",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Failing to d~stroy such customer information in all forms in their possession, custody, or control within 11:1irty (30) days after receipt of written direction to do so from a representative of the FTC",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR garbling in quote."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Each must submit to the FTC a sworn written acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "each shall, within seven (7) days of entry of this Order, submit to the FTC a~tten acknowledgment ofreceipt ofthis Order, sworn to under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "OCR garbling in quote."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 20 years, each must deliver a copy of the Order to principals, officers, directors, managers and managerial employees of businesses they control; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Delivery of a copy of this Order must occur within seven (7) days of entry of this Order for curr~nt personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each must obtain a signed and dated acknowledgment of receipt of the Order from each person given a copy, within 30 days.",
+   "category": "notice",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "that Defendant shall obtain, within 30 days, a signed and dated acknowledgment of receipfof this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says within 30 days; anchor read as delivery of the Order copy."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "One year after entry, each must submit a sworn compliance report identifying contact points, businesses, activities, residences and involvement in each business.",
+   "category": "reporting",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "One year afWr entry of this Order, Pukke, Baker, and Chadwick shall each submit a compliance report",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 20 years, each must submit a sworn report within 14 days of any change in points of contact, entity structure, name, residence, or business role.",
+   "category": "reporting",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "For each of twenty (20) years after entry of this Order, Pukke, Baker, and Chadwick each shall submit a compliance report, sworn to under penalty of perjury, within fourteen (14) days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Each must notify the FTC of any bankruptcy or insolvency filing by or against them within 14 days.",
+   "category": "notice",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall submit to the FTC notice of the filing of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote short; clause continues across a page break."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Barred from business activity under aliases they consented to, or through nominees or other means that hide ownership or control.",
+   "category": "prohibition",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "are further permanently restrained and enjoined from, directly or",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "For 20 years each must create, and retain for 5 years, accounting, personnel, complaint, compliance and advertising records for businesses they control.",
+   "category": "recordkeeping",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "each shall create certain records for twenty (20) years after entry of the Order, and shall retain each such record for five",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 14 days of a written FTC request each must submit further sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "Within fourteen (14) days of receipt ofa written request from a representative of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from an FTC representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Must permit FTC representatives to communicate directly with them and to interview employees or others affiliated with entities they control who agree to be interviewed.",
+   "category": "cooperation",
+   "who": "Pukke, Baker, and Chadwick",
+   "quote": "shall permit representatives of the FTC to interview any employee or other person affiliated with any entity any of them may",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Amended final order binds only Andris Pukke, Peter Baker and Luke Chadwick after trial; other defendants (Usher, Corporate Defendants, Relief Defendants) not covered. Judge's signature date is garbled in text; entry left null, filed date from page header. No sunset clause; injunctive relief is stated permanent. Receiver duties (VII), compensation (IX) and stay (VIII) not recorded as respondent duties. Clause IV.D(2) 'by the end of each calendar month' recorded as monthly recurring."
+ }
+}

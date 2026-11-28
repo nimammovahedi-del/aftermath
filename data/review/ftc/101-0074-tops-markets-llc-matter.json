@@ -1,0 +1,19 @@
+{
+ "slug":"101-0074-tops-markets-llc-matter",
+ "answer_key_count":23,
+ "extracted_count":14,
+ "matched":22,
+ "missed":[
+  {"clause":"VI.C.4","what":"Tops must select the acquirer from those the Commission approved within 5 days after notice of approval (when the Divestiture Trustee has multiple bona fide offers)","severity":"minor"}
+ ],
+ "spurious":[],
+ "errors":[
+  {"clause":"V.E-G","field":"summary","problem":"Merges four distinct lettered duties (access/cooperation V.E, pay monitor costs V.F, indemnify V.G, consent to monitor terms V.D) into one with who='Respondents'; cost and indemnity fall on Tops only (noted in notes but not in who). Rule 1 granularity: lettered paragraphs with different duties should be split. Counted as matched for my key because all are mentioned.","should_be":"split cooperation (Respondents) from cost/indemnity (Respondent Tops), or set who accurately","severity":"minor"},
+  {"clause":"VI.B-C","field":"summary","problem":"Merges trust agreement within 10 days (VI.B), access/cooperation (VI.C.3), costs (VI.C.5) and indemnification (VI.C.6) under a single 10-day deadline; the 10 days applies only to the trust agreement. The 5-day acquirer selection (VI.C.4) is omitted.","should_be":"split; deadline 10 days only on the trust-agreement duty","severity":"minor"},
+  {"clause":"V.C","field":"category","problem":"category 'assessment' is wrong (monitor agreement is not a third-party assessment)","should_be":"cooperation or affirmative_act","severity":"minor"},
+  {"clause":"X.C-F","field":"summary","problem":"Four lettered duties (include order reference and remedial purpose; include commercially-reasonable-efforts rep on governmental approvals; do not seek inconsistent dispute-resolution decisions; no amendment without Commission approval) merged into one","should_be":"split or accept as defensible granularity","severity":"minor"}
+ ],
+ "tone_problems":[],
+ "order_level_notes":"ISSUED June 30, 2011 printed; anchor_dates.issuance correct. Clocks run from 'Order Date' = date order becomes final (not printed), so event anchor is correct per guide ('event' for defined terms), though readers may expect issuance; defensible. Term: fixed_date 2021-06-30 verified. Respondent states and addresses all verified against paragraphs 1-3 of findings (Tops NY, Penn Traffic is DE corp with Syracuse NY address, Holdco DE). Dates/durations checked: 90 days (II.A), 1 year from Closing (II.C), 10 years (IV), 30-day prior notice (IV/VIII), 30-day recurring reports (VII.A), 1 year then annually for 9 (VII.B), 5 days notice (IX) all correct. The order itself appoints The Food Partners LLC as Divestiture Trustee (VI.A); the extraction notes this. Other docs in dir (agreement, second decision-and-order) not reviewed against this file.",
+ "overall":"publishable_after_minor_fixes"
+}

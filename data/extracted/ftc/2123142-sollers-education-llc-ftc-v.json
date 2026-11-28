@@ -1,0 +1,569 @@
+{
+ "order_id": "ftc-2123142-sollers-education-llc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Sollers Education, LLC, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2123152sollersenteredorder.pdf",
+ "source_sha256": "4690e26d0d9af7f974834f353a6c62efcc794d0435e584dec1beddfb81679b25",
+ "source_doc_id": "54d7edfc03-final-order-for-permanent-injunction-monetary-ju",
+ "text_path": "data/text/ftc/2123142-sollers-education-llc-ftc-v/54d7edfc03-final-order-for-permanent-injunction-monetary-ju.txt",
+ "catalog_timeline_date": "2023-10-19",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of New Jersey",
+ "docket_numbers": [
+  "2:23-cv-21250-CCC-CLW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-10-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SOLLERS, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "SOLLERS EDUCATION, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants may not misrepresent, or assist others in misrepresenting, employment, hiring or career prospects, employer relationships, or other material facts about educational products or services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "making any misrepresentation, or assisting others in making any misrepresentation, expressly or by implication, regarding:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendants may make a benefit or outcome representation about educational products or services only if it is non-misleading and backed by competent and reliable evidence when made.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "unless the representation is non-misleading, and, at the time such representation is made, Defendants possess and rely upon Competent and Reliable Evidence that is sufficient in quality and quantity to substantiate that the representation is true.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Defendants may not take or receive a consumer credit contract unless it contains the Holder Rule notice in at least ten point bold type.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Taking or receiving a consumer credit contract unless the contract contains, in at least ten point and bold face type, the following provision:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)",
+   "summary": "Defendants may not sell or assign a consumer credit contract unless the recipient agrees in writing that its rights are subject to borrowers' claims and defenses against Defendants.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "agrees, in the writing memorializing the assignment, that its rights are subject to the borrowers’ claims and defenses against Defendants",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(2)",
+   "summary": "When a consumer credit contract is sold or assigned, each borrower must be notified within five days that the note was assigned and the obligation to pay is subject to claims and defenses against Defendants.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each borrower whose account is sold, transferred, or assigned is given notice within five (5) days after the sale, transfer, or assignment that the borrowers’ note has been assigned",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "sale, transfer, or assignment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Condition on selling or assigning a consumer credit contract."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Defendants may not violate the Holder Rule, 16 C.F.R. Part 433.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Violating any provision of the Holder Rule, 16 C.F.R. Part 433, appended to this Order as Attachment A.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Judgment of $3,400,000 is entered against Defendants jointly and severally; the order states it consists of ceased collection of all Covered Consumer Debt.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Three Million Four Hundred Thousand Dollars ($3,400,000) is entered in favor of the Commission against Defendants, jointly and severally, as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 3400000,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The judgment is described as consisting of ceased collection of Covered Consumer Debt; the text states no cash payment amount or date, so amount_usd is null."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Defendants may not attempt to collect, collect, assign, refer, sell or transfer any Covered Consumer Debt.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently enjoined from attempting to collect, collecting, or assigning any right to collect any Covered Consumer Debt.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 30 business days after entry, Defendants must recall, purchase or otherwise obtain Covered Consumer Debt placed with collectors, cease collection, and clear it from their financial systems.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within 30 business days after entry of this Order, Defendants shall (1) recall, purchase, or otherwise obtain any Covered Consumer Debt",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Within 10 business days after entry, Defendants must notify any collection agency or other party collecting Covered Consumer Debt and ask it to cease collection.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 10 business days after entry of this Order, Defendants shall notify any collection agency or other party collecting Covered Consumer Debt and request that each collection agency or other party cease such collection efforts.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "For Covered Consumer Debt reported to a consumer reporting agency, Defendants must within ten business days of clearing the debt ask each agency to delete it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "shall, within ten (10) business days of clearing all Covered Consumer Debt as required by subsections III.B and III.C request that each CRA delete the Covered Consumer Debt from the consumer’s credit reporting file.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "clearing all Covered Consumer Debt"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "Defendants must refund any payments received for Covered Consumer Debt after entry within ten days of receipt.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall, within ten (10) days of receipt, refund any such payments.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of payment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 15 business days of entry, Defendants must notify each consumer whose Covered Consumer Debt was cleared before entry, by email and by written notice, using Attachment B.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 15 business days of entry of this Order, provide notification to each consumer whose Covered Consumer Debt was cleared prior to entry of this Order, using the notification provided as Attachment B to this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants may not deny access to any certificate, diploma or transcript on the basis of any Covered Consumer Debt.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are prohibited from denying access to any certificate, diploma, or transcript on the basis of any Covered Consumer Debt.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Defendants may not fail to provide customer information needed for redress; on written Commission request they must provide redress information in the prescribed form within fourteen days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within fourteen (14) days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 15 business days of recalling or obtaining transferred Covered Consumer Debt under Section III, Defendants must notify each affected consumer by email and written notice using Attachment B.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 15 business days of recalling, purchasing, or otherwise obtaining any Covered Consumer Debt that Defendants have referred, sold, assigned, or otherwise transferred to any collection agency or other party as required by Section III, provide notification to each consumer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "business_days",
+    "event": "recalling, purchasing, or otherwise obtaining Covered Consumer Debt"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Paragraph is lettered B under Section VII in the source text, apparently a numbering carry-over from Section V."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Within ten business days after giving consumer notice, Defendants must give the Commission a signed declaration identifying each consumer notified and how.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Provide the Commission, within ten (10) business days after providing consumer notice pursuant to subsections V.A. and V.B, with a signed declaration identifying the name of each consumer required to be notified",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "providing consumer notice"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Paragraph is lettered C under Section VII in the source text."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within seven days of entry.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For five years after entry, each Defendant must deliver a copy of the Order to principals, officers, directors, managers, relevant employees and agents; current personnel within seven days, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "For 5 years after entry of this Order, each Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Seven-day deadline applies to current personnel; for all others delivery must occur before they assume their responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it delivered a copy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, business descriptions, a detailed account of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in contact points or in corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants must create specified records (revenue, personnel, complaints and refund requests, compliance, advertisements, income share agreements) for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit additional compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Federal court stipulated order as entered by Judge Cecchi (Document 6, filed 10/19/23). The judge's printed date is garbled ('19th October 3') and omits a clear year, so entry is left null and the clerk's Filed date is recorded under filed. No sunset clause; compliance-notice and recordkeeping periods are 20 years after entry and are used as durations. Case number in caption is blank but printed in page footer. Section VII lettering (A, B, C) and VII.B/C cross-references to V appear to be a drafting carry-over. Judgment amount is described as consisting of ceased debt collection; no cash payment stated."
+ }
+}

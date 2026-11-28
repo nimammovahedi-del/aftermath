@@ -1,0 +1,443 @@
+{
+ "order_id": "ftc-1310172-mallinckrodt-ard-inc-questcor-pharmaceuticals",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Mallinckrodt Ard Inc. (Questcor Pharmaceuticals)",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/stipulated_order_for_permanent_injunction_mallinckrodt.pdf",
+ "source_sha256": "279e803407aa4b8227cf61482580404092999c1dddb0d848dc785dbc26418b05",
+ "source_doc_id": "53b1c82cb0-stipulated-order-for-permanent-injunction-and-eq",
+ "text_path": "data/text/ftc/1310172-mallinckrodt-ard-inc-questcor-pharmaceuticals/53b1c82cb0-stipulated-order-for-permanent-injunction-and-eq.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall expire ten (10) years after the date it is entered."
+ },
+ "respondents": [
+  {
+   "name_as_written": "MALLINCKRODT ARD INC., formerly known as QUESTCOR PHARMACEUTICALS, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "CA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MALLINCKRODT PLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Within 120 days of entry, Defendants must grant the Synacthen Sublicense (exclusive US rights to Synacthen for infantile spasms and nephrotic syndrome) to a Commission-approved sublicensee at no minimum price.",
+   "category": "divestiture",
+   "who": "Defendants",
+   "quote": "Not later than one hundred twenty (120) days after the date this Order is entered, Defendants shall grant the Synacthen Sublicense, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendants must keep the sublicensed rights in force, not impair them under the Synacthen License Agreement, and pay all amounts due to Novartis.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "make all payments that are or become payable to Novartis under the Synacthen License Agreement",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Within 60 days after the Closing Date, Defendants must deliver to the sublicensee full copies of all documentation and records of the Licensed IP and Manufacturing Technology.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Not later than sixty (60) days after the Closing Date, Defendants shall provide the Synacthen Sublicensee with a full and complete copy of all tangible documentation and records",
+   "deadline": {
+    "anchor": "closing",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Defendants must indemnify the sublicensee against costs from any Novartis action for Defendants' non-payment or breach under the Synacthen License Agreement.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall indemnify and hold the Synacthen Sublicensee and its respective officers, directors, agents and employees harmless from and against any and all costs",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.E",
+   "summary": "If Defendants first obtain FDA approval and orphan exclusivity for a Synthetic ACTH Product in the Sublicense Field, they must grant the sublicensee an exclusive license within ten days of receiving it.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall grant such license to the Synacthen Sublicensee and make it effective not later than ten (10) days after the receipt by the Defendants of such FDA Approval and Designation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: Defendants' receipt of FDA approval and orphan designation; conditional."
+  },
+  {
+   "clause": "I.F",
+   "summary": "Defendants may not communicate with physicians, hospitals or CROs about the sublicensee's clinical trials of Synthetic ACTH Products in the Sublicense Field, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants shall not communicate orally or in writing with a physician, hospital, or clinical research organization regarding Clinical Trials conducted by or on behalf of the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.G",
+   "summary": "On the sublicensee's request, Defendants must give access to manufacturing sites used for Synacthen and arrange necessary third-party access.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Upon the Synacthen Sublicensee's request, Defendants shall provide access to the Synacthen Sublicensee to any manufacturing site",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.H",
+   "summary": "For eighteen months after the Closing Date, Defendants must give the sublicensee reasonable access to personnel to answer questions about the Licensed IP and Manufacturing Technology.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "For a period of eighteen ( 18) months following the Closing Date, Defendants shall provide reasonable access to Defendants' personnel",
+   "deadline": null,
+   "duration": {
+    "anchor": "closing",
+    "amount": 18,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.I",
+   "summary": "Defendants may not sue the sublicensee for infringement of IP rights existing at the Closing Date relating to Synthetic ACTH Products in the Sublicense Field.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants shall not join, file, prosecute, or maintain any suit, in law or equity, against the Synacthen Sublicensee for violation of intellectual property rights",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.J",
+   "summary": "Defendants may not restrict third parties from contracting with the sublicensee to manufacture or commercialize Synthetic ACTH Products in the Sublicense Field.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants shall not exercise any right to restrict any Third Party from entering into any contract with the Synacthen Sublicensee",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must give prior written notice (HSR-form based, at least 30 days before closing) to the FTC and the designated states before acquiring any person or exclusive rights in Synthetic ACTH Products in the US.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "without providing prior written notification to Plaintiff Commission and each of the Designated State Representatives",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff Commission; Designated State Representatives",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notification due at least 30 days prior to consummating the transaction; applies for the life of the order."
+  },
+  {
+   "clause": "III.B.1",
+   "summary": "Within ten business days of entry, Defendants must pay $90 million to the Commission.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "within ten ( 10) business days of entry of this Order, Defendants shall pay ninety million dollars ($90,000,000) to Plaintiff Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff Commission",
+   "amount_usd": 90000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Part of a $100,000,000 judgment entered jointly and severally (III.A)."
+  },
+  {
+   "clause": "III.B.2",
+   "summary": "Within 90 days of entry, Defendants must pay $10 million, which may be redirected to the Plaintiff States for equitable relief.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "within ninety (90) days of entry of this Order, Defendants shall pay ten million dollars ($10,000,000) in accordance with instructions provided by a representative of Plaintiff Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Part of a $100,000,000 judgment (III.A)."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Within ten business days of entry, Defendants must submit their Taxpayer Identification Numbers to the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within ten (10) business days of entry of the Order, Defendants shall submit their Taxpayer Identification Numbers (Employer Identification Numbers) to Plaintiff Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.G",
+   "summary": "Within ten business days of entry, Defendants must pay the Plaintiff States $2 million for attorneys' fees and costs.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are further ordered to pay to the Plaintiff States two million dollars ($2,000,000) for reimbursement of their attorneys' fees and costs",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 2000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "If a Monitor is appointed, Defendants must execute a monitor agreement within one day and, while it serves, give the Monitor access and cooperate and pay its costs.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Not later than one (1) day after appointment of the Monitor, Defendants shall execute an agreement that, subject to the prior approval of Plaintiff Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "closing",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: appointment of the Monitor, which is optional. Monitor serves no longer than two years after the Closing Date unless extended."
+  },
+  {
+   "clause": "V",
+   "summary": "If no acceptable sublicense is granted in time, a Licensing Trustee may be appointed; Defendants must sign the trustee agreement within ten days of appointment and cooperate.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "No later than ten ( 10) days after the appointment of a Licensing Trustee, the Defendants shall execute an agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: appointment of a Licensing Trustee (Appendix B.B); conditional."
+  },
+  {
+   "clause": "VI.A.1",
+   "summary": "Within 60 days of entry and every 60 days after, until the sublicense and technology transfer are complete, Defendants must file verified compliance reports.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "within sixty (60) days after the date of entry of this Order, and every sixty (60) days thereafter until Defendants have",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Plaintiff Commission; Designated State Representatives",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A.2",
+   "summary": "On the first anniversary of entry and annually for nine years, Defendants must file verified compliance reports including ACTH product sales.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "on the first anniversary of the date of entry of this Order, and annually thereafter for nine (9) years on the anniversary of the date of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiff Commission; Designated State Representatives",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants must notify the Commission and designated states at least 30 days before any dissolution, acquisition, merger or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall notify Plaintiff Commission and each of the Designated State Representatives at least thirty (30) days prior to:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff Commission; Designated State Representatives",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due 30 days before the proposed change."
+  },
+  {
+   "clause": "VIII",
+   "summary": "On written request and five days' notice, each Defendant must permit inspection and copying of records and interviews of officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "each Defendant shall, without restraint or interference, permit any duly authorized representative of Plaintiff Commission or of a Designated State Representative",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff Commission; Designated State Representatives",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The order expires ten years after its entry.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "IT IS FURTHER ORDERED that this Order shall expire ten (10) years after the date it is entered.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Case 1:17-cv-120 EGS. Caption reads [PROPOSED] Stipulated Order; the text shows a clerk FILED stamp of Jan 30 2017 and signature pages of the parties but no judge's signature or entry date, so flagged unsigned although the title label says the order was approved by the judge. Mallinckrodt ARD Inc. is described as a California corporation in the caption; Mallinckrodt plc is an Irish public limited company. The total judgment is $100,000,000 (III.A) in addition to $2,000,000 fees; payable amounts are listed per installment."
+ }
+}

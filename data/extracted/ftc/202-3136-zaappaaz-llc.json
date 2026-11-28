@@ -1,0 +1,379 @@
+{
+ "order_id": "ftc-202-3136-zaappaaz-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Zaappaaz LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/160_FinalOrderforPermanentInjunctionandMonetaryRelief.pdf",
+ "source_sha256": "857543e3c8dbdecff729a3e17477add3c27a70e250b8670eca6ed2d04a1bab12",
+ "source_doc_id": "46ad460ff2-final-order-for-permanent-injunction-and-monetar",
+ "text_path": "data/text/ftc/202-3136-zaappaaz-llc/46ad460ff2-final-order-for-permanent-injunction-and-monetar.txt",
+ "catalog_timeline_date": "2024-03-28",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Texas, Houston Division",
+ "docket_numbers": [
+  "4:20-cv-2717"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-03-28",
+  "signing": "2024-03-28",
+  "filed": "2024-03-28"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "ZAAPPAAZ LLC, also d/b/a Wrist-Band.com, WBpromotion.com, CustomLanyard.net, and WB Promotions",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AZIM MAKANOJIYA, individually and as an officer of ZAAPPAAZ LLC",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from advertising, marketing, promoting or offering any Protective Goods and Services (such as PPE, sanitizer, thermometers), or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are permanently restrained and\nenjoined from the advertising, marketing, promoting, or offering for sale, or assisting others in\nthe advertising, marketing, promoting, or offering for sale, of any Protective Goods and Services.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A-C",
+   "summary": "In selling goods by mail, internet or telephone, Defendants must not represent shipping times without a reasonable basis, solicit orders without a reasonable basis to ship within 30 days, or tell buyers delay length cannot be stated without a reasonable basis.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Representing, without a reasonable basis, that Defendants will:  (1) Ship ordered\ngoods within the time stated in their solicitation; or (2) Ship ordered goods by any revised Shipping\ndate provided to buyers.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D-E",
+   "summary": "If goods cannot ship within the Applicable Time Period, Defendants must give buyers the option to consent to the delay or cancel with a prompt refund, with a revised shipping date or required notices, and renew the option if a revised date is missed.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to provide buyers with the Option either to consent to the delay in Shipping\nor to cancel the order and receive a Prompt Refund where Defendants cannot Ship the ordered\ngoods within the Applicable Time Period.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Defendants must cancel orders and give buyers a prompt refund (within 7 days) when a buyer requests cancellation, when automatic cancellation applies, when the option was not given and goods were not shipped, or when Defendants decide not to ship.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to cancel any order and provide the buyer with a Prompt Refund:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not misrepresent stock status, delivery time, refund guarantees, nature or quality of goods, the good delivered, or other material facts in selling goods or services ordered by mail, internet or telephone.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and\nenjoined from, or from assisting others in, expressly or by implication, misrepresenting:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $37,549,472.14 is entered against Defendants jointly and severally; Defendants must turn over that sum to the Commission by wire within seven calendar days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to turn over the sum of Thirty-Seven Million, Five\nHundred Forty-Nine Thousand, Four Hundred Seventy-Two Dollars and Fourteen Cents\n($37,549,472.14) to the Commission within seven (7) calendar days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 37549472.14,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 37549472.14
+  },
+  {
+   "clause": "VI.A",
+   "summary": "On written request from the Commission, Defendants must provide customer information related to redress, in the prescribed form, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing\nany information related to redress, Defendants must provide it, in the form prescribed by the\nCommission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Defendants must not disclose, use or benefit from customer information obtained since January 2020 in connection with selling Protective Goods and Services, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name,\naddress, telephone number, email address, Social Security Number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendants must destroy that customer information in all forms within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession,\ncustody, or control within 30 days after receipt of written direction to do so from a representative\nof the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years after entry, the Individual Defendant (for businesses he controls) and the Corporate Defendant must deliver a copy of the Order to principals, managers, relevant employees and agents; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "For 20 years after entry of this Order, the Individual Defendant for any business\nthat he, individually or collectively with Corporate Defendant, is the majority owner or controls\ndirectly or indirectly, and the Corporate Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt from each person who received a copy of the Order, within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this\nOrder.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each person."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report (contacts, businesses, activities, how it complies with each Section, acknowledgments); the Individual Defendant must add personal addresses and business involvement.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report,\nsworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure; the Individual Defendant must also report changes of name, residence or business role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendants must create certain records (accounting, personnel, complaints and refund requests, compliance records, shipping and refund advertisements) for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years\nafter entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit additional sworn reports, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission, each Defendant must: submit additional compliance reports or other requested\ninformation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Each Defendant must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must permit representatives of the Commission to\ninterview any employee or other person affiliated with any Defendant who has agreed to such an\ninterview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final order after bench trial, signed by Judge Ellison and stamped ENTERED March 28, 2024. Both defendants bound. No sunset clause; injunctions are permanent. Section II (conduct) split into II.A-C, II.D-E, II.F by duty type."
+ }
+}

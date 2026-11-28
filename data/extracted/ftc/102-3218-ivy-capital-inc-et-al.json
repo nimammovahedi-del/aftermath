@@ -1,0 +1,249 @@
+{
+ "order_id": "ftc-102-3218-ivy-capital-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ivy Capital, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2013/01/130117ivycapitalorder-tlyman.pdf",
+ "source_sha256": "f12320330c20befeed03f040d15b5016dc8ba575631f2ac481e8b395c63e7cb3",
+ "source_doc_id": "178ba50d97-stipulated-final-judgment-and-order-for-monetary",
+ "text_path": "data/text/ftc/102-3218-ivy-capital-inc-et-al/178ba50d97-stipulated-final-judgment-and-order-for-monetary.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Nevada",
+ "docket_numbers": [
+  "2:11-cv-00283-JCM-GWF"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2012-12-20",
+  "signing": null,
+  "filed": "2012-12-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "S&T Time, LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tracy Lyman",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The settling defendants must cooperate in good faith with the FTC and other governmental agencies, appear on written request, and give truthful testimony without subpoena.",
+   "category": "cooperation",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "IT IS ORDERED that the settling defendants shall, in connection with this action or any [...] cooperate in good faith with the FTC and any other",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II(1)",
+   "summary": "Judgment of $572,911 is entered against Mrs. Lyman; it is suspended upon her completion of the asset surrender and delivery requirements in subsections A, B and D, subject to the right to reopen.",
+   "category": "payment",
+   "who": "Tracy Lyman",
+   "quote": "IT IS FURTHER ORDERED that judgment is hereby entered in favor of the [...] commission and against Mrs. Lyman in the amount of five hundred seventy-two thousand, nine [...] eleven dollars ($572,911); provided, however, that subject to the provisions of Section",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 572911,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspension takes effect on completion of II.A, II.B and II.D (turnover of listed accounts, property and vehicles); the amount payable now is not stated, so amount_usd is null. If the suspension is lifted under Section III, a modified judgment of $1,374,592.70, less amounts already turned over, is entered against the settling defendants."
+  },
+  {
+   "clause": "II(2)",
+   "summary": "Judgment of $801,681.71 is entered against S&T Time, LLC; it is suspended, subject to the right to reopen.",
+   "category": "payment",
+   "who": "S&T Time, LLC",
+   "quote": "Judgment is further entered in favor of the commission and against S&T Time in the [...] ($801,681.71); provided, however, that subject to the provisions of Section III, this judgment",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 801681.71,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "If the suspension is lifted under Section III, a modified judgment of $1,374,592.70, less amounts already turned over, is entered against the settling defendants."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Effective upon entry, Mrs. Lyman must surrender to the FTC all control, title and interest in two bank accounts, a Henderson, Nevada residence and two vehicles.",
+   "category": "affirmative_act",
+   "who": "Tracy Lyman",
+   "quote": "Effective upon the entry of this order, Mrs. Lyman shall surrender to the FTC all [...] control, title, dominion,and interest in the following assets:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "The settling defendants must immediately complete any action needed to help a nonparty holding the surrendered funds comply with the 10-business-day remittance to the FTC; failure within 10 days is deemed a violation and interest accrues.",
+   "category": "affirmative_act",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "settling defendant(s) shall immediately complete any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "notice from the nonparty of its inability to comply"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The 10-business-day remittance in II.B binds the entities holding the funds (nonparties) and is not extracted. The settling defendants' 10-day outer limit runs from the nonparty's notice of inability to comply."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Immediately upon entry, Mrs. Lyman must deliver possession of the residence and vehicles to the receiver, assist the sale, and add no encumbrances.",
+   "category": "affirmative_act",
+   "who": "Tracy Lyman",
+   "quote": "Immediately upon entry of this order, Mrs. Lyman shall deliver possession to the [...] receiver of the assets identified in subsections II.A.3-5",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.I",
+   "summary": "The settling defendants must furnish the commission their taxpayer identifying and social security numbers, unless already done.",
+   "category": "affirmative_act",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "In accordance with 31 U.S.C. § 7701, the settling defendants are hereby required, [...] to furnish to the commission their taxpayer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "The settling defendants may not claim any tax deduction, refund or favorable tax treatment for payments made under the order.",
+   "category": "prohibition",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "The settling defendants agree that they will not, whether acting directly or through [...] document that takes a deduction for, or seeks a tax refund or other favorable",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 7 days of entry, each settling defendant must submit to the commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "Within seven (7) days of entry of this order, each settling defendant must [...] submit to the commission an acknowledgment.of receipt of this order sworn under penalty of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written commission request, each settling defendant must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the [...] commission, each settling defendant must: submit additional compliance reports or",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "The settling defendants must permit commission representatives to interview any employee or other person affiliated with any settling defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling defendants (S&T Time, LLC and Tracy Lyman)",
+   "quote": "representatives of the commission to interview any employee or other person [...] affiliated with any settling defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "catalog_timeline_date": "2013-01-17",
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only relief defendants S&T Time, LLC and Tracy Lyman ('Mrs. Lyman'); the other defendants and relief defendants in FTC v. Ivy Capital, Inc., et al. are not bound. Monetary-relief order only; there is no conduct injunction. The 'DATED' line is blank but 'December 20, 2012' is printed beneath the judge's block and the page header reads Filed 12/20/12; entry set to that date. No sunset clause; term null. Receiver duties (V, VI) and the nonparty remittance duty in II.B are not the settling defendants' duties and were not extracted. Scanned text has OCR noise and line numbers; quotes are single-line fragments joined with [...]."
+ }
+}

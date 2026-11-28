@@ -1,0 +1,413 @@
+{
+ "order_id": "ftc-razer",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Razer",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/20240430-Dkt009-STIPULATEDORDERFORPERMANENTINJUNCTIONMONETARYJUDGMENTCIVILPENALTYJUDGMENTANDOTHERRELIEF3byJudgeJamesVSelna-ITISFURTHER.pdf",
+ "source_sha256": "7e118ee9eef77a27707e3294901af16a2220c7f30a473279be9c19e2e7c23eeb",
+ "source_doc_id": "de8d7f89a8-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/razer/de8d7f89a8-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-05-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Central District of California",
+ "docket_numbers": [
+  "8:24-cv-00907-JVS-AGR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-04-30",
+  "signing": "2024-04-30",
+  "filed": "2024-04-30"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RAZER, INC., a Cayman Islands Corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAZER (Asia-Pacific) Pte., Ltd., a Singapore Limited Liability Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAZER USA, Ltd., a Delaware Corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAZER HEALTH Pte., Ltd., a Singapore Limited Liability Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RAZER ONLINE, Pte., Ltd., a Singapore Limited Liability Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants must not represent that any product prevents or reduces infection with or transmission of SARS-CoV-2, or cures, mitigates or treats COVID-19, unless the FDA has specifically approved the representation.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from making any express or implied\nrepresentation that such product prevents or reduces the likelihood of infection with,\nor community transmission of, the SARS-CoV-2 virus",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not make health benefit, performance, efficacy, safety or side-effect claims about Protective Goods and Services unless non-misleading and supported by competent and reliable scientific evidence (qualified testing) when made.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "unless the\nrepresentation is non-misleading, including that, at the time such representation is\nmade, Defendants possess competent and reliable scientific evidence substantiating\nthat the representation is true.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not misrepresent government affiliation, endorsement or certification of Protective Goods and Services, or any other material fact about them.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are\npermanently restrained and enjoined from misrepresenting, in any manner, expressly\nor by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Judgment of $100,000 is entered jointly and severally as a civil penalty; Defendants must pay it to the Treasurer of the United States within 7 days of entry by electronic fund transfer.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such\npayment must be made within 7 days of entry of this Order by electronic fund\ntransfer in accordance with instructions to be provided by a representative of Plaintiff",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 100000
+  },
+  {
+   "clause": "V.A.1",
+   "summary": "Defendants must pay $571,254.33 to the United States within 7 days of entry, held in escrow by counsel; first of two payments making up a $1,071,254.33 monetary judgment entered jointly and severally.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Five-Hundred Seventy-One Thousand\nTwo-Hundred Fifty-Four Dollars and Thirty-Three Cents ($571,254.33)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 571254.33,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 1071254.33
+  },
+  {
+   "clause": "V.A.2",
+   "summary": "Defendants must also pay $500,000 to the United States within 7 days of entry; second of two payments making up the $1,071,254.33 monetary judgment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are also ordered to pay to Plaintiff, by making\npayment to the Treasurer of the United States, Five-Hundred Thousand\nDollars ($500,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null,
+   "judgment_usd": 1071254.33
+  },
+  {
+   "clause": "VII.A",
+   "summary": "On written request from the Commission, Defendants must provide customer information related to redress, in the prescribed form, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Commission requests in writing any information related to redress, Defendants must\nprovide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendants must not disclose, use or benefit from customer information obtained before entry in connection with the sale of the Razer Zephyr, except as requested by a government agency or required by law.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including\nthe name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendants must destroy that customer information in all forms within 30 days after receiving written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to destroy such customer information in all forms in their\npossession, custody, or control within 30 days after receipt of written direction to do\nso from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of\nperjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years after entry, each Defendant must deliver a copy of the Order to principals, managers, relevant employees and agents; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a copy\nof this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt from each person who received a copy of the Order, within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated\nacknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each person."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contacts, businesses, activities, how it complies with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 5 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any change in\nthe following:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of\nany bankruptcy petition, insolvency proceeding, or similar proceeding by or against\nsuch Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Each Defendant must create accounting, complaint, compliance and advertising records for 5 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Each Defendant",
+   "quote": "Defendants must create certain records for\n5 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Defendant must submit additional sworn reports, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Plaintiff or the Commission, each Defendant must: submit additional compliance\nreports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Plaintiff or the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants must permit representatives of the Commission and Plaintiff to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit\nrepresentatives of the Commission and Plaintiff to interview any employee or other\nperson affiliated with Defendants who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Action brought by the United States on referral from the FTC. Text dated \"SO ORDERED this 30th day of April 2024\" (judge signature line blank in text; header Filed 04/30/24, JS-6). All five defendants bound. No sunset clause; injunctions permanent. Civil penalty ($100,000, Section IV) and monetary relief ($1,071,254.33, Section V, two installments) are separate judgments."
+ }
+}

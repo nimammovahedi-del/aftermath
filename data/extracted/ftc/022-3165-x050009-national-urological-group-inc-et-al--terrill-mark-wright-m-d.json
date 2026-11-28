@@ -1,0 +1,409 @@
+{
+ "order_id": "ftc-022-3165-x050009-national-urological-group-inc-et-al--terrill-mark-wright-m-d",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "National Urological Group, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2009/01/090115nugwrightjdgmt_0.pdf",
+ "source_sha256": "2334e26ef68bb31ed2464d0de87c36fab25472ef073ffd1d71634f5a6551679f",
+ "source_doc_id": "1640203aa4-final-judgment-and-permanent-injunction-against",
+ "text_path": "data/text/ftc/022-3165-x050009-national-urological-group-inc-et-al/1640203aa4-final-judgment-and-permanent-injunction-against.txt",
+ "catalog_timeline_date": "2009-01-15",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Georgia, Atlanta Division",
+ "docket_numbers": [
+  "1:04-CV-3294-CAP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2008-12-16",
+  "signing": "2008-12-16",
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Terrill Mark Wright, M.D.",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Wright is permanently barred from misrepresenting that Thermalean or other weight loss products are clinically proven, effective for obesity, or safe.",
+   "category": "prohibition",
+   "who": "Defendant Wright",
+   "quote": "is permanently restrained and enjoined from misrepresenting, in any manner, expressly or by implication, including through the use of endorsements, that:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source lists items a, b, d to h (no item c)."
+  },
+  {
+   "clause": "II",
+   "summary": "Wright is barred from making listed efficacy, safety or metabolism claims for weight loss products unless true, non-misleading and backed by competent and reliable scientific evidence; expert endorsers must also have examined or tested the product.",
+   "category": "prohibition",
+   "who": "Defendant Wright",
+   "quote": "unless the representation, including any such representation made through the use of endorsements, is true and non-misleading, and, at the time the representation is made, Defendant possesses and relies upon competent and reliable scientific evidence that substantiates the representation.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Wright must not misrepresent any test or study, or his own expertise; as an expert endorser he must rely on scientific evidence and actual examination or testing of the product.",
+   "category": "prohibition",
+   "who": "Defendant Wright",
+   "quote": "shall not misrepresent, in any manner, directly or by implication, including through the use of endorsements, the existence, contents, validity, results, conclusions, or interpretations of any test or study, or the expertise that he is represented to possess.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Wright must not make health benefit, performance, safety or efficacy claims about covered products or services without competent and reliable scientific evidence; expert endorsers must also examine or test the product.",
+   "category": "prohibition",
+   "who": "Defendant Wright",
+   "quote": "unless, at the time the representation is made, Defendant possesses and relies upon competent and reliable scientific evidence that substantiates the representation.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $15,454.00 is entered for consumer redress against Wright, with post-judgment interest. The text states no payment date or suspension.",
+   "category": "payment",
+   "who": "Defendant Wright",
+   "quote": "Judgment in the amount of Fifteen Thousand Four Hundred Fifty Four Dollars ($15,454.00) is hereby entered in favor of the Commission and against Defendant for consumer redress",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 15454.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No payment deadline stated."
+  },
+  {
+   "clause": "V.E",
+   "summary": "Unless already done, Wright must furnish the Commission his taxpayer identifying numbers.",
+   "category": "affirmative_act",
+   "who": "Defendant Wright",
+   "quote": "Defendant is hereby required, unless he has done so already, to furnish to the Commission his taxpayer identifying numbers",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 10 days of written notice from the Commission, Wright must submit sworn reports, produce documents, provide testimony, or allow entry to business locations.",
+   "category": "cooperation",
+   "who": "Defendant Wright",
+   "quote": "Within ten (10) days of receipt of written notice from a representative of the Commission, Defendant Wright shall submit",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of written notice from a representative of the Commission",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Wright must let Commission representatives interview any employer, consultant, contractor, agent or employee who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant Wright",
+   "quote": "Defendant Wright shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, or employee who has agreed to such an",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.1(a)",
+   "summary": "For five years from entry, Wright must notify the Commission of changes in residence, mailing address and telephone number within 10 days.",
+   "category": "notice",
+   "who": "Defendant Wright",
+   "quote": "Any changes in his residence addresses, mailing addresses, and telephone numbers within ten (10) days of the date of such change;",
+   "deadline": {
+    "anchor": "event",
+    "event": "the date of such change",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.1(b)",
+   "summary": "For five years from entry, Wright must notify the Commission within 10 days of changes in employment, self-employment or business ownership, with business details.",
+   "category": "notice",
+   "who": "Defendant Wright",
+   "quote": "Any changes in his employment status (including",
+   "deadline": {
+    "anchor": "event",
+    "event": "the date of such change",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.1(c)",
+   "summary": "For five years from entry, Wright must notify the Commission within 10 days of changes in name or use of aliases or fictitious names.",
+   "category": "notice",
+   "who": "Defendant Wright",
+   "quote": "Any changes in Defendant\u2019s name or use of any aliases or fictitious names within ten (10) days of the date of such change",
+   "deadline": {
+    "anchor": "event",
+    "event": "the date of such change",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.2",
+   "summary": "For five years from entry, Wright must notify the Commission in writing at least 30 days before changes in a controlled business entity that may affect compliance, or as soon as practicable if learned later.",
+   "category": "notice",
+   "who": "Defendant Wright",
+   "quote": "Defendant Wright shall notify the Commission in writing of any changes in any business entity that Defendant directly or indirectly control(s), or has any ownership interest in",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice due at least 30 days before the change."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Sixty days after entry, Wright must give the FTC a sworn written compliance report with contact and employment details and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant Wright",
+   "quote": "Sixty (60) days after the date of entry of this Order, Defendant Wright shall provide a written report to the FTC, sworn to under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For eight years from entry, Wright and covered businesses must create and retain payment, endorsement-material, substantiation, compliance and contract records tied to his consulting or endorsements.",
+   "category": "recordkeeping",
+   "who": "Defendant Wright",
+   "quote": "IT IS FURTHER ORDERED that, for a period of eight (8) years from the date of entry of this Order, Defendant Wright and any business where (1) he is",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "For five years from entry, Wright must deliver the Order to principals, officers, directors, managers and relevant staff of businesses he controls: within 5 days of service for current personnel, before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Defendant Wright",
+   "quote": "Defendant must deliver a copy of this Order to all principals, officers, directors, and managers of that business.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text reads 'within (5) days of service of this Order upon Defendant'."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For five years from entry, where Wright works at a business he does not control, he must deliver the Order to its principals and managers before engaging in related conduct.",
+   "category": "affirmative_act",
+   "who": "Defendant Wright",
+   "quote": "For any business where Defendant Wright is not a controlling person of a business but otherwise engages in conduct related to the subject matter of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Wright must secure a signed, dated acknowledgment of receipt within 30 days of delivery from each person receiving the Order.",
+   "category": "recordkeeping",
+   "who": "Defendant Wright",
+   "quote": "Defendant Wright must secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery",
+   "deadline": {
+    "anchor": "event",
+    "event": "delivery of a copy of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Wright must submit a truthful sworn acknowledgment of receipt of the Order to the Commission within five business days of receipt.",
+   "category": "notice",
+   "who": "Defendant Wright",
+   "quote": "Defendant Wright, within five (5) business days of receipt of this Order as entered by the Court, must submit to the",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of this Order as entered by the Court",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at the page break."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Terrill Mark Wright, M.D.; the case also names National Urological Group, Hi-Tech, Wheat, Holda, Howell, Smith and NICWL, covered by other orders. Judge's signature dated 16 December 2008 ('SO ORDERED, this 16th day of December, 2008'). No sunset clause: permanent injunction with five- and eight-year reporting and recordkeeping periods."
+ }
+}

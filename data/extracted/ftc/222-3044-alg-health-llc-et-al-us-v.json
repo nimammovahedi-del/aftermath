@@ -1,0 +1,316 @@
+{
+ "order_id": "ftc-222-3044-alg-health-llc-et-al-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "ALG-Health LLC, et al., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/%2311%20Stipulated%20Order%20%28Consent%20Decree%29%20for%20Perm%20Injuction%20monetary%20relief%20judgment.pdf",
+ "source_sha256": "c48401728243318831a630bb3437c455473464c901c9b2e01f629469bb1a263d",
+ "source_doc_id": "91ebecaf17-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/222-3044-alg-health-llc-et-al-us-v/91ebecaf17-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of Ohio, Western Division",
+ "docket_numbers": [
+  "3:22-cv-01389-JGC",
+  "3:22cv1389"
+ ],
+ "catalog_timeline_date": "2022-09-08",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2022-09-08",
+  "signing": "2022-09-08",
+  "filed": "2022-09-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "AXIS LED GROUP, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ALG-HEAL TH LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ADAM J. HARMON",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Barred from claiming a good or service is Made in the United States unless final assembly and all significant processing are U.S. and virtually all components are U.S.-sourced, or a clear qualification is adjacent, or the assembly-claim conditions are met.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from representing or assisting others in representing, expressly or by implication, that a good or service is Made in the United States unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; the order has no sunset clause."
+  },
+  {
+   "clause": "II",
+   "summary": "Barred from making any country-of-origin representation, or any COVID-19 treatment, prevention or government-benefit representation, unless non-misleading and backed by a reasonable basis.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "unless the representation is non-misleading, including that, at the time such representation is made, Defendants possess and rely upon a reasonable basis for the representation.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; the order has no sunset clause."
+  },
+  {
+   "clause": "III",
+   "summary": "Monetary relief judgment of $2,769,898 entered jointly and severally; the judgment is suspended, so nothing is payable now unless the suspension is lifted.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "is entered in favor of Plaintiff against Individual Defendant and Corporate Defendants, jointly and severally, as monetary relief. The judgment is suspended subject to the Subsections below.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 2769898,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspension lifts on court finding of material misstatement in the Financial Attestations; then due immediately with interest from entry."
+  },
+  {
+   "clause": "IV",
+   "summary": "Pay $157,683.37 civil penalty to the Treasurer of the United States by electronic fund transfer within 7 days of entry; judgment entered jointly and severally and held in counsel's escrow.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 157683.37,
+   "judgment_usd": 157683.37,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years deliver a copy of the order to principals, officers, managers, relevant employees and successor entities: within 7 days for current personnel, before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery duty runs 5 years after entry."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each person given a copy of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days measured from delivery to each person."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Submit a sworn compliance report one year after entry covering contacts, businesses, activities and how each defendant complies with each section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of any change in point of contact, entity structure, or (for the individual) name, address or business role.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create certain business records for 20 years after entry and retain each record for 5 years, including copies of marketing material with Made in USA or COVID-19 claims.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record retained 5 years."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, each Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission or Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Plaintiff is the United States acting on FTC notification. Judge's signature block shows 'It is so ordered ... Date: 9/8/2022' and 'SO ORDERED this 8th day of September, 2022'. Permanent injunction, no sunset. Two judgments: suspended monetary relief ($2,769,898) and a payable civil penalty ($157,683.37). Corporate defendant name 'ALG-Health LLC' appears as 'ALG-HEAL TH LLC' in the OCR caption; 'ALG-Health LLC' in the definitions."
+ }
+}

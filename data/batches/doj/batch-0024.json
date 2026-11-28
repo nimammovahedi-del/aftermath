@@ -1,0 +1,91 @@
+{
+ "batch": "batch-0024",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 3,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Showa Denko K.K., SGL Carbon SE, and SGL GE Carbon Holding LLC (USA)",
+   "civil_action_numbers": [
+    "1:17-cv-1992",
+    "1:17-cv-01992"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2017-22443",
+   "order_id": "doj-2017-22443",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2017/10/17/2017-22443/united-states-v-showa-denko-kk-sgl-carbon-se-and-sgl-ge-carbon-holding-llc-usa-proposed-final",
+   "out_path": "data/extracted/doj/2017-22443.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "9d963cd932bf0b6f96cda48169ea3e6465840d77ab032fc5733674be6274c230",
+   "slug": "showa-denko-k-k-2017",
+   "status": "proposed",
+   "text_length": 89125,
+   "text_path": "data/text/doj/2017-22443.txt",
+   "timeline_date": "2017-10-17",
+   "title": "United States v. Showa Denko K.K., SGL Carbon SE, and SGL GE Carbon Holding LLC (USA); Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. The Dow Chemical Co., et al., Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:17-cv-01176"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2017-13326",
+   "order_id": "doj-2017-13326",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2017/06/26/2017-13326/united-states-et-al-v-the-dow-chemical-co-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2017-13326.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "5a9ab8227a2187c382dfe80c0574f1bd0a806d3692278754c7350942d8002c3f",
+   "slug": "dow-chemical-2017",
+   "status": "proposed",
+   "text_length": 140720,
+   "text_path": "data/text/doj/2017-13326.txt",
+   "timeline_date": "2017-06-26",
+   "title": "United States, et al. v. The Dow Chemical Co., et al., Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. General Electric Co., et al., Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:17-cv-1146",
+    "1:17-cv-01146"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2017-13327",
+   "order_id": "doj-2017-13327",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2017/06/26/2017-13327/united-states-v-general-electric-co-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2017-13327.json",
+   "parties_note": null,
+   "related": [
+    "2015-24044"
+   ],
+   "sha256": "7e42c6d45d793e7d93ee18bb692669a062a7ab8a593114233bd7e17383638650",
+   "slug": "general-electric-2015",
+   "status": "proposed",
+   "text_length": 71314,
+   "text_path": "data/text/doj/2017-13327.txt",
+   "timeline_date": "2017-06-26",
+   "title": "United States v. General Electric Co., et al., Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 301159
+}

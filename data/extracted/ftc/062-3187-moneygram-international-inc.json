@@ -1,0 +1,645 @@
+{
+ "order_id": "ftc-062-3187-moneygram-international-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "MoneyGram International, Inc.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2009/10/091020moneygramstip.pdf",
+ "source_sha256": "0f13962aac69e02b845018cf2eab436b89243bf19dd7257f6c2eeaece0ddb2f8",
+ "source_doc_id": "c2971e8f5b-stipulated-order-for-permanent-injunction-and-fi",
+ "text_path": "data/text/ftc/062-3187-moneygram-international-inc/c2971e8f5b-stipulated-order-for-permanent-injunction-and-fi.txt",
+ "forum": "federal_court",
+ "catalog_timeline_date": "2009-10-20",
+ "court": "United States District Court for the Northern District of Illinois, Eastern Division",
+ "docket_numbers": [
+  "09-cv-6576"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2009-10-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "MONEYGRAM INTERNATIONAL, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "MoneyGram may not violate the Telemarketing Sales Rule, including by providing substantial assistance to a seller or telemarketer it knows or consciously avoids knowing is violating the TSR.",
+   "category": "prohibition",
+   "who": "MoneyGram",
+   "quote": "Violating any provision of the Telemarketing Sales Rule, 16 c.F.R. Part 310, as currently promulgated or as it may hereafter be amended",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order states no term; prohibitions treated as continuing. Quote text has OCR errors."
+  },
+  {
+   "clause": "I.B(1)-(4)",
+   "summary": "Place a fraud warning on the front page of all Money Transfer send forms, and give a similar warning for internet and telephone transfers, in the form's language, and keep it updated.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Provide a clear, concise, conspicuous, and uncontradicted Consumer fraud warning on the front page of all Money Transfer send forms",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Updated send forms to be supplied to agents on a replenishment basis upon entry and, where applicable, state approvals."
+  },
+  {
+   "clause": "I.B(5)",
+   "summary": "Submit the required fraud warning and later amendments to the Commission for review at least ten business days before a modified warning goes to agents.",
+   "category": "notice",
+   "who": "MoneyGram",
+   "quote": "Submit the required warning, and subsequent amendments to the warning, to the Commission for review no less than ten (10) business days before any modified warning is disseminated to MoneyGram Agents",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "dissemination of a modified warning to MoneyGram Agents (submit at least 10 business days before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Reimburse the principal and fees of a Money Transfer when a consumer asks to reverse it before pickup and reasonably claims it was fraudulently induced.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to reimburse the principal amount of a Money Transfer and any associated Money Transfer fees whenever a consumer worldwide, or his or her authorized representative",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Establish, implement and maintain a documented comprehensive anti-fraud program to detect and prevent fraud-induced money transfers and avoid installing complicit agents, provided to the FTC.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to establish and implement, and thereafter maintain, a comprehensive anti-fraud program that is reasonably designed to protect Consumers by detecting and preventing Fraud-Induced Money Transfers worldwide",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D(6)(c)",
+   "summary": "Notify the FTC in writing of adjustments to the anti-fraud program and the reasons, within 30 days after a material modification is implemented.",
+   "category": "notice",
+   "who": "MoneyGram",
+   "quote": "Defendant shall notify the FTC in writing of the adjustments, and reasons for such adjustments, [...] no more than thirty (30) days after any material modification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "implementation of a material modification to the Anti-Fraud Program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Conduct thorough due diligence on applicants to become MoneyGram Agents, including verifying government ID, background checks, inquiry into prior closures for fraud, and individualized assessment.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to conduct thorough due diligence, in accordance with Defendant's Anti-Fraud Program required by Section LD. of this Order, on all persons applying to become MoneyGram Agents",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states these as permanent injunctions."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Reject agent applications in accordance with the anti-fraud program.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to reject applications in accordance with Defendant's Anti-Fraud Program required by Section LD. of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Ensure written agreements with all new agents require effective policies and procedures to detect and prevent fraud-induced money transfers or other TSR violations.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to ensure that the written agreements entered into with all new MoneyGram Agents require those agents to have effective policies and procedures in place to detect",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break in the source text; verified as written."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Provide ongoing consumer fraud education and training for all MoneyGram Agents and appropriate personnel under the anti-fraud program.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to provide appropriate and adequate ongoing education and training on Consumer fraud for all MoneyGram Agents and Defendant's appropriate personnel",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Take all reasonable steps to monitor and investigate agent activity, including a complaint system, identifying complicit agents, and reviewing agents with two or more complaints in 30 days or complaints of 5 percent or more of receive transactions.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing to take all reasonable steps necessary to monitor and investigate MoneyGram Agent activity to detect and prevent Fraud-Induced Money Transfers",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(5)(a)",
+   "summary": "Complete the complaint-based agent review within 14 days of starting it, and terminate, suspend or restrict agents not taking appropriate steps, or terminate complicit agents.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Within fourteen (14) days of initiating the review required by Subsection B.3 of this Section",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "initiating the review required by Subsection B.3"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Paragraphs III.B(6) and (7) require suspension if a review is not completed in time."
+  },
+  {
+   "clause": "III.B(5)(b)",
+   "summary": "Complete the unusual-activity agent review within 30 days of starting it, with the same actions as for the 14-day review.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "or within thirty (30) days of initiating the review required by Subsection B.4 of this Section, completing that review and taking the following actions",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "initiating the review required by Subsection B.4"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Review all consumer fraud complaints for all MoneyGram Agents monthly and take the action required by the anti-fraud program.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Failing, on a monthly basis, to review all Consumer fraud complaints for all MoneyGram Agents and to take the action required by Defendant's Anti-Fraud Program",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "When contacted with a fraud complaint, notify the consumer that MoneyGram may share the complaint with law enforcement unless the consumer asks otherwise.",
+   "category": "notice",
+   "who": "MoneyGram",
+   "quote": "Provide notice to the Consumer, or his or her authorized representative, at the time the Defendant is contacted with a complaint about alleged fraudulent activity",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 90 days of entry and monthly thereafter, submit consumer fraud complaint and transfer data electronically to the FTC for the Consumer Sentinel Network.",
+   "category": "reporting",
+   "who": "MoneyGram",
+   "quote": "Within ninety (90) days of entry of this Order, and on a monthly basis thereafter, submit electronically to the FTC, or its designated agent",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Pay $18,000,000 to the Commission by wire transfer or guaranteed funds within seven days of entry.",
+   "category": "payment",
+   "who": "MoneyGram",
+   "quote": "Judgment is hereby entered against Defendant in the amount of Eighteen Million Dollars ($18,000,000.00)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 18000000.0,
+   "judgment_usd": 18000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.G",
+   "summary": "Furnish the Commission its taxpayer identifying number(s), unless already done.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Defendant is hereby required, unless it already has done so, to furnish to the Commission its taxpayer identifying number(s)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within ten business days of written notice from the Commission, submit sworn written reports, produce documents, appear for deposition and/or allow entry to business locations.",
+   "category": "cooperation",
+   "who": "MoneyGram",
+   "quote": "Within ten (10) business days of receipt of written notice from a representative of the Commission, Defendant shall submit additional written reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Permit Commission representatives to interview any employer, consultant, contractor, agent or employee who has agreed to be interviewed about conduct subject to the Order.",
+   "category": "cooperation",
+   "who": "MoneyGram",
+   "quote": "Defendant shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, or employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "For five years from entry, notify the Commission of changes in structure that may affect compliance, at least 30 days before the change (or as soon as practicable if learned later).",
+   "category": "notice",
+   "who": "MoneyGram",
+   "quote": "For a period of five (5) years from the date of entry of this Order, Defendant shall notify the Commission of any changes in structure of Defendant",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the change in structure (notice due at least 30 days before)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Provide the FTC a sworn written compliance report 180 days after entry and annually thereafter for five years.",
+   "category": "reporting",
+   "who": "MoneyGram",
+   "quote": "One hundred eighty (180) days after the date of entry of this Order and annually thereafter for a period of five (5) years, Defendant shall provide a written report",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration of the annual reports is five years after the first report; anchored to entry as an approximation."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission of the filing of a bankruptcy petition by MoneyGram within 15 days of filing.",
+   "category": "notice",
+   "who": "MoneyGram",
+   "quote": "Defendant shall notify the Commission of the filing of a bankruptcy petition by Defendant within fifteen (15) days of filing",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For eight years from entry, maintain compliance business records (training, anti-fraud policies, agent files, complaints, monitoring records, acknowledgments) and make them available within 30 days of a written request.",
+   "category": "recordkeeping",
+   "who": "MoneyGram",
+   "quote": "for a period of eight (8) years from the date of entry of this Order, Defendant and its agents, employees, officers, corporations, and those persons in active concert or participation with any of them",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(1)",
+   "summary": "For five years from entry, deliver a copy of the Order to principals, officers, directors, managers and relevant employees, agents and representatives: within five business days of service for current personnel, and before new personnel assume duties.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "For Defendant's current personnel, delivery shall be within five (5) business days of service of this Order on Defendant.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(2)",
+   "summary": "Deliver a copy of the Order to current MoneyGram Agents within 14 days of service of the Order, and to new agents before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "For current MoneyGram Agents, delivery shall be within fourteen (14) days of service of this Order on Defendant.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(3)",
+   "summary": "Deliver a copy of the Order to any business entity resulting from a change in structure at least ten business days before the change.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "delivery shall be at least ten (10) business days prior to the change in structure",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "the change in structure (delivery at least 10 business days prior)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans a page break; verified as written."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Secure a signed and dated acknowledgment of receipt of the Order from each person receiving a copy, within 30 days of delivery; retain proof of distribution where agents' statements cannot be obtained.",
+   "category": "affirmative_act",
+   "who": "MoneyGram",
+   "quote": "Defendant must secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the person"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Within five business days of receiving the Order as entered by the Court, submit to the Commission a sworn statement acknowledging receipt.",
+   "category": "reporting",
+   "who": "MoneyGram",
+   "quote": "within five (5) business days of receipt of this Order as entered by the Court, must submit to the Commission a truthful sworn statement acknowledging receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of this Order as entered by the Court"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature and date lines are blank (the 'IT IS SO ORDERED' line is unfilled), so treated as unsigned copy; 'Filed 10/19/2009' is the clerk header on a proposed-order exhibit. No sunset clause. Several prohibitions are phrased as 'failing to' duties."
+ }
+}

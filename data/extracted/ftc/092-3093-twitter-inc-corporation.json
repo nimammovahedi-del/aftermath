@@ -1,0 +1,360 @@
+{
+ "order_id": "ftc-092-3093-twitter-inc-corporation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Twitter, Inc., a corporation",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2011/03/110311twitterdo.pdf",
+ "source_sha256": "5bbf6bfb21f282bb7be25d0e7e946c929a9e47d4658a5bb66d6e8db30cdf8b35",
+ "source_doc_id": "84146b7f3e-decision-and-order",
+ "text_path": "data/text/ftc/092-3093-twitter-inc-corporation/84146b7f3e-decision-and-order.txt",
+ "catalog_timeline_date": "2011-03-11",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [
+  "C-4316"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2011-03-02",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2031-03-02",
+  "quote": "This order will terminate on March 2, 2031, or twenty (20) years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Twitter, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "795 Folsom Street, Suite 600, San Francisco, CA 94103",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not misrepresent the extent to which it maintains and protects the security, privacy, confidentiality or integrity of nonpublic consumer information.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "shall not misrepresent in any manner, expressly or by implication, the extent to which respondent maintains and protects the security, privacy, confidentiality, or integrity of any nonpublic consumer information",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-03-02"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration is the order's stated termination date, subject to the later-complaint extension in Part VIII."
+  },
+  {
+   "clause": "II",
+   "summary": "No later than the date of service, Respondent establishes, implements and maintains a documented comprehensive information security program protecting nonpublic consumer information.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "shall, no later than the date or service of this order, establish and implement, and thereafter maintain, a comprehensive information security program that is reasonably designed to protect the security, privacy, confidentiality, and integrity of nonpublic consumer information.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-03-02"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text reads \"date or service\" (typo for \"date of service\")."
+  },
+  {
+   "clause": "III",
+   "summary": "Respondent obtains an initial assessment and biennial assessments of its security program from a qualified independent third-party professional for ten years after service.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "respondent shall obtain initial and biennial assessments and reports (\"Assessments\") from a qualified, objective, independent third-party professional",
+   "deadline": null,
+   "duration": {
+    "anchor": "service",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Initial assessment covers the first 180 days after service; each assessment is completed within 60 days after its reporting period ends."
+  },
+  {
+   "clause": "III(initial)",
+   "summary": "Respondent provides the initial Assessment to the FTC Associate Director for Enforcement within ten days after it has been prepared.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall provide the initial Assessment to the Associate Director for Enforcement, Bureau of Consumer Protection, Federal Trade Commission, Washington, D.C. 20580, within ten (10) days after the Assessment has been prepared.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "the Assessment has been prepared"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III(biennial)",
+   "summary": "Respondent retains each biennial Assessment until the order terminates and provides it to the FTC within ten days of request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "All subsequent biennial Assessments shall be retained by respondent until the order is terminated and provided to the Associate Director of Enforcement within ten (10) days of request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director of Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "For three years, Respondent keeps widely-disseminated statements about its security and privacy practices, with the materials relied on, and makes them available to the FTC on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "for a period of three (3) years from the date of preparation or dissemination, whichever is later, all widely-disseminated statements",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date of preparation or dissemination, whichever is later"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For six months from receipt, Respondent keeps consumer complaints relating to the alleged activities and responses, available to the FTC on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "for a period of six (6) months from the date received, all consumer complaints directed at respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "date received"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For two years from receipt, Respondent keeps subpoenas and other law-enforcement communications that raise order-compliance issues, available to the FTC on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "for a period of two (2) years from the date received, copies of all subpoenas and other communications with law enforcement entities or personnel",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "date received"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "For five years from receipt, Respondent keeps documents that contradict, qualify or call into question its compliance with the order, available to the FTC on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "for a period of five (5) years from the date received, any documents, whether prepared by or on behalf of respondent, that contradict, qualify, or call into question",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "date received"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "For three years after each Assessment is prepared, Respondent keeps all materials relied on to prepare it, available to the FTC on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "for a period of three (3) years after the date of preparation of each Assessment required under Part III of this order, all materials relied upon to prepare the Assessment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date of preparation of each Assessment"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Respondent delivers the order to current and future principals, officers, directors, managers and relevant staff, current personnel within thirty days after service and future personnel within thirty days after taking the role.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall deliver this order to such current personnel within thirty (30) days after service of this order, and to such future personnel within thirty (30) days after the person assumes such position or responsibilities.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Future personnel deadline runs from the person assuming the position."
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondent notifies the Commission at least thirty days before any corporate change that may affect compliance, such as dissolution, merger, successor, bankruptcy filing, or name change.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "respondent shall notify the Commission at least thirty (30) days prior to any change in the corporation that may affect compliance obligations arising under this order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the change in the corporation (notice due at least 30 days before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due before the change; if learned less than 30 days before, notice as soon as practicable."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondent files a written compliance report with the Commission within sixty days after service of the order.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "respondent shall, within sixty (60) days after the date of service of this order file with the Commission a true and accurate report, in writing, setting forth in detail the manner and form in which respondent has complied with this order.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within ten days of written notice from the Commission, Respondent submits additional true and accurate written compliance reports.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within ten (10) days of receipt of written notice from a representative of the Commission, respondent shall submit additional true and accurate written reports.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The order terminates on March 2, 2031, or twenty years from the most recent date a complaint alleging a violation is filed in federal court, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This order will terminate on March 2, 2031, or twenty (20) years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-03-02"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final Commission Decision and Order, ISSUED March 2, 2011. Order terminates on March 2, 2031 or 20 years after a later federal-court complaint alleging a violation, whichever is later; term is encoded as the fixed date with this extension noted. Part IV record-retention periods are split by length (IV.A-E). Part V covers current and future personnel in one obligation."
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "order_id": "ftc-241-0029-planned-building-services-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Planned Building Services, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2410029PlannedCompaniesOrder.pdf",
+ "source_sha256": "a877d25b0a139b8ac87f5d46c9bea80fff647a91a9a0418108fda983c73a02e6",
+ "source_doc_id": "29fe3e95a5-decision-and-order",
+ "text_path": "data/text/ftc/241-0029-planned-building-services-inc/29fe3e95a5-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4816"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-02-26",
+ "anchor_dates": {
+  "issuance": "2025-02-26",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Planned Building Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "150 Smith Road, Parsippany, New Jersey 07054",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Planned Lifestyle Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "150 Smith Road, Parsippany, New Jersey 07054",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Planned Security Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "150 Smith Road, Parsippany, New Jersey 07054",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Planned Technologies Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "150 Smith Road, Parsippany, New Jersey 07054",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Respondents must not enter, maintain or enforce a No-Hire Agreement, or tell any customer or other person that an employee is subject to one.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "shall cease and desist from, directly or indirectly, entering into, maintaining",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days, deliver the Appendix A letter to each current Customer, and each Customer from the last 3 years, subject to a No-Hire Agreement, by mail, email or hand with proof.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Customer that is subject to a No-Hire Agreement",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 30 days, deliver the Appendix B letter to each Relevant Planned Employee, by mail, email or hand with proof.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Relevant Planned Employee a letter in the form of Appendix B.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C-D",
+   "summary": "Within 30 days and continuing for the Order's duration, post a notice in new-hire documents and shared employee spaces that employment is not subject to a No-Hire Agreement, in English and Spanish.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "post clear and conspicuous notice: (1) in documents, electronic or otherwise, provided to each new employee upon hire",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "III.D requires the III.B and III.C notices in English and Spanish."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Immediately stop enforcing all existing No-Hire Agreements and do not require any party to pay fees or penalties relating to them.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Immediately cease enforcing all existing No-Hire Agreements, and not require any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "'Immediately' has no stated number of days; deadline left null."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 30 days, give a copy of the Order and Complaint to directors, officers and employees responsible for hiring, recruitment or negotiating Customer contracts in the United States.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days after the date on which this Order is issued, provide a copy of this Order and the Complaint to Respondents",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For 10 years, give the Order and Complaint to each new director, officer or relevant employee within 30 days of starting.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 10 years from the date this Order is issued, provide a copy of this Order and the Complaint to any Person who becomes a director",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each copy is due within 30 days after the person's employment or term begins; no single anchor date."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Each person receiving the Order must sign and submit an acknowledgment within 30 days of receipt, to be required by Respondents.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Require each Person to whom a copy of this Order is furnished pursuant to Paragraphs",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of the copy of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "For 5 years after each action under IV.A-D, keep records sufficient to show compliance with those obligations.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after taking each action required by Paragraphs IV.A-D of this Order, Respondents shall retain documents and records",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "taking each action required by Paragraphs IV.A-D",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)(a)",
+   "summary": "File an interim verified compliance report 30 days after issuance.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim Compliance Reports 30 days after the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)(b)",
+   "summary": "File a further compliance report 6 months after issuance.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "one report 6 months after the date the Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "File additional compliance reports when the Commission or its staff request them.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Each compliance report must contain enough information to show compliance, including measures taken and a list of recipients of the III.A and III.B notices with proof of service.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Conclusory statements that Respondents have complied with their obligations under the Order are insufficient.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 5 years after each compliance report, retain related communications and non-privileged internal documents, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondents shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "filing a Compliance Report",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change in Respondents that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due 30 days before the change; no calendar anchor."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and to interview directors, officers or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Commissioners listed on the caption include Slaughter and Bedoya. Appendix A and B letter forms are not separate obligations."
+ }
+}

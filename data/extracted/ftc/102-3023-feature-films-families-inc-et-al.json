@@ -1,0 +1,282 @@
+{
+ "order_id": "ftc-102-3023-feature-films-families-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Feature Films for Families, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/11-419cfcvftc_365_permanentinjunction-and-cpjudgment.pdf",
+ "source_sha256": "866885b51e11d21c0933fdbc4b5e48afb7d390b5933df3f5fd6163b5c9ae8635",
+ "source_doc_id": "eed4d04a05-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/102-3023-feature-films-families-inc-et-al/eed4d04a05-stipulated-final-order-for-permanent-injunction.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Utah, Central Division",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2018-03-23",
+  "signing": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Feature Films for Families, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Corporations for Character, L.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Family Films of Utah, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Forrest Sandusky Baker III",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not make false or misleading representations, or omit required disclosures within the first 30 seconds of a call, in selling entertainment products (such as claims that a call is only a survey or that proceeds fund a program).",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Making, or assisting others to make, expressly or by implication, any representation or omission of material fact that is false or misleading, including but not limited to, any false or misleading representation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In telemarketing, Defendants must comply with the Telemarketing Sales Rule: no false statements, no calls to Do Not Call numbers or after opt-out, required disclosures, caller ID transmission, and limits on abandoned calls.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Initiating any outbound telephone call as part of a plan, program, or campaign to induce the purchase of goods or services to any person at a telephone number on the National Do Not Call Registry unless Defendants can demonstrate that",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must train and monitor solicitors (including daily random call monitoring), investigate complaints, take corrective action, and review scripts for accuracy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Take steps sufficient to train and monitor each of their solicitors so that the solicitor complies with the requirements of the Sections of this Order titled",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Civil penalty judgment of $45,487,735 against Defendants jointly and severally, suspended except for $487,735 based on their financial representations.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Plaintiff and the Commission agree to suspend all but four hundred eighty seven thousand seven hundred thirty five dollars ($487,735) of this judgment",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 487735,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Full judgment $45,487,735; suspension is lifted if the Court finds a material misstatement or omission in the financial representations (IV.C-D)."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within five days of entry, Defendants must assign to Plaintiff their rights to the $175,000 cash surety bond collateral to partially satisfy the unsuspended amount.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall assign to Plaintiff, within five (5) days of entry of this Order, all of their right, title, and interest in any claim or right",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Only amounts actually collected apply to the $487,735."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact details, business descriptions and how it complies with each section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One (1) year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For fifteen years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in points of contact or corporate structure (and, for Baker, name, residence or role).",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For fifteen (15) years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: any reportable change."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: filing of a bankruptcy or similar proceeding."
+  },
+  {
+   "clause": "VI",
+   "summary": "For fifteen years from entry, Corporate Defendants and Baker (for businesses he controls) must create and retain accounting, personnel, complaint, script, training, investigation and compliance records.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants; Baker",
+   "quote": "for a period of fifteen (15) years from the date of entry of this Order, Corporate Defendants and Defendant Forrest Sandusky Baker III, for any business engaged in telemarketing activities",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of written notice from the Commission or Plaintiff, each Defendant must submit sworn reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of written notice from a representative of the Commission or the Plaintiff, each Defendant must:  submit additional written reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Event: receipt of written notice from the Commission or Plaintiff."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within seven days of entry, each Defendant must submit to the Commission a sworn statement acknowledging receipt of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the Commission a truthful sworn statement acknowledging receipt of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B-C",
+   "summary": "For five years, Corporate Defendants and Baker must deliver the order to principals, managers and relevant staff (within five days for current personnel) and obtain signed acknowledgments.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For five (5) years after entry of this Order, each Corporate Defendant and Defendant Forrest Sandusky Baker III for any business that he",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Five-day deadline applies to current personnel; others before they assume responsibilities."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "date": "2026-11-27",
+  "notes": "Case 2:11-cv-419-RJS (also listed 11-197). Entry date taken from the printed 'SO ORDERED this 23rd day of March, 2018' (signature line is blank in the text, but the filing stamp is 03/23/18). No sunset clause; the order has no stated term other than 15-year and 5-year recordkeeping and reporting periods."
+ }
+}

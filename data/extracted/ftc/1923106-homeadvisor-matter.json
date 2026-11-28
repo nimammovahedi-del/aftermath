@@ -1,0 +1,367 @@
+{
+ "order_id": "ftc-1923106-homeadvisor-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "HomeAdvisor, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/D09407HomeAdvisorFinalConsent.pdf",
+ "source_sha256": "8c3ecb40d1fe55dab5a56c2dc9ddb10fe01412e0bccde3244d293a8f503b3fa8",
+ "source_doc_id": "7060bbf9ac-decision-and-order",
+ "text_path": "data/text/ftc/1923106-homeadvisor-matter/7060bbf9ac-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "D-9407"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-04-21",
+ "anchor_dates": {
+  "issuance": "2023-04-20",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date"
+ },
+ "respondents": [
+  {
+   "name_as_written": "HOMEADVISOR, INC., a corporation, d/b/a ANGI LEADS, d/b/a HOMEADVISOR POWERED BY ANGI",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3601 Walnut Street, Denver, Colorado 80205 and 14023 Denver West Parkway, Golden, Colorado 80401",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Do not misrepresent that Leads concern people ready to hire soon, match providers' specified services and areas, come directly to Respondent, that a product is free when it is not, or other material Lead characteristics.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not: A. Misrepresent, expressly or by implication: 1. That the Leads that Respondent sells to Service Providers:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Do not make representations about Lead conversion rates or expected outcomes unless non-misleading and backed by a reasonable basis and substantiation available to the Commission on request.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Make any representation, expressly or by implication, about the rate at which Leads convert into jobs or the expected outcome of Leads, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A-B",
+   "summary": "Pay $4,448,000 to the Commission by electronic fund transfer within 8 days of the effective date.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission $4,448,000, which Respondent stipulates its undersigned counsel holds in escrow",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 4448000,
+   "judgment_usd": 4448000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Deadline from Provision II.B. Separate from the contingent supplemental amount in II.C-D."
+  },
+  {
+   "clause": "II.C-D",
+   "summary": "If notified by the Commission, pay an additional amount not exceeding $2,752,000 to supplement the mHelpDesk redress fund, within 8 days of the notice.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission an additional amount not to exceed $2,752,000, if notified by a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 8,
+    "unit": "days",
+    "event": "notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": 2752000,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Contingent payment; the cap is $2,752,000 and the amount payable depends on Commission notice. judgment_usd records the cap."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Do not engage in efforts to dissuade consumers from participating in redress.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent must not engage in efforts to dissuade consumers from participating in redress.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 8 days of entry of the Order, provide the most current contact information for all purchasers of its membership, Leads and mHelpDesk products, and provide any requested redress information within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "within 8 days of entry of this Order shall provide the most current contact information (including full name(s), physical address(es), email address(es), phone number(s)) available for all such customers.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "The order uses 'entry of this Order' although it is an administrative order; the 14-day response duty for written requests is recorded here as part of the same provision."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after issuance, deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents: within 10 days of the effective date for current personnel, otherwise when or before they assume their duties.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person or entity given a copy of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Ninety days after the effective date, submit a sworn compliance report with contact points, business descriptions and how Respondent complies with each Provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Ninety days after the effective date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after issuance, submit a sworn compliance notice within 14 days of any change in point of contact or in the structure of Respondent or an entity it controls that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against Respondent within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create specified records for 10 years after issuance and retain each for 5 years unless otherwise specified.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 10 days of a written Commission request, submit additional sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission representatives to communicate directly with Respondent and to interview anyone affiliated with Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation, whichever is later, with stated exceptions.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Effective date is the 60th day after service, so effective anchor used. Text file also contains three FTC response letters to public commenters, ignored. Redress fund provisions (III.A-B) and Additional Monetary Provisions (IV) not recorded as Respondent duties."
+ }
+}

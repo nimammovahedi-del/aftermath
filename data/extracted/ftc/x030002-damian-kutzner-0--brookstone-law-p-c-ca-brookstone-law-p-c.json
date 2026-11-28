@@ -1,0 +1,401 @@
+{
+ "order_id": "ftc-x030002-damian-kutzner-0--brookstone-law-p-c-ca-brookstone-law-p-c",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Damian Kutzner",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/kutzner_order_-_final_judgment_corp_defts_9-8-17.pdf",
+ "source_sha256": "bf3f7c6def0a435c03e051a52482a0d0219a28f6b615d17da3bc1572614669ed",
+ "source_doc_id": "bca4370077-final-judgment-and-order-for-permanent-injunctio",
+ "text_path": "data/text/ftc/x030002-damian-kutzner-0/bca4370077-final-judgment-and-order-for-permanent-injunctio.txt",
+ "catalog_timeline_date": "2017-09-08",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "SACV16-00999-BRO (AFMx)",
+  "8:16-cv-00999-BRO-AFM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2017-09-08",
+  "signing": null,
+  "filed": "2017-09-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Brookstone Law P.C. (California)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Brookstone Law P.C. (Nevada)",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Advantis Law P.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Advantis Law Group P.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The Corporate Defendants are permanently barred from advertising, marketing or selling any secured or unsecured debt relief product or service, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "the Corporate Defendants are permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting others in the advertising, marketing, promoting, offering for sale, or selling, of any secured or unsecured debt relief product or service.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In marketing any financial product or service, the Corporate Defendants may not misrepresent loan terms, credit-improvement ability, legal representation or other material facts.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In marketing any product or service, the Corporate Defendants may not misrepresent likelihood of relief, lawsuit participation, refund policies, affiliations, testimonials or other material facts.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Judgment of $18,146,866.34 is entered for the Commission against the four Corporate Defendants, jointly and severally, as equitable monetary relief, payable immediately upon entry.",
+   "category": "payment",
+   "who": "Corporate Defendants",
+   "quote": "Each of the Corporate Defendants are ordered to pay the FTC this amount immediately upon the entry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 18146866.34,
+   "judgment_usd": 18146866.34,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No part of the judgment is suspended."
+  },
+  {
+   "clause": "VI",
+   "summary": "The Receiver must complete all duties related to the receivership over the Corporate Defendants within 120 days after entry of the Final Judgment, unless the Court extends the term for good cause.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "the Receiver must complete all duties related to the receivership over the Corporate Defendants within 120 days after entry of this Final Judgment",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Court",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty of the court-appointed Receiver, not of a party."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "On written request, the Corporate Defendants must provide customer information needed to administer consumer redress, in the form prescribed by the Commission, within 14 days.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "the Corporate Defendants must provide it, in the form prescribed by the Commission, within 14 days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "The Corporate Defendants may not disclose, use or benefit from customer information obtained before entry in connection with products or services related to consumers' mortgages.",
+   "category": "prohibition",
+   "who": "Corporate Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "The Corporate Defendants must destroy such customer information in all forms within 30 days after entry of the Final Judgment.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after entry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Corporate Defendant must submit to the Commission a sworn acknowledgment of receipt of the Final Judgment within 7 days of entry.",
+   "category": "notice",
+   "who": "Corporate Defendants",
+   "quote": "Within 7 days of entry of this Final Judgment, submit to the Commission an acknowledgment of receipt of this Final Judgment sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years after entry, each Corporate Defendant must deliver a copy of the Final Judgment to principals, managers, relevant personnel and successor entities of businesses it controls; within 7 days for current personnel, otherwise before they start.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "Delivery must occur within 7 days of entry of this Final Judgment for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Corporate Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt from each person to whom it delivered a copy of the Final Judgment.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants",
+   "quote": "that Corporate Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Final Judgment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor taken from context: 30 days from delivery to each recipient."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Corporate Defendant must submit a sworn compliance report covering contact points, businesses, compliance with each Section and acknowledgments.",
+   "category": "reporting",
+   "who": "Corporate Defendants",
+   "quote": "They each shall, one year after entry of this Final Judgment, submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 15 years after entry, each Corporate Defendant must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name or business role.",
+   "category": "notice",
+   "who": "Corporate Defendants",
+   "quote": "For 15 years after entry of this Final Judgment, the Corporate Defendants each must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the listed matters"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Corporate Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Corporate Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against it within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 15 years after entry, each Corporate Defendant must create accounting, personnel, complaint, compliance and advertising records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants",
+   "quote": "the Corporate Defendants each must create certain records for 15 years after entry of the Final Judgment, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record is retained for 5 years."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, each Corporate Defendant must submit sworn compliance reports or other information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, the Corporate Defendants each must:  submit additional",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "The Corporate Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed; the person may have counsel present.",
+   "category": "cooperation",
+   "who": "Corporate Defendants",
+   "quote": "The Corporate Defendants each must permit representatives of the Commission to interview any employee or other person affiliated with him who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final default judgment (Rule 55(b)/54(a)/58(a)) as to the four Corporate Defendants only; does not bind the individual defendants or other Kutzner defendants. Judge's 'DATED: September 8, 2017' printed; clerk header shows filed 09/08/17. Net-revenue figure $18,146,866.34 entered as full judgment, payable immediately, none suspended. Court's earlier default order is DE 347. No sunset clause. Receivership termination (VI) is a duty of the Receiver."
+ }
+}

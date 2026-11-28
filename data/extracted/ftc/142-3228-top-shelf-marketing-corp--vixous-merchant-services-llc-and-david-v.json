@@ -1,0 +1,380 @@
+{
+ "order_id": "ftc-142-3228-top-shelf-marketing-corp--vixous-merchant-services-llc-and-david-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Top Shelf Marketing Corp.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/160129stiporder_vankomen.pdf",
+ "source_sha256": "c80a8f165ad99d99c72bdd8f09419e95af85496448bdf438ed1c4ffc284066da",
+ "source_doc_id": "dcaf2df214-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/142-3228-top-shelf-marketing-corp/dcaf2df214-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2016-01-29",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of New York",
+ "docket_numbers": [
+  "16-cv-206-JSR"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2016-01-29"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Vixous Merchant Services, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "UT",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "KeyBancard, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "David VanKomen",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling defendants are permanently barred from payment processing and from acting as an independent sales organization.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "hereby pcn:nnnently restrained and enjoined from Payment Processing or octin~",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote copied with OCR errors from the source."
+  },
+  {
+   "clause": "II",
+   "summary": "Settling defendants are permanently barred from acting as a sales agent for clients selling money-making opportunities, negative-option offers, identity theft protection, timeshare resale, buying clubs or medical discount plans, clients using outbound telemarketing, or clients on the MATCH list.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from acting as a Sales Agent for any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "III",
+   "summary": "Settling defendants and those in active concert are barred from credit card laundering in connection with a merchant account.",
+   "category": "prohibition",
+   "who": "Settling Defendants and persons in active concert",
+   "quote": "in connection with a Merchant Account are pennanentJy restrained and enjoined fiom Credit Card",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "IV",
+   "summary": "Settling defendants may not act as sales agent for a prospective client without first reasonably screening it, including obtaining business descriptions, owners, trade names, processing history, chargeback and return rates, and reviewing statements and marketing materials.",
+   "category": "prohibition",
+   "who": "Settling Defendants and persons in active concert",
+   "quote": "from acting as a Sales Agent for any prospective Client withoul firsr",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "V",
+   "summary": "Judgment of $5,125,000 entered jointly and severally against settling defendants as equitable monetary relief; the judgment is suspended.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Judgment in tbe amount of $5.125 Million Dollars {$5, 125,000) is entered in favor",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 5125000,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Whole judgment suspended on the truthfulness of the financial representations; suspension lifted on a court finding of material misstatement (V.C, V.D). Quote copied with OCR errors."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Settling defendants are barred from disclosing, using or benefitting from customer information obtained before entry in connection with payment processing services.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "that any Settling Defendant obmined prior to entry of this Order in",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Settling defendants must destroy customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "custody, or control within 30 days after receipt of written direction to do so from a representntive",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "VII",
+   "summary": "Settling defendants must cooperate fully with the Commission and provide truthful information; the individual defendant must appear when asked on 5 days written notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Defendants must provide truthful and complete infonnation, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each settling defendant submits a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "within 7 days of entry of this Order, must submit to the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years, the individual defendant (for businesses he controls) and the corporate defendant deliver the order to principals, officers, managers, relevant employees and successor entities; within 7 days for current personnel.",
+   "category": "affirmative_act",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Ord!!r for current personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities. Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each settling defendant obtains a signed and dated acknowledgment from each person given the order, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Each Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each settling defendant submits a sworn compliance report with contact details, business descriptions and how it complies with each section; the individual defendant adds further details.",
+   "category": "reporting",
+   "who": "Each Settling Defendant",
+   "quote": "One year after entry of th.is Order, each Settling Defendant must submit",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, each settling defendant submits a sworn compliance notice within 14 days of any change in contact point or corporate structure; the individual defendant also reports name, residence and role changes.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "compliance notice, sworn under penally of perjury, within 14 days of any change in lhe following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each settling defendant notifies the Commission of any bankruptcy, insolvency or similar proceeding within 14 days of its filing.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years, defendants create and keep for 5 years accounting, personnel, complaint and refund, compliance and payment-processor contract records.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Individual Defendant",
+   "quote": "tbot Stittling Defendants must create certain records for I 0",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, each settling defendant submits sworn compliance reports or information, appears for depositions and produces documents.",
+   "category": "cooperation",
+   "who": "Each Settling Defendant",
+   "quote": "Within 14 days of receipt of n written request from a representative of the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text is OCR-noisy; quote is a clean stretch of the clause."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Settling defendants must permit Commission representatives to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must pennlt ropresent:itives of the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Settling Defendants Vixous Merchant Services LLC (also dba Vixous Payments; KeyBancard LLC as successor) and David VanKomen; other defendants in the case are covered by separate orders. Filed 01/29/16 stamp only; judge date line is illegible so entry is null. No sunset clause; 10-year durations are stated per clause. Text is heavily OCR-noisy so quotes are short stretches copied with OCR errors."
+ }
+}

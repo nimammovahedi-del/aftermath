@@ -1,0 +1,59 @@
+{
+ "order_id": "ftc-132-3116-x140025-npb-advertising-inc-et-al--nicholas-scott-congleton",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "NPB Advertising, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/161104npbamendjudgmentcongleton_0.pdf",
+ "source_sha256": "53b4e2c285bf1e08c06c47314c2248ad7fa9c4d69ea71fd083b2867e0545c033",
+ "source_doc_id": "e31977de90-amended-judgment-against-defendant-nicholas-scot",
+ "text_path": "data/text/ftc/132-3116-x140025-npb-advertising-inc-et-al/e31977de90-amended-judgment-against-defendant-nicholas-scot.txt",
+ "catalog_timeline_date": "2016-11-14",
+ "forum": "federal_court",
+ "court": "United States District Court, Middle District of Florida, Tampa Division",
+ "docket_numbers": [
+  "8:14-cv-1155-T-23TGW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2016-11-04"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "NICHOLAS SCOTT CONGLETON",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "1",
+   "summary": "Judgment is entered for the FTC against Nicholas Scott Congleton in the amount of $30 million, jointly and severally with the named entities and individuals.",
+   "category": "payment",
+   "who": "Congleton",
+   "quote": "Judgment on counts I, II, III, and IV is entered for the Federal Trade Commission and against Nicholas Scott Congleton in the amount of $30 million.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": 30000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Joint and several with NPB Advertising, Inc., Nationwide Ventures, LLC, Olympus Advertising, Inc., JMD Advertising, Inc., Sermo Group, LLC, Signature Group, LLC, Paul Daniel Pascaul, Bryan Benjamin Walsh and CPW Funding, LLC. The companion order requires $29,131,512 within seven days of entry."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Clerk's amended judgment in a civil case; covers only Nicholas Scott Congleton. Page header shows Filed 11/04/16 (clerk filing, not a judge-signed entry date), so entry is null. No sunset clause. Companion order is ftc-132-3116-x140025-npb-advertising-inc-et-al."
+ }
+}

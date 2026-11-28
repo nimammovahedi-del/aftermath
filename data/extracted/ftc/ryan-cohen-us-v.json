@@ -1,0 +1,102 @@
+{
+ "order_id": "ftc-ryan-cohen-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ryan Cohen, US v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Cohen-FinalJudgment.pdf",
+ "source_sha256": "e534a6d7817cb2184b09bdac78132aa392ec7b74343e235d04d912bbf608e66b",
+ "source_doc_id": "657e0a1089-final-judgment",
+ "text_path": "data/text/ftc/ryan-cohen-us-v/657e0a1089-final-judgment.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "24-2670 (RJL)",
+  "1:24-cv-02670-RJL"
+ ],
+ "catalog_timeline_date": "2025-05-15",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2025-05-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Ryan Cohen",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Defendant must pay a civil penalty of $985,320 by wire transfer or cashier's check to the Antitrust Division within 30 days of entry; 18% annual interest accrues on default or delay.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant must pay the full amount of the civil penalty within thirty (30) days of\nentry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Antitrust Division, U.S. Department of Justice",
+   "amount_usd": 985320,
+   "judgment_usd": 985320,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amount from the same section: 'a civil penalty in the amount of nine hundred eighty-five thousand three hundred and twenty dollars ($985,320)'. Interest of 18% per annum accrues from default or delay."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "In a successful enforcement effort by the United States, Defendant agrees to reimburse its attorneys' fees, expert fees and other costs of enforcement and investigation.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant agrees to\nreimburse the United States for the fees and expenses of its attorneys, as well as all other costs",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a successful enforcement effort; no amount stated. Quote ends at the page break; the clause continues on the next page."
+  },
+  {
+   "clause": "V",
+   "summary": "The Final Judgment expires upon payment in full of the civil penalty required by Section II.",
+   "category": "term",
+   "who": "Defendant",
+   "quote": "This Final Judgment will expire upon payment in full by the Defendant of the civil\npenalty required by Section II of this Final Judgment.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "payment in full of the civil penalty",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Expiration tied to an event, not a fixed length."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Government antitrust (HSR Act) civil penalty case brought by the United States; FTC-posted. Filed 05/15/25 header only; the judge's dated signature is illegible in the text, so entry and signing are null. Term is event-based (payment in full), so top-level term is null and the sunset is captured as obligation V."
+ }
+}

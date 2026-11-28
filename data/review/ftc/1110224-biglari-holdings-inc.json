@@ -1,0 +1,27 @@
+{
+ "answer_key_count": 2,
+ "extracted_count": 2,
+ "matched": 2,
+ "missed": [],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "order",
+   "field": "anchor_dates",
+   "problem": "entry date 2013-05-30 is taken from the 'Filed 05/30/13' docket header; text has no 'SO ORDERED' or entry stamp, and guide rule 6 allows only dates printed as issuance/signing/entry. The 30-day payment clock and 2-year report clock run from entry.",
+   "should_be": "entry null (or flag as filing date only)",
+   "severity": "minor"
+  },
+  {
+   "clause": "order",
+   "field": "flags",
+   "problem": "forum value 'federal' is not an allowed value",
+   "should_be": "federal_court",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "Reader disclosed the entry-date choice in extraction.notes. Unsigned judgment text with no judge signature line; is_proposed_or_unsigned=false is defensible given the court filing header. Interest-on-default sentence folded into II (defensible). State TX is from the printed address only, which rule 9 allows. Amounts, 30-day deadline, 2-year duration and annual recurrence all check out.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "1110224-biglari-holdings-inc"
+}

@@ -1,0 +1,62 @@
+{
+ "order_id": "ftc-jeffrey-poole-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Jeffrey Poole, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/608594.09.19.2023_order_1.pdf",
+ "source_sha256": "64125e07726a9cb0417c2f5d47c443c8f633ab1c60a13b247a68c2f297bc3128",
+ "source_doc_id": "d19abeca15-order",
+ "text_path": "data/text/ftc/jeffrey-poole-matter/d19abeca15-order.txt",
+ "catalog_timeline_date": "2023-09-19",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9417"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2023-09-19",
+  "filed": "2023-09-19"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Jeffrey Poole",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "ORDERED",
+   "summary": "Appellant must submit, by September 25, 2023, a statement of contested arbitrator facts and a summary of proposed testimony, each with a showing of materiality or supplementation.",
+   "category": "affirmative_act",
+   "who": "Appellant",
+   "quote": "it is hereby ORDERED that, no later than September 25, 2023, Appellant shall submit (1) a statement of the facts found by the Arbitrator that Poole seeks to contest",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-09-25"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Administrative Law Judge",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "One-time procedural order in an appeal of HISA sanctions; not an enforcement order with ongoing duties."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Procedural order of the Chief Administrative Law Judge in an appeal under the Horseracing Integrity and Safety Act, not a final entered enforcement order; one short duty, no sunset. Appellant recorded as respondent role."
+ }
+}

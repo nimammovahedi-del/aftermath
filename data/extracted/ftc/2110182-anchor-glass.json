@@ -1,0 +1,378 @@
+{
+ "order_id": "ftc-2110182-anchor-glass",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Anchor Glass",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/211_0182_c4793_anchor_glass_final_order_with_appendices.pdf",
+ "source_sha256": "43ee149205c88dabe4794b083dccfe6b2201a6671c10d86fc47835ae64476d06",
+ "source_doc_id": "c787b29c94-final-decision-and-order",
+ "text_path": "data/text/ftc/2110182-anchor-glass/c787b29c94-final-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4793"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-06-02",
+ "anchor_dates": {
+  "issuance": "2023-05-18",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "this Order shall terminate 20 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Anchor Glass Container Corporation, a corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "3001 N. Rocky Point Dr. E, Suite 300; Tampa, FL 33607",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lynx Finance GP, LLC a limited liability company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "712 Fifth Avenue, 44th Floor, New York, NY 10019",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lynx Finance, L.P. a limited partnership",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "712 Fifth Avenue, 44th Floor, New York, NY 10019",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Do not enter, maintain, enforce or threaten to enforce a Noncompete Agreement with covered Employees, or tell anyone an Employee is subject to one.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "shall cease and desist from, directly or indirectly, entering or attempting to enter into, maintaining or attempting to maintain, enforcing or attempting to enforce, or threatening to enforce a Noncompete Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days of issuance, deliver the Appendix B letter and a copy of the Order by mail with return receipt or by email with read-receipt to each Employee who is or was party to a Noncompete Agreement since November 23, 2021.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Employee that is, or as of November 23, 2021, was, party to a Noncompete Agreement a letter in the form of Appendix B and a copy of this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 30 days of issuance and for the Order's duration, include a clear and conspicuous no-noncompete notice in the documentation given to each new Employee on hire.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "post a clear and conspicuous notice in the documentation, electronic or otherwise, provided to each new Employee upon hire that states:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 30 days of issuance, take all steps to void existing Noncompete Agreements, notify Commission staff in writing once completed, and not require repayment or penalize Employees.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "take all steps necessary to void and nullify all existing Noncompete Agreements and notify Commission staff in writing that all existing Noncompete Agreements are voided and nullified, once completed",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 30 days of issuance, give a copy of the Order and Complaint to specified directors, officers and hiring or human resources employees of Lynx and Anchor.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "provide a copy of this Order and the Complaint to each of Respondent Lynx’s directors, officers, and employees with responsibility for hiring and recruitment of Employees in the United States",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For 10 years from issuance, give a copy of the Order and Complaint to each new covered director, officer or employee within 30 days of the start of the role.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "provide such copies within 30 days of the commencement of such Person’s employment or term as a director or officer.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "commencement of the Person's employment or term as director or officer"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Require each person given the Order to sign and return, within 30 days of receipt, a statement that they have read it and understand that non-compliance may lead to penalties.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Require each Person to whom a copy of this Order is furnished pursuant to Paragraph IV.B and IV.C above to sign and submit to Respondents within 30 days of the receipt thereof a statement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "For 5 years after each action under Paragraphs IV.A-D, retain documents and records sufficient to record compliance with those obligations.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after taking each action obligated by Paragraphs IV.A-D of this Order, Respondents shall retain documents and records sufficient to record Respondents’ compliance with said obligations.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "each action taken under Paragraphs IV.A-D"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "Respondent Anchor files interim verified Compliance Reports 30 days after issuance and then every 150 days for the first year.",
+   "category": "reporting",
+   "who": "Respondent Anchor",
+   "quote": "Interim Compliance Reports 30 days after the date this Order is issued, and then 150 days thereafter for the first year;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 150,
+    "unit": "days"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Recurring clock has no separate anchor."
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "Respondent Anchor files annual verified Compliance Reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent Anchor",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "Provide additional Compliance Reports from any Respondent as the Commission or its staff may request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports from any Respondent as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 5 years after filing each Compliance Report, retain related written communications and non-privileged internal memoranda, and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondents shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of any Respondent, or any other change that might affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "dissolution, acquisition, merger, consolidation or other change in Respondents"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the event."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy relevant records and facilities and to interview directors, officers and employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and upon 5 days’ notice to Respondents, Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 20 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 20 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "No separate effective-date clause; clocks run from issuance. Paragraph V.B (report contents) and V.D (verification) folded into V.A reports. Interim report timing in V.A(1) is ambiguous (30 days, then 150 days thereafter)."
+ }
+}

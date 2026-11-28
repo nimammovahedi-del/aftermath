@@ -1,0 +1,332 @@
+{
+ "order_id": "ftc-152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al--michael-peterson",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Electronic Payment Solutions of America, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/213_-_peterson_final_order.pdf",
+ "source_sha256": "14ae321f441f4c94236f408f70fca0bb562c40d220404b1529fb7be619870c04",
+ "source_doc_id": "6b98c70a72-judgment-and-permanent-injunction-michael-peters",
+ "text_path": "data/text/ftc/152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al/6b98c70a72-judgment-and-permanent-injunction-michael-peters.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "CV-17-02535-PHX-SMM",
+  "2:17-cv-02535-SMM"
+ ],
+ "catalog_timeline_date": "2019-08-28",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2019-08-28",
+  "signing": "2019-08-28",
+  "filed": "2019-08-28"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Michael Peterson",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendant is permanently barred from Payment Processing and from acting as an ISO or Sales Agent.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "is permanently restrained and enjoined from Payment Processing or acting as an ISO or Sales Agent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendant is permanently barred from Credit Card Laundering.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "is permanently restrained and enjoined from Credit Card Laundering.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Judgment of $5,766,868 is entered against Settling Defendant as equitable monetary relief; the whole judgment is suspended, subject to the accuracy of his sworn financial statement.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Judgment in the amount of five million seven hundred sixty-six thousand eight hundred sixty-eight dollars ($5,766,868) is entered in favor of the Commission against Settling Defendant, jointly and severally, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 0,
+   "judgment_usd": 5766868,
+   "suspended": true,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry in connection with the Money Now Funding Enterprise.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Must destroy that customer information within 30 days after entry of the order, except where a government agency or law requires retention or disclosure.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within thirty (30) days after entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Must cooperate fully with the Commission, provide truthful and complete information, and appear for interviews, discovery, hearings and trials on 5 days written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years, deliver the order to principals, officers, managers, employees and agents of businesses he owns or controls and to successor entities; current personnel within 7 days, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each individual or entity given a copy.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "he must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, submit a sworn compliance report identifying addresses, business activities, points of contact and how he complies with each Section, with copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of any change in name or residence, designated contact point, business title or role, or structure of an entity he owns or controls.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 20 years after entry of this Order, Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in name, residence, contact point, role or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of the filing.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create business records (accounting, personnel, complaints, chargebacks and refund requests, compliance records, advertisements) for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Each record is retained 5 years."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information, appear for depositions and produce documents; the Commission may use Federal Rules discovery without leave.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Must permit Commission representatives to interview any employer, consultant, contractor, agent, employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, employee or any Person affiliated with Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Settling Defendant Michael Peterson; other defendants in FTC v. Electronic Payment Solutions of America, Inc., et al. are not covered (the order is entered under Rule 54(b) as to Peterson only). The judge's date line reads 'Dated this 28th day of August, 2019'. No sunset clause. This entered Judgment and Permanent Injunction (Doc. 213) recites the stipulated order terms."
+ }
+}

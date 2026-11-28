@@ -1,0 +1,585 @@
+{
+ "order_id": "ftc-211-0187-arkogpm-investments-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "ARKO/GPM Investments, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2110087C4773ArkoExpressFinalOrder.pdf",
+ "source_sha256": "85b4bcdbc4b9f2ac0216a687ad8b8528aa548d2e7550ebc19fe96df08ba7e4d8",
+ "source_doc_id": "d24f6ada3b-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/211-0187-arkogpm-investments-matter/d24f6ada3b-decision-and-order-redacted-public-version.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4773"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2022-08-09",
+ "anchor_dates": {
+  "issuance": "2022-08-05",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2032-08-05",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on August 5, 2032."
+ },
+ "respondents": [
+  {
+   "name_as_written": "ARKO Corp.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "8565 Magellan Parkway, Suite 400, Richmond, Virginia 23227",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GPM Investments, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "8565 Magellan Parkway, Suite 400, Richmond, Virginia 23227",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GPM Southeast, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "8565 Magellan Parkway, Suite 400, Richmond, Virginia 23227",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GPM Petroleum, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "8565 Magellan Parkway, Suite 400, Richmond, Virginia 23227",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "No later than the Closing Date, Respondents must divest the Reacquired Assets, as ongoing businesses, to Corrigan.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than the Closing Date, Respondents shall divest the Reacquired Assets, as ongoing businesses, absolutely and in good faith, to Corrigan.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Closing Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "No later than the Closing Date, Respondents must terminate the Lease Agreements, and GPM Southeast must not lease any Retained Assets from Corrigan.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than the Closing Date, Respondents shall terminate the Lease Agreements and Respondent GPM Southeast shall not lease any Retained Assets from Corrigan.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Closing Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Without prior Commission approval, Respondents must not hold or acquire any interest in any Retail Fuel Business in any Prior Approval Location.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, without prior approval of the Commission, hold or acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, commission franchise interest, or any other interest",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Respondents must not restrict Corrigan from competing against Respondents' Retail Fuel Business at any location, other than locations acquired from Corrigan in the Acquisition and excluding the Reacquired Locations.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not restrict Corrigan from competing against Respondents' Retail Fuel Business at any location",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Respondents must not restrict Corrigan from competing for more than 3 years from the date of the Acquisition or outside a 3-mile radius around locations acquired in the Acquisition.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not restrict Corrigan from competing for more than 3 years from the date of the Acquisition or outside a 3-mile radius around the location of any Retail Fuel Business acquired by Respondents pursuant to the Acquisition",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "No later than the Closing Date, Respondents must execute the Amended and Restated Non-Competition and Non-Solicitation Agreement with Corrigan, replacing the earlier agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than the Closing Date, Respondents shall execute the Amended and Restated Non-Competition and Non-Solicitation Agreement with Corrigan",
+   "deadline": {
+    "anchor": "event",
+    "event": "Closing Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "When acquiring a Retail Fuel Business from a Person, Respondents must not enter into or enforce any agreement restricting that Person from competing, other than a restriction limited to a designated area around the acquired location.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "In connection with acquiring any Retail Fuel Business from a Person, Respondents shall not enter into or enforce any agreement or understanding, whether written or oral, that restricts the Person from competing with Respondents' Retail Fuel Business at any location",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.H",
+   "summary": "Within 20 days of issuance, Respondents must send the Appendix B written notification to all Relevant Parties, and afterward to any Relevant Party not previously notified.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall provide, within 20 days of the issuance of this Order, written notification in the form of Appendix B to this Order to all Relevant Parties",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Until the Reacquired Locations and Assets are fully transferred to Corrigan, Respondents must operate and maintain them in the ordinary course and preserve their viability, staffing, funding, licenses and relationships, as listed in III.A through III.O.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "until Respondents fully transfer each of the Reacquired Locations and related Reacquired Assets to the Acquirer, Respondents shall ensure that each of the Reacquired Locations and related Reacquired Assets are operated and maintained in the ordinary course of business consistent with past practices",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Closing Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "One obligation covering the asset-maintenance list III.A-III.O."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Respondents must not disclose or use Confidential Information relating to the Reacquired Assets, except for listed permitted purposes.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not disclose (including to its employees) or use for any reason or purpose, any Confidential Information received or maintained by Respondents relating to the Reacquired Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Where use or disclosure is permitted, Respondents must limit it to what is required, to those who need it, and to persons who have signed confidentiality agreements.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall limit such disclosure or use (1) only to the extent such information is required, (2) only to those employees or Persons who require such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Respondents must enforce the confidentiality section and take steps such as access and data controls and employee training.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section IV and take necessary actions to ensure that its employees and other Persons comply with the terms of this Section IV",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "In any action under Section 5(l) of the FTC Act, Respondents must consent to the appointment of a Divestiture Trustee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action to assign, grant, license, divest, transfer, deliver, or otherwise convey these assets",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Not later than 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement transferring to the trustee the rights and powers needed to divest.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement that, subject to the prior approval of the Commission, transfers to the Divestiture Trustee all rights and powers necessary",
+   "deadline": {
+    "anchor": "event",
+    "event": "appointment of a Divestiture Trustee",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D(3)",
+   "summary": "Respondents must develop information the Divestiture Trustee requests, cooperate with the trustee, and not interfere with the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D(4)",
+   "summary": "Where more than one approved acquirer makes an offer, Respondents must select among them within 5 days of the Commission's notice of approval.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall select such person within 5 days of receiving notification of the Commission's approval",
+   "deadline": {
+    "anchor": "event",
+    "event": "notification of the Commission's approval",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D(5)",
+   "summary": "The Divestiture Trustee serves at the cost and expense of Respondents, including consultants, accountants, attorneys, brokers and appraisers.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "The Divestiture Trustee shall serve, without bond or other security, at the cost and expense of Respondents",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D(6)",
+   "summary": "Respondents must indemnify the Divestiture Trustee against losses, claims, damages and expenses from the trustee's duties, except gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall indemnify the Divestiture Trustee and hold the Divestiture Trustee harmless against any losses, claims, damages, liabilities, or expenses",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(1)",
+   "summary": "Respondents must submit a verified compliance report 30 days after the order.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit a compliance report 30 days after the entry of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'entry of this Order'; the order is an FTC administrative order with an ISSUED date, so issuance is used."
+  },
+  {
+   "clause": "VI.A(2)",
+   "summary": "Respondents must submit verified annual compliance reports one year after the order and annually for the next 10 years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "one year after the entry of this Order; and annually thereafter for the next 10 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 11,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'entry of this Order'; issuance used. First report at one year plus annually for the next 10 years, about 11 years from issuance, which is beyond the order term."
+  },
+  {
+   "clause": "VI.A(3)",
+   "summary": "Respondents must submit additional compliance reports as the Commission or its staff may request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "and additional compliance reports as the Commission or its staff may request",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Each compliance report must contain enough information and documentation to show compliance, including a full description of the measures taken, copies of the purchase and reacquisition agreements, information on noncompete agreements in acquisitions, and a list of notified Relevant Parties.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each compliance report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondents are in compliance with the Order",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "For 5 years after filing a compliance report, Respondents must retain material written communications and non-privileged internal documents about fulfilling the Order and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a compliance report, Respondents shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Five years run from each filing of a compliance report."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Compliance reports must be verified under 28 U.S.C. 1746 by the CEO or an authorized officer or employee and filed with the Secretary and Compliance Division.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall verify each compliance report in the manner set forth in 28 U.S.C. § 1746 by the Chief Executive Officer or another officer or employee specifically authorized to perform this function",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Respondents must each notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation, or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall each notify the Commission at least 30 days prior to: A. The proposed dissolution of ARKO Corp., GPM Southeast, LLC, or GPM Petroleum, LLC",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due at least 30 days before each proposed change."
+  },
+  {
+   "clause": "VIII",
+   "summary": "On written request and 5 days' notice, Respondents must permit Commission representatives to access facilities and inspect and copy records, and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "the Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "The order terminates on August 5, 2032.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on August 5, 2032.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-08-05"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Decision and Order (redacted public version) in a merger remedy requiring reacquisition and return of convenience-store/fuel assets to Corrigan Oil Company. Text was placed on the public record for comment ('accepts the executed Consent Agreement'); catalog entry says entered. ISSUED line shows August 5, 2022. Compliance-report clocks say 'entry' but are mapped to issuance. Section III asset maintenance treated as one obligation."
+ }
+}

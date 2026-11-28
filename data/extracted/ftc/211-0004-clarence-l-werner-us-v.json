@@ -1,0 +1,104 @@
+{
+ "order_id": "ftc-211-0004-clarence-l-werner-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Clarence L. Werner, U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Werner%20Final%20Judgment%20signed.pdf",
+ "source_sha256": "7f8b48115dcb6fad0961462ceced4470755c72d2100b8826bd7b1a28740eec4a",
+ "source_doc_id": "a5f8bfa70c-final-judgment",
+ "text_path": "data/text/ftc/211-0004-clarence-l-werner-us-v/a5f8bfa70c-final-judgment.txt",
+ "catalog_timeline_date": "2022-04-21",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:21-cv-03332-JEB"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2022-04-21"
+ },
+ "term": {
+  "anchor": "event",
+  "event": "payment in full of the civil penalty",
+  "until_event": true,
+  "quote": "This Final Judgment will expire upon payment in full by the Defendant of the civil penalty required by Section II of this Final Judgment."
+ },
+ "respondents": [
+  {
+   "name_as_written": "CLARENCE L. WERNER",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Defendant pays a civil penalty of $486,900 by wire transfer or cashier's check within 30 days of entry; interest at 18% per year accrues on late payment.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant must pay the full amount of the civil penalty within thirty (30) days of entry of this Final Judgment.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States Department of Justice, Antitrust Division",
+   "amount_usd": 486900,
+   "judgment_usd": 486900,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Amount appears in the first page of clause II; deadline in the continuation of II."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "If the United States successfully enforces the Final Judgment, Defendant reimburses its attorneys' fees, expenses and other costs, including investigation costs.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant agrees to reimburse the United States for the fees and expenses of its attorneys, as well as all other costs",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Contingent on a successful enforcement effort; amount not stated."
+  },
+  {
+   "clause": "V",
+   "summary": "The Final Judgment expires upon payment in full of the civil penalty.",
+   "category": "term",
+   "who": "Defendant",
+   "quote": "This Final Judgment will expire upon payment in full by the Defendant of the civil penalty required by Section II of this Final Judgment.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "payment in full of the civil penalty",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Hart-Scott-Rodino civil penalty judgment. File contains the proposed Exhibit A (filed 04/20/22) and the signed copy (filed 04/21/22); judge's date is garbled so entry is null. Treated as entered judgment."
+ }
+}

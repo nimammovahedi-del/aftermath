@@ -1,0 +1,678 @@
+{
+ "order_id": "ftc-x040009-re-sanctuary-belize-litigation",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "In re Sanctuary Belize Litigation",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/1117-1_proposed_redress_plan.pdf",
+ "source_sha256": "5958a4d15da1dbd18d5fcbcdca80e87d1658bb2b8d17fe44a605574092a94a95",
+ "source_doc_id": "c26c75d49b-proposed-order-governing-redress",
+ "text_path": "data/text/ftc/x040009-re-sanctuary-belize-litigation/c26c75d49b-proposed-order-governing-redress.txt",
+ "catalog_timeline_date": "2021-01-21",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland, Southern Division",
+ "docket_numbers": [
+  "18-cv-3309-PJM"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-01-21"
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2023-01-31",
+  "quote": "The Plan terminates on the Termination Date, which is January 31, 2023 unless the FTC consents to extend the Plan or the Court approves an extension."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Robb Evans & Associates LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "Order.C",
+   "summary": "The Plan runs from the Effective Date until the Termination Date, January 31, 2023 unless the FTC consents to an extension or the Court approves one.",
+   "category": "term",
+   "who": "Receiver and parties under the Plan",
+   "quote": "The Plan terminates on the Termination Date, which is January 31, 2023 unless the FTC consents to extend the Plan or the Court approves an extension.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2023-01-31"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Definition 80 gives the Termination Date as December 31, 2022 and definition 14 gives the Effective Date as December 31, 2020, which differ from the preamble (January 31, 2021 and January 31, 2023). Preamble dates used here."
+  },
+  {
+   "clause": "II.A",
+   "summary": "As soon as practicable after the Effective Date the Receiver must tell consumers it has already emailed what to expect under the Plan, and post the same information on its website and relevant forums.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "As soon as practicable after the Effective Date, the Receiver will communicate to all Consumers and/or Putative Consumers with whom it has already communicated by email in the past basic information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline is \"as soon as practicable\" after the Effective Date; no number of days stated, so no deadline is recorded."
+  },
+  {
+   "clause": "II.B",
+   "summary": "The Receiver must hold at least two moderated informational sessions about the Plan and announce them to consumers and online.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "the Receiver will hold at least two moderated informational sessions (via teleconference or videoconference) to present information about this Plan.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Within 45 days of the Effective Date the Receiver must make reasonable efforts (mail, email, then telephone) to contact every consumer, give each a Claim Application, and encourage its return.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 45 days of the Effective Date, the Receiver must make a reasonable effort to contact every Consumer and/or Putative Consumer, provide them with a Claim Application, and encourage its prompt return.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Claim Applications are due 90 days after the Effective Date; the Receiver must clearly disclose that a late application makes the consumer ineligible to participate for that lot.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Claim Applications are due 90 days after the Effective Date. The Receiver must clearly and conspicuously disclose",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Within 80 days of the Effective Date the Receiver must make reasonable efforts to contact every consumer who has not submitted a Claim Application, unless they asked for no further contact.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 80 days of the Effective Date, the Receiver must make reasonable efforts to contact every Consumer and/or Putative Consumer that has not yet submitted a Claim Application",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 80,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.H",
+   "summary": "Within 150 days of the Effective Date the Receiver must determine who qualifies as a Lot Purchaser, which lots each holds rights to, Purchase Price, Amount Paid and the difference.",
+   "category": "assessment",
+   "who": "Receiver",
+   "quote": "Within 150 days of the Effective Date, the Receiver will determine: (1) which Consumers and/or Putative Consumers who have submitted a Claim Application qualify as Lot Purchasers",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 150,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 150 days of the Effective Date the Receiver must tell every claimant whether the Claim Application is approved, denied or approved with modifications, and give the FTC the list of denied putative consumers within ten days of any denial.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 150 days of the Effective Date, the Receiver will notify every person or entity that submitted a Claim Application whether it has approved the Claim Application.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 150,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "List of denied putative consumers goes to the FTC within ten days of any denial."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 150 days of the Effective Date the Receiver must notify Sanctuary Belize Lot Purchasers with approved claims of the lots they may elect, purchase price, amount paid, minimum distributions and estimated Belize taxes, with an Election Form and disclosure forms.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 150 days of the Effective Date, the Receiver also will notify Sanctuary Belize Lot Purchasers with approved Claim Applications (including those approved with modifications)",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 150,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Materials subject to FTC approval."
+  },
+  {
+   "clause": "III.D",
+   "summary": "Within 180 days of the Effective Date the Receiver must send Disclosure No. 3 by email and mail to every Sanctuary Belize Lot Purchaser who has not returned an Election Form, and warn that failure to return it waives rights.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 180 days of the Effective Date, the Receiver will provide every Sanctuary Belize Lot Purchaser who has not returned an Election Form with Disclosure No. 3",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "Within 190 days of the Effective Date the Receiver must make reasonable efforts to phone every Sanctuary Belize Lot Purchaser who has not returned an Election Form.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 190 days of the Effective Date, the Receiver will make reasonable efforts to reach, by phone, every Sanctuary Belize Lot Purchaser who has not returned an Election Form.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 190,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F(4)",
+   "summary": "No later than 20 days after receiving a properly completed Election Form, the Receiver must send the Sanctuary Belize Lot Purchaser a New Sanctuary Reformed Contract signed by the Receiver, with return instructions and a prepaid envelope.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "No later than twenty days after the Receiver receives a properly completed Election Form, the Receiver will provide the Sanctuary Belize Lot Purchaser with an original",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "Receiver receives a properly completed Election Form"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote shortened to stay within one page."
+  },
+  {
+   "clause": "III.G",
+   "summary": "Within 275 days of the Effective Date the Receiver must assign each Kanantik Lot Purchaser a reasonably comparable lot from New Sanctuary Inventory.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "Within 275 days of the Effective Date, the Receiver will assign each Kanantik Lot Purchaser a reasonably comparable lot from New Sanctuary Inventory",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 275,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The same paragraph set (III.H) also requires election notices to Kanantik purchasers at 275 days."
+  },
+  {
+   "clause": "III.H",
+   "summary": "Within 275 days of the Effective Date the Receiver must notify Kanantik Lot Purchasers with approved claims of the lots they may elect, prices, amount paid, minimum distribution and estimated Belize taxes, with an Election Form and disclosure forms.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 275 days of the Effective Date, the Receiver also will notify Kanantik Lot Purchasers with approved Claim Applications (including those approved with modifications)",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 275,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.J",
+   "summary": "Within 305 days of the Effective Date the Receiver must send Disclosure No. 3 by email and mail to every Kanantik Lot Purchaser who has not returned an Election Form.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 305 days of the Effective Date, the Receiver will provide every Kanantik Lot Purchaser who has not returned an Election Form with Disclosure No. 3",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 305,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.K",
+   "summary": "Within 315 days of the Effective Date the Receiver must make reasonable efforts to phone every Kanantik purchaser who has not returned an Election Form.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "Within 315 days of the Effective Date, the Receiver will make reasonable efforts to reach, by phone, every Kanantik Purchaser that has not returned an Election Form.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 315,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.L(4)",
+   "summary": "No later than 20 days after receiving a properly completed Election Form, the Receiver must send the Kanantik Lot Purchaser a Receiver-signed Reformed Contract with return instructions and a prepaid envelope.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "No later than twenty days after the Receiver receives a properly completed Election Form, the Receiver will provide the Kanantik Lot Purchaser with an original and an identical copy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "Receiver receives a properly completed Election Form"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.P",
+   "summary": "From 165 days after the Effective Date until the Termination Date the Receiver must maintain a web page or portal for Lot Purchasers to exchange or transfer New Sanctuary Lots, and take reasonable measures to tell them about it.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "from 165 days after the Effective Date until the Termination Date, the Receiver will maintain a web page or internet portal",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 165,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Termination Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "All Redress Communications must clearly and conspicuously disclose deadlines, claims submission requirements and risks of particular elections; the FTC must approve all Redress Communications.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "All Redress Communications must clearly and conspicuously disclose deadlines, claims submission requirements, and risks associated with particular elections.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.B(3)",
+   "summary": "Unless the Receiver, the consumer and the FTC agree in writing to a longer time, the Receiver has ten days to respond to a proper Dispute Notice, either granting the relief or explaining its decision.",
+   "category": "notice",
+   "who": "Receiver",
+   "quote": "the Receiver has ten days to respond by either (a) notifying the Consumer and/or Putative Consumer that it will provide the relief requested, or (b) notifying",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Receiver receives a proper Dispute Notice"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Consumer or Putative Consumer",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "The Receiver may not transfer any Asset with a Subject Seller except to acquire control over the Asset for the benefit of Lot Purchasers.",
+   "category": "prohibition",
+   "who": "Receiver",
+   "quote": "The Receiver may not engage in any Transfer of any Asset with any Subject Seller except to acquire control over the Asset for the benefit of Lot Purchasers.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "To transfer an Asset related to the case to a Covered Third Party, the Receiver must require that party to acknowledge the Final Orders and the Plan, not deal with Subject Sellers, take reasonable avoidance measures, and accept Maryland venue.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "To engage in a Transfer of any Asset related to the Subject Matter of the case with a Covered Third Party, the Receiver must require that the Covered Third Party:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "The Receiver must devise and implement a reasonable plan to convert the Consumer Committee into the New Sanctuary HOA, and prepare for transfer of HOA rights to it.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "The Receiver will devise and implement a reasonable plan to convert the Consumer Committee into the New Sanctuary HOA.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Elections for New Sanctuary HOA Board positions must take place within 180 days of the Final Election Date by a reasonable voting process open only to owners who signed a New Sanctuary Reformed Contract or are Non-Participating Owners, one vote per lot.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "Elections for New Sanctuary HOA Board positions must take place within 180 days of the Final Election Date pursuant to a reasonable voting process",
+   "deadline": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Final Election Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Order does not name who must hold the election; assumed to be Receiver-run. Final Election Date is a defined term."
+  },
+  {
+   "clause": "VIII.F",
+   "summary": "The Receiver must keep trying to liquidate Assets it controls, may sell or transfer Sanctuary Belize or New Sanctuary only to a Qualified Developer, and needs Court approval for sales over $100,000.",
+   "category": "affirmative_act",
+   "who": "Receiver",
+   "quote": "The Receiver will continue its efforts to liquidate all Assets it controls as expeditiously as circumstances permit.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "The Receiver must make the First Sanctuary Distribution within 30 days of the Final Election Date, unless the average amount per Sanctuary Belize Lot Purchaser would be under $1,000 and the FTC does not consent.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver will make the First Sanctuary Distribution within thirty days of the Final Election Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Final Election Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No dollar total stated in this clause."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "The Receiver must make the Second Sanctuary Distribution within 30 days of the Second Sanctuary Distribution Date.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver will make the Second Sanctuary Distribution within thirty days of the Second Sanctuary Distribution Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Second Sanctuary Distribution Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.G",
+   "summary": "The Receiver must make the First Kanantik Distribution within 30 days of the Final Election Date, unless the average amount per Kanantik Lot Purchaser would be under $1,000.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver will make the First Kanantik Distribution within thirty days of the Final Election Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Final Election Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.H",
+   "summary": "The Receiver must make the Second Kanantik Distribution within 30 days of the Second Kanantik Distribution Date.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver will make the Second Kanantik Distribution within thirty days of the Second Kanantik Distribution Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Second Kanantik Distribution Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.N",
+   "summary": "The Receiver must distribute the Sanctuary Holdback Amount and Kanantik Holdback Amount within 120 days of the Termination Date.",
+   "category": "payment",
+   "who": "Receiver",
+   "quote": "The Receiver will distribute the Sanctuary Holdback Amount and Kanantik Holdback Amount within 120 days of the Termination Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 120,
+    "unit": "days",
+    "event": "Termination Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "No one may knowingly misrepresent the Plan's terms, Subject Sellers may not misrepresent them knowingly or otherwise, and no one may obstruct the Receivership or the Plan's implementation.",
+   "category": "prohibition",
+   "who": "Everyone; Subject Sellers",
+   "quote": "No one may knowingly misrepresent this Plan\u2019s terms. Subject Sellers may not misrepresent this Plan\u2019s terms, knowingly or otherwise. No one may obstruct the Receivership, including the implementation of this Plan.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "The Receiver must take reasonable efforts to protect consumer data, keep records until the Termination Date and destroy them within ninety days after it, and respond to any written FTC request for information.",
+   "category": "recordkeeping",
+   "who": "Receiver",
+   "quote": "The Receiver must take reasonable efforts to protect data Putative Consumers and/or Consumers provide pursuant to this Plan.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Termination Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Ninety-day period is for destroying records after the Termination Date."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed Order Governing Redress (Redress Administration Plan); judge signature date blank. It governs the court-appointed Receiver (Robb Evans & Associates LLC) and sets consumer-facing deadlines; it does not impose duties on the original defendants (the Subject Sellers), except the misrepresentation and obstruction clause X.B. Respondent role \"respondent\" is used for the Receiver as the closest allowed value. Preamble gives Effective Date as January 31, 2021 or entry, whichever is later, but definition 14 says December 31, 2020 and definition 80 gives a Termination Date of December 31, 2022; conflict noted, clocks use the defined term anchors. Not every sub-step of the Plan is recorded; the definitions, eligibility mechanics, contract terms and consumer-side deadlines (claim due dates, election return dates) were not recorded as obligations of the Receiver. Section IV contract terms and VIII.D-E, G-H skipped as powers or permissions. Where a clause says \"as soon as practicable\" no number of days is recorded."
+ }
+}

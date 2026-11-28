@@ -1,0 +1,287 @@
+{
+ "order_id": "ftc-1823171-r360-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "R360, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/10%20Stip%20Order%20for%20Perm%20Inj%20Civ%20Pen%20J.pdf",
+ "source_sha256": "9f230f21d72f98df8bc4866143f8a84c244b9c49b681d27fb68fb075f884618c",
+ "source_doc_id": "829440f373-stipulated-order-for-permanent-injunction-and-ci",
+ "text_path": "data/text/ftc/1823171-r360-ftc-v/829440f373-stipulated-order-for-permanent-injunction-and-ci.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "22-cv-60924-ALTONAGA/Strauss"
+ ],
+ "catalog_timeline_date": "2022-05-23",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2022-05-23",
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "R360 LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "STEVEN DOUMAR",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Barred from misrepresenting, in promoting substance use disorder treatment products or services, personalized assessments, referrals, endorsements, expert evaluation, evaluation criteria, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; the order has no sunset clause."
+  },
+  {
+   "clause": "II.A-B",
+   "summary": "Civil penalty judgment of $3,800,000 entered jointly and severally against both defendants; the judgment is suspended, so nothing is payable now unless the suspension is lifted.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of $3,800,000 is entered in favor of the Commission against Individual Defendant and Corporate Defendant, jointly and severally, as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 3800000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspension lifts on court finding of material misstatement in financial representations (II.D-E); then due immediately with interest from entry."
+  },
+  {
+   "clause": "IV",
+   "summary": "Fully cooperate with the Commission, provide truthful and complete information and testimony, and appear for interviews, discovery and proceedings on 5 days' written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "must fully cooperate with representatives of the Commission in this case and in any investigation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Appearance on 5 days' written notice or other reasonable notice."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years deliver a copy of the order to principals, officers, managers, relevant employees and successor entities: within 7 days for current personnel, before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery duty runs 10 years after entry."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each person given a copy of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days measured from delivery to each person."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit a sworn compliance report 90 days after entry covering contacts, businesses, activities and how each defendant complies with each section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Ninety days after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact, corporate structure, or (for the individual) name, address or business role.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Create certain business records for 10 years after entry and retain each record for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "must create certain records for 10 years after entry of the Order and retain each such records for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record retained 5 years."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at page break; sentence continues on next page."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order entered by court ('DONE AND ORDERED ... this 23rd day of May, 2022'). Permanent injunction, no sunset. Civil penalty judgment fully suspended on financial representations."
+ }
+}

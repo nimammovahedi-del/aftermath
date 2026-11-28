@@ -1,0 +1,8 @@
+# Static assets only: no Worker script, no bindings. Every request is served from ./dist.
+# Build first: python3 -m pipeline.build --out dist
+name = "aftermath"
+account_id = "c2a73f0ff66b8810fa956c40120c2403"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./dist"

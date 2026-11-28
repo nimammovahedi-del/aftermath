@@ -1,0 +1,823 @@
+{
+ "order_id": "ftc-201-0144-illumina-inc-grail-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Illumina, Inc., and GRAIL, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/d09401commissionfinalorder.pdf",
+ "source_sha256": "45ec8c4be45c7bac2f391fe6a30d0aa925e184eb0d0590a8e1af729b46d2696c",
+ "source_doc_id": "db95aa2845-final-order-of-the-commission",
+ "text_path": "data/text/ftc/201-0144-illumina-inc-grail-inc-matter/db95aa2845-final-order-of-the-commission.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9401"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2023-04-03",
+ "anchor_dates": {
+  "issuance": "2023-03-31",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Illumina, Inc., a corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "GRAIL, Inc., a corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "No later than 180 days from issuance, divest the GRAIL Hold Separate Business absolutely and in good faith, at no minimum price, under a Commission-approved divestiture plan; Illumina may retain up to a 12 percent investment.",
+   "category": "divestiture",
+   "who": "Illumina",
+   "quote": "No later than 180 days from the date this Order is issued, Illumina shall Divest, absolutely and in good faith, and at no minimum price, the Hold Separate Business",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The Commission may approve a longer period within the divestiture plan."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Offer prospective Acquirers customary due diligence information and access, and require each to sign a confidentiality agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Offer to furnish to prospective Acquirers all information and documents relating to the Hold Separate Business customarily provided in a due diligence process",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Obtain, at their expense and no later than the Divestiture Date, all third-party Consents and Governmental Authorizations needed to transfer the Hold Separate Business to the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at their sole expense, all Consents from third parties and all Governmental Authorizations",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "At the Acquirer's option, provide Transition Assistance at the agreed price or Direct Cost until the Acquirer can operate the business as before, or for 2 years from transfer, whichever is later.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "At the option of the Acquirer, Illumina shall provide the Acquirer with Transition Assistance sufficient to efficiently transfer the Hold Separate Business to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "transfer of the Hold Separate Business to an Acquirer (or until the Acquirer can operate it as before, if later)"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration is the later of Acquirer readiness or 2 years from transfer."
+  },
+  {
+   "clause": "II.F(1)",
+   "summary": "No later than 5 days after executing a Divestiture Agreement, identify each GRAIL Employee, allow the Acquirer to interview them and to inspect personnel files.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 5 days after execution of a Divestiture Agreement, Respondents shall (a) identify each GRAIL Employee",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "execution of a Divestiture Agreement"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F(2)",
+   "summary": "Illumina must not incentivize GRAIL Employees to decline Acquirer employment, must remove contractual impediments such as non-competes, and must not interfere with recruitment.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall (a) not offer any incentive to any GRAIL Employee to decline employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.F(3)",
+   "summary": "Vest all current and accrued pension benefits within 30 days of transition for each GRAIL Employee who accepts an Acquirer offer, and provide reasonable financial incentives to accept.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall (a) vest all current and accrued pension benefits within 30 days of transition of employment to the Acquirer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "transition of employment to the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "Transfer all Business Information related to the Hold Separate Business to the Acquirer at Respondents' expense, as soon as practicable, with access for the Acquirer and Monitor pending delivery.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall transfer to the Acquirer, at Respondents’ expense, all Business Information related to the Hold Separate Business",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No fixed deadline stated; the clause requires delivery as soon as practicable."
+  },
+  {
+   "clause": "II.H",
+   "summary": "Until 2 years after the Divestiture Date, keep Paragraphs III.F-III.I in effect and implement measures, in consultation with the Monitor, to ensure compliance.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until 2 years after the Divestiture Date, the provisions of Paragraphs III.F – III.I of this Order shall remain in effect.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.I",
+   "summary": "Until 5 years after the Divestiture Date, keep Paragraph III.K in effect and implement measures, in consultation with the Monitor, to ensure compliance.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until 5 years after the Divestiture Date, the provisions of Paragraph III.K of this Order shall remain in effect.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "Within 5 days of the Order becoming final and effective, Illumina requires confidentiality agreements from employees with access to GRAIL information, notifies staff of restrictions, keeps receipts for 2 years and certifies compliance.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall, no later than 5 days after the date this Order becomes final and effective:",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "During the Hold Separate Period, do not consolidate, integrate or commingle the Hold Separate Business with Illumina's other businesses.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall not consolidate, integrate, coordinate, commingle, or otherwise combine the businesses, operations, services, locations, employees, Business Information, or products of the Hold Separate Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Hold the Hold Separate Business separate, apart and independent from Illumina, vest it with the necessary powers, and do not direct or control its operations except as the Order permits.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall hold the Hold Separate Business separate, apart, and independent from Illumina",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Do not sell, transfer or encumber the Hold Separate Business.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall not sell, transfer, or otherwise encumber the Hold Separate Business.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Take all actions needed to maintain the economic viability, competitiveness, independence and marketability of the Hold Separate Business, including funding, separate accounting, support services, workforce and relationships.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall take all actions necessary to maintain and preserve the full economic viability, competitiveness, independence, and marketability of the Hold Separate Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "Ensure GRAIL Employees receive reasonable financial incentives to stay in their positions, including continued benefits, raises, bonuses and pension vesting.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall ensure that GRAIL Employees are provided with reasonable financial incentives to continue in their positions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "GRAIL must not employ as a GRAIL Executive anyone who served as an Illumina Restricted Executive in the preceding 5 years, with 60 days from issuance to comply.",
+   "category": "prohibition",
+   "who": "GRAIL",
+   "quote": "GRAIL shall not employ any person as a GRAIL Executive who has served as an Illumina Restricted Executive during the preceding 5 years.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order keeps Paragraphs III.F-III.I in effect until 2 years after the Divestiture Date (II.H)."
+  },
+  {
+   "clause": "III.G",
+   "summary": "Illumina must not hire any GRAIL Executive or anyone who served as one in the preceding 5 years.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall not hire any GRAIL Executive, or any person who served as a GRAIL Executive during the preceding 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.H",
+   "summary": "Illumina must not transfer or solicit GRAIL Employees to leave the Hold Separate Business, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall not, directly or indirectly, transfer any GRAIL employee or solicit or otherwise attempt to induce any GRAIL Employee to terminate his or her employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.I",
+   "summary": "Ensure former GRAIL Employees working for Illumina do not work on MCED tests for 3 years, do not use GRAIL Confidential Information, and may be recruited back by the Hold Separate Business.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall ensure that any former GRAIL Employee who works for Illumina (but not GRAIL) after entry of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.J",
+   "summary": "Within 30 days of issuance, account for all GRAIL Confidential Information accessed or shared with Illumina and, with the Monitor, implement a plan to return and destroy it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 30 days of the date of this Order is issued, Respondents shall make an accounting of all Confidential Information of the Hold Separate Business that has been accessed or shared with Illumina",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.K",
+   "summary": "Ensure Confidential Information is not shared or accessible between Illumina and GRAIL and is separately maintained, with stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure, and shall implement, in consultation with the Monitor, all necessary measures to ensure, that:",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.L",
+   "summary": "Implement Monitor-approved written procedures for operational independence, funding and information restrictions; give notice and training, name the Monitor, set discipline, and give training materials to the Monitor.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Illumina shall implement written procedures, subject to the approval of the Monitor and consistent with the provisions of this Order, that ensure the operational independence of the Hold Separate Business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 15 days of issuance, nominate qualified Hold Separate Manager candidates to Commission staff, who select the Manager in consultation with the Monitor.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 15 days of the date this Order is issued, Respondents shall nominate one or more qualified candidates to Commission staff for consideration",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Authorize the Hold Separate Manager to make all necessary decisions, cooperate with the Manager and take no action to interfere with the Manager's duties.",
+   "category": "cooperation",
+   "who": "Illumina",
+   "quote": "Illumina shall cooperate with the Hold Separate Manager and take no action to interfere with or impede the ability of the Hold Separate Manager to perform his or her duties",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "No later than 5 days after the Hold Separate Manager is appointed, enter into a manager agreement transferring all rights, powers and authority needed, subject to Monitor and staff approval.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "No later than 5 days after the Hold Separate Manager has been appointed, Illumina shall enter into a manager agreement with the Hold Separate Manager",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "appointment of the Hold Separate Manager"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Cooperate with and assist the Monitor, giving full access to personnel, information and facilities, not interfering, and not requiring disclosure of the Monitor's communications with the Commission.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "Respondents satisfying their obligations in Sections II and III"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The Monitor serves until 60 days after Respondents satisfy Sections II and III, unless the Commission determines otherwise (V.C.9)."
+  },
+  {
+   "clause": "V.D(3)",
+   "summary": "Pay the Monitor's fees and expenses under a staff-approved agreement, or the Monitor's customary fees and expenses if no agreement is approved.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by Commission staff",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No dollar amount stated."
+  },
+  {
+   "clause": "VI.C(2)",
+   "summary": "If a Divestiture Trustee is appointed, Illumina must execute, within 10 days after appointment, an agreement transferring the rights and powers needed for the divestiture.",
+   "category": "affirmative_act",
+   "who": "Illumina",
+   "quote": "Within 10 days after appointment of the Divestiture Trustee, Illumina shall execute an agreement that",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of the Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.C(4)",
+   "summary": "If a Divestiture Trustee is appointed, give the Trustee full access to personnel, books, records and facilities, cooperate, and do not interfere.",
+   "category": "cooperation",
+   "who": "Illumina",
+   "quote": "Illumina shall provide the Divestiture Trustee with full and complete access to the personnel, books, records, and facilities related to the assets to be divested",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Illumina must not, without prior Commission approval, acquire an interest in a business engaged in MCED tests in the previous 12 months, or additional interest in the GRAIL Business after the Divestiture Date.",
+   "category": "prohibition",
+   "who": "Illumina",
+   "quote": "Illumina shall not, without the prior approval of the Commission, acquire, directly or indirectly, through subsidiaries, partnerships, or otherwise:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(1)",
+   "summary": "Each Respondent submits interim compliance reports 30 days after issuance and every 60 days thereafter until Illumina divests the Hold Separate Business.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim compliance reports 30 days after this Order is issued, and every 60 days thereafter until Illumina divests the Hold Separate Business to an Acquirer;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "until_event": true
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(2)",
+   "summary": "Each Respondent submits annual compliance reports one year after issuance and annually for the next nine years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next nine years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(3)",
+   "summary": "Submit additional compliance reports as the Commission or its staff may request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation of Illumina, Inc., or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change in Respondents"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the event."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Submit to the Commission the complaint and remedy-related filings from any other competition agency's action challenging the acquisition, no later than 30 days after issuance or 5 days after receipt or submission, whichever is later.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "no later than 30 days after this Order is issued, or 5 days after the date such information is received or submitted, whichever is later.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Secretary of the Commission and Compliance Division",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Whichever is later of 30 days after issuance or 5 days after the information is received or submitted."
+  },
+  {
+   "clause": "X.B(1)",
+   "summary": "If another competition agency's remedy conflicts with the Order, notify Commission staff in writing within 10 days of identifying the potential conflict.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify Commission staff, in writing, within 10 days of the date Respondents identify the potential conflict",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "identification of a potential conflict with another competition agency's remedial provision"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B(2)",
+   "summary": "Waive confidentiality agreements that limit communication and information sharing between Commission staff and the other competition agency identified in a conflict notification.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall waive all confidentiality agreements and provisions that limit the ability of Commission staff and the other competition agency",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final Order of the Commission in a litigated Part 3 matter (Docket 9401). Effective anchor used only where the text says 'becomes final and effective'. Monitor, Hold Separate Manager and Divestiture Trustee own duties not recorded. Definitions, purpose and II.B not recorded as duties."
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "order_id": "ftc-152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Electronic Payment Solutions of America, Inc., et al.",
+ "catalog_timeline_date": "2018-03-12",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/eps_proposed_consent_judgment.pdf",
+ "source_sha256": "0239d384cf7876d137ac0025cd9832dd2eae102920edaae60e6efb6cc6c8f7ea",
+ "source_doc_id": "f5e3939c74-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/152-3213-152-3214-x170045-electronic-payment-solutions-america-inc-et-al/f5e3939c74-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "CV-17-02535-PHX-DJH"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2018-03-09"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "KMA Merchant Services LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Michael Abdelmesseh",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "KMA Merchant Services LLC and Abdelmesseh are permanently barred from payment processing and from acting as an ISO or sales agent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "IT IS ORDERED that Defendants are permanently restrained and enjoined from Payment Processing or acting as an ISO or Sales Agent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those in active concert with them are permanently barred from credit card laundering.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from Credit Card Laundering.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "III.A-B",
+   "summary": "Judgment of $1,384,500.00 entered against Defendants jointly and severally; the whole judgment is suspended on the conditions in III.C-E.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of $1,384,500.00 (One Million Three Hundred Eighty Four Thousand Five Hundred Dollars) is entered in favor of the Commission",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 1384500.0,
+   "suspended": true,
+   "confidence": 0.92,
+   "notes": "III.B: 'The judgment is suspended subject to the Subsections below.'"
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendants may not disclose, use or benefit from customer information obtained in connection with merchant accounts referred under sales agent numbers 2087, 2088 and 4720.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendants must destroy that customer information within 30 days after written direction from the Commission; counsel may keep it for legal proceedings only.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to destroy such customer information described in paragraph V.A in all forms in their possession, custody, or control within thirty (30) days after receipt of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants must cooperate fully with the Commission, give truthful information and testimony, and appear on 10 days' notice; Fifth Amendment privilege is preserved for the individual.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the First",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the [...] Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, the Individual Defendant and Corporate Defendant must deliver the order to principals, officers and relevant personnel, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "must occur within 7 days of entry of this Order for current personnel. For all others,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Page carries line-number noise; the 5-year period is stated in 'For 5 years after entry of this Order'."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must obtain a signed, dated acknowledgment from each person given the order within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry each Defendant must submit a sworn compliance report covering contacts, businesses and compliance with each Section.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a [...] compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years after entry, each Defendant must file a sworn compliance notice within 14 days of changes in contact points, structure, name, residence or role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, structure, name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 20 years after entry, the Corporate Defendant and Individual Defendant must create specified business records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendant and Individual Defendant",
+   "quote": "Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request, each Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants must permit the Commission to interview any affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other Person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order; judge's signature and date blank ('SO ORDERED, this __ day'). Binds only Defendants KMA Merchant Services LLC and Michael Abdelmesseh; other defendants in FTC v. Electronic Payment Solutions of America, Inc., et al. are not covered. Permanent injunction, no sunset; term null. Entire $1,384,500.00 judgment is suspended. Filed date from clerk header (Document 86-1, Filed 03/09/18). Pleading line numbers interleave with text on several pages; quotes use single lines or [...] to skip numbers. Recordkeeping/notice durations measured from 'entry of this Order'."
+ }
+}

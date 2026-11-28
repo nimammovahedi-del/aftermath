@@ -1,0 +1,437 @@
+{
+ "order_id": "ftc-072-3137-innovative-marketing-inc-et-al--marc-dsouza-and-maurice-dsouza",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Innovative Marketing, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2011/01/110127innovativemktgorder.pdf",
+ "source_sha256": "a4f9825e516b605d80f1aa7814eea0506a3e5581d5e2b4a4e3c377d5d2d6f972",
+ "source_doc_id": "72fb6e1674-stipulated-final-order-for-permanent-injunction",
+ "text_path": "data/text/ftc/072-3137-innovative-marketing-inc-et-al/72fb6e1674-stipulated-final-order-for-permanent-injunction.txt",
+ "catalog_timeline_date": "2011-01-27",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Maryland",
+ "docket_numbers": [
+  "Civil No. 08-CV-3233-RDB"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2011-01-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Marc D'Souza",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Maurice D'Souza",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Marc D'Souza and his Representatives are permanently barred from marketing or selling software that interferes with consumers' computer use, such as software that changes homepages or generates pop-ups.",
+   "category": "prohibition",
+   "who": "Marc D'Souza",
+   "quote": "permanently restrained and enjoined from, directly or indirectly, engaging or participating in the marketing, distributing, installing, downloading, providing customer support for, offering for sale, or sale of any Software that interferes with a consumer's computer use",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Marc D'Souza and his Representative are permanently barred from material misrepresentations about Computer Security Software, including that a scan was run or problems were detected.",
+   "category": "prohibition",
+   "who": "Marc D'Souza",
+   "quote": "permanently restrained and enjoined from directly or indirectly making material misrepresentations in connection with the marketing, distributing, sale, or provision of customer support for Computer Security Software",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In marketing any goods or services, Marc D'Souza and his Representatives are permanently barred from listed deceptive or unfair practices, such as false domain registrations and misstating cost or refund terms.",
+   "category": "prohibition",
+   "who": "Marc D'Souza",
+   "quote": "in connection with the marketing, distributing, or sale of, or the provision of customer support for, any goods or services, Marc D'Souza and his Representatives, are hereby permanently restrained and enjoined from:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A(1)",
+   "summary": "Defendants pay $7,272,962 to the FTC within ten business days of entry, $5,000,000 of it from the arbitration escrow account and the rest from the law-firm escrow account.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall, within ten business days of entry of this Order, pay $7,272,962 to the FTC.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 7272962,
+   "judgment_usd": 8272962,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $8,272,962 is entered jointly and severally; A(1)-A(3) are the payment schedule."
+  },
+  {
+   "clause": "IV.A(2)",
+   "summary": "Defendants pay the FTC all funds remaining in the arbitration escrow account after Canadian tax liabilities are satisfied, within ten days of that satisfaction.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay to the FTC all funds remaining in the Escrow Account created pursuant to the Decision after payment of all Canadian tax liabilities of the D'Souza Defendants",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "satisfaction of the Canadian Tax Liability"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": 8272962,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Amount not stated; depends on funds remaining."
+  },
+  {
+   "clause": "IV.A(3)",
+   "summary": "Defendants make a one-time payment of the balance of the $8,272,962 judgment on the first day of the seventh month after entry, or within ten days of satisfaction of the Canadian Tax Liability if that comes first.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay to the FTC on the first day of the seventh month after entry of this Order or within ten days of satisfaction of the Canadian Tax Liability, whichever comes first, a one-time payment equal to the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": 8272962,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline is the earlier of the first day of the seventh month after entry or ten days after satisfaction of the Canadian Tax Liability; only the first is encoded as a clock."
+  },
+  {
+   "clause": "IV.A(4)",
+   "summary": "Defendants transfer $1,000,000 from the law-firm escrow into the Court Registry within five days of entry, to be paid to the FTC if the judgment payments are not made in full.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall transfer, within five days of entry of this Order, the sum of one million dollars ($1,000,000) from the OHS Escrow into the Court Registry.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 1000000,
+   "judgment_usd": 8272962,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Security deposit toward the same judgment, not an additional sum."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendants furnish their taxpayer identification numbers to the Commission, unless already done.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants are hereby required, unless they have done so already, to furnish to the Commission their taxpayer identification numbers",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F",
+   "summary": "Defendants may not take a tax deduction or seek a refund or credit for payments under Section IV or for taxes paid for tax years 2003-2009, and must pay the Commission any such refund obtained.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants shall not, whether acting directly or through any corporation, partnership, subsidiary, division, trade name, device, or other entity, submit to any federal, state, or foreign tax authority any return",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within ten days of written notice from the Commission, Marc D'Souza submits sworn reports, produces documents, appears for deposition and allows entry to business locations.",
+   "category": "cooperation",
+   "who": "Marc D'Souza",
+   "quote": "Within ten (10) days of receipt of written notice from a representative of the Commission, Defendant Marc D'Souza shall submit additional written reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written notice from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Marc D'Souza permits Commission representatives to interview any willing employer, consultant, contractor, agent or employee about conduct subject to the order.",
+   "category": "cooperation",
+   "who": "Marc D'Souza",
+   "quote": "Defendant Marc D'Souza shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A.1",
+   "summary": "For five years from entry, Marc D'Souza notifies the Commission of changes in residence, phone, employment, business ownership, and name or aliases, within ten days.",
+   "category": "notice",
+   "who": "Marc D'Souza",
+   "quote": "any change in his ownership in any business entity, within ten (10) days of the date of such change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "date of such change"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Name-change item (c) has no stated day count."
+  },
+  {
+   "clause": "VII.A.2",
+   "summary": "For five years from entry, Marc D'Souza notifies the Commission at least thirty days before changes in any business entity he controls that may affect compliance.",
+   "category": "notice",
+   "who": "Marc D'Souza",
+   "quote": "Defendant Marc D'Souza shall notify the Commission of any changes in any business entity that he directly or indirectly controls, or has an ownership interest in, that may affect compliance obligations arising under this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "such change (notice due at least 30 days before)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due before the change, not after; encoded as event with the 30-day lead in the event text."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "A sworn compliance report is due 180 days after entry and annually for five years, covering residence, employment and acknowledgments.",
+   "category": "reporting",
+   "who": "Marc D'Souza",
+   "quote": "One hundred eighty (180) days after the date of entry of this Order and annually thereafter for a period of five years, Defendant Marc D'Souza shall provide a written report to the FTC",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Marc D'Souza notifies the Commission of any bankruptcy petition within fifteen days of filing.",
+   "category": "notice",
+   "who": "Marc D'Souza",
+   "quote": "Defendant Marc D'Souza shall notify the Commission of the filing of a bankruptcy petition within fifteen (15) days of filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For eight years from entry, Marc D'Souza must create and retain accounting, personnel, customer, complaint, payment, training and compliance records for businesses he controls.",
+   "category": "recordkeeping",
+   "who": "Marc D'Souza",
+   "quote": "for a period of eight (8) years from the date of entry of this Order, Defendant Marc D'Souza, for any business that he directly or indirectly controls, or in which he has a majority ownership interest, is hereby restrained and enjoined from failing to create and retain the following records:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "For five years, Marc D'Souza delivers a copy of the order to principals, officers, managers and relevant staff of businesses he controls; current personnel within five days of service.",
+   "category": "affirmative_act",
+   "who": "Marc D'Souza",
+   "quote": "For current personnel, delivery shall be within five (5) days of service of this Order upon Defendant Marc D'Souza.",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Also covers new personnel (before they assume duties) and successor entities (10 days before change); IX.B covers businesses he does not control."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Marc D'Souza obtains a signed and dated acknowledgment of receipt of the order from everyone who receives a copy, within thirty days of delivery.",
+   "category": "affirmative_act",
+   "who": "Marc D'Souza",
+   "quote": "acknowledging receipt of the Order, within thirty (30) days of delivery, from all persons receiving a copy of the Order pursuant to this Section.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants submit a truthful sworn statement acknowledging receipt of the order within five business days of receiving it as entered.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "the Defendants, within five (5) business days of receipt of this Order as entered by the Court, must submit to the Commission a truthful sworn statement acknowledging receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of this Order as entered by the Court"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated final order binding only defendant Marc D'Souza and relief defendant Maurice D'Souza; other defendants in FTC v. Innovative Marketing are not covered. Most conduct, reporting and recordkeeping duties run to Marc D'Souza alone; the monetary judgment runs to both jointly and severally. Page header shows Document 207 filed 01/10/11; the judge's SO ORDERED date line is garbled in the text so entry and signing are left null. No sunset clause. Text file is OCR with each page repeated twice."
+ }
+}

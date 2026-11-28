@@ -1,0 +1,392 @@
+{
+ "order_id": "ftc-1923189-voip-terminator-inc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "VOIP Terminator, Inc. , U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/5-04-22-VoipTerminatorFinalOrder.pdf",
+ "source_sha256": "ba12376e6f48c28f293367685c273801bc1e3068074d66cb831246efad448178",
+ "source_doc_id": "5c2f057b33-final-order",
+ "text_path": "data/text/ftc/1923189-voip-terminator-inc-us-v/5c2f057b33-final-order.txt",
+ "catalog_timeline_date": "2022-05-04",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Orlando Division",
+ "docket_numbers": [
+  "6:22-cv-798-PGB-GJK"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2022-05-04",
+  "filed": "2022-05-04"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "VOIP TERMINATOR, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BLMARKETING, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "MUHAMMAD USMAN KHAN",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants may not assist or substantially support any person they know or should know is making prerecorded or Do Not Call Registry telemarketing calls or using unauthorized caller ID numbers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from Assisting or providing substantial assistance or support to any Person that Defendants know, or should know, is engaged in",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants may not violate, cause others to violate, or assist others in violating the Telemarketing Sales Rule, 16 C.F.R. Part 310, in connection with telemarketing.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from engaging in, causing others to engage in, or Assisting others engaging in violating the Telemarketing Sales Rule, 16 C.F.R. Part 310",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants may not provide interconnected VoIP services or assign numbers without ongoing automated procedures to block calls showing unassigned or invalid caller ID numbers or lacking STIR/SHAKEN authentication.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from providing interconnected VoIP telephony services or provisioning or assigning telephone [...] numbers without having ongoing automated procedures in place to block calls",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote spans a page break in the source; stitched with [...]."
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants screen each new customer before service, existing customers within 60 days of entry, and all customers annually, collecting specified information and reviewing its accuracy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "such reasonable screening must occur and be completed within 60 days of the entry of this Order. For all customers, such reasonable screening must recur annually.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "60-day deadline applies to existing customers; new customers must be screened before service begins."
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants immediately end or decline any customer relationship if screening shows listed disqualifying facts, or if they learn the customer is engaged in conduct barred by Sections I, II or III.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must immediately terminate, or refrain from entering into, any business relationship with a customer if a review under Section IV reveals that the customer:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Judgment of $3,256,190 is entered jointly and severally as a civil penalty and is suspended; it becomes due if the Court finds material misstatements in the sworn financial statements.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of Three Million Two Hundred Fifty-Six Thousand One Hundred Ninety Dollars ($3,256,190) is entered in favor of Plaintiff against Individual Defendant and Corporate [...] Defendants, jointly and severally, as a civil penalty. The judgment is suspended subject to the Subsections below.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 3256190,
+   "suspended": true,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants cooperate fully with Plaintiff and the Commission, give truthful information and testimony, and appear when reasonably requested on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must appear, and must cause their officers, employees, representatives, or agents to appear, for interviews, discovery, hearings, trials, and any other proceedings that a Plaintiff or Commission representative may reasonably request upon 5 days written notice",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written notice of a request to appear"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII (consent forms)",
+   "summary": "Defendants execute, within five days of a Commission request, forms consenting to disclosure of their telemarketing communications records by electronic communications providers.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants further agree to execute, within five days of a request from the Commission, any forms or other documents evidencing their consent that may be required by such electronic communications service providers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order to the Commission within seven days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgement of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years, the Individual Defendant (for businesses he majority-owns or controls) and each Corporate Defendant deliver the Order to principals, managers and related personnel within seven days for current personnel, otherwise before they start.",
+   "category": "affirmative_act",
+   "who": "Individual Defendant and each Corporate Defendant",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline for current personnel; others before assuming responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant obtains, within 30 days, a signed and dated acknowledgment of receipt from each person who was given the Order.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery of the Order to each recipient (reading of the text)."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments; the Individual Defendant adds personal and business details.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after the entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, each Defendant submits a sworn compliance notice within 14 days of any change in contact point or corporate structure; the Individual Defendant also reports changes in name, residence, or business role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, structure, or Individual Defendant's name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant notifies the Commission of any bankruptcy or similar filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against it within 14 days of its filing",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years, Defendants create and retain for five years accounting, personnel, complaint, compliance, call-detail and advertising records for businesses they majority-own or control.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, Defendants submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendants must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with him who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Court order dated 'DONE AND ORDERED ... May 4, 2022'. Attachment A (16 C.F.R. Part 310 reproduction) not extracted. Injunctions are permanent with no sunset clause. Judgment is wholly suspended, amount_usd 0."
+ }
+}

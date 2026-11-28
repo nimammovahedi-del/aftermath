@@ -1,0 +1,323 @@
+{
+ "order_id": "ftc-apitor",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Apitor",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Apitor-Order.pdf",
+ "source_sha256": "2432ff31241931bb55326e035302cae4bcc06816d265144547a465a9f4165a20",
+ "source_doc_id": "bdb625b9a1-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/apitor/bdb625b9a1-stipulated-order-for-permanent-injunction-civil.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of California",
+ "docket_numbers": [
+  "3:25-cv-07363"
+ ],
+ "catalog_timeline_date": "2025-10-01",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2025-09-29",
+  "signing": "2025-09-29",
+  "filed": "2025-09-29"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Apitor Technology Co., Ltd.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant must not fail to give parents direct notice, post an online notice, obtain verifiable parental consent, delete a child's data on parent request, or limit retention, and must not violate the COPPA Rule, when operating a child-directed service or one with actual knowledge of collecting children's data.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are hereby permanently restrained and enjoined from: A. Failing to make reasonable efforts, taking into account available technology, to ensure that a Parent of a Child receives direct notice",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order is permanent; no sunset."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 60 days of entry, Defendant must delete all personal information associated with any Affected User unless it has given direct notice and obtained verifiable parental consent.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Delete all Personal Information that is associated with any Affected User, unless Defendant has provided direct notice and obtained Verifiable Parental Consent.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Within 60 days of entry, Defendant must give the Commission a sworn written statement describing its notice and consent processes, user counts, retained information, and confirming deletion.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Provide a written statement to the Commission, sworn under penalty of perjury, that: 1. Describes all processes through which Defendant provided direct notice and sought to obtain Verifiable Parental Consent",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Civil penalty judgment of $500,000 is entered against Defendant; it is suspended on the basis of Defendant's sworn financial statements, and becomes due with interest if the Court finds a material misstatement or omission.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Five Hundred Thousand Dollars ($500,000) is entered in favor of Plaintiff against Defendant as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 500000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspension lifted only on court finding of material misstatement or omission in the June 5, 2025 financial statement; then due with interest from entry."
+  },
+  {
+   "clause": "III.TIN",
+   "summary": "Defendant must submit its taxpayer identification number to Plaintiff within 7 days of entry.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Number, or other Taxpayer Identification Number (“TIN”), if any, must be submitted to Plaintiff within 7 days of entry of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clause is an unlettered paragraph after III.D; id is descriptive."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years Defendant must deliver the Order to principals, managers and relevant staff: within 7 days for current personnel, otherwise before they take up their duties.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendant must obtain a signed, dated acknowledgment from each person who received the Order, within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote spans a page break in the source text; the 30 days run from delivery, so event anchor used."
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contact points, businesses, and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years Defendant must submit a sworn notice within 14 days of any change in its contact point or in the structure of entities it owns or controls that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendant must create specified records (revenues, personnel, privacy complaints and refund requests, compliance records) for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Defendant must submit further sworn reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source page 14 is OCR-damaged; quote taken from a clean stretch."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendant must permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source page 14 is OCR-damaged; quote is short clean stretch of the clause."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's signature line shows the day 29 and the month September; the year and signature are OCR-garbled, so entry/signing date 2025-09-29 is read from that line together with the clerk header 'Filed 09/29/25' and flagged as moderately certain. Single defendant. No sunset clause (permanent injunction); term null."
+ }
+}

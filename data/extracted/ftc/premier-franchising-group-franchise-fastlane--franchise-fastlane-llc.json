@@ -1,0 +1,349 @@
+{
+ "order_id": "ftc-premier-franchising-group-franchise-fastlane--franchise-fastlane-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Premier Franchising Group & Franchise Fastlane",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/StipulatedOrder-FFL_0.pdf",
+ "source_sha256": "68a31b6f9f8a252faf245211ec834ec1cd92a21aef4e498f4022e5496dd6f6f0",
+ "source_doc_id": "f188432ce9-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/premier-franchising-group-franchise-fastlane/f188432ce9-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-10-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Tennessee",
+ "docket_numbers": [
+  "3:26-cv-00487"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-10-05"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Franchise Fastlane, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendant and those acting with it are permanently barred from misrepresenting any material fact in marketing or offering franchises, including income, profits, sales volume, break-even time, hours worked and semi-absentee nature.",
+   "category": "prohibition",
+   "who": "Settling Defendant and persons in active concert",
+   "quote": "permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication, any material fact",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendant and those acting with it are permanently barred from violating any provision of the Franchise Rule in connection with offering franchises.",
+   "category": "prohibition",
+   "who": "Settling Defendant and persons in active concert",
+   "quote": "permanently restrained and enjoined from violating, or assisting others in violating, any provision of the Franchise Rule",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Pay the Commission $1,200,000 by electronic fund transfer within 7 days of entry of the order; counsel holds the sum in escrow for that purpose. Judgment of $1,200,000 is entered.",
+   "category": "payment",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant is ordered to pay to the Commission $1,200,000, which, as it stipulates, its undersigned counsel holds in escrow for no purpose other than payment to the Commission. Such payment must be made within 7 days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1200000,
+   "judgment_usd": 1200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "On written request from the Commission, provide customer information needed to administer consumer redress, in the form the Commission prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendant must provide it, in the form prescribed by the Commission, within 14 days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative for redress information"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Settling Defendant and those acting with it are barred from disclosing, using or benefitting from customer information obtained before entry in connection with Premier Martial Arts franchises, except as required by a government agency or law.",
+   "category": "prohibition",
+   "who": "Settling Defendant and persons in active concert",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote stops before a page break; the full clause continues on the next page."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Destroy such customer information in all forms within 30 days after written direction from a Commission representative, unless a government agency or law requires or requests it be kept or disclosed.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant and persons in active concert",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative to destroy customer information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after entry, deliver a copy of the order to principals, officers, directors, LLC managers and members, managerial employees, relevant agents and successor entities; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 5 years after entry of this Order, Settling Defendant, must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery to current personnel is due within 7 days of entry; others before they assume their responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person or entity that was given a copy.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "this Order, Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 30 days run from delivery; quote taken from the second page of the clause."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, submit a sworn compliance report with points of contact, business details, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, submit a sworn compliance notice within 14 days of any change in designated point of contact or in corporate structure that may affect compliance (creation, merger, sale or dissolution).",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 5 years after entry of this Order, Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Settling Defendant.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create for 5 years after entry, and retain for 5 years, accounting, personnel, consumer complaint and refund records, compliance records and a copy of each financial-performance marketing item.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 5 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Commission, submit sworn compliance reports or information, appear for depositions and produce documents; the Commission may use specified discovery without leave of court.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed; the person may have counsel present.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote begins on the page after the clause opening."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order filed 10/05/26 as Document 3-1; the judge's SO ORDERED line is blank, so unsigned. Binds only Settling Defendant Franchise Fastlane, LLC; co-defendant Premier Franchising Group, LLC is named in the caption and definitions but is not a party to this order. No sunset clause (injunction is permanent; recordkeeping, acknowledgment and reporting duties run 5 years from entry). Attachment A (16 CFR Part 436 copy) read as reference text only and not extracted. Findings, definitions, waivers, escrow/bankruptcy-effect provisions and retention of jurisdiction skipped."
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "answer_key_count": 20,
+ "extracted_count": 15,
+ "matched": 19,
+ "missed": [
+  {
+   "clause": "IX.A",
+   "what": "Corporate Respondents and Torre relinquish dominion and all right, title and interest in transferred assets and may not seek their return",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "X",
+   "field": "deadline",
+   "problem": "Four distinct duties with different clocks (identify customers within eligibility period of 1 year; email notice within 45 days, 30 days for later-identified customers; sworn report within 90 days; information within 10 days of request) are merged in one row with a single 45-day deadline. Violates rule 1 (different deadlines). A reader of the structured field misses the 90-day report and 30-day rolling notice.",
+   "should_be": "split into X.A/B/C (notice, 45 days / 30 days) and X.D (report, 90 days; requests 10 days)",
+   "severity": "major"
+  },
+  {
+   "clause": "XII.B-C",
+   "field": "duration",
+   "problem": "10-year duration applies to the XII.B change notices only; XII.C bankruptcy notice has no stated 10-year limit. Merged row applies 10 years to both.",
+   "should_be": "split; XII.C duration null",
+   "severity": "minor"
+  },
+  {
+   "clause": "XI.B-C",
+   "field": "deadline",
+   "problem": "Merges delivery (10 days) and signed acknowledgments (30 days).",
+   "should_be": "split XI.B and XI.C",
+   "severity": "minor"
+  },
+  {
+   "clause": "I, II, IV, V, VI",
+   "field": "duration",
+   "problem": "Prohibitions carry no duration while the order term is 20 years; inconsistent with how other orders in the batch record it.",
+   "should_be": "duration issuance 20 years (or consistently null)",
+   "severity": "minor"
+  },
+  {
+   "clause": "III",
+   "field": "summary",
+   "problem": "Combines the test-record preservation duty with the separate duty to maintain written safeguards for participant personal information; category only recordkeeping.",
+   "should_be": "defensible merge; minor",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "ISSUED line is blank in the text so issuance null is correct; is_proposed_or_unsigned=false is defensible given the Secretary signature block and docket number. Respondents include both individuals, correct. 'Utah corporation' for LLCs taken from findings, fine. Monetary relief $20,000 within 8 days of effective date is right. IX.B-G (collateral estoppel, deposit, interest on default, TIN use) are not duties and are rightly skipped; IX.E default-interest is a consequence. XIV.C and XIV.D are Commission/third-party rights, skipped.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "202-3114-bionatrol-health-llc-matter"
+}

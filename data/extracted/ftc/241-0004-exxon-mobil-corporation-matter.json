@@ -1,0 +1,389 @@
+{
+ "order_id": "ftc-241-0004-exxon-mobil-corporation-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Exxon Mobil Corporation, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2410004-c4815-exxonpioneerfinalorderpublic.pdf",
+ "source_sha256": "fa24fe0b6eb9241c69b334b791758706c9f3691389c87d48061a603c082b01d6",
+ "source_doc_id": "c865cbca4a-decision-and-order-redacted-public-version",
+ "text_path": "data/text/ftc/241-0004-exxon-mobil-corporation-matter/c865cbca4a-decision-and-order-redacted-public-version.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4815"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-01-17",
+ "anchor_dates": {
+  "issuance": "2025-01-16",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Exxon Mobil Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NJ",
+   "address": "22777 Springwoods Village Parkway, Spring, Texas 77389-1425",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Exxon must not nominate, designate or appoint Scott Sheffield to the Exxon Board or as an adviser to the Board or management.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not, directly or indirectly, nominate, designate, or appoint Scott",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No separate length is stated for this paragraph; the Order's term is used."
+  },
+  {
+   "clause": "II.B",
+   "summary": "For 5 years, Exxon must not nominate, designate or appoint a Pioneer Representative to the Exxon Board.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "For a period of 5 years, Respondent shall not, directly or indirectly, nominate, designate, or appoint a Pioneer Representative to the Exxon Board.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 5 years are not tied to a stated anchor; issuance is assumed from context."
+  },
+  {
+   "clause": "II.C",
+   "summary": "No person may serve as an Officer or Director of Exxon and of another corporation if the interlock would violate Section 8 of the Clayton Act.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "No person shall at the same time, serve as an Officer or Director of Exxon Mobil Corporation, and as an Officer or Director of another corporation",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 10 days of issuance, distribute a copy of the Order to each of Exxon's Officers and Directors.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within 10 days from the date this Order is issued, Respondent shall distribute a copy of this Order to each of Exxon",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 30 days of issuance and annually after, obtain from each Exxon Officer and Director information showing compliance with Section II, such as a sworn declaration of employment and positions.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within 30 days of the date this Order is issued and annually thereafter, Respondent shall obtain from each of Exxon",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within 10 days of a person joining the Exxon Board, distribute a copy of the Order to each newly elected or appointed Officer or Director.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within 10 days of joining the Exxon Board, Respondent shall distribute a copy of",
+   "deadline": {
+    "anchor": "event",
+    "event": "joining the Exxon Board",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Notify Commission staff by email of the Merger Date.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify Commission staff via email at bccompliance@ftc.gov of the Merger Date.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No deadline stated."
+  },
+  {
+   "clause": "IV.B(1)(a)",
+   "summary": "File an initial verified compliance report 60 days after issuance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall submit an initial compliance report 60 days after this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(1)(b)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "annual compliance reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(1)(c)",
+   "summary": "File additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "additional compliance reports as the Commission or its staff may request",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(2)",
+   "summary": "Each report must contain enough documentation to show compliance, including measures taken and the documents collected under III.B.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Each compliance report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondent is in",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(3)",
+   "summary": "For 5 years after each compliance report, retain related communications and non-privileged internal documents, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a compliance report, Respondent shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "filing a compliance report",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change in Exxon that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "A. At least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due 30 days before the change; no calendar anchor."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Notify the Commission no later than 10 days after Exxon files a petition for bankruptcy.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "No later than 10 days after Respondent files a petition for bankruptcy.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Respondent files a petition for bankruptcy",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Public redacted version; Nonpublic Appendix A is redacted. Commissioners Holyoak and Ferguson dissented. After the Merger, Respondent includes Pioneer."
+ }
+}

@@ -1,0 +1,872 @@
+{
+ "order_id": "ftc-1923124-legacy-cremation-services",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Legacy Cremation Services",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Stipulated-Order-FLS-022cv60779-63-0.pdf",
+ "source_sha256": "acbed0057e5e5701c9e07003f7e7ebfaaa9e2653b7d44915eda7bf9724e75181",
+ "source_doc_id": "71e4e82c46-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/1923124-legacy-cremation-services/71e4e82c46-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2023-04-07",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "Case No. 22-60779-CIV-SMITH"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-04-06",
+  "signing": null,
+  "filed": "2023-04-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Legacy Funeral Services, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Funeral & Cremation Group of North America, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Anthony Joseph Damiano",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from misrepresenting, or assisting others in misrepresenting, the identity, nature, location or scope of their business, who provides each good or service, costs, total cost, or any other material fact.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others\nin misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states the bar is permanent; no separate term."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Defendants must clearly disclose on the landing page of each Website their actual physical business location, that some goods and services are provided by an unaffiliated funeral provider where true, and a link to a General Price List.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to disclose, Clearly and Conspicuously, on the Landing Page of any of the\nWebsites:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "In the first telephone or electronic communication with a consumer, and before any discussion of cost, Defendants must clearly disclose their physical location and any use of an unaffiliated funeral provider.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to disclose, Clearly and Conspicuously, during Defendants’ first\ncommunication by telephone or electronic means with a consumer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "During or immediately after the first telephone or electronic communication, and before discussing cost, Defendants must give the consumer a General Price List, which may be given by directing the consumer to the Websites or sending an electronic copy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to give a General Price List to any consumer communicating with\nDefendants by telephone or electronic means about any Funeral Good or Service",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "On a consumer's request for pricing, Defendants must clearly disclose by telephone or electronic means the total cost of funeral goods or services, including additional fees and required purchases, with good-faith estimates of cash advance items if the exact price is unknown.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to disclose, Clearly and Conspicuously, by telephone or electronic means,\nupon request by the consumer for pricing information for Funeral Goods or Services, the total cost\nof such Funeral Goods or Services",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Immediately on selecting a funeral provider for a consumer, Defendants must clearly disclose the provider's name, geographic location and contact information by telephone and electronic means.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "the name, geographic location, and contact information for any Funeral Provider selected by a\nDefendant to provide Funeral Goods or Services to a consumer, immediately upon selection of such\nFuneral Provider.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "selection of a Funeral Provider"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "For any sale, before obtaining payment information, Defendants must give the consumer a Statement of Funeral Goods and Services listing the goods and services selected, the price of each and the total cost.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "For any sale, before obtaining payment information from the consumer, failing to\nprovide the consumer with a Statement of Funeral Goods and Services",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants are permanently barred from failing to return, threatening not to return, or withholding the location of cremated remains or a body, and from assisting or instructing others to delay or withhold them.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from\nengaging in the following practices, whether acting directly or indirectly:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants are permanently barred from failing to give consumers who inquire accurate price and offering information, failing to disclose on a Statement that cash advance prices may differ from their cost where true, and violating the Funeral Rule.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to provide any consumer who inquires by telephone or electronic means\nabout offerings or prices, with accurate information from Defendants’ price lists",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-01",
+   "summary": "Installment 1 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before January 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay the first payment installment of Eleven Thousand Four\nHundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33) to Plaintiff on or before January\n15, 2023.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-01-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $275,000 (V.A) entered jointly and severally; paid in 24 equal installments. Prepayment allowed (V.D); on default the remaining balance becomes due (V.F)."
+  },
+  {
+   "clause": "V.C.3-inst-02",
+   "summary": "Installment 2 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before February 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] a. February 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-02-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-03",
+   "summary": "Installment 3 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before March 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] b. March 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-03-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-04",
+   "summary": "Installment 4 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before April 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] c. April 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-04-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-05",
+   "summary": "Installment 5 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before May 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] d. May 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-05-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-06",
+   "summary": "Installment 6 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before June 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] e. June 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-06-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-07",
+   "summary": "Installment 7 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before July 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] f. July 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-07-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-08",
+   "summary": "Installment 8 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before August 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] g. August 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-08-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-09",
+   "summary": "Installment 9 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before September 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] h. September 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-09-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-10",
+   "summary": "Installment 10 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before October 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] i. October 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-10-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-11",
+   "summary": "Installment 11 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before November 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] j. November 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-11-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-12",
+   "summary": "Installment 12 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before December 15, 2023.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] k. December 15, 2023;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2023-12-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-13",
+   "summary": "Installment 13 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before January 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] l. January 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-01-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-14",
+   "summary": "Installment 14 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before February 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] m. February 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-02-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-15",
+   "summary": "Installment 15 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before March 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] n. March 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-03-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-16",
+   "summary": "Installment 16 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before April 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] o. April 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-04-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-17",
+   "summary": "Installment 17 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before May 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] p. May 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-05-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-18",
+   "summary": "Installment 18 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before June 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] q. June 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-06-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-19",
+   "summary": "Installment 19 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before July 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] r. July 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-07-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-20",
+   "summary": "Installment 20 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before August 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] s. August 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-08-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-21",
+   "summary": "Installment 21 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before September 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] t. September 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-09-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-22",
+   "summary": "Installment 22 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before October 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] u. October 15, 2024;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-10-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-23",
+   "summary": "Installment 23 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before November 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] v. November 15, 2024; and",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-11-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.3-inst-24",
+   "summary": "Installment 24 of 24 of $11,458.33 toward the $275,000 civil penalty, payable to the Treasurer of the United States by electronic fund transfer on or before December 15, 2024.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Eleven Thousand\nFour Hundred Fifty-Eight Dollars and Thirty-Three cents ($11,458.33), on or before each of the\nfollowing dates: [...] w. December 15, 2024",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2024-12-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 11458.33,
+   "judgment_usd": 275000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C.4",
+   "summary": "Defendants must place the first installment in escrow as of the date Defendants sign the order, and on that date give Plaintiff a certification by their counsel that the funds are in escrow.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall place the first payment installment of the Civil Penalty in escrow\nas of the date this Stipulated Order For Permanent Injunction And Monetary Judgments is signed\nby Defendants",
+   "deadline": {
+    "anchor": "signing",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Amount is the first installment already recorded under V.C(1); not counted again as a separate sum."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 5 years after entry, Damiano (for businesses he majority-owns or controls) and each Corporate Defendant must deliver a copy of the order to principals, officers, directors, managers, relevant personnel and successor entities: current personnel within 7 days, others before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant Damiano and each Corporate Defendant",
+   "quote": "must deliver a copy of this Order to:  (1) all\nprincipals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Within 30 days of delivery, each Defendant must obtain a signed and dated acknowledgment of receipt of the order from each recipient.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this\nOrder.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities, a description of compliance with each Section and copies of acknowledgments; Damiano must add residences, business activities and roles.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report,\nsworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its designated contact or in the structure of a Corporate Defendant or controlled entity that may affect compliance; Damiano must also report name, residence and role changes.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a change in designated contact, structure, name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "the filing of a bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 20 years after entry, Corporate Defendants and Damiano (for businesses he majority-owns or controls) must create accounting, personnel, complaint and refund, compliance and advertising records, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants and Defendant Damiano",
+   "quote": "Defendants must create the records outlined below for 20 years\nafter entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, each Defendant must submit sworn additional compliance reports or information, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission or Plaintiff, each Defendant must: submit additional compliance reports or other\nrequested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the\nCommission and Plaintiff to interview any employee or other person affiliated with any Defendant\nwho has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Caption is United States v. Funeral & Cremation Group of North America, LLC, et al.; the order binds Damiano and the two Corporate Defendants (Legacy Funeral Services, LLC d/b/a Heritage Cremation Provider, Evergreen Funeral Home and Crematory, and Carolina Central Crematory; and Funeral & Cremation Group of North America, LLC, a Delaware limited liability company per the caption). Damiano is also known as AJ Damiano, AJ Styles or AJ Mahoney. Judge Rodney Smith's 'DONE AND ORDERED ... 6th day of April 2023' is printed. Civil penalty of $275,000 is recorded as 24 installment obligations, each with judgment_usd 275000 and amount_usd 11458.33. The Court retains jurisdiction until December 31, 2024 (Sec. XII); that is a court retention clause and not recorded as a duty term. Injunctive terms are permanent."
+ }
+}

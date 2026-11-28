@@ -1,0 +1,600 @@
+{
+ "order_id": "ftc-shein",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "SHEIN",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/SHEIN-ProposedStipulatedOrder.pdf",
+ "source_sha256": "669bacc70ab0df90005440c0c4f9ee72dae3547375971be595f9b4fd23bc3bdb",
+ "source_doc_id": "8f840899de-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/shein/8f840899de-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "catalog_timeline_date": "2026-11-24",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:26-cv-13701"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-11-24"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SHEIN Distribution Corporation",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "SHEIN US Services LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "SHEIN Technology LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants and those acting with them are permanently barred from soliciting mail, Internet or telephone orders unless they have a reasonable basis to expect to ship by the stated date (or within 30 days, 50 if credit is applied for), and from giving revised shipping dates or delay statements without a reasonable basis.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Soliciting any order for the sale of merchandise to be ordered\nby the buyer through the mail, via the Internet, or by the telephone\nunless, at the Time of Solicitation, Defendants have a reasonable basis",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B(1)",
+   "summary": "When unable to ship by the original Shipment date, Defendants must Clearly and Conspicuously offer the buyer, without prior demand, an option to consent to a delay or cancel for a Prompt Refund, no later than the original Shipment date, with the required disclosures.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Where Defendants are unable to ship merchandise by the\noriginal Shipment date, failing to offer to the buyer, Clearly and\nConspicuously and without prior demand, an option either to consent\nto a delay in shipping or to cancel the buyer’s order and receive a",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B(2)",
+   "summary": "When unable to ship by the first revised shipping date, Defendants must offer the buyer a renewed option to consent to a further delay or cancel for a Prompt Refund.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Where Defendants are unable to ship merchandise on or before\nthe first definite revised shipping date, failing to offer to the buyer,\nClearly and Conspicuously and without prior demand, a renewed\noption either to consent to a further delay or to cancel the order and to\nreceive a Prompt Refund.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B(3)",
+   "summary": "Defendants must give buyers, at Defendants' expense, an adequate mechanism to exercise delay options or cancel before Shipment.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Wherever a buyer has the right to exercise any option under this\nprovision or to cancel an order by so notifying Defendants prior to\nShipment, failing to furnish the buyer with an adequate mechanism at\nthe Defendants’ expense",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Defendants must treat an order as cancelled and make a Prompt Refund when the buyer cancels before Shipment, when consent to a delay is not received in the stated periods, when Defendants decide not to ship, or when no option is offered and the order has not shipped.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Failing to treat an order as cancelled and to make a Prompt Refund to\nthe buyer whenever:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Defendants and those acting with them must provide, and Clearly and Conspicuously disclose, an adequate and not difficult or confusing mechanism for buyers to cancel and get a refund for merchandise not shipped by the disclosed date.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Failing to provide, and to Clearly and Conspicuously disclose, an\nadequate mechanism for the buyer to cancel and obtain a refund for any\nmerchandise not Shipped by such Shipping date or time period Clearly and\nConspicuously disclosed.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting shipping dates or speed, the length or reason for delays, refund, return or cancellation policies, or other material facts about shipping, delivery or availability.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Misrepresenting or assisting others in misrepresenting, expressly or by\nimplication:\n1. The date, time period, or speed by which the merchandise will\nbe Shipped or received;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Defendants and those acting with them must provide a simple way to contact them on customer service matters, at least through both written and verbal channels, with contact information Clearly and Conspicuously posted.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Failing to provide a simple mechanism by which a consumer can\ncontact Defendants regarding customer service matters, including, at a minimum,\nthrough both written (e.g., email or chat) and verbal (e.g., telephone)\ncommunication methods",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants and those acting with them must reasonably respond to customer service tickets, complaints, disputes and requests within a commercially reasonable time.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Failing to reasonably respond to any customer service ticket,\ncomplaint, dispute, or any other request from a consumer within a commercially\nreasonable amount of time",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Defendants must not close a resolved customer service ticket without telling the consumer it was resolved, allowing one week to contest, and documenting and retaining the reason for closure and any response.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Closing any resolved customer service ticket, complaint, dispute, or\nany other request from a consumer to the Defendants, without first communicating\nto the consumer that the issue has been resolved by Defendants, allowing the\nconsumer one week to respond",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Defendants must not require consumers to contact a shipper, bank, payment processor or other third party to resolve shipment or delivery issues, except where necessary or where Defendants are not contractually responsible.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Requiring consumers to contact a shipper, bank, payment processor,\nor any other third party to resolve any complaint, dispute, or any other request\nrelated to the shipment or delivery",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendants and those acting with them must not represent anything about audits of suppliers or manufacturers of products sold through a SHEIN-branded channel unless non-misleading and supported by a reasonable basis they possess and rely on.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Making any representation, expressly or by implication, related to\naudits of suppliers or manufacturers of any product sold through a SHEIN-branded\nchannel, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants and those acting with them must not represent that they can trace cotton inputs to a specific factory, mill, country or region unless non-misleading and supported by a reasonable basis they possess and rely on.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "Making any representation, expressly or by implication, that\nDefendants can trace any cotton input of products to any specific factory, facility,\nmill, manufacturing facility, country, or region",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting product reviews or endorsements, including that reviews reflect all purchasers, are unedited, are shown regardless of rating, or how reviews factor into overall ratings.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from\nmaking any misrepresentation, expressly or by implication, about product reviews\nor endorsements of the product",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants and those acting with them must not represent that sites and apps display all reviews and then fail to display reviews withheld or suppressed based on rating, negative sentiment or relation to a returned product, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from\nrepresenting that websites and apps display all reviews and then failing to display",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants and those acting with them must not take actions that distort what consumers think of a product, including barring reviews of returned items, removing lower-rated reviews because of sentiment, or using different pre-posting protocols by sentiment.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from\ntaking any actions that have the effect of distorting or otherwise misrepresenting\nwhat consumers think of the product",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For each consumer review removed, create and maintain records of the removed review, the date and time of removal and the method of removal, except where law requires or prohibits.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must, for each consumer\nreview removed, except where otherwise required or prohibited by applicable law,\ncreate and maintain records identifying:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No retention period is stated."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Judgment of $100,000,000 is entered jointly and severally. Pay the Commission $100,000,000 by electronic fund transfer within 30 days of entry; counsel holds the sum in escrow for that purpose.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Judgment in the amount of One-Hundred Million Dollars\n($100,000,000) is entered in favor of the Commission against Defendants, jointly and\nseverally, as monetary relief. [...] Such payment must be made within 30\ndays of entry of this Order by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 100000000,
+   "judgment_usd": 100000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "If the Commission requests in writing information related to redress, provide sufficient U.S. customer information, in the prescribed form, within 30 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a\nrepresentative of the Commission requests in writing any information related to\nredress, Defendant must provide it, in the form prescribed by the Commission,\nwithin 30 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "written request from a Commission representative for redress information"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order within 14 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 14 days of entry of this Order, must submit to\nthe Commission an acknowledgment of receipt of this Order sworn under penalty\nof perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 5 years after entry, deliver a copy of the order to principals, officers, directors, LLC managers and members, managerial employees and agents, and successor entities; within 14 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a\ncopy of this Order to: (1) all principals, officers, directors, and LLC managers and\nmembers",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery to current personnel is due within 14 days of entry; others before they assume their responsibilities."
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 60 days from each person or entity given a copy.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 60 days, a signed and dated\nacknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 60 days run from delivery of the copy."
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, business details, description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a\ncompliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 6 years after entry, submit a sworn compliance notice within 30 days of any change in designated point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 6 years after entry of this Order, each Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 30 days of any change\nin the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against a Defendant.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of\nany bankruptcy petition, insolvency proceeding, or similar proceeding by or\nagainst such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Create records for 6 years after entry and retain each for 5 years: accounting, personnel, shipping complaint and refund, compliance, advertising and review-removal policy records, except where law requires or prohibits.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for\n6 years after entry of the Order, and retain each such record for 5 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Creation runs 6 years from entry; each record is retained 5 years."
+  },
+  {
+   "clause": "XV.A",
+   "summary": "For 15 years after entry, within 30 days of a written Commission request each Defendant must submit sworn compliance reports or information, appear for depositions and produce documents; specified discovery is allowed.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 30 days of receipt of a written request from a representative of the\nCommission, each Defendant must: submit additional compliance reports or\nother requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "For 15 years after entry, permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed; the person may have counsel present.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "of the Commission to interview any employee or other person affiliated with any\nDefendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document is captioned '[PROPOSED] Stipulated Order', filed 11/24/26 as Document 6-1; the judge's SO ORDERED line is blank, so unsigned. Binds all three defendants, defined to the extent they sell to U.S. buyers through a SHEIN-branded channel. No sunset clause (injunction permanent; other duties run 5, 6 or 15 years). I.D (rebuttable presumption) is evidentiary and not recorded as a duty. Judgment $100,000,000 recorded once. Findings, definitions, waivers, additional monetary provisions, the Commission's own rights and retention of jurisdiction skipped. Pleading line numbers in the source text were ignored."
+ }
+}

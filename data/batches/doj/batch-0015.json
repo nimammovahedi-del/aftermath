@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0015",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Dairy Farmers of America, Inc. and Dean Foods Company",
+   "civil_action_numbers": [
+    "1:20-cv-02658"
+   ],
+   "court": "Northern District of Illinois",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2020-11857",
+   "order_id": "doj-2020-11857",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2020/06/02/2020-11857/united-states-et-al-v-dairy-farmers-of-america-inc-and-dean-foods-company-proposed-final-judgment",
+   "out_path": "data/extracted/doj/2020-11857.json",
+   "parties_note": null,
+   "related": [
+    "2020-20642"
+   ],
+   "sha256": "0de8ec58598475317d22ec9163e43b439d888b25d630a01503202f02dca0746b",
+   "slug": "dairy-farmers-of-america-2020",
+   "status": "proposed",
+   "text_length": 141963,
+   "text_path": "data/text/doj/2020-11857.txt",
+   "timeline_date": "2020-06-02",
+   "title": "United States, et al. v. Dairy Farmers of America, Inc. and Dean Foods Company; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Novelis Inc., et al., No. 1:10-cv-02033 (CAB)",
+   "civil_action_numbers": [
+    "1:19-cv-02033 (CAB)"
+   ],
+   "court": "Northern District of Ohio",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2020-11073",
+   "order_id": "doj-2020-11073",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2020/05/22/2020-11073/united-states-v-novelis-inc-et-al-no-110-cv-02033-cab-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2020-11073.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "e94b346c1e365f7d1b7bb12a52bccd2618b261d77e5c1518b9f6eda8d25f56df",
+   "slug": "novelis-2020",
+   "status": "proposed",
+   "text_length": 105383,
+   "text_path": "data/text/doj/2020-11073.txt",
+   "timeline_date": "2020-05-22",
+   "title": "United States v. Novelis Inc., et al., No. 1:10-cv-02033 (CAB); Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 247346
+}

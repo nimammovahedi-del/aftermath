@@ -1,0 +1,777 @@
+{
+ "order_id": "ftc-ftc-v-kochava-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "FTC v Kochava, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Kochava-Order.pdf",
+ "source_sha256": "0892e0a27a0f1085dfc4b9221c80925e59fc3dda63d77f97fbb01f4043082ef4",
+ "source_doc_id": "dbceb0a7f2-stipulated-order-for-injunction-and-other-relief",
+ "text_path": "data/text/ftc/ftc-v-kochava-inc/dbceb0a7f2-stipulated-order-for-injunction-and-other-relief.txt",
+ "catalog_timeline_date": "2026-06-26",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Idaho",
+ "docket_numbers": [
+  "2:22-cv-00377-BLW"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-06-25",
+  "signing": "2026-06-25",
+  "filed": "2026-06-25"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order will terminate 10 years from the date it is entered by the Court."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Kochava Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Collective Data Solutions, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants must not misrepresent how they review data suppliers' consent frameworks, how they collect, use, disclose or delete Covered Information, or whether Precise Location Data is Deidentified.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "must not misrepresent, in any manner, expressly or by implication: A. The extent to which Defendants review data suppliers’ compliance and consent frameworks, consumer disclosures, sample notices, and opt-in controls;",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not sell, license, transfer, share or disclose Sensitive Location Data tied to the Sensitive Locations CDS identifies within 90 days of entry, except with a direct consumer relationship, Affirmative Express Consent and a consumer-requested service.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "must not sell, license, transfer, share, or disclose in any products or services Sensitive Location Data associated with the Sensitive Locations that Defendant CDS has identified within 90 days of the entry of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Within 90 days of entry, Defendant CDS establishes, implements and maintains a Sensitive Location Data Program (written plan, responsible senior officer, procedures to identify Sensitive Locations, safeguards); Kochava must comply before sharing Precise Location Data.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "Defendant CDS, within 90 days of the entry of this Order, must establish and implement, and thereafter maintain, a Sensitive Location Data Program to develop a comprehensive list of Sensitive Locations",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Subparts III.A-D bundled here; III.E-H split out because they carry their own cadences."
+  },
+  {
+   "clause": "III.E",
+   "summary": "At least every three months, CDS (and Kochava if applicable) assesses, updates and documents the accuracy and completeness of the Sensitive Locations list.",
+   "category": "assessment",
+   "who": "Defendant CDS",
+   "quote": "Assess, update, and document, at least once every three months, the accuracy and completeness of the list of Sensitive Locations.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "CDS (and Kochava if applicable) implements policies and technical measures to prevent disclosure of Sensitive Location Data and tests their effectiveness at least every three months.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "monitor and test the effectiveness of these policies, procedures, and technical measures at least once every three months.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote taken from the second half of III.F; the first half (implement policies, procedures and technical measures) begins on the preceding page."
+  },
+  {
+   "clause": "III.G",
+   "summary": "For Sensitive Location Data without confirmed consent, CDS begins deleting or rendering it non-sensitive within 2 days of determining consent is lacking and completes it within 30 days, extendable to 90 days in total.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "initiate the process of deleting or rendering non-sensitive Sensitive Location Data associated with locations included in the list developed pursuant to Subparts D and E, within 2 days of determining that consumers have not provided consent, and complete the process within 30 days of initiation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "days",
+    "event": "determination that consumers have not provided consent"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Completion within 30 days of initiation, extendable in 30-day periods up to 90 days total."
+  },
+  {
+   "clause": "III.H",
+   "summary": "CDS (and Kochava if applicable) evaluates the Sensitive Location Data Program at least every twelve months and modifies it based on results.",
+   "category": "assessment",
+   "who": "Defendant CDS",
+   "quote": "must evaluate the Sensitive Location Data Program every twelve months and implement modifications based on the results.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 90 days of entry, Defendants give customers who received Precise Location Data in the past two years a copy of the order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants, within 90 days of the entry of this Order, must provide their customers who received Precise Location Data within the past two years with a copy of this Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Within 30 days of determining a Third-Party Incident has occurred, a Defendant submits a report to the Commission describing it.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "within 30 days of any Defendant’s determination that a Third-Party Incident has occurred, Defendant must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Defendant's determination that a Third-Party Incident has occurred"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 90 days of entry, CDS implements and maintains a Supplier Assessment Program to confirm consumers consented to collection and use of Supplier-Provided Location Data; Kochava must comply before using such data.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "Defendant CDS, within 90 days of the entry of this Order, must implement a program designed to confirm that consumers have provided consent for the collection and use of all Supplier-Provided Location Data",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "CDS (and Kochava if applicable) conducts an initial supplier assessment within 30 days of a new data-sharing agreement or first collection (existing agreements: within 30 days of entry), and annually thereafter.",
+   "category": "assessment",
+   "who": "Defendant CDS",
+   "quote": "Conduct an initial assessment either within 30 days of a third party entering into data sharing agreements with Defendant CDS and, if applicable, Defendant Kochava",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 30-day clock for existing agreements runs from entry; for new agreements it runs from the agreement or first data collection."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "CDS (and Kochava if applicable) stops using, selling or sharing Supplier-Provided Location Data for which consumer consent has not been confirmed by the Supplier Assessment Program.",
+   "category": "prohibition",
+   "who": "Defendant CDS",
+   "quote": "Cease from using, selling, licensing, transferring, or otherwise sharing or disclosing all Supplier-Provided Location Data for which consumers’ consent has not been confirmed",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "CDS provides a clear and conspicuous means for consumers to request the identity of any Recipient of their Precise Location Data, or alternatively a deletion-request process with written confirmation within 90 days of receipt; Kochava must comply if it shares such data.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "must provide a Clear and Conspicuous means for consumers to request the identity of any Recipient.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Proviso: requirement does not apply if CDS offers a method to request deletion from all Recipients and gives written confirmation no later than 90 days after receipt."
+  },
+  {
+   "clause": "VIII",
+   "summary": "CDS provides a simple, easily located means for consumers to withdraw consent to use or disclosure of their device's Precise Location Data; Kochava must comply if it shares such data.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "must provide a simple, easily located means for consumers to withdraw consent to Defendant CDS’s use or disclosure of their device’s Precise Location Data.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendants cease using and disclosing Precise Location Data for a device within 30 days after CDS receives notice the consumer withdrew consent.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "must cease using and disclosing all Precise Location Data associated with a specific device within 30 days after Defendant CDS receives notice that the consumer has withdrawn their consent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Defendant CDS receives notice that the consumer has withdrawn consent"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "CDS maintains a simple, clear and conspicuous means for consumers to request deletion of their device's Precise Location Data and deletes it within 30 days of the request; Kochava must comply if it shares such data.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "delete such Precise Location Data within 30 days of receipt of such request unless a shorter period for deletion is required by law.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of consumer deletion request"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 60 days of entry, CDS documents, follows and publicly posts (link on its home page) a retention schedule for Covered Information stating purposes, business needs and deletion timeframes.",
+   "category": "notice",
+   "who": "Defendant CDS",
+   "quote": "Within 60 days of the entry of this Order, document, adhere to, and make publicly available through a link on the home page of their website(s)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Within 60 days of entry, Defendants give the Commission a written statement describing the published retention schedule.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within 60 days of the entry of this Order, Defendants shall provide a written statement to the Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Before collecting or using a new type of consumer information not covered by the retention schedule, CDS (and Kochava if applicable) updates the schedule with purposes, business needs and a deletion timeframe.",
+   "category": "affirmative_act",
+   "who": "Defendant CDS",
+   "quote": "Prior to collecting or using any new type of information related to consumers that was not being collected as of the entry of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "collecting or using any new type of consumer information"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 90 days of entry, Defendants deidentify or render non-sensitive all Historical Location Data (unless prohibited by law) and give the Commission a written statement confirming it; retention is allowed if consent records exist.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "all Historical Location Data, and provide a written statement to the Commission, pursuant to Provision XV.D, confirming that all such information has been so Deidentified",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)",
+   "summary": "Within 90 days of entry, Defendants tell customers who received Historical Location Data in the prior 2 years that the FTC requires it to be Deidentified or rendered non-sensitive.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 90 days after the entry of this Order, (i) inform Defendants’ customers that received Historical Location Data within 2 years prior to the entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(2)",
+   "summary": "Defendants submit each such customer notice to the Commission, under penalty of perjury, within 10 days of sending it.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants shall promptly submit, within 10 days of sending to its customers, all such notices to the Commission under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "sending of notice to customers"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Within 90 days of entry, Defendants establish, implement and maintain a comprehensive privacy program for Covered Information (written program, designated coordinator, annual risk assessment, safeguards, annual training, annual testing and evaluation).",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "must, within 90 days of the entry of this Order, establish and implement, and thereafter maintain, a comprehensive privacy program (the “Program”) that protects the privacy of such Covered Information.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 12,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Recurring 12-month cycle applies to written-program review, risk assessment, training, testing and evaluation (XIII.B, D, F, G, H)."
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Within 10 days of entry, Defendants submit to the Commission acknowledgments of receipt of the order sworn under penalty of perjury.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants, within 10 days after the entry of this Order, must submit to the Commission acknowledgments of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For 5 years, Defendants deliver a copy of the order to principals, officers, managers, relevant employees and agents and successor entities; within 10 days of entry for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 5 years after the entry of this Order, Defendants must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "10-day deadline applies to current personnel."
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Defendants obtain a signed and dated acknowledgment of receipt within 30 days from each person or entity they delivered the order to.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "One year after entry, Defendants submit a sworn compliance report covering contacts, businesses, activities, how each provision is complied with, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after the entry of this Order, Defendants must submit a",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Defendants submit a sworn compliance notice within 14 days of any change in their point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Defendants notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against either Defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "petition, insolvency proceeding, or similar proceeding by or against either Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote begins mid-sentence after a page break ('Defendants must submit notice of the filing of any bankruptcy')."
+  },
+  {
+   "clause": "XVI",
+   "summary": "Defendants create specified records (accounting, personnel, complaints, law-enforcement requests, public representations, and records proving program compliance) for 5 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 5 years after the entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "Within 14 days of a written Commission request, Defendants submit sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendants must submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "Defendants permit Commission representatives to interview anyone affiliated with them who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview anyone affiliated with Defendants who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "The order terminates 10 years from the date it is entered by the Court.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "this Order will terminate 10 years from the date it is entered by the Court.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order entered by Judge B. Lynn Winmill, dated June 25, 2026. Binds both Kochava Inc. and Collective Data Solutions, LLC (CDS); several provisions bind CDS directly and Kochava only when it sells or shares Precise Location Data. Respondents are named in the definitions as Defendant Kochava and Defendant CDS; the caption lists only Kochava, Inc. No money judgment."
+ }
+}

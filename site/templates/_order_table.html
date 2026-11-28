@@ -1,0 +1,15 @@
+{% set rows = latest if latest is defined else orders %}
+<table>
+<thead><tr><th>Date</th><th>Title</th><th>Forum</th><th>Duties</th><th>Catalog status</th></tr></thead>
+<tbody>
+{% for o in rows %}
+<tr>
+<td>{{ o.list_date or "not known" }}{% if o.list_date and o.list_date_from_case_page %} (FTC case page){% endif %}</td>
+<td><a href="{{ o.path }}">{{ o.title }}</a></td>
+<td>{{ labels.forums[o.forum] }}</td>
+<td>{{ o.obligations | length }}</td>
+<td>{{ o.catalog_status_label }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>

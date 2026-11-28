@@ -1,0 +1,71 @@
+{
+ "answer_key_count": 35,
+ "extracted_count": 32,
+ "matched": 32,
+ "missed": [
+  {
+   "clause": "VI.F.2",
+   "what": "Within 10 days after a substitute Monitor is appointed, Agilent must execute an agreement conferring the Monitor's powers",
+   "severity": "minor"
+  },
+  {
+   "clause": "VI.D.4-5 / VII.D.5-6",
+   "what": "Agilent bears the Monitor's and Divestiture Trustee's costs and must indemnify them",
+   "severity": "minor"
+  },
+  {
+   "clause": "VII.A-B",
+   "what": "Agilent must consent to appointment of a Divestiture Trustee (deemed consent after 10 days without written objection)",
+   "severity": "minor"
+  }
+ ],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "XI",
+   "field": "duration",
+   "problem": "duration given as anchor event, amount 0 days; reads as a 0-day duty",
+   "should_be": "Duty runs until the Effective Date of each Divested Business (no numeric duration); use null with the explanation in notes",
+   "severity": "major"
+  },
+  {
+   "clause": "VIII.A",
+   "field": "duration",
+   "problem": "duration shown as 90 days, but the duty starts no later than the Acquisition Date and runs until 90 days after each Effective Date",
+   "should_be": "Not a 90-day duty; note the start and end events, or use null",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.D, III.D, IV.D",
+   "field": "deadline",
+   "problem": "deadline recorded as event with amount 0 days for 'not later than the Effective Date'",
+   "should_be": "event-anchored deadline with explanation only in notes, or null; 0 days is an artefact",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.F, III.F, IV.F, IX, X",
+   "field": "anchor_dates",
+   "problem": "'date this Order becomes final' anchored as service; the text defines finality nowhere in the order, so this is an inference",
+   "should_be": "Defensible; safer as event with notes",
+   "severity": "minor"
+  },
+  {
+   "clause": "VI.C",
+   "field": "category",
+   "problem": "category assessment for transfer of powers to the Monitor",
+   "should_be": "affirmative_act or cooperation",
+   "severity": "minor"
+  },
+  {
+   "clause": "II.E, III.E, IV.E",
+   "field": "summary",
+   "problem": "'do not sell through them' omits that the ban is on selling the Varian (Micro GC) products or Agilent Triple Quad/ICP-MS products to or through those distributors",
+   "should_be": "Name the products covered",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "Dir has two decision-and-order files; the batch text file is the redacted public version with ISSUED June 25, 2010 and docket C-4292, matching the extraction. Term is a fixed date (2020-06-25), correctly captured. Confidential exhibits redacted. Each per-business paragraph (II, III, IV) split A-F; defensible granularity. Conditional duties (II.F etc, trustee) are flagged only in notes.",
+ "overall": "publishable_after_minor_fixes",
+ "slug": "091-0135-agilent-technologies-inc-matter"
+}

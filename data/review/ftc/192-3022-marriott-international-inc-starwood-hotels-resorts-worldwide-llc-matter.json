@@ -1,0 +1,41 @@
+{
+ "answer_key_count": 19,
+ "extracted_count": 19,
+ "matched": 19,
+ "missed": [],
+ "spurious": [],
+ "errors": [
+  {
+   "clause": "VII",
+   "field": "summary",
+   "problem": "summary joins alternatives A (request method) and B (review after credential Security Event) as if both are required, then restoration of points",
+   "should_be": "Say Respondents must either provide a consumer review-request method or review accounts after a credential-misuse event, and restore reduced points after any review",
+   "severity": "minor"
+  },
+  {
+   "clause": "I, II, VIII.B",
+   "field": "duration",
+   "problem": "20-year duration given for these but not for IX, X, VI, IV, V etc, which also last the order term",
+   "should_be": "consistent treatment (all lasting for the term or none)",
+   "severity": "minor"
+  },
+  {
+   "clause": "III",
+   "field": "deadline",
+   "problem": "event 60 days after each reporting period; initial 10-day submission and biennial 10-day on-request provisions only in notes; recurring 2 years ok",
+   "should_be": "acceptable; note first assessment period is 365 days after issuance",
+   "severity": "minor"
+  },
+  {
+   "clause": "II, IX.A, IX.B",
+   "field": "anchor_dates",
+   "problem": "'effective date' (publication on ftc.gov, XIII) anchored to issuance as the guide directs; actual effective date may be later",
+   "should_be": "consistent with guide; mention in order_level_notes",
+   "severity": "minor"
+  }
+ ],
+ "tone_problems": [],
+ "order_level_notes": "I first read the agreement-containing-consent-order file by mistake via a glob; I then re-read the correct decision-and-order text (5f72df31f2): identical body, with DOCKET NO. C-4807 and ISSUED December 20, 2024, matching the extraction (the Holyoak/Ferguson recusal line differs). is_proposed false is correct. Respondents, states, addresses correct. Term 20 years from issuance or latest federal complaint is captured with caveat. All numeric clocks verified: 180 days, 120 days, 10 days, 365 days, 2 years, 30 days, 14 days, 5 and 20 years, 60 days.",
+ "overall": "publishable_as_is",
+ "slug": "192-3022-marriott-international-inc-starwood-hotels-resorts-worldwide-llc-matter"
+}

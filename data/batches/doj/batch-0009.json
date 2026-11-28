@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0009",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Gray Television, Inc., et al.",
+   "civil_action_numbers": [
+    "1:21-cv-02041"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-16682",
+   "order_id": "doj-2021-16682",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/08/05/2021-16682/united-states-v-gray-television-inc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2021-16682.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "08f57160443e5b06b4009fd52f677c63a4073b1e9d5a03757a9ce4b02b6c9873",
+   "slug": "gray-television-2021",
+   "status": "proposed",
+   "text_length": 137779,
+   "text_path": "data/text/doj/2021-16682.txt",
+   "timeline_date": "2021-08-05",
+   "title": "United States v. Gray Television, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Danfoss A/S, et al. Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:21-cv-1880"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-15728",
+   "order_id": "doj-2021-15728",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/07/23/2021-15728/united-states-v-danfoss-as-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2021-15728.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "874851d377332be42e1a412096701407f17c7029cea8e8c374846bc81850ca0b",
+   "slug": "danfoss-a-s-2021",
+   "status": "proposed",
+   "text_length": 132584,
+   "text_path": "data/text/doj/2021-15728.txt",
+   "timeline_date": "2021-07-23",
+   "title": "United States v. Danfoss A/S, et al. Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 270363
+}

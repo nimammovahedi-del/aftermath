@@ -1,0 +1,93 @@
+{
+ "batch": "batch-0028",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 3,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Anheuser-Busch InBev SA/NV et al.",
+   "civil_action_numbers": [
+    "1:16-cv-01483"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2016-18504",
+   "order_id": "doj-2016-18504",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2016/08/04/2016-18504/united-states-v-anheuser-busch-inbev-sanv-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2016-18504.json",
+   "parties_note": null,
+   "related": [
+    "2017-03029"
+   ],
+   "sha256": "3c1367fc5d0279d7885a7b83fbfb9704d9f9c459130e638822af476f16946132",
+   "slug": "anheuser-busch-inbev-2016",
+   "status": "proposed",
+   "text_length": 169271,
+   "text_path": "data/text/doj/2016-18504.txt",
+   "timeline_date": "2016-08-04",
+   "title": "United States v. Anheuser-Busch InBev SA/NV et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. GTCR Fund X/A AIV LP, et al.",
+   "civil_action_numbers": [
+    "1:16-cv-01091"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2016-14497",
+   "order_id": "doj-2016-14497",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2016/06/20/2016-14497/united-states-v-gtcr-fund-xa-aiv-lp-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2016-14497.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "cad7a9f46a13dc3abe3c8816e215fa1d8cd8110382b1fcf66c1d0f119d4226a7",
+   "slug": "gtcr-fund-x-a-aiv-2016",
+   "status": "proposed",
+   "text_length": 77917,
+   "text_path": "data/text/doj/2016-14497.txt",
+   "timeline_date": "2016-06-20",
+   "title": "United States v. GTCR Fund X/A AIV LP, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Charter Communications, Inc., et al.",
+   "civil_action_numbers": [
+    "16-cv-00759",
+    "1:11cv-00106",
+    "15-149"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2016-11562",
+   "order_id": "doj-2016-11562",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2016/05/17/2016-11562/united-states-v-charter-communications-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2016-11562.json",
+   "parties_note": null,
+   "related": [
+    "2016-20066"
+   ],
+   "sha256": "45724ba4b3b2b6a723bea9383779f487d97780824c2ecc817638dd4fdfe00a86",
+   "slug": "charter-communications-2016",
+   "status": "proposed",
+   "text_length": 100565,
+   "text_path": "data/text/doj/2016-11562.txt",
+   "timeline_date": "2016-05-17",
+   "title": "United States v. Charter Communications, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 347753
+}

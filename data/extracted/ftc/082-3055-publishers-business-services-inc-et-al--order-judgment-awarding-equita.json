@@ -1,0 +1,115 @@
+{
+ "order_id": "ftc-082-3055-publishers-business-services-inc-et-al--order-judgment-awarding-equita",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Publishers Business Services, Inc., et al.",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2011/07/110725pbsorder.pdf",
+ "source_sha256": "40a015e1b3bd7089d35a4dae5dd0a438e521ac20a726a6573687d1e4c1a62550",
+ "source_doc_id": "a50e20f9f9-order-and-judgment-awarding-equitable-damages-to",
+ "text_path": "data/text/ftc/082-3055-publishers-business-services-inc-et-al/a50e20f9f9-order-and-judgment-awarding-equitable-damages-to.txt",
+ "catalog_timeline_date": "2011-07-25",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "2:08-CV-00620-PMP-PAL"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2011-07-25",
+  "signing": null,
+  "filed": "2011-07-25"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Publishers Business Services, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ed Dantuma Enterprises, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Edward Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dries Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Persis Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Brenda Dantuma Schang",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dirk Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jeffrey Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "Order",
+   "summary": "Four defendants (two corporations, Edward Dantuma and Dries Dantuma) pay the FTC $191,219.00 in equitable damages; judgment is entered accordingly.",
+   "category": "payment",
+   "who": "Publishers Business Services, Inc.; Ed Dantuma Enterprises, Inc.; Edward Dantuma; Dries Dantuma",
+   "quote": "shall pay to Plaintiff Federal Trade Commission (FTC) the sum of $191, 219.00 as and for equitable damages.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Federal Trade Commission",
+   "amount_usd": 191219.0,
+   "judgment_usd": 191219.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No payment deadline stated. Text prints the figure as \"$191, 219.00\"."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order and Judgment awarding equitable damages only; binds only Publishers Business Services, Inc., Ed Dantuma Enterprises, Inc., Edward Dantuma and Dries Dantuma. The court found insufficient evidence to hold Persis Dantuma, Brenda Dantuma Schang, Dirk Dantuma and Jeffrey Dantuma individually liable for monetary relief; they are listed as named defendants but have no duty here. The permanent injunction was a separate April 2010 order not in this document. Judge's dated signature July 25, 2011 is printed, so entry date is set. No sunset clause."
+ }
+}

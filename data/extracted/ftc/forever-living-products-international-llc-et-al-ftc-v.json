@@ -1,0 +1,347 @@
+{
+ "order_id": "ftc-forever-living-products-international-llc-et-al-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Forever Living Products International, LLC, et al., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ForeverLiving-StipulatedOrder.pdf",
+ "source_sha256": "d27330fa0ef0d87144f4fb8373f3ded3194107f21647c0194520b9adc5010c5a",
+ "source_doc_id": "5471246747-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/forever-living-products-international-llc-et-al-ftc-v/5471246747-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "catalog_timeline_date": "2026-04-14",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Arizona",
+ "docket_numbers": [
+  "2:26-cv-02526-CDB"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-04-14"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Forever Living Products International, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Forever Living.com, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Gregg Maughan",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Aidan O’Hare",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Not to make earnings or other material claims about a Business Venture unless non-misleading and supported at the time by competent and reliable evidence.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from representing, including by providing others with the means and instrumentalities with which to represent, expressly or by implication, the below claims unless any such claim is non-misleading",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset clause."
+  },
+  {
+   "clause": "II",
+   "summary": "Not to make any representation about Participant Earnings unless written substantiation is in hand and available on request to the FTC and U.S. Participants.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants have in their possession written materials that substantiate the representation at the time the representation is made",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset clause."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 30 days of entry, email the Attachment A notice, with the specified subject line, to U.S. Participants who have engaged with the MLM business since January 1, 2023.",
+   "category": "notice",
+   "who": "Corporate Defendants",
+   "quote": "Within 30 days of entry of this Order, Corporate Defendants must email notice in the form shown in Attachment A to all U.S. Participants who, since January 1, 2023, have made a purchase or sale, recruited a Participant or preferred customer, or otherwise engaged with the MLM business.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 15 days of entry, post a prominent link to the Attachment A notice on the U.S. Participants landing page and keep it posted continuously for 180 days after entry.",
+   "category": "notice",
+   "who": "Corporate Defendants",
+   "quote": "Within 15 days of entry of this Order, Corporate Defendants must post a prominent link to an exact copy of the form shown in Attachment A on the landing page",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Take reasonable steps to educate and monitor Participants and others on compliance, take corrective action against noncompliance, and investigate complaints and notify complainants of resolution.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to take all reasonable steps necessary to monitor and ensure that Defendants’ agents, representatives, employees, independent contractors, affiliates and Participants comply with all relevant requirements of this Order;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Framed in the order as a prohibition on failing to take these steps (IV.A-D). Permanent injunction; no sunset clause."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years, deliver a copy of the order to principals, officers, directors, managers, and relevant employees and agents; current personnel within 7 days of entry, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Individual Defendants and Corporate Defendants",
+   "quote": "For 10 years after entry of this Order, each Individual Defendant for any business that such Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly, and each Corporate Defendant, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day delivery applies to current personnel; later personnel before they assume responsibilities."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person given a copy.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant submits a sworn compliance report one year after entry; Individual Defendants add residence, business, and role details.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "1 year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in point of contact, corporate structure, or (for Individual Defendants) name, residence, or business role.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, corporate structure, or individual's name, residence, or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the Defendant.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-garbled with line numbers after this phrase; quote is the clean opening of the clause (14-day period read from the following garbled line)."
+  },
+  {
+   "clause": "VII",
+   "summary": "Create accounting, personnel, complaint, compliance, and advertising records for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants and Individual Defendants",
+   "quote": "years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote is the clean tail of the clause; the first line is interrupted by line numbers in the source text."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Source reads 'Defendant must permit'."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order as filed (Doc. 3-1); no judge's signature or entry date printed, so is_proposed_or_unsigned is true. Signature dates in the text are scattered and ambiguous, so signing is null. OCR text is partly garbled. Permanent injunction with no sunset clause, so term is null. Section IX carve-out for foreign entities not recorded as an obligation. Section IV (A-D) recorded as one monitoring obligation."
+ }
+}

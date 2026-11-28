@@ -1,0 +1,401 @@
+{
+ "order_id": "ftc-241-0082-guardian-service-industries-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Guardian Service Industries, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2410082c4813guardianfinalorder.pdf",
+ "source_sha256": "7a17d50e5fea5df0513b74273d7b50b1ffc2af6726927334429390c266ea7722",
+ "source_doc_id": "74f87b7488-final-order",
+ "text_path": "data/text/ftc/241-0082-guardian-service-industries-inc-matter/74f87b7488-final-order.txt",
+ "catalog_timeline_date": "2025-01-17",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4813"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-16",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Guardian Service Industries, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NY",
+   "address": "55 Water Street, New York, NY 10041",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Guardian may not enter into, maintain, enforce or threaten to enforce a No-Hire Agreement, or tell anyone that a Guardian Employee is subject to one.",
+   "category": "prohibition",
+   "who": "Guardian",
+   "quote": "Guardian, in connection with its activities in or affecting commerce, as \u201ccommerce\u201d is defined in Section 4 of the Federal Trade Commission Act, 15 U.S.C. \u00a7 44, shall cease and desist from, directly or indirectly, entering or attempting to enter into",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Guardian delivers a letter in the form of Appendix A and a copy of the Order to each current or past-three-year Customer subject to a No-Hire Agreement.",
+   "category": "notice",
+   "who": "Guardian",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Customer that is subject to a No-Hire Agreement or has been subject to a No-Hire Agreement in the last 3 years from the date this Order is issued a letter in the form of Appendix A and a copy of this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Guardian delivers a letter in the form of Appendix B and a copy of the Order to each Guardian Employee subject to a No-Hire Agreement.",
+   "category": "notice",
+   "who": "Guardian",
+   "quote": "No later than 30 days from the date this Order is issued, deliver to each Guardian Employee that is subject, knowingly, or unknowingly, to a No-Hire Agreement between Guardian and a Customer a letter in the form of Appendix B and a copy of this Order.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Guardian posts a conspicuous notice in new-hire documentation and shared employee spaces that employment is not subject to a No-Hire Agreement, starting within 30 days and continuing for the Order's duration.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "No later than 30 days from the date this Order is issued, and continuing for the duration of this Order, post clear and conspicuous notice: (1) in the documentation, electronic or otherwise, provided to each new Guardian Employee upon hire",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Guardian provides the Paragraph III.A and III.B notices in the native language of each Guardian Employee and Customer.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "Provide notice pursuant to Paragraphs III.A and III.B in the native language(s) of each Guardian Employee and Customer.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No separate deadline stated; the 30-day deadline of III.A and III.B is inferred."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 30 days Guardian voids all existing No-Hire Agreements, notifies Commission staff in writing once complete, and does not require fees or penalties under them.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "No later than 30 days after the date on which this Order is issued: (1) take all steps necessary to void and nullify all existing No-Hire Agreements, and notify Commission staff in writing that all existing No-Hire Agreements are voided and nullified, once completed",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Guardian provides a copy of the Order and Complaint to directors, officers and employees responsible for hiring, recruitment or negotiating Customer contracts.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "No later than 30 days after the date on which this Order is issued, provide a copy of this Order and the Complaint to Guardian\u2019s directors, officers, and employees with responsibility for hiring or recruitment of Guardian Employees or negotiating Customer contracts in the United States.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "For 10 years Guardian provides the Order and Complaint to new directors, officers and responsible employees within 30 days of their start.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "For a period of 10 years from the date this Order is issued, provide a copy of this Order and the Complaint to any Person who becomes a director, officer, or employee of Guardian",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "commencement of such Person's employment or term as a director or officer"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Guardian requires each recipient of the Order to sign and return a statement acknowledging it within 30 days of receipt.",
+   "category": "affirmative_act",
+   "who": "Guardian",
+   "quote": "Require each Person to whom a copy of this Order is furnished pursuant to Paragraphs IV.B and IV.C above to sign and submit to Guardian within 30 days of the receipt thereof a statement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Guardian retains records sufficient to show compliance with IV.A-D for 5 years after each action.",
+   "category": "recordkeeping",
+   "who": "Guardian",
+   "quote": "For a period of 5 years after taking each action obligated by Paragraphs IV.A-D of this Order, Guardian shall retain documents and records sufficient to record Guardian\u2019s compliance with said obligations.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs from each action."
+  },
+  {
+   "clause": "V.A(1)",
+   "summary": "Guardian files verified interim compliance reports 30 days after issuance and every 150 days thereafter during the first year.",
+   "category": "reporting",
+   "who": "Guardian",
+   "quote": "Interim Compliance Reports 30 days after the date this Order is issued, and then 150 days thereafter for the first year;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A(2)",
+   "summary": "Guardian files annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Guardian",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date; and",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.A(3)",
+   "summary": "Guardian files additional compliance reports on request of the Commission or its staff.",
+   "category": "reporting",
+   "who": "Guardian",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Guardian retains compliance-report communications and internal memoranda for 5 years after filing each report and gives copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Guardian",
+   "quote": "For a period of 5 years after filing a Compliance Report, Guardian shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration runs from each report filing. Order text has no paragraph V.C."
+  },
+  {
+   "clause": "VI",
+   "summary": "Guardian notifies the Commission at least 30 days before dissolution, acquisition, merger, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Guardian",
+   "quote": "Guardian shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Guardian permits Commission representatives to inspect facilities and records and interview directors, officers or employees on 5 days' notice.",
+   "category": "cooperation",
+   "who": "Guardian",
+   "quote": "upon written request and upon 5 days\u2019 notice to Guardian, that Guardian shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Guardian",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Paragraph V.E (verification and filing of reports) folded into the compliance report obligations; not split. Order text jumps from V.B to V.D."
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "order_id": "ftc-2123087-response-tree-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Response Tree, LLC",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Doc.1-2.pdf",
+ "source_sha256": "15c6b26d7cc472f59cf2ed2d01fc79e43d74351c461e7ae17aa497dc18c25c0d",
+ "source_doc_id": "94bcacaf57-stipulation-as-to-entry-of-order-for-permanent-i",
+ "text_path": "data/text/ftc/2123087-response-tree-llc/94bcacaf57-stipulation-as-to-entry-of-order-for-permanent-i.txt",
+ "catalog_timeline_date": "2024-01-02",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "8:24-cv-00001"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-01-02"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Response Tree LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "CA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Derek Thomas Doherty",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "III",
+   "summary": "Permanently barred from initiating, causing or assisting any outbound call that plays a prerecorded message.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from initiating, causing others to initiate, or assisting others in initiating any Outbound Telephone Call that plays or delivers a prerecorded message.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Permanently barred from initiating, causing or assisting outbound calls to numbers on the National Do Not Call Registry.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from initiating, causing others to initiate, or assisting others in initiating any Outbound Telephone Call to a person when that person\u2019s telephone number is on the National Do Not Call",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Permanently barred from collecting, selling, transferring or disclosing consumers' Covered Information in connection with Lead Generation.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from collecting any consumer\u2019s Covered Information, or selling, transferring, or otherwise disclosing any consumer\u2019s Covered Information to any Person, in connection with Lead Generation.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Civil penalty judgment of $7,000,000 against Defendants jointly and severally, payable to the Treasurer of the United States; judgment is suspended based on the sworn financial statements.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, Seven Million Dollars ($7,000,000).",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": 0,
+   "judgment_usd": 7000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Suspension lifts on motion if financial representations were materially inaccurate; then immediately due plus interest."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 30 days after the effective date, destroy Covered Information obtained before signing, subject to exceptions for government requests and legal retention duties.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Within 30 days after the effective date of this Order, failing to destroy Covered Information in all forms, including the name, address, phone number",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order does not define 'effective date'; anchored as effective."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Barred from selling, transferring or disclosing any Covered Information not deleted under VIII.A.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "For any Covered Information not deleted pursuant to Subsection A of this Section, selling, transferring, or disclosing such information to any Person;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Within 60 days after the effective date, identify everyone who received Covered Information, the types disclosed, and submit the list and methodology to the Commission.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within 60 days after the effective date of this Order, failing to: 1. Identify each Person who has accessed, received, or acquired a consumer\u2019s Covered Information from any Defendant",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order does not define 'effective date'; anchored as effective."
+  },
+  {
+   "clause": "VIII.D(1)-(4)",
+   "summary": "Within 90 days after the effective date, send recipients the Complaint and Order, a written notice of the FTC allegation, and written instructions on use and destruction of the data, and give the Commission a copy of the instructions.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 90 days after the effective date of this Order, failing to: 1. Provide a copy of the Complaint and Order to all Persons identified under Subsection C(1) of this Section",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Order does not define 'effective date'; anchored as effective. Sub-items 1-4 treated as one duty with one 90-day deadline."
+  },
+  {
+   "clause": "VIII.D(5)",
+   "summary": "Within 5 days of receipt, forward each written confirmation of compliance from data recipients to the Commission.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Provide, within 5 days of receipt, each written confirmation under Subsection D(3) of this Section to DEbrief@ftc.gov",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "receipt of each written confirmation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Cooperate fully with Plaintiff and the Commission, including appearing on 5 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of Plaintiff and the Commission in this case and in any investigation related to or associated with the transactions",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 20 years, deliver the Order to principals, managers and others in businesses controlled; current personnel within 7 days, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each person given the Order within 30 days.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to that person"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each recipient."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Submit a sworn compliance report one year after entry covering contact points, businesses and how each Section is complied with.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of changes in contact point, entity structure, name, residence or business role.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change reportable under Section XI.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Notify the Commission within 14 days of any bankruptcy or insolvency filing by or against the Defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Create specified records for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request, submit additional sworn reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Permit Commission and Plaintiff representatives to interview affiliated persons who agree and to communicate directly with each Defendant.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document is the parties' Stipulation (Doc 1-2) restating the full order terms; plaintiff is the United States on FTC referral. Not entered: no judge signature, defendants' signature lines undated. 'Effective date' is not defined in the text. Data-handling duties in VIII bind as written to Defendants. No sunset clause (20 years is a duration of reporting/recordkeeping duties)."
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "order_id": "ftc-ecom-genie--trevor-duffy-young",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ecom Genie",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/83-StipulatedOrder-TrevorDuffyYoung_0.pdf",
+ "source_sha256": "b7dba7ce22cf28b4fd3d3c3b9650ebb3ebc29aacdaf46fe4ca7323cf130d48a7",
+ "source_doc_id": "4b2f5dfe20-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/ecom-genie/4b2f5dfe20-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "24-cv-23976-ALTMAN/Lett"
+ ],
+ "catalog_timeline_date": "2025-03-24",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2025-03-19",
+  "signing": "2025-03-17",
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Trevor Duffy Young",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Young is permanently barred from advertising, marketing or offering any Business Opportunity, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Young is permanently restrained and enjoined from advertising,\nmarketing, promoting, distributing, or offering for sale, or Assisting Others in the advertising,\nmarketing, promoting, distributing, or offering for sale of, any Business Opportunity.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no sunset clause."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Young may not make Earnings Claims unless non-misleading, with a reasonable basis and written substantiation available on request.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Making any Earnings Claims, or Assisting Others in making any Earnings Claims, to a\nprospective purchaser, unless the Earnings Claim is non-misleading and, at the time the Earnings\nClaim is made, Young (1) has a reasonable basis for the claim;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Young may not make false or unsubstantiated testimonials or hide that reviews came from owners, employees or affiliates.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Making, or Assisting Others in making, false or unsubstantiated testimonials about\nDefendants or any companies advertised by Defendants, or failing to disclose that positive reviews of,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Young may not misrepresent refund or cancellation policy terms.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Misrepresenting, or Assisting Others in misrepresenting, terms or conditions of refund\nor cancellation policies in the marketing of a goods or services",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Young may not misrepresent any other material fact about goods or services, such as total costs or performance.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Misrepresenting or Assisting Others in misrepresenting, expressly or by implication,\nany other fact material to consumers concerning any good or service",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Monetary judgment of $6,024,211 entered in favor of the FTC against Young, joint and several with other Defendants to the extent later ordered; the remainder is suspended after the transfers in III.B.",
+   "category": "payment",
+   "who": "Young",
+   "quote": "Judgment in the amount of six million twenty-four thousand two hundred and eleven\ndollars ($6,024,211) is entered in favor of the FTC against Young as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 6024211,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount payable beyond the III.B asset transfers is not stated; the rest is suspended subject to III.D-E, so amount_usd is null."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 7 days after entry, named financial institutions must transfer listed account funds to the FTC.",
+   "category": "payment",
+   "who": "Intuit Inc.; Green Dot Corporation; Wright Patterson Credit Union; JPMorgan Chase",
+   "quote": "In partial satisfaction of the judgment against Young, within seven (7) days after the\nentry of this Order:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 6024211,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Duty falls on third-party institutions named in the order; account balances not stated."
+  },
+  {
+   "clause": "III.E",
+   "summary": "The suspension is lifted, making the judgment due less prior payments plus interest, if the court finds Young misstated or omitted material financial information.",
+   "category": "payment",
+   "who": "Young",
+   "quote": "The suspension of the judgment will be lifted as to Young if, upon motion by the FTC,\nthe Court finds that Young failed to disclose any material asset",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 6024211,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.L",
+   "summary": "Young must cooperate with the asset transfers and sign needed transfer documents within three days of a written FTC request.",
+   "category": "affirmative_act",
+   "who": "Young",
+   "quote": "Young must fully cooperate with the FTC as to the asset freeze.",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The 3-day document-execution clock runs from a written FTC request, not from an order anchor."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Young must provide customer information needed for redress, and supply requested redress information within 14 days of an FTC written request.",
+   "category": "cooperation",
+   "who": "Young",
+   "quote": "If a representative of the FTC\nrequests in writing any information related to redress, Young must provide it, in the form prescribed\nby the FTC, within 14 days;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from the FTC's written request."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Young may not disclose, use or benefit from customer information obtained before entry of the Order.",
+   "category": "prohibition",
+   "who": "Young",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name,\naddress, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Young must destroy customer information within 30 days after written FTC direction, subject to legal-requirement exceptions.",
+   "category": "affirmative_act",
+   "who": "Young",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody,\nor control within 30 days after receipt of written direction to do so from a representative of the FTC.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days runs from receipt of written FTC direction."
+  },
+  {
+   "clause": "V",
+   "summary": "Young must cooperate fully with the FTC, give truthful information and testimony, and appear on 5 days written notice.",
+   "category": "cooperation",
+   "who": "Young",
+   "quote": "Young must fully cooperate with representatives of the\nFTC in this case and in any investigation related to or associated with the transactions or the\noccurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 7 days of entry, Young must submit a sworn acknowledgment of receipt of the Order to the FTC.",
+   "category": "notice",
+   "who": "Young",
+   "quote": "Young, within 7 days of entry of this Order, must submit to the FTC an\nacknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, Young must deliver the Order to principals, managers, employees and agents of businesses he owns or controls, within 7 days for current personnel and before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Young",
+   "quote": "For 10 years after entry of this Order, Young, for any business that he is the majority\nowner or controls directly or indirectly, must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Young must obtain a signed, dated acknowledgment from each person given the Order within 30 days.",
+   "category": "notice",
+   "who": "Young",
+   "quote": "From each individual or entity to which Young delivered a copy of this Order, Young\nmust obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days runs from delivery of the Order to each recipient."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, Young must submit a sworn compliance report covering contacts, businesses, and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Young",
+   "quote": "One year after entry of this Order, Young must submit a compliance report, sworn\nunder penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years, Young must submit a sworn compliance notice within 14 days of changes in name, address, contacts, business roles or entity structure.",
+   "category": "reporting",
+   "who": "Young",
+   "quote": "For 10 years after entry of this Order, Young must submit a compliance notice, sworn\nunder penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from each change."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Young must notify the FTC within 14 days of filing of any bankruptcy or insolvency proceeding by or against him.",
+   "category": "notice",
+   "who": "Young",
+   "quote": "Young must submit to the FTC notice of the filing of any bankruptcy petition,\ninsolvency proceeding, or similar proceeding by or against him within 14 days of its filing.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from the filing."
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, Young must create and retain specified business records, each kept for 5 years.",
+   "category": "recordkeeping",
+   "who": "Young",
+   "quote": "Young must create certain records for 10 years after\nentry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written FTC request, Young must submit compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Young",
+   "quote": "Within 14 days of receipt of a written request from a representative of the FTC, Young\nmust:  submit additional compliance reports or other requested information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from receipt of the request."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Young must let FTC representatives interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Young",
+   "quote": "Young must permit representatives of the FTC to interview any employee or other person\naffiliated with Young who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only defendant Trevor Duffy Young; other defendants (Ecom Genie Consulting LLC, Lunar Capital Ventures LLC, Profitable Automation, LLC, Steven J. Mayer, Wessam Baiz) and relief defendants are not bound by this order. Entry date from docket header 'Entered on FLSD Docket 03/19/2025'; judge signed March 17, 2025. No sunset clause; injunctive terms are permanent. III.B transfers are third-party duties but are captured as one obligation. Duty clause numbers inferred where source lettering is lost in text extraction."
+ }
+}

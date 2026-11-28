@@ -1,0 +1,523 @@
+{
+ "order_id": "ftc-162-3005-grand-bahama-cruise-line-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Grand Bahama Cruise Line, LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/48-1_-_signed_proposed_stipulated_order_for_perm_injunc_and_monetary_judg.pdf",
+ "source_sha256": "7d70d9c87589cc106181d13cd4c5ac98c3f57ae072e12c43509e64da4a7a4adb",
+ "source_doc_id": "97753b0e78-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/162-3005-grand-bahama-cruise-line-llc/97753b0e78-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2021-09-20",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Orlando Division",
+ "docket_numbers": [
+  "Case No. 6:20-cv-52-Orl-37GJK",
+  "6:20-cv-00052-RBD-GJK"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-09-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Grand Bahama Cruise Line, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ultimate Vacation Group, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Tropical Accommodations LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "VSC, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Florida V.S.C. Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Johnathan Blake Curtis",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Anthony Di Giacomo",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Settling Defendants are permanently barred from initiating, or assisting others to initiate, outbound calls that deliver a prerecorded message, unless they prove the message fits the Section II.C.3 exception.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Engaging in, or assisting others to engage in, or assisting others engaging in, the initiation of any Outbound Telephone Call that delivers a prerecorded message",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Settling Defendants are permanently barred from controlling, managing, consulting for, sharing revenue with, or owning any interest in a company that places prerecorded-message calls.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Controlling, holding a managerial post in, consulting for, serving as an officer in, having",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In telemarketing, Settling Defendants and those in concert are permanently barred from calling numbers on the Do Not Call Registry without proof of consent or an established relationship, calling after a do-not-call request, abandoning calls, omitting required disclosures or caller ID, or violating the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "restrained and enjoined from engaging in, causing others to engage in, or assisting others engaging in, any of the following practices",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 90 days of entry, Settling Defendants must review how existing Lead Generators obtained leads, give them a copy of the Order and a written notice, and obtain their signed acknowledgments.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants shall, within ninety (90) days of the date of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Before buying leads from any new Lead Generator, Settling Defendants must review its lead-gathering methods, give it the Order and written notice, and obtain its signed acknowledgment.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Prior to purchasing leads from any new Lead Generator, Settling Defendants shall",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "purchasing leads from any new Lead Generator"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "For any Lead Generator previously terminated under III.A.1, Settling Defendants must conduct additional reviews every quarter for one year.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "conduct additional reviews, as specified in Section III.B.1 above, on a quarterly basis for one (1) year",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "review of a previously terminated Lead Generator"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Clause appears within III.B; one-year period start not stated precisely."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Civil penalty judgment of $6,400,000.00 is entered against Settling Defendants, jointly and severally, suspended subject to the payments and financial representations below.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Judgment in the amount of Six MJllion Four Hundred Thousand Dollars ($6,400,000.00) is entered in favor of Plaintiff against Settling Defendants, jointly and severally, as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 6400000.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Quote contains OCR garbling ('MJllion'). Amount payable now is stated in IV.B and IV.C."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Johnathan Blake Curtis must pay $50,000.00 to the Treasurer of the United States within 7 days of entry; the remainder of the judgment is then suspended.",
+   "category": "payment",
+   "who": "Johnathan Blake Curtis",
+   "quote": "Individual Defendant Johnathan Blake Curtis is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, Fifty Thousand Dollars ($50,000.00)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 50000.0,
+   "judgment_usd": 6400000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Anthony DiGiacomo must pay $50,000.00 to the Treasurer of the United States within 7 days of entry; the remainder of the judgment is then suspended.",
+   "category": "payment",
+   "who": "Anthony DiGiacomo",
+   "quote": "Individual Defendant Anthony DiGiacomo is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, Fifty Thousand Dollars ($50,000.00)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 50000.0,
+   "judgment_usd": 6400000.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E-F",
+   "summary": "If the Court finds on the Commission's motion that an Individual Defendant misstated or omitted a material fact in the financial representations, the suspension is lifted and the full judgment, less payments, becomes due with interest.",
+   "category": "payment",
+   "who": "Individual Defendants",
+   "quote": "The suspension of the judgment will be lifted as to each Individual Defendant if, upon motion by the Commission, the Court finds that Individual Defendant failed",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 6400000.0,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Conditional consequence stated in the order."
+  },
+  {
+   "clause": "V",
+   "summary": "Settling Defendants are permanently barred from disclosing, using or benefitting from customer information obtained before entry in connection with telemarketing of cruise vacations.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "enjoined from directly or indirectly disclosing, using, or benefitting from customer information",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI(1)",
+   "summary": "Settling Defendants must cooperate fully with the Commission in this case and related investigations, give truthful information and testimony, and appear on 10 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must appear for interviews, discovery, hearings, trials, and any other proceedings that a Commission representative may reasonably request upon 10 days written notice",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "written notice from a Commission representative to appear"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI(2)",
+   "summary": "Settling Defendants consent to disclosure of telemarketing call contents and records by communications providers, and must sign any required consent forms within 5 days of a Commission request.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "execute, within five days of a request from the Commission, any forms or other",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from the Commission for consent forms"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Individual Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source has OCR garbling in this sentence."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years, Settling Defendants must deliver the Order to principals, officers, directors, managers and managerial personnel and agents of businesses they majority-own or control; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "For 5 years after entry of this Order, Settling Defendants for any business that they",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Settling Defendants must obtain a signed and dated acknowledgment of receipt of the Order from each person given a copy, within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "he must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor read as delivery of the Order copy."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Individual Defendant must submit a sworn compliance report covering contacts, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Individual Defendants",
+   "quote": "One year after entry of this Order, each Individual Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 15 years, each Individual Defendant must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence or business role.",
+   "category": "reporting",
+   "who": "Individual Defendants",
+   "quote": "For 15 years after entry of this Order, each Individual Defendant must submit a compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact, entity structure, name, residence or business role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Individual Defendant must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of filing.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Each Individual Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against it within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 15 years each Individual Defendant must create accounting, personnel, complaint, compliance, call-detail and advertising records for businesses he majority-owns or controls, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Individual Defendants",
+   "quote": "must create certain records for 15 years after entry of the Order, and retain each such record for 5 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source garbles the word 'ORDERED' stem; quote taken from clean stretch."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request Settling Defendants must submit further sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendants must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Settling Defendants must permit Commission representatives to communicate directly with them and to interview affiliated employees or persons who agree to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must permit representatives of the Commission to interview any employee or other person affiliated with him",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document header reads '[PROPOSED] STIPULATED ORDER' (Document 48-1, filed 09/20/21) and the judge's signature/date line is blank, so marked proposed/unsigned; catalog label says 'Signed' but the text shows no judge signature. Binds only Settling Defendants (Corporate Defendants and Individual Defendants Curtis and DiGiacomo); co-defendants Christopher A. Cotroneo, Christina R. Peterson and Robert J. Peterson II are not covered. Civil penalty $6,400,000 suspended on payment of $50,000 each by Curtis and DiGiacomo. Attachment A (copy of the Telemarketing Sales Rule) not read as obligations. No sunset clause."
+ }
+}

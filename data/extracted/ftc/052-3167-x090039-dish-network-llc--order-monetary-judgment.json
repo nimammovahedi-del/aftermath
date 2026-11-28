@@ -1,0 +1,143 @@
+{
+ "order_id": "ftc-052-3167-x090039-dish-network-llc--order-monetary-judgment",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Dish Network L.L.C.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/stipulated_order_for_monetary_judgment_-_dish_network_llc.pdf",
+ "source_sha256": "05c76e3ef7ce9ef8d635aaa5ad00f08270b0afe5b7b6572f828e7629053630e3",
+ "source_doc_id": "78433bb3dd-stipulated-order-for-monetary-judgment",
+ "text_path": "data/text/ftc/052-3167-x090039-dish-network-llc/78433bb3dd-stipulated-order-for-monetary-judgment.txt",
+ "catalog_timeline_date": "2020-12-04",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of Illinois",
+ "docket_numbers": [
+  "3:09-cv-03073-SEM-TSH"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-12-04"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "DISH Network L.L.C.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Judgment of $126,000,000.00 in favor of the United States (civil penalty) against DISH Network L.L.C.; payment due within 30 days of entry (see II.F).",
+   "category": "payment",
+   "who": "Defendant DISH Network L.L.C.",
+   "quote": "Judgment in the amount of $126 million ($126,000,000.00) is entered in favor of Plaintiff the United States against DISH Network L.L.C. as a civil penalty",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 126000000.0,
+   "judgment_usd": 126000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline and method are in II.F."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Judgment of $39,942,000.00 in favor of the State of California against DISH Network L.L.C.; payment due within 30 days of entry (see II.F).",
+   "category": "payment",
+   "who": "Defendant DISH Network L.L.C.",
+   "quote": "Judgment in the amount of $39,942,000.00 is entered in favor of Plaintiff the State of California against DISH Network L.L.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 39942000.0,
+   "judgment_usd": 39942000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline and method are in II.F."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Judgment of $13,041,000.00 in favor of the State of Illinois against DISH Network L.L.C.; payment due within 30 days of entry (see II.F).",
+   "category": "payment",
+   "who": "Defendant DISH Network L.L.C.",
+   "quote": "Judgment in the amount of $13,041,000.00 is entered in favor of Plaintiff the State of Illinois against DISH Network L.L.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 13041000.0,
+   "judgment_usd": 13041000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline and method are in II.F."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Judgment of $13,986,000.00 in favor of the State of North Carolina against DISH Network L.L.C.; payment due within 30 days of entry (see II.F).",
+   "category": "payment",
+   "who": "Defendant DISH Network L.L.C.",
+   "quote": "Judgment in the amount of $13,986,000.00 is entered in favor of Plaintiff the State of North Carolina against DISH NetworkL.L.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 13986000.0,
+   "judgment_usd": 13986000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline and method are in II.F."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Judgment of $17,031,000.00 in favor of the State of Ohio against DISH Network L.L.C.; payment due within 30 days of entry (see II.F).",
+   "category": "payment",
+   "who": "Defendant DISH Network L.L.C.",
+   "quote": "Judgment in the amount of $17,031,000.00 is entered in favor of Plaintiff the State of Ohio - Office of the Attorney General against DISH Network L.L.C.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 17031000.0,
+   "judgment_usd": 17031000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline and method are in II.F."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order settling only the monetary relief; injunctive relief from the 2017 judgment remains in place and is not restated here. Plaintiffs are the United States (for the FTC) and four states. Judge's signature block (s/ Sue E. Myerscough) has garbled date text, so entry/signing left null; filed date is from the e-filing header. Section IV default provisions and the signature-date lines are unreadable glyph text and not extracted. Each of II.A-E carries the same 30-day payment deadline stated in II.F."
+ }
+}

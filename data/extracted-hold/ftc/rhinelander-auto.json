@@ -1,0 +1,283 @@
+{
+ "order_id": "ftc-rhinelander-auto",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Rhinelander Auto",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/18-ConsentJudgmentEnteredastoRAGRMGandTowne.pdf",
+ "source_sha256": "e49753f64b96ce9b92bcf71e88575a936f403de8d4ddf700d349a812604e2be9",
+ "source_doc_id": "75de97b5c2-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/rhinelander-auto/75de97b5c2-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-11-06",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of Wisconsin",
+ "docket_numbers": [
+  "3:23-cv-00737-wmc"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-11-06",
+  "signing": null,
+  "filed": "2023-11-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "RHINELANDER AUTO GROUP LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WI",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "RHINELANDER IMPORT GROUP LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WI",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "DANIEL TOWNE",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Settling Defendants must not misrepresent whether charges are optional or required, fees or costs, whether charges are authorized, add-on products, or other material facts in selling, leasing or financing motor vehicles.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Settling Defendants must not charge a consumer without first obtaining the consumer's Express, Informed Consent.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "are permanently restrained and enjoined from charging a consumer",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Settling Defendants must not discriminate against credit applicants on prohibited bases or fail to comply with the ECOA and Regulation B.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "permanently restrained and enjoined from :",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Settling Defendants must not take part in extending credit at their dealerships unless they establish, implement and maintain a fair lending program with a compliance officer, annual training, written fee guidelines, and contract-offer and record rules.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "unless they establish and implement, and thereafter maintain, a fair lending program",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.F",
+   "summary": "For ten years after entry, within 14 days of receiving a discrimination complaint about the dealerships' vehicle sales or financing, Settling Defendants must submit a copy and any response to the Commission.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "For ten (I 0) years after entry of this Order, with in fourteen (1 4) days of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a complaint of discrimination"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Text has OCR spacing errors in this paragraph ('with in fourteen (1 4) days'); the clause refers to 'Corporate Defendants' although the order defines 'Settling Defendants'."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Settling Defendants must pay $1,000,000 within 7 days of entry, from funds their counsel holds in escrow, against a $1,000,000 joint and several judgment.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Such payment must be made within seven (7) days",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1000000,
+   "judgment_usd": 1000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment is entered in V.A in favor of the Plaintiffs (FTC and State of Wisconsin); V.B orders the same sum paid; recorded once."
+  },
+  {
+   "clause": "VII",
+   "summary": "Settling Defendants must provide sufficient customer information for redress, and any redress information the Plaintiffs request in writing within 14 days.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must provide it, in the form prescribed by",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a written request from a representative of the Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text has a space error: 'Ifa representative of the Plaintiffs requests in writing'."
+  },
+  {
+   "clause": "IX.B(2)",
+   "summary": "Individual Defendant Towne must report any change in his name, residence address, or title or role in any business activity or ownership interest.",
+   "category": "notice",
+   "who": "Individual Defendant Towne",
+   "quote": "Individual Defendant Towne must report any change in: (a)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.6,
+   "notes": "The heading text of Section IX (Compliance Reporting), including paragraph IX.A and the lead-in to IX.B stating any deadline, is garbled in the source text file, so no deadline is recorded."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Settling Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Each Settling Defendant must submit to the Commission notice of the filing of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the petition or proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Settling Defendants must create certain records for ten years after entry, and retain each record for five years, covering accounting, personnel, complaints and compliance.",
+   "category": "recordkeeping",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must create certain records for ten",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The quoted sentence reads 'create certain records for ten (10) years after entry of the Order, and retain each such record for five (5) years'; duration records the ten-year creation period."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request from the Plaintiffs, each Settling Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "each Settling Defendant must: submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Settling Defendants must permit the Plaintiffs to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must permit the Plaintiffs to",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order binding only Rhinelander Auto Group LLC, Rhinelander Import Group LLC and Daniel Towne (Settling Defendants; covers_only_some_parties true); Rhinelander Auto Center, Inc. and Rhinelander Motor Company are covered by a separate order. Plaintiffs are the FTC and the State of Wisconsin. Entered: text prints 'Entered this 6th day of November, 2023' and header shows filed 11/06/23. Pages 4, 12 and 13 of the text file are unreadable glyph codes: the end of the definitions, Section VIII (Order Acknowledgments) and the start of Section IX (Compliance Reporting, paragraph A and the lead-in to B) could not be read, so no obligations were extracted for them; a reviewer should re-extract those from the PDF. Other statutory attachments not extracted. No sunset clause."
+ }
+}

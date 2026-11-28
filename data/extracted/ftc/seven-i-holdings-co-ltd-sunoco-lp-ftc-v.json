@@ -1,0 +1,87 @@
+{
+ "order_id": "ftc-seven-i-holdings-co-ltd-sunoco-lp-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Seven & i Holdings Co. Ltd. (Sunoco LP), FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/c4641sevenelevenstipulatedjudgmentredacted.pdf",
+ "source_sha256": "6e90a89510d9406bd2ff9c9e98a308e7798cbd1ef51a523a89b8545f572c903f",
+ "source_doc_id": "b0e4747924-stipulated-final-judgment-and-order-for-permanen",
+ "text_path": "data/text/ftc/seven-i-holdings-co-ltd-sunoco-lp-ftc-v/b0e4747924-stipulated-final-judgment-and-order-for-permanen.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:23-cv-03600-RDM"
+ ],
+ "catalog_timeline_date": "2025-12-08",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SEVEN & I HOLDINGS CO., LTD",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "7-ELEVEN, INC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B",
+   "summary": "Defendants must pay the $4,500,000 civil penalty to the Federal Trade Commission by electronic funds transfer within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall pay the civil penalty by making payment to the Federal Trade Commission within 30 days of entry of this Stipulated Order by electronic funds transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 4500000,
+   "judgment_usd": 4500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment of $4,500,000 entered in I.A. Interest at 18 percent per annum accrues from the date of any default in payment (I.C). Document is unsigned by the judge, so 'entry' has not occurred in the text."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and their successors and assigns must consent to reopening FTC Docket No. C-4641 and waive show-cause rights, so that the Decision and Order can be modified to add and remove specified retail fuel outlets in Paragraph VII and its schedules.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants, and their successors and assigns, shall consent to: A. Reopening",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Sub-items II.A-E treated as one duty: consent to reopening and modification of the Decision and Order (add St. Petersburg outlet to VII.A and Schedule A; modify VII.B and Nonpublic Schedule D). One outlet address is redacted in the public version."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Redacted public version. The judge's 'SO ORDERED this __ day of ____, 2025' line is blank and the text carries party signature dates (December 2025) only, so is_proposed_or_unsigned is true. Document is a civil-penalty judgment for violation of FTC Docket C-4641 (a separate administrative order) plus consent to modify that order. Sunoco LP is named in the C-4641 caption but is not a defendant here. No sunset clause; term null."
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "order_id": "ftc-cleo-ai-inc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cleo AI, Inc., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/cleo_order_-_executed_-_for_press_release.pdf",
+ "source_sha256": "2b66684d489dbab6deaeb8ba651849142460c6cb225971f19d20b627f44eecb1",
+ "source_doc_id": "be7cdb627b-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/cleo-ai-inc-ftc-v/be7cdb627b-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of New York",
+ "docket_numbers": [],
+ "catalog_timeline_date": "2025-03-27",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "CLEO AI, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred from misrepresenting funds available, timing of funds, fees, cash advance features, cancellation or refunds, negative option terms, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from\nmisrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "For offers with a negative option feature, Defendant must clearly and conspicuously disclose all material terms before obtaining billing information, adjacent to the consent.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Failing to Clearly and Conspicuously disclose to a consumer, prior to obtaining\nthe consumer’s Billing Information, all Material terms",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendant must obtain the consumer's express informed consent to a negative option feature, separately from the rest of the transaction, before charging.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Obtain the consumer’s unambiguously affirmative consent to the Negative Option\nFeature offer separately from any other portion of  the transaction",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Defendant must keep verification of each consumer's consent for at least three years, retrievable by date and consumer identifiers, and provide it on request.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Keep or maintain verification of the consumer’s consent for at least three years,\nincluding, for oral offers, an unedited voice  recording of the entire transaction",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendant must provide a simple cancellation mechanism at least as easy as the consent mechanism, through the same medium.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from failing to provide a simple mechanism for a consumer\nto: cancel the Negative Option Feature;  avoid being Charged",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Judgment of $17,000,000 is entered in favor of the Commission against Defendant as monetary relief.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Seventeen Million Dollars ($17,000,000) is entered in\nfavor of the Commission against Defendant as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment duty and deadline are in V.B; the same sum is not recorded twice."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendant must pay $17,000,000 to the Commission by electronic fund transfer within 7 days of entry of the Order.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order\nby electronic  fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 17000000,
+   "judgment_usd": 17000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendant must provide customer information for redress administration within 14 days of a written Commission request.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If  a representative of the Commission requests in\nwriting any information related to redress, Defendant must provide it, in the form prescribed by\nthe Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission\nan acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 7 years after entry, Defendant must deliver a copy of the Order to principals, officers, managers, relevant employees and agents, and successor entities; current personnel within 7 days, others before assuming duties.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 7 years after entry of  this Order, Defendant must deliver a copy of this  Order\nto: (1) all principals, officers, directors, and LLC  managers  and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendant must obtain a signed, dated acknowledgment of receipt from each person who received the Order within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "From each individual or  entity to which Defendant delivered a  copy of this Order,\nDefendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this\nOrder.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Defendant must submit a sworn compliance report to the Commission no later than 180 days after entry, covering contacts, businesses, activities, and compliance with each Section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "No later than 180 days  after entry of this Order, Defendant must submit a\ncompliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after  entry of this Order, Defendant  must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy\npetition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of\nits filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendant must create certain records for 10 years after entry (accounting, personnel, complaints and refunds, compliance, advertisements) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create  certain records for 10 years\nafter  entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, Defendant must submit additional sworn reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission, Defendant must:  submit additional compliance reports or other requested\ninformation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendant must permit Commission representatives to interview any affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview\nany employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Text is the executed stipulated order sent to the court; the judge's signature and case number are blank, so it is treated as unsigned (proposed). The order has no sunset clause (injunctive provisions are permanent), so term is null. Defendant is the only party."
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "order_id": "ftc-191-0068-dte-energy-company-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "DTE Energy Company, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/191_0068_c-4691_dte-enbridge_decision_and_order_public_version.pdf",
+ "source_sha256": "fe603ff771dba5b98104b2a99d030e89ea3dcb9a30c57d7a7b1383ecfc3b8c31",
+ "source_doc_id": "d27db9fd76-decision-and-order-public-version",
+ "text_path": "data/text/ftc/191-0068-dte-energy-company-matter/d27db9fd76-decision-and-order-public-version.txt",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [
+  "C-4691"
+ ],
+ "catalog_timeline_date": "2019-12-13",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2019-11-21",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2029-11-21",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 21, 2029."
+ },
+ "respondents": [
+  {
+   "name_as_written": "DTE Energy Company",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MI",
+   "address": "One Energy Plaza, Detroit, Michigan, 48226",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Enbridge Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "200 Fifth Avenue Place, Calgary, Alberta, T2P 3L8",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "NEXUS Gas Transmission, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5400 Westheimer Court, Houston, Texas, 77056",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Respondents may not acquire an interest in Generation Pipeline LLC until all parties to the Master Interest PSA have executed the Third Amendment to it.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, individually or collectively, acquire an interest in Generation Pipeline LLC, through the Master Interest PSA or otherwise, until all parties",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": null,
+    "unit": null,
+    "event": "execution of the Third Amendment to the Membership Interest Purchase and Sale Agreement by all parties to the Master Interest PSA",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is clean part of clause; wording 'Master  Interest' has spacing variants in source."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Without prior Commission approval, Respondents may not enter into, enforce or solicit any agreement that restricts competition with a Pipeline Competitor in natural gas pipeline transportation in the Relevant Area.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "shall not, without the prior approval of the Commission, enter into, enforce, or solicit an agreement or understanding, whether",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-11-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "For 10 years from issuance, Respondents must give the Commission prior written notice (30-day waiting period before closing, 30 more days if more information is requested) before acquiring an interest in the NCGT Pipeline or another gas pipeline in the Relevant Area.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 10 years from the date this Order is issued, Respondents shall not, collectively or individually, acquire, directly or indirectly, through subsidiaries or otherwise, an interest in the NCGT Pipeline",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notification at least 30 days before closing (first waiting period); second 30-day waiting period after any request for additional information (III.A.3-4)."
+  },
+  {
+   "clause": "IV.A(1)",
+   "summary": "Each Respondent must file a verified interim compliance report 30 days after the Order is issued.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each Respondent shall submit an interim compliance report 30 days after the Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A(1)-annual",
+   "summary": "Each Respondent must file a verified annual compliance report one year after issuance and annually for the next nine years, plus others on request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "an annual compliance report one year after the Order is issued and for the following nine years on the anniversary of the date; and additional compliance reports as the Commission or its staff may request",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same sentence as interim report; split because deadlines differ."
+  },
+  {
+   "clause": "V",
+   "summary": "NEXUS, DTE and Enbridge must each notify the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation, or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "shall each notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-11-21"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Nexus Gas Transmission, LLC, DTE Energy Company and Enbridge Inc. each."
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and 5 days' notice, each Respondent must permit Commission representatives to inspect facilities and records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days' notice to a Respondent, made to its principal place of business as identified in this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-11-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is the operative request/notice phrase; the permission duty follows in the same sentence and sub-paragraphs A-B."
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates on November 21, 2029.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 21, 2029.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "amount": null,
+    "unit": null,
+    "date": "2029-11-21"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Public version of final Decision and Order issued 2019-11-21 (printed ISSUED date). Confidential Appendix A redacted. Section numbers (III-VIII) inferred from order of headings because numerals are not printed in the extracted text. Enbridge Inc. is organized under the laws of Canada, so no state code."
+ }
+}

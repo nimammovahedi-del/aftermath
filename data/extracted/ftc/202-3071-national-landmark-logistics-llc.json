@@ -1,0 +1,414 @@
+{
+ "order_id": "ftc-202-3071-national-landmark-logistics-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "National Landmark Logistics, LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/de_89_-_stipulated_final_order_-_liberty_solutions_defendants.pdf",
+ "source_sha256": "85b391f4a7f7a4c8ac4e5fd5ceb2b474c4ecfce7c401b7161bb0df017b53b0ac",
+ "source_doc_id": "951a73e086-stipulated-permanent-injunction-and-monetary-jud",
+ "text_path": "data/text/ftc/202-3071-national-landmark-logistics-llc/951a73e086-stipulated-permanent-injunction-and-monetary-jud.txt",
+ "catalog_timeline_date": "2021-03-15",
+ "forum": "federal_court",
+ "court": "United States District Court, District of South Carolina, Rock Hill Division",
+ "docket_numbers": [
+  "0:20-cv-02592-JMC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2021-02-09",
+  "signing": "2021-02-09",
+  "filed": "2021-02-09"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Liberty Solutions & Associates, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "LSA Processing System, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "James Dennison",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Eric Dennison",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "The Liberty Solutions Defendants may not take part in debt collection, or advertise, sell or buy consumer or commercial debt or consumer debt information.",
+   "category": "prohibition",
+   "who": "Liberty Solutions Defendants",
+   "quote": "are permanently restrained and enjoined from: A. Participating in Debt Collection Activities; and",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states no sunset; injunction is permanent."
+  },
+  {
+   "clause": "II",
+   "summary": "The Liberty Solutions Defendants may not misrepresent that anyone owes them money, that anyone is an attorney, refund terms, or any other material fact about a product or service.",
+   "category": "prohibition",
+   "who": "Liberty Solutions Defendants",
+   "quote": "permanently restrained, and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "The Liberty Solutions Defendants must provide customer information requested in writing by the FTC for redress within 14 days.",
+   "category": "cooperation",
+   "who": "Liberty Solutions Defendants",
+   "quote": "that the Liberty Solutions Defendants must provide it, in the form prescribed by the FTC, within fourteen (14) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "The Liberty Solutions Defendants may not disclose, use or benefit from customer information obtained by any Defendant before entry.",
+   "category": "prohibition",
+   "who": "Liberty Solutions Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "The Liberty Solutions Defendants must destroy customer information in all forms within 30 days after written direction from the FTC, except where a government agency, law or court order requires otherwise.",
+   "category": "affirmative_act",
+   "who": "Liberty Solutions Defendants",
+   "quote": "within thirty (30) days after receipt of written direction to do so from a representative of the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Judgment of $16,418,306.00 is entered against the Liberty Solutions Defendants as equitable monetary relief; the remainder after the asset transfers in IV.B is suspended, and suspension may be lifted if financial representations were materially inaccurate.",
+   "category": "payment",
+   "who": "Liberty Solutions Defendants",
+   "quote": "is entered in favor of the FTC against the Liberty Solutions Defendants, jointly and severally with any other Defendant against whom judgment may be entered in this action, as equitable monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 16418306.0,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Amount payable beyond the IV.B transfers is not stated as a number."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Financial institutions must transfer funds in listed accounts of the Receivership Entities to the Receiver, and listed funds of Eric Dennison to the FTC, within ten business days of receiving the Order.",
+   "category": "payment",
+   "who": "Financial institutions holding listed accounts",
+   "quote": "shall, within ten (10) business days of receipt of a copy of this Order, transfer to the Receiver or his designated agent all funds, if any, in such accounts, including, but not limited to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 16418306.0,
+   "suspended": true,
+   "confidence": 0.8,
+   "notes": "Binds the named financial institutions (Bank of America, PayArc, LLC, TD Bank), not the Defendants; includes a $3,800 transfer from one Eric Dennison account to the FTC."
+  },
+  {
+   "clause": "VI",
+   "summary": "The Liberty Solutions Defendants must fully cooperate with the FTC, provide truthful information and testimony, and appear on 5 days' written notice or other reasonable notice, without waiving Fifth Amendment rights.",
+   "category": "cooperation",
+   "who": "Liberty Solutions Defendants",
+   "quote": "must fully cooperate with representatives of the FTC in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Liberty Solutions Defendant must submit a sworn acknowledgment of receipt of the Order to the FTC within 7 days of entry.",
+   "category": "reporting",
+   "who": "Each Liberty Solutions Defendant",
+   "quote": "within seven (7) days of entry of this Order, must submit to the FTC an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years, the Corporate and Individual Settling Defendants must deliver a copy of the Order to principals, managers and relevant personnel, within 7 days for current personnel and before new personnel assume duties.",
+   "category": "affirmative_act",
+   "who": "Corporate Settling Defendants and Individual Settling Defendants",
+   "quote": "For 5 years after entry of this Order, the Individual Settling Defendants for any business that such Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Liberty Solutions Defendant must obtain a signed and dated acknowledgment of the Order within 30 days from each person to whom it delivered a copy.",
+   "category": "affirmative_act",
+   "who": "Liberty Solutions Defendants",
+   "quote": "that Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Liberty Solutions Defendant must submit a sworn compliance report covering contact points, businesses, activities and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Each Liberty Solutions Defendant",
+   "quote": "One year after entry of this Order, each Liberty Solutions Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years, the Liberty Solutions Defendants must submit a sworn compliance notice within 14 days of any change in contact point or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Liberty Solutions Defendants",
+   "quote": "For 10 years after entry of this Order, the Liberty Solutions Defendants must submit a compliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Liberty Solutions Defendant must notify the FTC of any bankruptcy or insolvency filing within 14 days of its filing.",
+   "category": "notice",
+   "who": "Each Liberty Solutions Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against it within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after entry, the Corporate and Individual Settling Defendants must create specified business records and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Liberty Solutions Defendants",
+   "quote": "must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written FTC request, each Liberty Solutions Defendant must submit additional sworn reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Liberty Solutions Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the FTC, each Liberty Solutions Defendant must:  submit additional compliance reports or other",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "The Liberty Solutions Defendants must permit the FTC to communicate directly with them and to interview willing employees or affiliates.",
+   "category": "cooperation",
+   "who": "Liberty Solutions Defendants",
+   "quote": "The Liberty Solutions Defendants must permit representatives of the FTC to interview any employee or other person affiliated with any Liberty Solutions",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "On written request, any consumer reporting agency must furnish consumer reports concerning the Individual Settling Defendants.",
+   "category": "cooperation",
+   "who": "Consumer reporting agencies",
+   "quote": "any consumer reporting agency must furnish consumer reports concerning the Individual Settling Defendants, pursuant to",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds consumer reporting agencies on request, not the Defendants directly."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only the Liberty Solutions Defendants (Liberty Solutions & Associates, LLC; LSA Processing System, LLC; James Dennison; Eric Dennison). Other defendants in the case (National Landmark Logistics LLC d/b/a UBS TRStar Systems, LLC; National Landmark Service of United Recovery LLC; Silverlake Landmark Recovery Group, LLC; Jean Cellent) are not covered. Definitions name 'LSA Processing Systems, LLC' in places; the caption and order heading use 'LSA Processing System, LLC'. Judge's signature block shows the date February 9, 2021 (no judge name printed). Section V (receiver winding up within 365 days) is a duty of the Receiver and not extracted. No sunset clause; injunction permanent."
+ }
+}
