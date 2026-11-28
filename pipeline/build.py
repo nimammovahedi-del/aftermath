@@ -294,11 +294,21 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
         entry_from_issuance = True
         if any((ob.get(n) or {}).get("anchor") == "entry" for ob in order["obligations"] for n in ("deadline", "duration")):
             report["workarounds"]["entry_from_issuance"].append(oid)
+    # court orders whose judge's date line is unreadable in the text: count "entry" from the clerk's filing stamp
+    entry_from_filed = False
+    filed = (order.get("anchor_dates") or {}).get("filed")
+    if (not proposed and order.get("forum") != "administrative" and "entry" not in anchors
+            and valid_iso(filed)):
+        anchors["entry"] = filed
+        entry_from_filed = True
+        report["workarounds"]["entry_from_filed"].append(oid)
     ct = L["clock_text"]
     cat_note = ct["from_catalog_suffix"] if date_from_catalog else ""
     notes = {"issuance": cat_note}
     if entry_from_issuance:
         notes["entry"] = ct["entry_from_issuance_suffix"] + cat_note
+    if entry_from_filed:
+        notes["entry"] = ct["entry_from_filed_suffix"]
 
     set_aside = None
     for m in sorted((m for m in row.get("modified_by") or [] if isinstance(m, dict)), key=lambda m: m.get("date") or ""):
@@ -313,7 +323,8 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             report["workarounds"]["set_aside"].append(f"{oid}: {set_aside['date']} {set_aside['label']}")
 
     order_date = anchors.get("issuance") or anchors.get("entry")
-    order_date_source = ("ftc_case_page" if date_from_catalog else "order") if order_date else None
+    order_date_source = ("ftc_case_page" if date_from_catalog else
+                         "court_filing_stamp" if (entry_from_filed and not anchors.get("issuance")) else "order") if order_date else None
     if not proposed and not order_date:
         report["workarounds"]["no_order_date"].append(oid)
 
@@ -468,7 +479,7 @@ def build(out: Path, today: date, base_url: str = "https://aftermath.example", r
         "files_seen": 0, "published": [], "skipped": [],
         "obligations_published": 0, "obligations_dropped": [],
         "workarounds": {"issuance_from_case_page": [], "no_order_date": [],
-                        "entry_from_issuance": [], "set_aside": [], "set_aside_but_proposed": [], "no_orders_jsonl_row": [],
+                        "entry_from_issuance": [], "entry_from_filed": [], "set_aside": [], "set_aside_but_proposed": [], "no_orders_jsonl_row": [],
                         "no_case_file": [], "bad_anchor_date": [], "proposed_but_dated": [], "unresolved_clocks": {}},
     }
     src = Sources(root / "data" / "sources" / "ftc")
@@ -566,6 +577,7 @@ def summary(r: dict) -> str:
         f"orders with no order date (not proposed): {len(w['no_order_date'])}",
         f"orders shown as proposed:         {r['proposed_orders']}",
         f"entry clocks counted from issuance (administrative): {len(w['entry_from_issuance'])} orders",
+        f"entry date taken from the court filing stamp: {len(w['entry_from_filed'])} orders",
         f"orders set aside (all duties ended_early): {len(w['set_aside'])}",
         f"unresolved clocks by anchor:      {json.dumps(w['unresolved_clocks'], sort_keys=True)}",
         f"no orders.jsonl row: {len(w['no_orders_jsonl_row'])}; no case file: {len(w['no_case_file'])}; "
