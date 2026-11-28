@@ -181,6 +181,26 @@ def test_text_signals_blank_and_filled():
                                                    "text_judge_electronic_signature": 3}
     chba = "SO ORDERED this 17thday of __M_ay___,, 2023.\n/s/ I. Leo Glasser, U.S. District Judge\n"
     assert dict(fo.text_signals(chba)) == {"text_so_ordered_dated": 3, "text_judge_electronic_signature": 3}
+    # forms seen in 2021-2026 orders
+    assert dict(fo.text_signals("SO ORDERED. DATED: February 23, 2023 - 14 - 23cv0313\n")) == {"text_so_ordered_dated": 3}
+    assert dict(fo.text_signals("SO ORDERED: JAMES V. SELNA\nUNITED STATES DISTRICT JUDGE\nDATED: July 17, 2020\n")) \
+        == {"text_so_ordered_dated": 3}
+    assert dict(fo.text_signals("so ordered.\ns/James G. Carr\nSr. U.S. District Judge\nDate: 9/8/2022\n")) \
+        == {"text_so_ordered_dated": 3, "text_judge_electronic_signature": 3}
+    assert dict(fo.text_signals("SO ORDERED, this ___23rd___day of March, 2021.\n")) == {"text_so_ordered_dated": 3}
+    assert dict(fo.text_signals("SO ORDERED, this ___9th______ day of ____August____________, 2023.\n")) \
+        == {"text_so_ordered_dated": 3}
+    assert dict(fo.text_signals("It is further ordered. DATED THIS 13th Day of May 2026.\n")) == {"text_so_ordered_dated": 3}
+    # the parties' signature dates are not the court's
+    stip = ("SO ORDERED this _____ day of ________________, 20___.\nUNITED STATES DISTRICT JUDGE\n"
+            "SO STIPULATED AND AGREED:\nFor Plaintiff Federal Trade Commission:\nDated: January 26, 2021\n")
+    assert dict(fo.text_signals(stip)) == {"text_so_ordered_blank": -2}
+    # a handwritten day garbled by the text layer is weaker evidence than a printed date
+    for garbled in ("SO ORDERED this j_ day of I UNITED STATES DISTRICT JUDGE\n",
+                    "SO ORDERED, this DcAday of __ .._A~~:-'-A-----~.\\ ___ , 2015\n",
+                    "SO ORDERED this ~dayof !)-1~\\ ,2016.\n"):
+        assert dict(fo.text_signals(garbled)) == {"text_so_ordered_handwritten_day": 2}, garbled
+    assert dict(fo.text_signals("SO ORDERED this_ day of _____ _, 2021.\n")) == {"text_so_ordered_blank": -2}
     flsd = "Case 0:15-cv-61034-JIC Document 143 Entered on FLSD Docket 08/06/2024 Page 1 of 11\n"
     assert dict(fo.text_signals(flsd)) == {"text_ecf_docket_entry": 1}
 
