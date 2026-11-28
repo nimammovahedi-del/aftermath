@@ -177,7 +177,10 @@ def test_text_signals_blank_and_filled():
     caption = "UNITED STATES DISTRICT COURT\n(PROPOSED) FINAL JUDGMENT AND ORDER\n"
     assert dict(fo.text_signals(caption)) == {"text_caption_proposed": -2}
     signed_dated = "IT IS SO ORDERED.\nDated: June 2, 2019\n\n/s/ Jane Roe\nUnited States District Judge\n"
-    assert dict(fo.text_signals(signed_dated)) == {"text_dated_judge_signature": 2}
+    assert dict(fo.text_signals(signed_dated)) == {"text_dated_judge_signature": 2,
+                                                   "text_judge_electronic_signature": 3}
+    chba = "SO ORDERED this 17thday of __M_ay___,, 2023.\n/s/ I. Leo Glasser, U.S. District Judge\n"
+    assert dict(fo.text_signals(chba)) == {"text_so_ordered_dated": 3, "text_judge_electronic_signature": 3}
     flsd = "Case 0:15-cv-61034-JIC Document 143 Entered on FLSD Docket 08/06/2024 Page 1 of 11\n"
     assert dict(fo.text_signals(flsd)) == {"text_ecf_docket_entry": 1}
 

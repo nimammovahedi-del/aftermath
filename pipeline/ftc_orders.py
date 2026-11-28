@@ -22,7 +22,7 @@ How a case's order documents become rows
      text     a stamped "ISSUED: <date>" (+3) or a blank "ISSUED:" (-1); a
               filled "SO ORDERED this 27th day of September, 2024" (+3) or a
               blank one (-2); a blank "Dated: ____" above the judge's line (-2) or a
-              dated one (+2); "[PROPOSED]" in the caption (-2); the court's ECF
+              dated one (+2); "/s/ <name>, District Judge" (+3); "[PROPOSED]" in the caption (-2); the court's ECF
               header shows an attachment ("Document 2-1": the copy lodged with
               another filing, -1) or a docket entry of its own ("Document 21",
               "Entered on FLSD Docket", +1)
@@ -77,6 +77,10 @@ T_ISSUED_BLANK = re.compile(r"ISSUED:?[ \t_]*(\n|$)(?![ \t]*" + MONTHS + r")")
 # a filled court date line; "I certify that on this 17th day of April" (service) does not count
 T_DAY_FILLED = re.compile(r"(?:ORDERED|DATED|Dated|Entered|ENTERED|SIGNED|Signed)\b[^\n]{0,30}?\b(\d{1,2}(st|nd|rd|th)?|[^\s_]{1,8})"
                           r"[ \t]*day[ \t]*of[ \t]*" + MONTHS + r"[ \t,]*(19|20)\d\d")
+# a day number is printed even if OCR garbled the month: "SO ORDERED this 17thday of __M_ay___,, 2023."
+T_DAY_NUMBER = re.compile(r"(?:ORDERED|DATED|Dated|ENTERED|Entered|SIGNED|Signed)\b[^\n]{0,30}?\b\d{1,2}(st|nd|rd|th)?[ \t]*day[ \t]*of\b[^\n]{0,30}?(19|20)\d\d")
+# an electronic signature: "/s/ I. Leo Glasser, U.S. District Judge"
+T_JUDGE_ESIGN = re.compile(r"/s/[^\n]{0,80}(\n[^\n]{0,80}){0,2}?\b(District|Magistrate|Circuit) Judge", _I)
 T_DAY_BLANK = re.compile(r"(?:SO ORDERED|IT IS SO ORDERED|ORDERED|DATED|Dated|ENTERED|Entered|DONE AND ORDERED)"
                          r"[^\n]{0,40}?day[ \t]*of[ \t_]*,?[ \t_]*(19|20)?[\d_]{0,2}[ \t]*\.?[ \t]*(\n|$)", _I)
 T_BLANK_DAY_SIMPLE = re.compile(r"\bthis[ \t_]*day[ \t]*of[ \t_]*,", _I)
@@ -111,7 +115,7 @@ def text_signals(text: str) -> list[tuple[str, int]]:
         out.append(("text_issued_date", 3))
     elif T_ISSUED_BLANK.search(text):
         out.append(("text_issued_blank", -1))
-    if T_DAY_FILLED.search(text):
+    if T_DAY_FILLED.search(text) or T_DAY_NUMBER.search(text):
         out.append(("text_so_ordered_dated", 3))
     elif T_DAY_BLANK.search(text) or T_BLANK_DAY_SIMPLE.search(text):
         out.append(("text_so_ordered_blank", -2))
@@ -119,6 +123,8 @@ def text_signals(text: str) -> list[tuple[str, int]]:
         out.append(("text_dated_judge_signature", 2))
     elif T_DATED_BLANK_JUDGE.search(text):
         out.append(("text_dated_blank_above_judge", -2))
+    if T_JUDGE_ESIGN.search(text):
+        out.append(("text_judge_electronic_signature", 3))
     if T_CAPTION_PROPOSED.search(text[:4000]):
         out.append(("text_caption_proposed", -2))
     m = T_ECF.search(text[:3000])
