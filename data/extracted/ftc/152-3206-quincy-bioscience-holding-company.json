@@ -1,0 +1,93 @@
+{
+ "order_id": "ftc-152-3206-quincy-bioscience-holding-company",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Quincy Bioscience Holding Company",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/quincy_order.pdf",
+ "source_sha256": "a64b7399ec827533d07c8effb977a06ec398977211d5b4778a82591b9c3ef4ea",
+ "source_doc_id": "04a8a98fcf-order",
+ "text_path": "data/text/ftc/152-3206-quincy-bioscience-holding-company/04a8a98fcf-order.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of New York",
+ "docket_numbers": [
+  "17 Civ. 124 (LLS)"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Quincy Bioscience Holding Company, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Quincy Bioscience, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Prevagen, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Quincy Bioscience Manufacturing, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Mark Underwood",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "Conclusion",
+   "summary": "Defendants must stop using the eight Challenged Statements in Prevagen marketing within a reasonable and practical time and without delay; the injunction applies nationally.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are hereby ordered to cease the use of the Challenged Statements in Prevagen's marketing in a reasonable and practical amount of time and without delay.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Clarification order affirming the Nov. 18, 2024 Judgment (not in this file); the text says the injunction takes effect forthwith. No fixed deadline stated."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order clarifying and affirming a prior judgment and denying the NY Attorney General's motion; it imposes one operative duty. Order text says 'Defendants' but the opinion defines 'Quincy' as the four entities; Mark Underwood's coverage unclear, so covers_only_some_parties set true. Dated 'December __, 2024' with the day illegible, so no anchor date given. Original FTC/NY plaintiffs include the State of New York."
+ },
+ "catalog_timeline_date": "2024-12-06"
+}

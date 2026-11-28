@@ -1,0 +1,720 @@
+{
+ "order_id": "ftc-paddle",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Paddle",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Paddle-SignedFinalOrder.pdf",
+ "source_sha256": "1336c6e2b7cffc9ec58941d1aa94fde6532a39c3d2abefe0b0f6f670d81f75c7",
+ "source_doc_id": "d31188057c-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/paddle/d31188057c-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:25-cv-01886-PLF"
+ ],
+ "catalog_timeline_date": "2025-06-20",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2025-06-20"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Paddle.com Market Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Paddle.com, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Defendants are permanently barred from providing Covered Services to anyone selling technical support products or services by Telemarketing or pop-up messages.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Offering to sell, selling, promoting, or marketing a Technical Support Product or\nService by (1) Telemarketing or (2) pop-up messages relating to security or performance issues\non a particular Electronic Device;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent; no sunset clause."
+  },
+  {
+   "clause": "I.B",
+   "summary": "Defendants are permanently barred from providing Covered Services to any Person they know or have reason to know is on the Mastercard MATCH list.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "That Defendants know or have reason to know is listed on the Mastercard\nMember Alert to Control High-Risk Merchants (MATCH) list; or",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Defendants are permanently barred from providing Covered Services to any Person they know or have reason to know is operating as a Covered Services Provider, including a Payment Facilitator.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "That Defendants know or have reason to know is operating as a Covered Services\nProvider, including as a Payment Facilitator.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Defendants may not provide Covered Services to any Person unless Defendants have a contract with an Acquirer to provide Covered Services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Providing Covered Services to any Persons unless Defendants have a contract\nwith an Acquirer to provide Covered Services;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendants may not make, or assist others in making, any false or misleading statement to obtain Covered Services.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Making, or assisting others in making, directly or by implication, any false or\nmisleading statement in order to obtain Covered Services; or",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Defendants may not use tactics to avoid fraud or risk monitoring programs, such as spreading volume across merchant accounts, using shell companies, or creating Prevented Chargebacks without assessing the cause.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Engaging in any tactics to avoid fraud or risk monitoring programs established by\nany Financial Institution, Acquirer, or the operators of any payment system",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants may not provide substantial assistance or support to any Person they know or have reason to know is using their Covered Services to deceive consumers, misrepresenting goods or refund terms, making unauthorized debits, or violating the FTC Act, TSR or ROSCA.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and\nenjoined from providing substantial assistance or support to any Person that they know, or have\nreason to know, is engaged in:\nA. Using Defendants\u2019 Covered Services to deceive consumers;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Before letting a Prospective Client use their services, Defendants must collect specified business information, take reasonable steps to check its accuracy, and assess compliance with the Acceptable Use Policy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Undertaking due diligence prior to allowing any Prospective Client to use\nDefendants\u2019 services, including:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Framed as a bar on providing Covered Services without this due diligence; continuing duty."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Before providing Covered Services, Defendants must require each Prospective Client to disclose any MATCH-list history in the past five years and report material changes to onboarding information within 30 calendar days.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Prior to providing any Covered Services, requiring each Prospective Client to (i)\ninform Defendants if it has knowledge of whether it has appeared on the MATCH list in the past",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at a page break; continuation is on the next page. The 30-calendar-day update window is the Client's, set by Defendants' requirement."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Defendants must identify current Clients that are High-Risk Clients within 30 days of the effective date of the Order.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Identifying current Clients that are High-Risk Clients within thirty (30) days of\nthe effective date of this Order.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The order does not define 'effective date' separately; anchor recorded as effective as written."
+  },
+  {
+   "clause": "V",
+   "summary": "Before providing Covered Services to a prospective High-Risk Client, Defendants must take additional measures: maintain screening policies, test technical-support products, collect business, owner and banking information, and verify its accuracy.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "permanently restrained and\nenjoined from providing Covered Services to any prospective High-Risk Client without first\nengaging in additional reasonable measures to determine whether the prospective High-Risk\nClient\u2019s business practices are, or are likely to be, deceptive or unfair",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "V.A-V.E treated as one program; V.E also bars Covered Services where the checks show listed deceptive practices."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Defendants must regularly review each Client's Chargeback Rates and Total Return Rates to determine whether it has become a High-Chargeback Client.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to regularly review each Client\u2019s Chargeback Rates and Total Return Rates (if\nDefendants propose to provide Covered Services for all ACH Debit or RCPO\ntransactions) to determine whether the Client has become a High-Chargeback Client;",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Defendants must promptly investigate any Client that becomes a High-Chargeback Client, including verifying information, confirming consumer authorizations, reviewing websites and complaints, and test shopping.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to promptly conduct a reasonable investigation of a Client who becomes a\nHigh-Chargeback Client.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendants must stop processing and close all accounts of a High-Chargeback Client within 90 days of starting the investigation, unless a written report shows by clear and convincing evidence that its practices are not deceptive or unfair.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to stop processing sales transactions and close all accounts for any High-\nChargeback Client investigated pursuant to Section VI.B above, within ninety (90) days of\ncommencing the investigation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "commencement of the investigation of a High-Chargeback Client"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Defendants must monitor current Clients' sales activity to identify High-Risk Clients and complete the Section V screening of all High-Risk Clients within 45 days after the effective date of the Order.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to complete the\nreasonable screening process\ndescribed in Section V of the Order within forty-five (45) days after the effective date of this\nOrder;",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "The order does not define 'effective date' separately; anchor recorded as effective as written."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Defendants must monitor High-Risk and High-Volume Clients' transactions, websites, complaints, marketing materials and refunds, including quarterly test shopping.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to monitor each High-Risk Client\u2019s and High-Volume Client\u2019s\ntransactions to determine whether the High-Risk Client or High-Volume Client is engaged in\npractices that are deceptive or unfair in violation of Section 5 of the FTC Act or the TSR.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendants must calculate and update at least monthly the Chargeback Rate and Total Return Rate for each High-Risk and High-Volume Client.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to calculate and update at least on a monthly basis for each High-Risk\nClient and High-Volume Client the Chargeback Rate and Total Return Rate",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Defendants must stop processing and close accounts of a High-Risk or High-Volume Client within 90 days of notice that it or its principals were terminated for excessive Chargebacks, fraud or similar reasons.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to stop processing sales transactions and close all accounts for any High-\nRisk Client or High-Volume Client where Defendants receive notice from any Acquirer,\nCovered Services Provider, or ODFI",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "receipt of notice of termination"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends at a page break; the 90 days runs from receipt of such notice."
+  },
+  {
+   "clause": "VII.E",
+   "summary": "Defendants must immediately stop processing and close accounts of any High-Risk or High-Volume Client they know or have reason to know is using tactics to avoid fraud and risk monitoring.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to immediately to stop processing sales transactions and close all\nprocessing accounts for any High-Risk Client or High-Volume Client that Defendants know or\nhave reason to know is engaged in tactics to avoid fraud and risk monitoring programs",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "knowing or having reason to know of such tactics"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Within 30 days of entry, Defendants must provide Client information to contracted Payment Facilitators quarterly and notify Credit Card Networks and Acquirers of the availability of Client and Chargeback and Refund Data, or may not provide Covered Services.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from providing Covered Services\nto any Person unless Defendants, within thirty (30) days of entry of this Order:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Data to Payment Facilitators is to be provided on a quarterly basis."
+  },
+  {
+   "clause": "IX",
+   "summary": "When promoting a good or service with a Negative Option Feature, Defendants may not obtain Billing Information without first clearly disclosing the charges, deadlines, amounts and how to cancel, adjacent to the consent.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Obtaining Billing Information from a consumer for any good or service with a\nNegative Option Feature, without first disclosing Clearly and Conspicuously:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Defendants may not Charge, or assist others in Charging, for a Negative Option Feature without express informed consent obtained separately; they must keep verification of consent for at least 3 years.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from Charging or assisting others in\nCharging a consumer without express informed consent.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Defendants must provide or require a simple, easy-to-find cancellation mechanism for a Negative Option Feature, at least as easy as the consent mechanism and in the same medium, that immediately stops recurring Charges.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "are permanently restrained\nand enjoined from failing to provide or require that a simple, easy to find mechanism be\nprovided to the consumer to cancel the Negative Option Feature",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "Judgment of $5,000,000 entered in favor of the Commission against Defendants, jointly and severally; Defendants must pay $5,000,000 by electronic fund transfer within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission Five Million Dollars\n($5,000,000), which, as Defendants stipulate, their undersigned counsel holds in escrow for no\npurpose other than payment to the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 5000000,
+   "judgment_usd": 5000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "XII.A enters the judgment and XII.B orders payment of the same sum; recorded once."
+  },
+  {
+   "clause": "XIV",
+   "summary": "Defendants must provide customer information needed for redress, and any requested redress information within 14 days of a written Commission request.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in\nwriting any information related to redress, Defendants must provide it, in the form prescribed by\nthe Commission, within fourteen (14) days.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from the written request."
+  },
+  {
+   "clause": "XV",
+   "summary": "Defendants must cooperate fully with the Commission, give truthful information and testimony, and cause personnel to appear on 10 business days' written notice.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must provide\ntruthful and complete information, evidence, and testimony. Defendants must cause their\nofficers, employees, representatives, or agents to appear for interviews, discovery, hearings,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within seven (7) days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.B",
+   "summary": "For 5 years, each Defendant must deliver the Order to principals, managers, employees and agents, within 7 days for current personnel and before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "For five (5) years after entry of this Order, each Defendant must deliver a copy of\nthis Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI.C",
+   "summary": "Each Defendant must obtain a signed, dated acknowledgment from each recipient of the Order within 30 days.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this\nOrder, that Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment\nof receipt of this Order.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days runs from delivery to each recipient."
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One (1) year after entry of this Order, each Defendant must submit a compliance\nreport, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "For 10 years, each Defendant must submit a sworn compliance notice within 14 days of any change in points of contact or entity structure.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "For ten (10) years after entry of this Order, each Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within fourteen (14) days of any change in\nthe following:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from each change."
+  },
+  {
+   "clause": "XVII.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin fourteen (14) days of its filing.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from the filing."
+  },
+  {
+   "clause": "XVIII",
+   "summary": "For 10 years after entry, Defendants must create and retain specified business records, each kept for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for ten (10)\nyears after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIX.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of\nthe Commission, each Defendant must: submit additional compliance reports or other requested\ninformation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "14 days runs from receipt of the request."
+  },
+  {
+   "clause": "XIX.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to\ninterview any employee or other person affiliated with any Defendant who has agreed to such an\ninterview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds both named Defendants and their successors and assigns. Document 7 filed 06/20/25 (source file name says 'SignedFinalOrder'); the judge's 'SO ORDERED this __ day of __ 2025' line is garbled in the text and no printed date is legible, so entry and signing are null; is_proposed_or_unsigned false because a judicial signature mark appears and the case number is assigned, but a maintainer should confirm the entry date. 'Effective date' is used in IV.C and VII.A but not defined separately; recorded as anchor effective. Attachments A (Telemarketing Sales Rule) and B (ROSCA) are statutory text and were not extracted. No sunset clause."
+ }
+}

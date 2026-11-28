@@ -1,0 +1,372 @@
+{
+ "order_id": "ftc-united-states-v-edwards-lifesciences-corp-genesis-medtech-group-ltd",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "United States v. Edwards LifeSciences Corp. and Genesis MedTech Group Ltd",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Edward-finaljudgment.pdf",
+ "source_sha256": "2a24b0d0c1ca63235ed7767204160a3300b23ad051c520cc8fed3735fe00d6ae",
+ "source_doc_id": "bb1b761837-final-judgment",
+ "text_path": "data/text/ftc/united-states-v-edwards-lifesciences-corp-genesis-medtech-group-ltd/bb1b761837-final-judgment.txt",
+ "catalog_timeline_date": "2026-11-03",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:26-cv-02450-AHA"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2026-11-03",
+  "signing": "2026-11-03",
+  "filed": "2026-11-03"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 5,
+  "unit": "years",
+  "quote": "this Final Judgment shall expire, as to Defendant Edwards, five (5) years from the date of its entry if Defendant Edwards has paid the civil penalty in full."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Edwards Lifesciences Corp.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One Edwards Way, Irvine, California 92614",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Genesis Medtech Group Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": "16 Science Park Dr., #04-03 DNV Technology Centre, Singapore 118227",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "IV.A",
+   "summary": "Edwards must pay a civil penalty of $10,000,000 by wire transfer, in full within 30 days of entry (18% annual interest on default or delay).",
+   "category": "payment",
+   "who": "Defendant Edwards",
+   "quote": "Defendant Edwards is hereby ordered to pay a civil penalty in the amount of ten million dollars ($10,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States",
+   "amount_usd": 10000000,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30-day deadline is stated in IV.C for each Defendant."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Genesis must pay a civil penalty of $2,000,000 by wire transfer, in full within 30 days of entry (18% annual interest on default or delay).",
+   "category": "payment",
+   "who": "Defendant Genesis",
+   "quote": "Defendant Genesis is hereby ordered to pay a civil penalty in the amount of two million dollars ($2,000,000).",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States",
+   "amount_usd": 2000000,
+   "judgment_usd": 2000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30-day deadline is stated in IV.C for each Defendant."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Until the Final Judgment expires, Edwards must give the FTC advance written notice before acquiring any ownership interest in a firm that sells or is developing a TAVR-AR device in the United States, with stated exceptions.",
+   "category": "notice",
+   "who": "Defendant Edwards",
+   "quote": "Prior to the expiration of the Final Judgment, Defendant Edwards shall not, without providing advance written notification to the Federal Trade Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text of the rest of VI.A is garbled (page break); the scope is read from the surviving text. Duration follows the Edwards expiry in Section XI."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Edwards must give the FTC the Section VI notification at least 30 days before consummating the transaction, and may not close until 30 days after submitting any additional information requested.",
+   "category": "notice",
+   "who": "Defendant Edwards",
+   "quote": "Defendant Edwards shall provide the Notification required under Paragraph VI(A) to the Commission at least thirty (30) days prior to consummating the transaction",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "consummating the transaction (notice due at least this long before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is a lead time before the transaction closes."
+  },
+  {
+   "clause": "VII.A(1)",
+   "summary": "Within 30 days of entry of the Stipulation and Order, Edwards must designate an internal Antitrust Compliance Officer to supervise its antitrust compliance program.",
+   "category": "affirmative_act",
+   "who": "Defendant Edwards",
+   "quote": "within thirty (30) days of entry of the Stipulation and Order, Defendant Edwards must designate an internal antitrust compliance officer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "entry of the Stipulation and Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(2)",
+   "summary": "Within 45 days of signing the Stipulation, Edwards must distribute a copy of the Final Judgment to current officers, directors and employees or agents with business development, strategy or M&A responsibility.",
+   "category": "notice",
+   "who": "Defendant Edwards",
+   "quote": "within forty-five (45) days of signing the Stipulation, distribute a copy of this Final Judgment to each current officer and director",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "signing of the Stipulation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(3)",
+   "summary": "Edwards must distribute a copy of the Final Judgment to each person who newly takes a covered position, within 30 days of taking it.",
+   "category": "notice",
+   "who": "Defendant Edwards",
+   "quote": "distribute a copy of this Final Judgment to any person who takes a position described in Paragraph VII(A)(2) within thirty (30) days of the date the person takes such position",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date the person takes a covered position"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(4)",
+   "summary": "Edwards must provide in-person or online training on the Final Judgment and the Antitrust Laws to covered persons within 45 days of entry, within 30 days of new hires taking a position, and at least annually.",
+   "category": "affirmative_act",
+   "who": "Defendant Edwards",
+   "quote": "provide in-person or online training concerning Defendant Edwards\u2019 obligations under this Final Judgment and the Antitrust Laws as they apply to Defendant Edwards\u2019 activities",
+   "deadline": {
+    "anchor": "event",
+    "amount": 45,
+    "unit": "days",
+    "event": "entry of the Stipulation"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source reads 'no later than forty-five (45) days after signing the Stipulation is entered'; initial deadline anchor is garbled in the text. New position-holders: within 30 days; annually thereafter."
+  },
+  {
+   "clause": "VII.A(5)",
+   "summary": "Within 60 days of signing the Stipulation, and annually, Edwards must obtain and retain written certifications from covered persons that they have read and will abide by the Final Judgment and know of no violation.",
+   "category": "recordkeeping",
+   "who": "Defendant Edwards",
+   "quote": "obtain within sixty (60) days from signing the Stipulation, and annually thereafter, and retain for the duration of this Final Judgment, a written certification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "signing of the Stipulation"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 60 days of signing the Stipulation, Edwards must certify to Plaintiff that it has set up its compliance program, designated an officer, distributed the Final Judgment and provided training.",
+   "category": "reporting",
+   "who": "Defendant Edwards",
+   "quote": "Within sixty (60) days of signing the Stipulation, Defendant Edwards shall certify to Plaintiff that it has",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "signing of the Stipulation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "For the term of the Final Judgment, Edwards must file an annual statement with Plaintiff verifying compliance and describing how it complies with Sections VI and VII.",
+   "category": "reporting",
+   "who": "Defendant Edwards",
+   "quote": "on or before its anniversary date, Defendant Edwards shall file with Plaintiff an annual statement verifying that it is complying with the requirements of this Final Judgment",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "On learning of a violation, Edwards must take appropriate action within 3 business days and notify Plaintiff in writing within 10 business days.",
+   "category": "notice",
+   "who": "Defendant Edwards",
+   "quote": "shall within three (3) business days take appropriate action to assure continued compliance with this Final Judgment, and shall notify the Plaintiff in writing of the violation within ten (10) business days of learning of the violation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "learning of a violation by a director, officer or the Antitrust Compliance Officer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Two clocks in one sentence: 3 business days for corrective action and 10 business days for written notice; 10-day clock recorded."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "On written request and reasonable notice, Edwards must permit the United States to inspect and copy its records and to interview its officers, employees or agents.",
+   "category": "cooperation",
+   "who": "Defendant Edwards",
+   "quote": "to interview, either informally or on the record, Defendant Edwards\u2019 officers, employees, or agents, wherever located, who may have their individual counsel present",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Record-access item VIII.A(1) is partly garbled in source; quote taken from VIII.A(2)."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "On written request, Edwards must submit written reports or answers to interrogatories, under oath if requested, on matters in the Final Judgment.",
+   "category": "cooperation",
+   "who": "Defendant Edwards",
+   "quote": "Defendant Edwards shall submit written reports or responses to written interrogatories, under oath if requested, relating to any of the matters contained in this Final Judgment as may be requested.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "United States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Final Judgment expires for Edwards five years after entry if the civil penalty is paid in full, and for Genesis on full payment of its civil penalty, unless the Court extends it.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "this Final Judgment shall expire, as to Defendant Edwards, five (5) years from the date of its entry if Defendant Edwards has paid the civil penalty in full.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final Judgment entered by Judge Ali on Nov 3, 2026 (dated line printed). Most duties bind only Edwards; Genesis is bound by its civil penalty (IV.B) and expires on full payment. Term shown is Edwards' 5-year term; Genesis expires on payment. Parts of Sections VI.A and VIII.A(1) are garbled/missing in the text extract. Jurisdiction DDC; HSR Act civil penalty case brought by United States with FTC notification duties."
+ }
+}

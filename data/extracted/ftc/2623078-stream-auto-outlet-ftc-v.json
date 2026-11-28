@@ -1,0 +1,279 @@
+{
+ "order_id": "ftc-2623078-stream-auto-outlet-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Stream Auto Outlet, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2623078streamautoorder.pdf",
+ "source_sha256": "b7facc508d50d16713093ffe0a044446695310c11d495212e6bcdf5caac0e0c4",
+ "source_doc_id": "028ff896f7-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/2623078-stream-auto-outlet-ftc-v/028ff896f7-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "catalog_timeline_date": "2026-11-09",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of New York",
+ "docket_numbers": [
+  "2:26-cv-07217"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-11-09"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "324 W MERRICK AVE AUTO, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "189 SUNRISE AUTO AMITYVILLE LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "2232 SUNRISE HWY AUTO LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting costs, terms, availability, optional versus required charges, financing requirements, authorization of charges, or other material facts in selling, leasing or financing motor vehicles.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those acting with them are permanently barred from stating any amount a consumer may pay for a motor vehicle without disclosing the Total Price, clearly and conspicuously, as the most prominent item in any visual disclosure.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "without disclosing the Total Price, Clearly and Conspicuously, as the most prominently displayed item in any visual disclosure.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 5 years after entry, each Defendant must deliver a copy of the Order to principals, officers, directors, managers, members and relevant employees and agents, within 7 days for current personnel and before others assume duties.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it delivered the Order.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs from delivery of the Order to each person; text says 'within 30 days'."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact details, business descriptions, how it complies with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or in the structure of an entity it controls that may affect compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Defendants must create specified records for 5 years after entry and retain each for 5 years: accounting, personnel, deal worksheets, purchase and finance documents, consumer communications and complaints, compliance records, and advertising.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 5 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Each respondent is a limited liability company doing business as Stream Auto Outlet. Judge's signature and date line are blank; only the clerk's header 'Filed 11/09/26' is printed, so is_proposed_or_unsigned is true and entry is null. Docket number taken from the page header (caption number blank). No monetary relief and no sunset clause; prohibitions are permanent. Bullets in the source are unreadable glyphs, so clause ids are by section and order of the items. Section III and IV items are labelled A, B, C in order of appearance."
+ }
+}

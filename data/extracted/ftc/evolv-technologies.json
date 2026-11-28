@@ -1,0 +1,327 @@
+{
+ "order_id": "ftc-evolv-technologies",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Evolv Technologies",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/EVOLVORDERFILED.pdf",
+ "source_sha256": "14fee839ffcb7caf79b8880689f71bd129a8a75063b0503a5f75377199f3c36a",
+ "source_doc_id": "171b5e703c-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/evolv-technologies/171b5e703c-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Massachusetts",
+ "docket_numbers": [
+  "1:24-cv-12940"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-11-26"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Evolv Technologies Holdings, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred from making unsubstantiated or misleading representations about weapons detection, false alarm rates, screening speed, labor costs, testing or other performance of its products.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently restrained and enjoined from making, or assisting others in making, expressly or by implication, including through the use of a product name, endorsement, depiction, or illustration, any representation about:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Permanent injunction; no sunset stated. Exception for non-misleading representations backed by competent and reliable evidence."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within seven days of entry, email each school Customer the Attachment A notice of the right to cancel, with a link to a one-step online cancellation form.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "shall be sent via email to each such Customer within seven (7) days of the entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Customers have 60 days after receipt of the Notice to cancel (intro of Section II). Clause II.D (online cancellation form link) folded in."
+  },
+  {
+   "clause": "II.B",
+   "summary": "If there is no indication the emailed notice was opened within 20 business days, send the notice by U.S. mail with tracking within 10 further business days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "If Defendant has no indication that a recipient opened the email within twenty (20) business days after the date Defendant sent it, Defendant shall, within ten (l0) additional business days, send the Notice by United States Postal Service.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "end of the 20 business days after the emailed Notice was sent"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote copied as printed (OCR '(l0)'). Clause II.C (mailing with tracking and envelope text) folded in."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Within 7 days of a written request, provide the Commission all records reasonably requested about each Customer sent a Notice.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant shall, within 7 days of a written request, provide the Commission with all records reasonably requested about each Customer to whom a Notice is sent pursuant to this Section.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 7 days of entry, submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Within 7 days of entry of this Order, Defendant must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "Within 7 days of entry, deliver a copy of the Order to current principals, officers, directors, managerial employees, and agents involved in marketing.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "For 8 years after entry, deliver a copy of the Order to new principals, officers, directors, managerial employees, marketing agents and successor entities before they assume their responsibilities.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For 8 years after entry of this Order, Defendant must deliver a copy of this Order to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 8,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "For persons other than current personnel, delivery must occur before they assume their responsibilities."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Obtain from each person or entity given a copy of the Order a signed and dated acknowledgment within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "From each individual or entity to which Defendant delivered a copy of this Order, Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "30 days runs from delivery, as the text implies; anchor is not stated expressly."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact details, business descriptions, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in designated point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Create specified records (accounting, personnel, complaints and refund requests, compliance, advertisements) for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record is retained for 5 years."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Copy filed as Document 2-1 on 11/26/24 with blank 'SO ORDERED this ____ of ____' line, so entry date and judge signature not shown; marked unsigned. Defendant signature dates (Sept. 23, 2024) not put in anchor_dates. No sunset clause. Clauses II.C/II.D folded into II.A/II.B."
+ },
+ "catalog_timeline_date": "2024-11-26"
+}

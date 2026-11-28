@@ -1,0 +1,424 @@
+{
+ "order_id": "ftc-xcl-resources-holdings-llc-et-al-usa-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "XCL Resources Holdings, LLC et al, USA v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/XCL-FinalJudgment.pdf",
+ "source_sha256": "2e6b97a8f62362a706e3f1873337472f7958f86760afceee51d6e3242200cedc",
+ "source_doc_id": "67a693e226-final-judgment",
+ "text_path": "data/text/ftc/xcl-resources-holdings-llc-et-al-usa-v/67a693e226-final-judgment.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:25-cv-00041-TSC"
+ ],
+ "catalog_timeline_date": "2026-02-04",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": "2026-02-04",
+  "filed": "2026-02-04"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "Unless this Court grants an extension, this Final Judgment shall expire ten (10) years from the date of its entry if each Defendant has paid the civil penalty in full."
+ },
+ "respondents": [
+  {
+   "name_as_written": "XCL Resources Holdings, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "600 N. Shepherd Drive, Suite 390, Houston, Texas 77007",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Verdun Oil Company II LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "TX",
+   "address": "945 Bunker Hill Road, Suite 1300, Houston, Texas 77024",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "EP Energy LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "945 Bunker Hill Road, Suite 100, Houston, Texas 77024",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "IV",
+   "summary": "XCL and Verdun, jointly and severally, must pay a civil penalty of $2,842,188.50 and EP Energy must pay a civil penalty of $2,842,188.50, a total of $5,684,377.00, by wire transfer or cashier's check within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "XCL and Verdun jointly and severally are hereby ordered to pay a civil penalty in the amount of $2,842,188.50, and EP Energy is hereby",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 5684377.0,
+   "judgment_usd": 5684377.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Payment deadline in IV.B (within thirty (30) days of entry); interest at 18 percent per annum accrues from any default or delay. Amount shown is the total among all Defendants; XCL and Verdun share one $2,842,188.50 penalty and EP Energy owes a separate $2,842,188.50. Quote is from IV.A; deadline text is in IV.B."
+  },
+  {
+   "clause": "V",
+   "summary": "During the pre-consummation period of any reportable transaction, each Defendant may not agree with another party to combine control of business operations, require approval of ordinary-course activity, delay ordinary-course efforts, or exchange competitively sensitive information, with stated exceptions for public information and supervised due diligence.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "During the Pre-consummation Period for any Reportable Transaction, the Defendant shall not enter into any Agreement with any other party to the transaction to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration follows the Final Judgment's 10-year term (Section XI)."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Defendants must design, maintain and operate an antitrust compliance program to ensure compliance with the Final Judgment and the Antitrust Laws.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall design, maintain, and operate an antitrust compliance program to ensure compliance with this Final Judgment and the Antitrust Laws",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Components with their own deadlines are recorded separately as VII.A(1) to VII.A(6)."
+  },
+  {
+   "clause": "VII.A(1)",
+   "summary": "Within 30 days of entry, Defendants must appoint or retain a qualified Antitrust Compliance Officer to supervise the compliance program.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "within 30 days of entry of this Final Judgment, appoint or retain a qualified antitrust compliance officer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(2)",
+   "summary": "Within 45 days of entry, Defendants must distribute a copy of the Final Judgment to each current officer, director and employee, agent or other person with responsibility over sales, marketing, strategic planning, exploration and development, or mergers and acquisitions.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "within 45 days of entry of this Final Judgment, distribute a copy of this Final Judgment to each current officer and director",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(3)",
+   "summary": "Defendants must distribute a copy of the Final Judgment to any person who takes a covered position within 30 days of the date the person takes it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "distribute a copy of this Final Judgment to any person who takes a position described in Paragraph VII(A)(2) within 30 days of the date the person takes such position",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date the person takes a position described in Paragraph VII(A)(2)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(4)",
+   "summary": "Defendants must provide in-person or online antitrust training to each covered person within 45 days of entry, within 30 days of a new covered person taking a position, and at least annually.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "provide in-person or online training concerning Defendants’ obligations under this Final Judgment and the Antitrust Laws as they apply to Defendants’",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Three schedules in one sub-paragraph (45 days after entry; 30 days after taking a position; at least annually); first-training deadline shown. Persons on extended leave must be trained within 30 days of return."
+  },
+  {
+   "clause": "VII.A(5)",
+   "summary": "Within 60 days of entry and annually after, Defendants must obtain, and retain for the term, a written certification from each covered person that the person has received and understands the Final Judgment and is not aware of any violation.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "obtain within 60 days from the entry of this Final Judgment, and annually thereafter, and retain for the duration of this Final Judgment, a written certification",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(6)",
+   "summary": "Defendants must give a copy of the Final Judgment (or a hyperlink to it) to each party to a Reportable Transaction no later than signing of the definitive agreement.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "provide a copy of this Final Judgment (or a hyperlink to a copy of this Final Judgment) to each party to a Reportable Transaction no later than signing of the definitive agreement.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "signing of the definitive agreement for a Reportable Transaction"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Within 60 days of entry, Defendants must certify to the United States that they have established a compliance program, designated an Antitrust Compliance Officer, distributed the Final Judgment and provided training.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Within 60 days of entry of this Final Judgment, Defendants shall certify to Plaintiff that they have (1) designed, established, and are maintaining an antitrust compliance program",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff (United States)",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "For the term, on or before each anniversary date, Defendants must file with the United States an annual statement verifying compliance and describing in detail how they comply with Sections V and VII.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "on or before its anniversary date, Defendants shall file with Plaintiff an annual statement verifying that they are complying with the requirements of this Final Judgment",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiff (United States)",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anniversary of the Final Judgment's entry; entry date is not printed in the signature block."
+  },
+  {
+   "clause": "VII.D(1)",
+   "summary": "If a director, officer or the Antitrust Compliance Officer learns of a violation of the Final Judgment, Defendants must take appropriate action to assure continued compliance within 3 business days.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall within three (3) business days take appropriate action to assure continued compliance with this Final Judgment",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "business_days",
+    "event": "a director, officer or the Antitrust Compliance Officer learning of a violation"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D(2)",
+   "summary": "Defendants must notify the United States in writing of any such violation within 10 business days of learning of it.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "shall notify the Plaintiff in writing of the violation within 10 business days of learning of the violation.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "learning of a violation of the Final Judgment"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiff (United States)",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Defendants must permit authorized representatives of the United States, on written request and reasonable notice, to inspect and copy their records and to interview officers, employees or agents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "be permitted: (1) access during Defendants’ office hours to inspect and copy, or at the option of the United States, to require Defendants to provide electronic copies of all books, ledgers, accounts, records, data, and documents",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "On written request of the Antitrust Division, Defendants must submit written reports or answers to written interrogatories, under oath if requested, on matters in the Final Judgment.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Defendants shall submit written reports or response to written interrogatories, under oath if requested, relating to any of the matters contained in this Final Judgment as may be requested.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiff (United States)",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Final Judgment expires ten years from the date of its entry if each Defendant has paid the civil penalty in full, unless the Court grants an extension.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "Unless this Court grants an extension, this Final Judgment shall expire ten (10) years from the date of its entry if each Defendant has paid the civil penalty in full.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Antitrust (HSR Act) final judgment brought by the United States; FTC-hosted copy. The 'Dated: ____' line is blank but '2/4/2026' is printed beneath the judge's signature line and the clerk header reads Filed 02/04/26, so signing is recorded as 2026-02-04 and entry is left null. The term expires only if each Defendant has paid the civil penalty in full. Judgment is the Antitrust Division's; Defendants are three entities, all bound."
+ }
+}
