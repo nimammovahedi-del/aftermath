@@ -1,0 +1,124 @@
+{
+  "_note": "The only place human-readable wording for statuses, display states, categories, clock anchors, roles and forums lives. Wording must stay neutral and identical for every administration. Status keys are the fixed vocabulary in docs/architecture.md.",
+  "statuses": {
+    "not_yet_due": {
+      "label": "Not yet due",
+      "explanation": "The due date worked out from the order has not arrived yet, or the date the clock starts from is not public, so no due date can be said to have passed."
+    },
+    "evidence_on_record": {
+      "label": "Public record found",
+      "explanation": "A public record relating to this duty has been found and is linked here."
+    },
+    "no_public_evidence": {
+      "label": "No public record of completion found",
+      "explanation": "We have not found a public record showing this duty being carried out. Most compliance is reported privately to the agency and never published, so the absence of a public record does not mean the duty was not met."
+    },
+    "modified": {
+      "label": "Changed by a later order",
+      "explanation": "A later order or decision changed this duty. The linked document shows how."
+    },
+    "ended_early": {
+      "label": "Ended before its stated term",
+      "explanation": "The duty ended before the end of its stated term, for example because the order was set aside or terminated."
+    },
+    "expired": {
+      "label": "Term has ended",
+      "explanation": "The period this duty lasts for has run out under the order's own terms."
+    }
+  },
+  "display_states": {
+    "proposed": {
+      "label": "Proposed order, not in force",
+      "explanation": "The text published for this case is a proposed or unsigned copy of the order. Its duties apply only if and when the order is issued or entered, so no status is given."
+    }
+  },
+  "notices": {
+    "proposed": "The text shown here is a proposed or unsigned copy of the order. It is not shown as in force.",
+    "unsigned_but_entered": "The text shown here is an unsigned copy, but the FTC case page lists the order as entered or issued.",
+    "covers_only_some_parties": "This order settles with only some of the parties named in the case. Parties not listed here are not bound by this order.",
+    "modified": "This order was modified on {date}:",
+    "petition": "A petition about this order was filed on {date}:",
+    "date_from_catalog": "The order text prints no issuance date. The start date used for its clocks, {date}, is taken from the FTC case page, which can differ from the issuance date by a few days.",
+    "no_dates": "The order text prints no issuance or entry date, so clocks that run from issuance or entry are shown without calendar dates."
+  },
+  "date_source": {
+    "order": "printed in the order",
+    "ftc_case_page": "date taken from the FTC case page"
+  },
+  "catalog_status": {
+    "entered": "Entered or issued",
+    "proposed": "Proposed",
+    "unknown": "Not determined"
+  },
+  "categories": {
+    "prohibition": "Prohibition",
+    "affirmative_act": "Required action",
+    "payment": "Payment",
+    "notice": "Notice",
+    "reporting": "Reporting",
+    "recordkeeping": "Recordkeeping",
+    "assessment": "Assessment or monitor",
+    "divestiture": "Divestiture",
+    "cooperation": "Cooperation",
+    "term": "Term of the order"
+  },
+  "anchors": {
+    "entry": "entry of the order",
+    "issuance": "issuance of the order",
+    "effective": "the order's effective date",
+    "service": "service of the order",
+    "signing": "signing",
+    "closing": "closing"
+  },
+  "units": {
+    "days": [
+      "day",
+      "days"
+    ],
+    "business_days": [
+      "business day",
+      "business days"
+    ],
+    "months": [
+      "month",
+      "months"
+    ],
+    "years": [
+      "year",
+      "years"
+    ]
+  },
+  "clock_text": {
+    "due_resolved": "Due {date} ({span} after {anchor}{note})",
+    "due_fixed": "Due {date} (date stated in the order)",
+    "due_unresolved": "Due {span} after {anchor}; date not public",
+    "due_event": "Due {span}, counted from the event “{event}”; date not public",
+    "due_event_zero": "Due by the event “{event}”; date not public",
+    "due_proposed": "Due {span} after {anchor}, if the order takes effect",
+    "runs_resolved": "Until {date} ({span} from {anchor}{note})",
+    "runs_fixed": "Until {date} (date stated in the order)",
+    "runs_unresolved": "Runs {span} from {anchor}; date not public",
+    "runs_until_event": "Runs until the event “{event}”; date not public",
+    "runs_none": "No end date stated",
+    "runs_proposed": "Runs {span} from {anchor}, if the order takes effect",
+    "recurring": "Every {span}",
+    "none": "No one-time deadline",
+    "from_catalog_suffix": "; start date taken from the FTC case page",
+    "runs_event": "Runs {span}, counted from the event “{event}”; date not public",
+    "due_proposed_event": "Due {span}, counted from the event “{event}”, if the order takes effect",
+    "runs_proposed_event": "Runs {span}, counted from the event “{event}”, if the order takes effect",
+    "due_zero_resolved": "Due {date} (on {anchor}{note})",
+    "due_zero_unresolved": "Due on {anchor}; date not public",
+    "due_zero_proposed": "Due on {anchor}, if the order takes effect"
+  },
+  "roles": {
+    "respondent": "Respondent",
+    "defendant": "Defendant",
+    "individual_defendant": "Individual defendant",
+    "relief_defendant": "Relief defendant"
+  },
+  "forums": {
+    "administrative": "FTC administrative order",
+    "federal_court": "Federal court order"
+  }
+}

@@ -1,0 +1,16 @@
+<section id="{{ ob.anchor }}">
+<h3>{{ ob.clause }}: {{ ob.category_label }}</h3>
+<p>{{ ob.summary }}</p>
+<dl>
+<dt>Who</dt><dd>{{ ob.who }}{% if ob.reports_to %} (reports to: {{ ob.reports_to }}){% endif %}</dd>
+<dt>When</dt><dd>{{ ob.deadline_text }}</dd>
+{% if ob.duration_text %}<dt>How long</dt><dd>{{ ob.duration_text }}</dd>{% endif %}
+{% if ob.recurring_text %}<dt>Repeats</dt><dd>{{ ob.recurring_text }}</dd>{% endif %}
+{% if ob.category == "payment" or ob.judgment or ob.payable %}
+<dt>Money</dt><dd>Judgment: {{ ob.judgment or "not stated" }}. Payable: {% if ob.payable_stated %}{{ ob.payable }}{% else %}not stated{% endif %}{% if ob.suspended %} (part or all of the judgment is suspended){% endif %}.</dd>
+{% endif %}
+<dt>Status</dt><dd><strong>{{ ob.status_label }}</strong>. {{ ob.status_explanation }}</dd>
+</dl>
+<blockquote cite="{{ order.source_url }}">{{ ob.quote }}</blockquote>
+<p>Quoted from <a href="{{ order.source_url }}">the order text (PDF)</a>, clause {{ ob.clause }}.</p>
+</section>
