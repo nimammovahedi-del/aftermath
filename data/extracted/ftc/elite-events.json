@@ -1,0 +1,301 @@
+{
+ "order_id": "ftc-elite-events",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Elite Events",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/EliteEvents-StipulatedOrder.pdf",
+ "source_sha256": "f8a170be1731593544ed2c6cc16501a28b57f1fc1c2a7f37efa5148b47ab5fca",
+ "source_doc_id": "9be88213fd-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/elite-events/9be88213fd-stipulated-order-for-permanent-injunction-civil.txt",
+ "catalog_timeline_date": "2026-07-27",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Georgia, Augusta Division",
+ "docket_numbers": [
+  "1:26-cv-00142-JRH-BKE"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-07-27"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "ELITE EVENTS AND TICKETS, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "GA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "KEVIN W. MCKERLEY",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AARON L. FERA",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred, in connection with purchasing, reserving or selling Tickets, from circumventing purchase limits or access controls, using ticket bots or CAPTCHA-solving services, buying under others' names, or using multiple IP addresses or accounts to evade limits.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from: A. Circumventing a security measure, access control system, or other technological control or measure on an Internet website or online service in order to exceed posted Ticket purchasing limits",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration is permanent; the order states no sunset."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Pay $300,000 to the Treasurer of the United States within 7 days of entry; the remainder of the $10,758,000 civil penalty judgment is suspended on payment, subject to the truthfulness of the financial representations.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission, by making payment to the Treasurer of the United States, Three Hundred Thousand Dollars ($300,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 300000,
+   "judgment_usd": 10758000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment of $10,758,000 entered jointly and severally under II.A; suspension may be lifted under II.D-E on a court finding of material misstatement."
+  },
+  {
+   "clause": "IV",
+   "summary": "Fully cooperate with Commission representatives in this case and related investigations, provide truthful and complete information, and appear on 5 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years after entry, deliver a copy of the Order to principals, officers, managers, relevant employees and agents; within 7 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 5 years after entry of this Order, each Individual Defendant for any business that such Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly, and the Corporate Defendant, must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery within 7 days of entry for current personnel; for others, before they assume their responsibilities."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each recipient of a delivered copy.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 30 days run from delivery to each recipient."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report with contact points, businesses, activities, how the Defendant is in compliance, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in points of contact, corporate structure, name, residence, or business role.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the matters listed in Section VI.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission of the filing of any bankruptcy or insolvency proceeding by or against the Defendant within 14 days of its filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Create records for 10 years after entry and retain each for 5 years: accounting, personnel, compliance records, and records identifying all Tickets purchased or sold.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written Commission request, submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or other affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Each Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Judge's SO ORDERED line is blank in this copy (document 2-1, proposed stipulated order filed 07/27/26); treated as unsigned. Judgment of $10,758,000 recorded once under II.B. Order is permanent with no sunset, so term is null."
+ }
+}

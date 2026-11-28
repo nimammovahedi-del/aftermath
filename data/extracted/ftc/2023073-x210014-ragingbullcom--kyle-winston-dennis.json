@@ -1,0 +1,300 @@
+{
+ "order_id": "ftc-2023073-x210014-ragingbullcom--kyle-winston-dennis",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "RagingBull.com",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/x210014_ragingbull_proposed_order_re_dennis.pdf",
+ "source_sha256": "a1c93906521110a97db6929caff017a2846bcded8bc044546fd1e75bdfd9f9d5",
+ "source_doc_id": "f8d9a554d0-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/2023073-x210014-ragingbullcom/f8d9a554d0-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "catalog_timeline_date": "2023-09-08",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Maryland",
+ "docket_numbers": [
+  "1:20-cv-03538-GLR"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-09-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Kyle Winston Dennis",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "May not make Earnings Claims unless non-misleading, backed by a reasonable basis and written substantiation of typical earnings, and earned lawfully.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from making any Earnings Claims or assisting others in making any Earnings Claim, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "May not misrepresent experience, time, effort or capital required, refund terms, or other material facts about goods or services.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Provide sufficient customer information for the Commission to administer redress; give requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Settling Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Settling Defendant must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "May not disclose, use or benefit from customer information obtained by any Defendant before entry in connection with trading or investment training services, subject to government or legal-requirement exceptions.",
+   "category": "prohibition",
+   "who": "Settling Defendant",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, Social Security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years, deliver the order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days of entry, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, activities, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Settling Defendant",
+   "quote": "One year after entry of this Order, Settling Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in contact points, entity structure or personal details.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "For 10 years after entry of this Order, Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change reportable under Section V.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Settling Defendant.",
+   "category": "notice",
+   "who": "Settling Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Settling Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "For 10 years after entry, create and retain for 5 years accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must create certain records for 10 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents; Commission may use discovery tools.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Settling Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendant",
+   "quote": "Settling Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (Attachment A, Doc 333-1 filed 09/08/23); judge's date line blank and no signature date, so unsigned. Binds only Settling Defendant Kyle Winston Dennis; other defendants (RagingBull.com, LLC and other entities, Jeffrey M. Bishop, Jason Bond) are not bound by this order. No sunset clause; term null. Prohibitions have no stated duration. No monetary relief in this order."
+ }
+}

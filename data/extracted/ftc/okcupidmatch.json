@@ -1,0 +1,288 @@
+{
+ "order_id": "ftc-okcupidmatch",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "OkCupid/Match",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MatchGroupAmericasandHumorRainbowStipulatedOrder.pdf",
+ "source_sha256": "f00f302e9e900159426e820b9149d087df3d8ae9561f9958ea9103ea74febc4d",
+ "source_doc_id": "a132b2c9f1-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/okcupidmatch/a132b2c9f1-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of Texas",
+ "docket_numbers": [
+  "3:26-cv-00996-K"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2026-03-30",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-03-30"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 20,
+  "unit": "years",
+  "quote": "this Order will remain in effect for 20 years after its"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Match Group Americas, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Humor Rainbow, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from misrepresenting how Covered Information is collected, used, disclosed, deleted or protected, the purposes of use, or the function of privacy controls, for the OkCupid service.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Each Defendant submits to the Commission a sworn acknowledgment of receipt of the Order within 10 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within ten (10) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "For 10 years, deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents: within 10 days for current personnel, before assuming duties for others.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Delivery must occur within ten (10) days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order from each person to whom it was delivered, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the recipient"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "One year after entry, each Defendant submits a sworn compliance report with contact details, business descriptions, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One (1) year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in designated point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "each Defendant must submit a compliance [...] notice, sworn under penalty of perjury, within fourteen (14) days of any change in:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote skips page footer line number."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing by or against a Defendant within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within fourteen (14) days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Create certain records for 10 years after entry (revenue accounting, privacy-related complaints and refund requests, compliance records) and retain each for five years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for five (5) years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports or information, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within fourteen (14) days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with a Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Order remains in effect for 20 years after entry, then expires.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "this Order will remain in effect for 20 years after its",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote shortened because the source text is garbled after \"its\"."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order attached to a motion (Document 3-1, filed 03/30/26); judge signature and SO ORDERED date are blank. Defendant signature dates 02/23/2026 are stipulation signatures, not entry. Humor Rainbow, Inc. is described as d/b/a OkCupid. Source text has OCR errors."
+ }
+}

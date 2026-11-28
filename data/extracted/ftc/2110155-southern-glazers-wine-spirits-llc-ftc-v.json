@@ -1,0 +1,527 @@
+{
+ "order_id": "ftc-2110155-southern-glazers-wine-spirits-llc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Southern Glazer's Wine and Spirits, LLC., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/SGWS-ProposedStipulatedConsentDecreeandOrder.pdf",
+ "source_sha256": "4fbc7f12ddb3c4fec3461437774749798a3b619f06e44ce3f8e0fff568e2d4a3",
+ "source_doc_id": "7dd876e734-stipulated-consent-decree-and-order",
+ "text_path": "data/text/ftc/2110155-southern-glazers-wine-spirits-llc-ftc-v/7dd876e734-stipulated-consent-decree-and-order.txt",
+ "catalog_timeline_date": "2026-10-02",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "8:24-cv-02684-FWS-ADS"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-10-02"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 6,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall expire 6 years after the date it is entered."
+ },
+ "respondents": [
+  {
+   "name_as_written": "SOUTHERN GLAZER’S WINE AND SPIRITS, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Not to sell Products to In-Commerce Retailers and a Covered Retailer in a way that results in aggregated Excess Payments from Discriminatory Paired Transactions above the $5,000 Enforcement Threshold, subject to the reserved defenses in Section IV.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Defendant shall not sell Products to one or more In-Commerce Retailers and a",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Enforcement Threshold of $5,000 is per Covered Retailer per 12-month reporting period."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendant may cure an alleged violation by paying the Covered Retailer 1.5 times the full Excess Payment for each identified Discriminatory Paired Transaction within 60 days of the Monitor's notice; partial payments do not cure.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant may cure the set of identified Discriminatory Paired Transactions by paying the Covered Retailer 1.5 times the full Excess Payment for each and all of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "receipt of the Monitor's written notice of an alleged violation"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Optional cure; amount depends on the Monitor's determination so amount_usd is null. Election to cure is stated not to be an admission."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Each Cure Payment must be accompanied by a copy of the public version of the Order and a letter in the form of Appendix C, delivered by tracked delivery, with a copy of the letter to the Monitor and Commission staff.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Each Cure Payment shall be accompanied by a copy of the public version of this Order and a letter in the form of Appendix C.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "If Defendant does not cure and the Commission prevails in an Order enforcement action, pay the Covered Retailer two times the full Excess Payment for each Discriminatory Paired Transaction, within 10 days of entry of judgment unless the Court orders otherwise.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Payment shall be made within 10 days of entry of judgment unless the Court",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "entry of judgment in an Order enforcement action"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Contingent on a failure to cure and a Commission win in an enforcement action; amount not fixed."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Retain contemporaneous business documents sufficient to support any affirmative defense Defendant wishes to assert, including documentation of Supplier Support used to justify any Net Price Differential.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant shall retain contemporaneous business documents sufficient",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Retain documentation for 3 years after a transaction with an In-Commerce Retailer resulting in a Net Price Differential, and make it available to the Monitor within 30 days of a request.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant shall retain documentation for 3 years after a transaction with an",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "transaction with an In-Commerce Retailer resulting in a Net Price Differential"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Defendant may seek an extension of the period from the Monitor for good cause."
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 30 days of entry, provide a copy of the Order to all current Executive and Commercial Staff and Board Members.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Within 30 days of entry of this Order, provide a copy of this Order to all current",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Provide a copy of the Order to any individual who assumes an Executive or Commercial Staff position within 30 days of assuming the role.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Provide a copy of this Order to any individual who assumes an Executive or Commercial Staff position within 30 days of assuming such role.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "individual assuming an Executive or Commercial Staff position"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Not to knowingly engage in any transaction, program, pricing, practice, accounting treatment or other device that seeks to evade, defeat or frustrate the Order; the Monitor may disregard such attempts.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Defendant shall not knowingly engage in any transaction, program, pricing, practice, accounting treatment, or other device that directly or indirectly seeks to",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Not to change its Supplier Support practices in ways that seek to evade, defeat or frustrate the Order.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Defendant shall not make changes to its Supplier Support practices that seek to",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Any material change to Supplier Support practices from the forms used at entry must be disclosed in writing to and approved by the Monitor before use to justify a Net Price Differential, and supported by contemporaneous documentation of supplier funding.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Any material change to Supplier Support practices from the specific forms used by Defendant as of the date this Order is entered must be:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Design, maintain and operate a Robinson-Patman Act compliance program with a designated Compliance Officer and policies for confidential reporting, discipline, and record retention.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant shall design, maintain, and operate a compliance program to ensure compliance with the Robinson-Patman Act and to prevent circumvention of this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D(2)",
+   "summary": "Provide compliance training on the Order and the Robinson-Patman Act to all Executive and Commercial Staff within 60 days after entry, within 60 days of anyone assuming such a position, and annually.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Provide in-person or online compliance training concerning Defendant’s obligations under this Order and an overview of the Robinson-Patman Act",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Also within 60 days of any employee assuming an Executive and Commercial Staff position."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Not later than 30 days after the Monitor is appointed, execute, subject to Commission approval, a Monitor Agreement granting the Monitor the rights and powers needed to monitor compliance.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Not later than 30 days after appointment of the Monitor, Defendant shall execute,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "appointment of the Monitor"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(4)",
+   "summary": "Cooperate with reasonable Monitor requests, respond within a reasonable time, and not interfere with or impede the Monitor, including full access to personnel, books, records and facilities.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "reasonable request of the Monitor and provide a response within a reasonable amount of time, and shall take no action to interfere with or",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Access is subject to any demonstrated legally recognized privilege."
+  },
+  {
+   "clause": "VIII.D(6)",
+   "summary": "The Monitor serves at Defendant's expense, including consultants, economists, accountants and attorneys the Monitor reasonably needs, on the terms of the Monitor Agreement.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "The Monitor shall serve, without bond or other security, at the expense of Defendant, on such reasonable and customary terms and conditions as are",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Monitor costs are not quantified in the text."
+  },
+  {
+   "clause": "IX.A(1)",
+   "summary": "Submit a verified interim Compliance Report to the Monitor and Commission staff 60 days after entry.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "An interim Compliance Report 60 days after the Order is entered",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Monitor and Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A(2)",
+   "summary": "Submit verified semi-annual Compliance Reports to the Monitor and Commission staff on February 15 and August 15 of each year for the term.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Semi-annual Compliance Reports to be filed on February 15 and August 15",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 6,
+    "unit": "months"
+   },
+   "reports_to": "Monitor and Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "Within 60 days after entry, submit to the Monitor a copy of Defendant's March 14, 2024 presentation to the Commission and offer a briefing on the anticipated format for Compliance Reports.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Within 60 days after the Order is entered, Defendant shall submit to the Monitor",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.E",
+   "summary": "For 3 years after filing each Compliance Report, retain final versions of material written communications and non-privileged internal documents concerning fulfillment of the Order, and provide copies to the Commission or Monitor on request.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "For a period of 3 years after filing a Compliance Report, Defendant shall retain",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Notify the Commission at least 30 days before any dissolution, acquisition, merger, consolidation or other change that may materially affect compliance obligations.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "IT IS FURTHER ORDERED that Defendant shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is 30 days before the change; no fixed anchor date."
+  },
+  {
+   "clause": "XI",
+   "summary": "On written request and 10 business days' notice, permit Commission representatives access to facilities and records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "upon written request and upon 10 business days’ notice to Defendant made to its principal",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "The Order expires 6 years after the date it is entered.",
+   "category": "term",
+   "who": "Defendant",
+   "quote": "IT IS FURTHER ORDERED that this Order shall expire 6 years after the date it is entered.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Document is marked [PROPOSED] and the judge's SO ORDERED line is blank (Document 231-1, filed 10/02/26); treated as unsigned. Text file has interleaved pleading line numbers, so quotes were chosen from clean stretches. Cure and remedy payments are contingent and unquantified. Non-public appendices A and B are redacted. Monitor selection (VIII.A) and Commission or Monitor rights were not extracted as Defendant duties."
+ }
+}

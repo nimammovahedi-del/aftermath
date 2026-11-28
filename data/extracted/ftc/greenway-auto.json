@@ -1,0 +1,315 @@
+{
+ "order_id": "ftc-greenway-auto",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Greenway Auto",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Greenway-StipOrder_0.pdf",
+ "source_sha256": "f7d4fa85c092cb2a850cb88473be087cfad0b1d179823860bcaa884bd3c05723",
+ "source_doc_id": "962aa1011c-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/greenway-auto/962aa1011c-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "catalog_timeline_date": "2026-10-08",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Orlando Division",
+ "docket_numbers": [
+  "6:26-cv-02337"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-10-08"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Greenway Automotive, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Greenway Automotive Management, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jacksonville Phillips Hwy Auto Acquisitions, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Longwood Auto Acquisitions I, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Semoran Auto Acquisitions, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "West Colonial Auto, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "West Colonial Hyundai, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants and those acting with them are permanently barred from misrepresenting costs or terms of buying, financing or leasing a vehicle, advertised-price availability, optional versus required charges, financing requirements, authorization of charges, prizes and other material facts.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those acting with them are permanently barred from stating any amount a consumer may pay for a vehicle without Clearly and Conspicuously disclosing the Total Price as the most prominent item, subject to a third-party advertising proviso.",
+   "category": "prohibition",
+   "who": "Defendants and persons in active concert",
+   "quote": "permanently restrained and enjoined from representing, expressly or by implication, any amount a consumer may pay to purchase, finance, or lease a motor vehicle without disclosing the Total Price, Clearly and Conspicuously, as the most prominently displayed item in any visual disclosure.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 5 years after entry, deliver a copy of the order to principals, officers, directors, LLC managers and members, managerial employees, relevant agents and successor entities; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a copy of this Order to:  (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery to current personnel is due within 7 days of entry; others before they assume their responsibilities."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person or entity that was given a copy.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 30 days run from delivery of the copy."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, business details, description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in designated point of contact or in structure of an entity that may affect compliance (creation, merger, sale or dissolution).",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against a Defendant.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Create for 5 years after entry, and retain for 5 years, accounting, personnel, deal worksheets, purchase and financing documents, consumer communications, complaint and refund, compliance and advertising records for motor vehicle sales.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 5 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 14 days of a written request from the Commission, submit sworn compliance reports or information, appear for depositions and produce documents; the Commission may use specified discovery without leave of court.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must:  submit additional compliance reports or other requested information, which must be sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with any Defendant who has agreed to be interviewed; the person may have counsel present.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order filed 10/08/26 as Document 2-1; the judge's SO ORDERED line is blank, so unsigned. Binds all seven corporate defendants (caption names the d/b/a dealerships; the caption OCR reads 'J ACKSONVILLE'). No sunset clause; injunction is permanent, other duties run 5 or 10 years from entry. No monetary relief in this order. Findings, definitions, waivers, the Commission's own rights and retention of jurisdiction skipped."
+ }
+}

@@ -1,0 +1,727 @@
+{
+ "order_id": "ftc-zillow-groupredfin-corp",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Zillow Group/Redfin Corp.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ZillowRedfin-StipFinalOrder.pdf",
+ "source_sha256": "ca569470278c41ee9dfea652b980cdaebf4a185a4959deabaf8e06882fe4dcd6",
+ "source_doc_id": "86ca052a5f-stipulated-final-order-for-equitable-relief",
+ "text_path": "data/text/ftc/zillow-groupredfin-corp/86ca052a5f-stipulated-final-order-for-equitable-relief.txt",
+ "catalog_timeline_date": "2026-08-24",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Virginia, Alexandria Division",
+ "docket_numbers": [
+  "1:25-cv-1638-AJT-WBP",
+  "1:25-cv-1647-AJT-WBP"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-08-24"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall expire 10 years after the date the Court enters this Order"
+ },
+ "respondents": [
+  {
+   "name_as_written": "ZILLOW GROUP, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ZILLOW, INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "WA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "REDFIN CORPORATION",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "DE",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "No later than entry of the Order, eliminate any provision in any Zillow-Redfin agreement that would prohibit Redfin from owning and operating a rental advertising service for ILS Customers, including by modifying section 3 of the Redfin Content License Agreement.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "No later than the date the Court enters this Order, eliminate any provision in any agreement between Defendants Zillow and Redfin that would prohibit Defendant Redfin from owning and operating a rental advertising service for ILS Customers",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Not to enter into any provision that prevents Redfin from owning and operating an ILS offering rental advertising services independent of and in competition with Zillow.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Not enter into, directly or indirectly, any provision that prevents Defendant Redfin from owning and operating an ILS that offers rental advertising services to ILS Customers",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Not to enter into an exclusive Syndication Agreement between Zillow and Redfin for rental listings of fewer than 25 units without prior Commission approval before July 1, 2030.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Not enter into, directly or indirectly, any exclusive Syndication Agreement between Defendant Zillow and Defendant Redfin providing for the display or promotion of rental listings with fewer than 25 units",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2030-07-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Modify the Redfin Content License Agreement as provided in the Amendment attached as Appendix A.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Modify the Redfin Content License Agreement as provided in the Amendment to the Redfin Content License Agreement (“Amendment”) attached as Appendix A",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No separate deadline stated in this clause; Appendix A amendment is partly redacted in the public copy."
+  },
+  {
+   "clause": "II.A",
+   "summary": "Continue to provide Redfin with robust syndication of Multifamily Rental Property listings under the modified Redfin Content License Agreement.",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "Continue to provide Defendant Redfin with robust syndication of Multifamily Rental Property listings consistent with and according to the Redfin Content License Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Not to further modify Zillow's obligation to syndicate listings to Redfin without prior written Commission approval, in consultation with the Plaintiff States.",
+   "category": "prohibition",
+   "who": "Zillow",
+   "quote": "Not further modify, directly or indirectly, in whole or in part, Defendant Zillow’s obligation to syndicate Multifamily Rental Property listings to Defendant Redfin",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "For 9 months after Redfin meets the requirements of Paragraph IV.A, allow any ILS Customer whose contract cannot be cancelled within 3 months to exit or renegotiate its Zillow contract without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "For a period of 9 months after the date Defendant Redfin meets the requirements of Paragraph I V. A , allow any ILS Customer whose contract cannot be cancelled within 3",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 9,
+    "unit": "months",
+    "event": "date Redfin meets the requirements of Paragraph IV.A"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Provide syndication services consistent with existing third-party Syndication Agreements but not engage in other conduct aimed at preventing or impeding any ILS Customer from contracting with Redfin.",
+   "category": "prohibition",
+   "who": "Zillow",
+   "quote": "Provide syndication services consistent with its existing Syndication Agreements with third parties but not engage in any other conduct aimed to prevent or impede any ILS Customer from entering into a contract with Defendant Redfin",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "For one year after entry, cooperate with and assist Redfin to evaluate and offer employment to Relevant Employees, including Former Zillow Employees where possible.",
+   "category": "cooperation",
+   "who": "Zillow",
+   "quote": "For one year after the date the Court enters this Order, Defendant Zillow shall cooperate with and assist Defendant Redfin, to evaluate independently and offer employment to any Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "No later than 5 days after Redfin's request, provide a list of Relevant Employees with Employee Information (for one year after entry).",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "No later than 5 days after a request from Defendant Redfin, provide a complete and accurate list of the names of all of its Relevant Employees",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from Defendant Redfin"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "No later than 5 days after Redfin's request, give Redfin an opportunity to privately interview Relevant Employees and make offers of employment (for one year after entry).",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "No later than 5 days after a request from Defendant Redfin, provide Defendant Redfin an opportunity to privately interview any of the Relevant Employees outside the presence or hearing of any employee or agent of Defendant Zillow",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "request from Defendant Redfin"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(3)",
+   "summary": "Remove impediments within Zillow's control that may deter Relevant Employees or Former Zillow Employees from interviewing or accepting employment with Redfin, and make no counteroffer to those who receive a Redfin offer.",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "Remove any impediments within the control of Defendant Zillow that may deter Relevant Employees or Former Zillow Employees from interviewing with or accepting employment with Defendant Redfin",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(4)",
+   "summary": "Not retaliate against Relevant Employees for interviewing with Redfin, and continue their compensation and benefits for 12 months from entry while employed by Zillow.",
+   "category": "prohibition",
+   "who": "Zillow",
+   "quote": "Not retaliate against any Relevant Employee for interviewing with or considering an offer from Defendant Redfin, and continue to provide Relevant Employees with compensation and benefits for 12 months from",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 12,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(5)",
+   "summary": "Provide reasonable financial incentives for Relevant Employees to continue in their positions and, as necessary, to facilitate their employment by Redfin, including immediate vesting of benefits.",
+   "category": "affirmative_act",
+   "who": "Zillow",
+   "quote": "Provide reasonable financial incentives for Relevant Employees to continue in their positions, and as may be necessary, to facilitate the employment of such Relevant Employees by Defendant Redfin",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(6)",
+   "summary": "Not interfere with Redfin's hiring, recruiting or employing of Relevant Employees, including by offering incentives to decline employment with Redfin.",
+   "category": "prohibition",
+   "who": "Zillow",
+   "quote": "Not interfere, directly or indirectly, with the hiring, recruiting, or employing by Defendant Redfin of any Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "For two years after entry, not to solicit or induce any person employed by Redfin to terminate employment with Redfin, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Zillow",
+   "quote": "Defendant Zillow shall not, for a period of two years following the date of entry of this Order, directly or indirectly, solicit or otherwise attempt to induce any Person employed by Defendant Redfin to terminate his or her employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Offer each Relevant Employee who receives a Redfin employment offer a reasonable financial incentive, including retention bonuses, if the employee accepts and completes one year of employment.",
+   "category": "affirmative_act",
+   "who": "Redfin",
+   "quote": "Defendant Redfin shall offer such Relevant Employee a reasonable financial incentive, including retention bonuses, if the Relevant Employee accepts employment with Defendant Redfin and completes one year of employment",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Re-enter the provision of sales and marketing services to ILS Customers within 6 months of entry: build a listing portal, set up billing, hire a General Manager, salespeople and support staff, and run targeted advertisements.",
+   "category": "affirmative_act",
+   "who": "Redfin",
+   "quote": "Re-enter the provision of sales and marketing services to ILS Customers [...] no later than 6 months after the date the Court enters this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 6,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Extension of the 6-month period possible for good cause with prior approval of the Commission in consultation with the Plaintiff States; staffing numbers in Nonpublic Appendix E are redacted."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Pay the Commission a penalty enumerated in Public Appendix F if the IV.A requirements are not fully met by the deadline, plus further monthly amounts while not in compliance for up to 6 months.",
+   "category": "payment",
+   "who": "Redfin",
+   "quote": "Forfeit and pay to the Commission a penalty as enumerated in Public Appendix F if Defendant Redfin does not fully meet the requirements of Paragraph IV.A by the deadline contained in Paragraph IV.A",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Contingent. Public Appendix F states $1 million, then $100,000 for each further month of noncompliance, capped at $1.6 million. amount_usd is null because nothing is payable unless the condition arises."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Invest capital into the Redfin ILS Business as provided in Nonpublic Appendix D to accomplish IV.A and support the business, and report the investments with supporting documents.",
+   "category": "affirmative_act",
+   "who": "Redfin",
+   "quote": "Invest capital into the Redfin ILS Business as provided in Nonpublic Appendix D to accomplish the requirements of Paragraph IV.A and support Redfin",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Investment amounts are in a redacted nonpublic appendix."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Continue operating the Redfin ILS Business at least through the date specified in Nonpublic Appendix D.",
+   "category": "affirmative_act",
+   "who": "Redfin",
+   "quote": "Continue to operate the Redfin ILS Business at least through the date specified in",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "End date is in a redacted nonpublic appendix."
+  },
+  {
+   "clause": "V",
+   "summary": "Within 20 days after the Commission notifies Zillow that Redfin has fully met IV.A, send notices to all ILS Customers describing the Order and their Paragraph II.C rights.",
+   "category": "notice",
+   "who": "Zillow",
+   "quote": "within 20 days after the Commission notifies Defendant Zillow that Defendant Redfin has fully met the obligations of Paragraph IV.A, Defendant Zillow shall send notices to all of its ILS Customers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "Commission notifies Zillow that Redfin has fully met Paragraph IV.A"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A-C",
+   "summary": "Give advance written notification to Plaintiffs' Representatives, at least 30 days before executing, of any Syndication Agreement for Multifamily Rental Properties that restricts either party's ability to compete for ILS Customers; waiting period extends 30 days after any additional information.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Without providing advance written notification (“Notification”) to Plaintiffs’ Representatives, Defendants shall not execute any Syndication Agreement for Multifamily Rental Properties that contains any provision that restricts the ability of either party to compete for ILS Customers",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notification due at least 30 days before executing the agreement; no fixed anchor date."
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 30 calendar days after entry, pay the Plaintiff States collectively $2 million.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants shall within 30 calendar days after the date the Court enters this Order, pay the Plaintiff States collectively a monetary payment of $2 million",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 2000000,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The payment is stated not to be a penalty."
+  },
+  {
+   "clause": "VIII.A(1)",
+   "summary": "Each Defendant submits interim compliance reports 30 days after entry and every 30 days until Redfin has fully complied with IV.A.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Interim Compliance Reports 30 days after the date the Court enters this Order, and every 30 days thereafter until Defendant Redfin has fully complied with",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(2)",
+   "summary": "Each Defendant submits an interim compliance report every 90 days after Redfin has fully complied with IV.A for 9 months.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Interim Compliance Reports every 90 days (“90-Day Interim Compliance Report”) after the date Defendant Redfin has fully complied with Paragraph I V. A for 9 months",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(3)",
+   "summary": "Each Defendant submits an interim compliance report every 120 days after the last 90-day report until July 1, 2031, or when Zillow stops syndicating to Redfin, whichever is later.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Interim Compliance Reports every 120 days after the last 90-Day Interim Compliance Report until July 1, 2031, or the date when Defendant Zillow ceases",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2031-07-01"
+   },
+   "recurring": {
+    "amount": 120,
+    "unit": "days"
+   },
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(4)",
+   "summary": "Each Defendant submits annual compliance reports one year after entry and annually until the Order expires.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Annual Compliance Reports one year after the date the Court enters this Order, and annually thereafter until the Order expires on the anniversary of that date",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(5)",
+   "summary": "Each Defendant submits additional compliance reports as Commission staff or Plaintiffs' Representatives request.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Additional Compliance Reports as staff of the Commission or the Plaintiffs’ Representatives may request",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Retain for 5 years after filing each Compliance Report the material written communications and non-privileged internal documents concerning fulfillment of Order obligations, and provide copies on request.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "For a period of 5 years after filing a Compliance Report, Defendants shall retain all material, written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Notify Plaintiffs' Representatives and substantially comply with their information requests at least 30 days before any dissolution, acquisition, merger, consolidation or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall notify, and substantially comply with all corresponding requests for information and documents requested by Plaintiffs’ Representatives in response to that notification, at least 30 days prior to",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is 30 days before the change; no fixed anchor date."
+  },
+  {
+   "clause": "X",
+   "summary": "On written request and 5 days' notice, permit Plaintiffs' representatives access to facilities and records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "upon written request and upon 5 days’ notice to Defendants made to their principal United States offices",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs' Representatives",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The Order expires 10 years after the date the Court enters it.",
+   "category": "term",
+   "who": "Defendants",
+   "quote": "this Order shall expire 10 years after the date the Court enters this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (Document 400-1, filed 08/24/26); judge's SO ORDERED line is blank. Counsel stipulated on August 22, 2026; that is not the entry date and is not recorded. The order is a consolidated FTC and state-plaintiff settlement; only FTC-enforceable and general duties extracted. Appendices A (contract amendment, partly redacted), B (customer letter template), C, F and G were read only for amounts; the $2 million VII payment goes to the Plaintiff States, not the Commission. The Redfin Content License Agreement text itself was not extracted as obligations."
+ }
+}

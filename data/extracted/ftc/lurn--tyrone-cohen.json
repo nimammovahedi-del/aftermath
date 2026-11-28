@@ -1,0 +1,316 @@
+{
+ "order_id": "ftc-lurn--tyrone-cohen",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lurn",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/CohenProposedOrder.pdf",
+ "source_sha256": "cf68af001ac7a7f2c6d829b3c9bad9d1188a9805fa213153a068e9fd0ad59499",
+ "source_doc_id": "1ec4497cbe-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/lurn/1ec4497cbe-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "catalog_timeline_date": "2023-09-27",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland",
+ "docket_numbers": [
+  "8:23-cv-02622-AAQ"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-09-27"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "TYRONE COHEN",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "May not make Earnings Claims unless non-misleading, with a reasonable basis and written substantiation, typical results disclosed where specific performers are cited, and earnings lawfully achieved.",
+   "category": "prohibition",
+   "who": "Defendant Cohen",
+   "quote": "are permanently restrained and enjoined from making any Earnings Claims or assisting others in making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "May not misrepresent the description, past performance, testimonials, earnings, risk, credentials, experience or time required, scarcity, refund terms, or other material facts about goods or services.",
+   "category": "prohibition",
+   "who": "Defendant Cohen",
+   "quote": "permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "In telemarketing, may not misrepresent earnings, Investment Opportunities or product characteristics, make false statements to induce payment, or violate the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendant Cohen",
+   "quote": "permanently restrained and enjoined from: A. Misrepresenting earnings potential or profitability;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans the lead-in and first item; list items are line-separated in the source."
+  },
+  {
+   "clause": "IV",
+   "summary": "Provide sufficient customer information to administer redress; give requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Defendant Cohen",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant Cohen must provide it, in the form prescribed by the Commission,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Fully cooperate with the Commission, provide truthful and complete information, and appear for interviews, discovery and proceedings on 5 days written notice, without subpoena.",
+   "category": "cooperation",
+   "who": "Defendant Cohen",
+   "quote": "Defendant Cohen must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant Cohen",
+   "quote": "within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years, deliver the order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days of entry, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Defendant Cohen",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Defendant Cohen",
+   "quote": "Order, Defendant Cohen must obtain, within 30 days, a signed and dated acknowledgment",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Operative sentence is split across a page break; quote taken from the portion on the second page."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, activities, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant Cohen",
+   "quote": "One year after entry of this Order, Defendant Cohen must submit a compliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in contact points, entity structure, name, residence or business roles.",
+   "category": "notice",
+   "who": "Defendant Cohen",
+   "quote": "For 10 years after entry of this Order, Defendant Cohen must submit a",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change reportable under Section VII.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against the Defendant.",
+   "category": "notice",
+   "who": "Defendant Cohen",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant Cohen within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, create and retain for 5 years accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Defendant Cohen",
+   "quote": "must create certain records for 10 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents; Commission may use discovery tools.",
+   "category": "cooperation",
+   "who": "Defendant Cohen",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant Cohen must: submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with the Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant Cohen",
+   "quote": "Defendant Cohen must permit representatives of the Commission to interview any employee or other person affiliated with Defendant Cohen",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (Doc 10-1 filed 09/27/23); judge's signature and date blank, so unsigned. Binds only Defendant Cohen; co-defendants Lurn, Inc., Anik Singal and David Kettner are not bound by this order. No sunset clause; term null. No monetary relief in this order. Prohibitions have no stated duration. TSR attachment not in the text."
+ }
+}

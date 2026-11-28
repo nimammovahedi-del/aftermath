@@ -1,0 +1,460 @@
+{
+ "order_id": "ftc-202-3135-supergooddealscom-inc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "SuperGoodDeals.com, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/52-OrderforStipulatedPermanentInjunction.pdf",
+ "source_sha256": "e9c0390bf20cd8453b057799e0a924d015ea56edaf9cd7e70f5559c9202de7a7",
+ "source_doc_id": "a739cc4ac4-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/202-3135-supergooddealscom-inc/a739cc4ac4-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2024-03-14",
+ "forum": "federal_court",
+ "court": "United States District Court, Eastern District of New York",
+ "docket_numbers": [
+  "20-cv-3027-ENV-RER",
+  "1:20-cv-03027-ENV-VMS"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-03-13",
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "SuperGoodDeals.com, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Kevin J. Lipsitz",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Permanently barred from advertising, marketing or offering for sale any Protective Goods and Services (goods represented to detect, treat or prevent COVID-19 or other infection).",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants are permanently restrained and enjoined from the advertising, marketing, promoting, or offering for sale, or assisting others in the advertising, marketing, promoting, or offering for sale, of any Protective Goods and Services.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "In mail, internet or phone order sales, barred from representing without a reasonable basis that goods will ship within the stated time or by a revised date.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Representing, without a reasonable basis, that Defendants will: (1) Ship ordered goods within the time stated in their solicitation",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Where no shipping time is stated, barred from soliciting orders without a reasonable basis that goods will ship within 30 days of a properly completed order.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Where the order solicitation does not Clearly and Conspicuously state a Shipping time, soliciting any order for the sale of merchandise without having a reasonable basis",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Barred from telling buyers it cannot state the length of a shipping delay unless there is a reasonable basis for doing so.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Informing buyers that Defendants are unable to make any representation regarding the length of any Shipping delay unless Defendants have a reasonable basis for so informing buyers.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "When goods cannot ship in the applicable time, offer buyers an option to consent to the delay or cancel for a prompt refund, no later than the end of the applicable time.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to provide buyers with the Option either to consent to the delay in Shipping or to cancel the order and receive a Prompt Refund where Defendants cannot Ship the ordered goods within the Applicable Time Period.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "end of the Applicable Time Period"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Option must be given within a reasonable time after Defendants become aware of the inability to ship, and in no event later than the end of the Applicable Time Period."
+  },
+  {
+   "clause": "II.E",
+   "summary": "If a buyer consented to a revised shipping date that cannot be met, offer a renewed option to consent or cancel for a prompt refund before that date expires.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "cancel the order and receive a Prompt Refund. Said Option must be made within a reasonable time after the Defendants first become aware of their inability to Ship before the said definite revised Shipping date",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Cancel the order and give a prompt refund (sent within 7 days of the right vesting) when the buyer requests, auto-cancellation applies, no option was given, or Defendants decide not to ship.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Failing to cancel any order and provide the buyer with a Prompt Refund: 1. When Defendants have received a cancellation and Refund request from the buyer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 7,
+    "unit": "days",
+    "event": "date on which the buyer's right to Refund vests"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "'Prompt' is defined as within 7 days of the date the buyer's right to Refund vests."
+  },
+  {
+   "clause": "IV",
+   "summary": "Barred from misrepresenting stock status, delivery time, refund or guarantee terms, product nature or quality, or other material facts in mail, internet or phone order sales.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from, or assisting others in, expressly or by implication, misrepresenting: A. The good is in stock or otherwise ready to ship",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Pay $145,958.59 held in escrow to the Commission within 7 days of entry; the rest of the $1,088,984.20 judgment is suspended subject to accuracy of the financial representations.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to the Commission, one hundred forty-five thousand nine hundred and fifty-eight dollars and fifty-nine cents, ($145,958.59)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 145958.59,
+   "judgment_usd": 1088984.2,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Provide customer information the Commission requests in writing for redress, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Barred from disclosing, using or benefitting from customer information obtained before entry in connection with Protective Goods and Services or the practices in Section IV.D.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Defendant submits a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years, deliver the Order to principals, managers and others; current personnel within 7 days, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, Defendants must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each person given the Order within 30 days.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to that person"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "30 days runs from delivery to each recipient."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Submit a sworn compliance report one year after entry covering contact points, businesses and how each Section is complied with.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, Defendants must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 20 years, submit a sworn compliance notice within 14 days of changes in contact point, entity structure, name, residence or business role.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change reportable under Section IX.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Notify the Commission within 14 days of any bankruptcy or insolvency filing by or against the Defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "Create specified records for 20 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years after entry of this Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, submit additional sworn reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit Commission representatives to communicate directly with Defendants and to interview affiliated persons who agree.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with Defendants who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Entered: stamped 'SO ORDERED' by Judge Eric N. Vitaliano dated 3/13/2024. The 'SO ORDERED this ___ day' line in the body is blank, but the judge's dated endorsement is printed, so entry is set from it. Page headers overlap two filings (Document 52 filed 02/26/24; Document 51-1 filed 03/13/24), so 'filed' is left null. FTC counsel signed 2/26/2024. No sunset clause. Section III (rebuttable presumption from missing records) is not a duty and was not extracted."
+ }
+}
