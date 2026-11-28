@@ -1,0 +1,595 @@
+{
+ "order_id": "ftc-162-3005-grand-bahama-cruise-line-llc--cabb-group-llc-christina-peterson-and-ro",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Grand Bahama Cruise Line, LLC",
+ "catalog_timeline_date": "2020-01-10",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/grand_bahama_proposed_cabb_group_stip_order.pdf",
+ "source_sha256": "a3f78651846fd0f5a5b64e49b9cacc57a7e1382ec3b81451355ff8dd15b74cbc",
+ "source_doc_id": "27d27c8519-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/162-3005-grand-bahama-cruise-line-llc/27d27c8519-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida",
+ "docket_numbers": [
+  "6:20-cv-00052-RBD-GJK"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-01-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Cabb Group, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Christina Peterson",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Robert J. Peterson II",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Settling Defendants are permanently barred from making, or assisting others to make, outbound calls that deliver a prerecorded message, unless proved to fall within Section II.C.3.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Engaging in, or assisting others to engage in or assisting others engaging in the initiation of any Outbound Telephone Call that delivers a prerecorded message",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Settling Defendants are barred from controlling, managing, consulting for, sharing revenue with, or owning an interest in any company that makes prerecorded-message calls; a non-controlling interest in a publicly traded company is allowed.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Controlling, holding a managerial post in, consulting for, serving as an officer in, having any revenue sharing agreement with, or holding any ownership interest, share, or stock in any company",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Settling Defendants may not make telemarketing calls to numbers on the National Do Not Call Registry unless proved to be on behalf of a Seller with written consent or an Established Business Relationship.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Initiating any Outbound Telephone Call to any telephone number listed on the National Do Not Call Registry, unless the Settling Defendant proves that the call was placed",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Settling Defendants may not call a person who has said he or she does not wish to receive calls from the Seller or charity.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Initiating any Outbound Telephone Call to a person when that person has previously stated that he or she does not wish to receive an Outbound Telephone Call",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Settling Defendants may not abandon an outbound call by failing to connect to a live operator within two seconds of the person's greeting, unless four stated conditions are met.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Abandoning any Outbound Telephone Call to a person by failing to connect the call to a live operator within two seconds of the person’s completed greeting",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Settling Defendants must not fail to disclose truthfully, promptly and clearly the Seller's identity, the sales purpose of the call and the nature of the goods or services.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Failing to disclose truthfully, promptly and in a clear and conspicuous manner the identity of the Seller, that the purpose of the call is to sell goods or services, and the nature of the goods or services.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "Settling Defendants must not fail to transmit the caller's telephone number and, when available, name to Caller Identification Services on telemarketing calls.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Failing to transmit or cause to be transmitted to any Caller Identification Service in use by a recipient of a telemarketing call",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Settling Defendants are barred from violating the Telemarketing Sales Rule, 16 C.F.R. Part 310, attached as Attachment A.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "Violating the Telemarketing Sales Rule, l6 C.F.R. Part 310, a copy of which is attached to this Order as Attachment A.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text reads 'l6' for 16 as printed."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Within 90 days of entry each Settling Defendant must review how its existing Lead Generators obtained leads and immediately stop buying from any whose leads came from non-compliant calls until compliance is confirmed.",
+   "category": "affirmative_act",
+   "who": "Each Settling Defendant",
+   "quote": "Each Settling Defendant shall, within ninety (90) days of the date of entry of this Order,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote is the lead-in; the numbered review duty follows on the same page."
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "Before buying leads from any new Lead Generator, Settling Defendants must review how it obtains leads and may not buy leads obtained by non-compliant calls.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Prior to purchasing leads from any new Lead Generator, Settling Defendants shall:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "purchase of leads from a new Lead Generator"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "For each Lead Generator reviewed, Settling Defendants must repeat the review quarterly for one year.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "conduct additional reviews, as specified in Section III.B.1 above, on a quarterly basis for one (1) year to ensure continued compliance with this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "review of the Lead Generator"
+   },
+   "recurring": {
+    "amount": 3,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Year runs from the initial review of each Lead Generator; text does not name the anchor."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Settling Defendants must immediately stop buying leads from any Lead Generator that has violated or is violating the TSR.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants will immediately cease purchasing leads from any Lead Generator",
+   "deadline": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Civil penalty judgment of $1,455,547 is entered jointly and severally against Settling Defendants and is suspended on conditions; suspension can be lifted if the financial statements were materially untrue.",
+   "category": "payment",
+   "who": "Settling Defendants",
+   "quote": "Judgment in the amount of One Million Four Hundred and Fifty-Five Thousand Five Hundred and Forty-Seven Dollars ($1,455,547) is entered in favor of Plaintiff against Settling",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff",
+   "amount_usd": null,
+   "judgment_usd": 1455547,
+   "suspended": true,
+   "confidence": 0.85,
+   "notes": "Heading says 'Partial Suspension' but Subsection B states 'The judgment is suspended' without naming any payable amount; amount_usd left null because the text does not say."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Settling Defendants may not disclose, use or benefit from customer information obtained earlier in connection with telemarketing of cruise vacations.",
+   "category": "prohibition",
+   "who": "Settling Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": null,
+    "unit": null,
+    "until_event": false
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Settling Defendants must destroy that customer information within 30 days after receiving written direction from a Commission representative, except where a government agency requests it or law requires it.",
+   "category": "affirmative_act",
+   "who": "Settling Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.1",
+   "summary": "Settling Defendants must fully cooperate with Plaintiff and Commission representatives, provide truthful information and testimony, and appear on 5 days' written notice or other reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must fully cooperate with representatives of Plaintiff and the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.2",
+   "summary": "Christina Peterson and Robert J. Peterson II consent to disclosure of their telemarketing communications records by service providers and must sign provider consent forms within five days of a Commission request.",
+   "category": "cooperation",
+   "who": "Christina Peterson and Robert J. Peterson II",
+   "quote": "Defendants Christina Peterson and Robert J. Peterson II further agree to execute, within five days of a request from the Commission, any forms or other documents evidencing their consent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "a request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 7 days of entry, Settling Defendants must submit to the Commission a sworn acknowledgment of receipt of the Order.",
+   "category": "notice",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years after entry, deliver a copy of the Order to principals, officers, managers, relevant employees and agents; within 7 days of entry for current personnel, before others assume duties.",
+   "category": "affirmative_act",
+   "who": "Each Individual Defendant and the Corporate Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline is for current personnel; others before assuming responsibilities."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Settling Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt from each person who was given a copy of the Order.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor for the 30 days is not named; read as running from delivery."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, Settling Defendants must submit a sworn compliance report covering contact points, businesses, activities, how they comply with each Section, and copies of acknowledgments; Individual Settling Defendants add personal details.",
+   "category": "reporting",
+   "who": "Settling Defendants",
+   "quote": "One year after entry of this Order, Settling Defendants must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years after entry, each Settling Defendant must submit a sworn compliance notice within 14 days of any change in contact point or corporate structure; Individual Settling Defendants also report changes in name, residence or business role.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "For 20 years after entry of this Order, each Settling Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the reportable items"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Settling Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Settling Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against it within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of any bankruptcy petition, insolvency proceeding, or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 20 years after entry, create and for 5 years retain accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Corporate Settling Defendant and each Individual Settling Defendant",
+   "quote": "Settling Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record retained 5 years."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written request, each Settling Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Each Settling Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, each Settling Defendant must:  submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Settling Defendants must permit Commission and Plaintiff representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Settling Defendants",
+   "quote": "Settling Defendants must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with any Settling Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order (judge's date line blank; page header shows Filed 01/10/20). Binds only Settling Defendants Cabb Group, LLC, Christina Peterson and Robert J. Peterson II; the case names other defendants (Grand Bahama Cruise Line, LLC et al.). No sunset clause; 20-year, 5-year and 1-year periods apply to specific clauses. Attachment A (copy of the TSR) was not extracted."
+ }
+}
