@@ -15,6 +15,9 @@ Dates and statuses
   order whose text prints no issuance date and whose catalog status is
   "entered", the FTC case page timeline date is used as the issuance anchor and
   the order carries date_from_catalog = True, which every page shows.
+- An administrative order whose clock says "entry of this Order" has its entry
+  anchor counted from the issuance date (printed or from the case page), and the
+  page says so.
 - Anchors with no known date (effective, service, events, ...) stay unresolved
   and are shown as "date not public". Nothing is guessed.
 - Status comes from pipeline.clocks.status with has_evidence False (no evidence
@@ -22,7 +25,9 @@ Dates and statuses
   copy the catalog does not list as entered) gets no status: export status is
   null with obligation.proposed true, and pages show the display state
   "proposed". Modification documents are shown as notices; they never change a
-  status on their own.
+  status on their own, except one that sets aside or vacates the whole order
+  (sets_aside_whole_order): then every obligation is ended_early, with
+  status_as_of and evidence_url taken from that document.
 
 All markup lives in site/templates/, all wording in site/labels.json.
 """
@@ -169,8 +174,9 @@ def anchor_phrase(clock: dict) -> str:
     return labels.load()["anchors"].get(clock.get("anchor"), str(clock.get("anchor")))
 
 
-def clock_text(kind: str, clock: dict | None, anchors: dict, proposed: bool, from_catalog: bool) -> str | None:
-    """kind is "due" (deadline) or "runs" (duration). Wording from labels.json."""
+def clock_text(kind: str, clock: dict | None, anchors: dict, proposed: bool, notes: dict | None = None) -> str | None:
+    """kind is "due" (deadline) or "runs" (duration). notes maps an anchor to a suffix
+    saying where its date came from. Wording from labels.json."""
     t = labels.load()["clock_text"]
     if not clock:
         return t["none"] if kind == "due" else None
@@ -197,7 +203,7 @@ def clock_text(kind: str, clock: dict | None, anchors: dict, proposed: bool, fro
         return t[f"{key}_proposed"].format(span=sp, anchor=anchor_phrase(clock))
     resolved = clocks.resolve(clock, anchors)
     if resolved:
-        note = t["from_catalog_suffix"] if from_catalog and a == "issuance" else ""
+        note = (notes or {}).get(a, "")
         return t[f"{key}_resolved"].format(date=resolved, span=sp, anchor=anchor_phrase(clock), note=note)
     return t[f"{key}_unresolved"].format(span=sp, anchor=anchor_phrase(clock))
 
@@ -223,6 +229,25 @@ def html_anchor(clause: str, used: set[str]) -> str:
         a, n = f"{base}-{n}", n + 1
     used.add(a)
     return a
+
+
+# ----------------------------------------------------------------------------- set-aside orders
+
+SET_ASIDE = re.compile(r"\bset(?:ting|s)?[\s-]+aside\b|\bvacat(?:e|es|ed|ing)\b(?:\s+and\s+\w+)?\s+(?:the\s+|its\s+|this\s+)?"
+                       r"(?:final\s+|consent\s+|decision\s+and\s+|stipulated\s+)?(?:order|judgment)\b", re.I)
+NOT_WHOLE = re.compile(r"\bin\s+part\b|\bpartial|\bmodif|\bden(?:y|ies|ied|ying)\b|\bproposed\b", re.I)
+
+
+def sets_aside_whole_order(label: str | None) -> bool:
+    """True when a modification document's label sets aside or vacates the whole
+    order ("Order Reopening and Setting Aside Order", "Order Vacating the Final
+    Order"). Labels that modify, act in part, deny, are proposed, or are a
+    petition do not count,
+    nor does vacating something else ("Order Vacating Status Conference")."""
+    s = (label or "").strip()
+    if re.match(r"(?:\w+\s+){0,4}?petition\b", s, re.I) and not re.match(r"(?:commission\s+)?order\b", s, re.I):
+        return False  # a petition asks for a set-aside; it does not grant one
+    return bool(SET_ASIDE.search(s)) and not NOT_WHOLE.search(s)
 
 
 # ----------------------------------------------------------------------------- page models
@@ -262,6 +287,31 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
     if proposed:
         anchors = {}
 
+    # administrative orders sometimes word a clock "entry of this Order": count it from the issue date
+    entry_from_issuance = False
+    if order.get("forum") == "administrative" and "entry" not in anchors and anchors.get("issuance"):
+        anchors["entry"] = anchors["issuance"]
+        entry_from_issuance = True
+        if any((ob.get(n) or {}).get("anchor") == "entry" for ob in order["obligations"] for n in ("deadline", "duration")):
+            report["workarounds"]["entry_from_issuance"].append(oid)
+    ct = L["clock_text"]
+    cat_note = ct["from_catalog_suffix"] if date_from_catalog else ""
+    notes = {"issuance": cat_note}
+    if entry_from_issuance:
+        notes["entry"] = ct["entry_from_issuance_suffix"] + cat_note
+
+    set_aside = None
+    for m in sorted((m for m in row.get("modified_by") or [] if isinstance(m, dict)), key=lambda m: m.get("date") or ""):
+        if sets_aside_whole_order(m.get("label")) and valid_iso(m.get("date")) and m["date"] <= today.isoformat():
+            set_aside = {"date": m["date"], "label": m.get("label"), "url": m.get("url")}
+            break
+    if set_aside:
+        if proposed:
+            report["workarounds"]["set_aside_but_proposed"].append(oid)
+            set_aside = None
+        else:
+            report["workarounds"]["set_aside"].append(f"{oid}: {set_aside['date']} {set_aside['label']}")
+
     order_date = anchors.get("issuance") or anchors.get("entry")
     order_date_source = ("ftc_case_page" if date_from_catalog else "order") if order_date else None
     if not proposed and not order_date:
@@ -270,13 +320,14 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
     used: set[str] = set()
     obs = []
     for ob in order["obligations"]:
-        clock_ob = {"deadline": ob.get("deadline"), "duration": ob.get("duration")}
+        clock_ob = {"deadline": ob.get("deadline"), "duration": ob.get("duration"), "category": ob.get("category"),
+                    "status_override": "ended_early" if set_aside else None}
         try:
             due = clocks.resolve(ob.get("deadline"), anchors)
             end = clocks.resolve(ob.get("duration"), anchors)
             st = None if proposed else clocks.status(clock_ob, anchors, today, has_evidence=False)
-            deadline_txt = clock_text("due", ob.get("deadline"), anchors, proposed, date_from_catalog)
-            duration_txt = clock_text("runs", ob.get("duration"), anchors, proposed, date_from_catalog)
+            deadline_txt = clock_text("due", ob.get("deadline"), anchors, proposed, notes)
+            duration_txt = clock_text("runs", ob.get("duration"), anchors, proposed, notes)
         except (ValueError, KeyError, TypeError) as e:
             report["obligations_dropped"].append({"id": f"{oid}#{ob['clause']}", "reason": f"clock error: {type(e).__name__}: {e}"})
             continue
@@ -304,6 +355,9 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             "due_date": due,
             "term_end": end,
             "status": st,
+            "status_as_of": set_aside["date"] if set_aside else today.isoformat(),
+            "evidence_url": set_aside["url"] if set_aside else None,
+            "evidence_text": L["evidence_text"].format(label=set_aside["label"], date=set_aside["date"]) if set_aside else None,
             "status_label": shown["label"],
             "status_explanation": shown["explanation"],
             "judgment": usd(ob.get("judgment_usd")),
@@ -316,7 +370,8 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
     def doc_link(d: dict) -> dict:
         return {"date": d.get("date") or d.get("timeline_date"), "label": d.get("label") or d.get("doc_id"), "url": d.get("url")}
 
-    mods = [doc_link(m) for m in row.get("modified_by") or [] if isinstance(m, dict)]
+    mods = [{**doc_link(m), "sets_aside": sets_aside_whole_order(m.get("label"))}
+            for m in row.get("modified_by") or [] if isinstance(m, dict)]
     pets = []
     for p in row.get("petitions") or []:
         d = src.docs.get(p) if isinstance(p, str) else p
@@ -364,7 +419,8 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
         "covers_only_some_parties": bool(order.get("covers_only_some_parties")),
         "modifications": mods,
         "petitions": pets,
-        "term_text": clock_text("runs", term, anchors, proposed, date_from_catalog) if term else None,
+        "term_text": clock_text("runs", term, anchors, proposed, notes) if term else None,
+        "set_aside": set_aside,
         "obligations": obs,
     }
 
@@ -411,7 +467,8 @@ def build(out: Path, today: date, base_url: str = "https://aftermath.example", r
         "today": today.isoformat(),
         "files_seen": 0, "published": [], "skipped": [],
         "obligations_published": 0, "obligations_dropped": [],
-        "workarounds": {"issuance_from_case_page": [], "no_order_date": [], "no_orders_jsonl_row": [],
+        "workarounds": {"issuance_from_case_page": [], "no_order_date": [],
+                        "entry_from_issuance": [], "set_aside": [], "set_aside_but_proposed": [], "no_orders_jsonl_row": [],
                         "no_case_file": [], "bad_anchor_date": [], "proposed_but_dated": [], "unresolved_clocks": {}},
     }
     src = Sources(root / "data" / "sources" / "ftc")
@@ -460,15 +517,21 @@ def build(out: Path, today: date, base_url: str = "https://aftermath.example", r
            past=[x for x in items if x["date"] < today.isoformat()],
            window_days=DEADLINE_WINDOW_DAYS, window_start=lo.isoformat(), window_end=hi.isoformat())
     render("method.html", "method/index.html")
+    render("404.html", "404.html")
 
     index = [{"id": o["slug"], "title": o["title"], "respondents": [r["name_as_written"] for r in o["respondents"]],
               "date": o["list_date"], "forum": o["forum"], "status": o["catalog_status"],
               "obligations": len(o["obligations"])} for o in orders]
     write(out / "data" / "orders.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n")
 
-    records = [export.record(o, ob, base_url, today.isoformat()) for o in orders for ob in o["obligations"]]
+    records = [export.record(o, ob, base_url) for o in orders for ob in o["obligations"]]
     gen = generated_at or datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     report["export"] = export.write(out / "exports" / "v1", records, gen)
+    st_counts: dict[str, int] = {}
+    for rec in records:
+        k = rec["obligation"]["status"] or "null (proposed)"
+        st_counts[k] = st_counts.get(k, 0) + 1
+    report["export_statuses"] = st_counts
 
     headers = site_dir / "_headers"
     if headers.exists():
@@ -502,9 +565,12 @@ def summary(r: dict) -> str:
         f"issuance date from FTC case page: {len(w['issuance_from_case_page'])}",
         f"orders with no order date (not proposed): {len(w['no_order_date'])}",
         f"orders shown as proposed:         {r['proposed_orders']}",
+        f"entry clocks counted from issuance (administrative): {len(w['entry_from_issuance'])} orders",
+        f"orders set aside (all duties ended_early): {len(w['set_aside'])}",
         f"unresolved clocks by anchor:      {json.dumps(w['unresolved_clocks'], sort_keys=True)}",
         f"no orders.jsonl row: {len(w['no_orders_jsonl_row'])}; no case file: {len(w['no_case_file'])}; "
         f"bad anchor dates: {len(w['bad_anchor_date'])}; proposed but dated: {len(w['proposed_but_dated'])}",
+        f"export statuses:         {json.dumps(r['export_statuses'], sort_keys=True)}",
         f"export records:          {r['export']['files'][0]['count']}  sha256 {r['export']['files'][0]['sha256'][:16]}...",
         f"files in build:          {r['limits']['file_count']}  (largest {r['limits']['largest_file']['bytes']} bytes: "
         f"{r['limits']['largest_file']['path']})",
@@ -523,7 +589,8 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.today) if args.today else date.today()
     try:
-        r = build(Path(args.out), today, args.base_url, Path(args.root))
+        r = build(Path(args.out), today, args.base_url, Path(args.root),
+                  generated_at=f"{today.isoformat()}T00:00:00Z" if args.today else None)
     except BuildError as e:
         print(f"build failed: {e}", file=sys.stderr)
         return 2

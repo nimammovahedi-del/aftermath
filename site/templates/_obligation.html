@@ -10,6 +10,7 @@
 <dt>Money</dt><dd>Judgment: {{ ob.judgment or "not stated" }}. Payable: {% if ob.payable_stated %}{{ ob.payable }}{% else %}not stated{% endif %}{% if ob.suspended %} (part or all of the judgment is suspended){% endif %}.</dd>
 {% endif %}
 <dt>Status</dt><dd><strong>{{ ob.status_label }}</strong>. {{ ob.status_explanation }}</dd>
+{% if ob.evidence_url %}<dt>Record</dt><dd><a href="{{ ob.evidence_url }}">{{ ob.evidence_text }}</a></dd>{% endif %}
 </dl>
 <blockquote cite="{{ order.source_url }}">{{ ob.quote }}</blockquote>
 <p>Quoted from <a href="{{ order.source_url }}">the order text (PDF)</a>, clause {{ ob.clause }}.</p>

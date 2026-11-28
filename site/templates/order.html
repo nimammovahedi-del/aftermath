@@ -30,7 +30,7 @@
 {% if order.date_from_catalog %}<li>{{ labels.notices.date_from_catalog.format(date=order.order_date) }}</li>{% endif %}
 {% if order.no_dates %}<li>{{ labels.notices.no_dates }}</li>{% endif %}
 {% for m in order.modifications %}
-<li>{{ labels.notices.modified.format(date=m.date or "an unknown date") }} {% if m.url %}<a href="{{ m.url }}">{{ m.label }}</a>{% else %}{{ m.label }}{% endif %}</li>
+<li>{{ (labels.notices.set_aside if m.sets_aside else labels.notices.modified).format(date=m.date or "an unknown date") }} {% if m.url %}<a href="{{ m.url }}">{{ m.label }}</a>{% else %}{{ m.label }}{% endif %}</li>
 {% endfor %}
 {% for p in order.petitions %}
 <li>{{ labels.notices.petition.format(date=p.date or "an unknown date") }} {% if p.url %}<a href="{{ p.url }}">{{ p.label }}</a>{% else %}{{ p.label }}{% endif %}</li>

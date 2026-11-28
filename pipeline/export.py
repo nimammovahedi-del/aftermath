@@ -2,8 +2,9 @@
 
 Output is deterministic: records sorted by id, keys sorted, compact JSON, and a
 gzip header with no file name and mtime 0, so the sha256 of the data file only
-changes when a record changes. (status_as_of is the build's --today date, so a
-build on a different day gives a different file.)
+changes when a record changes. (status_as_of is the build's --today date, or the
+set-aside date for an order that was set aside, so a build on a different day
+gives a different file.)
 """
 from __future__ import annotations
 
@@ -30,7 +31,7 @@ def respondent(r: dict) -> dict:
     return out
 
 
-def record(order: dict, ob: dict, base_url: str, status_as_of: str) -> dict:
+def record(order: dict, ob: dict, base_url: str) -> dict:
     """One export record. `order` and `ob` are the build's page models."""
     return {
         "id": f"{order['order_id']}#{ob['clause']}",
@@ -49,8 +50,8 @@ def record(order: dict, ob: dict, base_url: str, status_as_of: str) -> dict:
             "due_date": ob["due_date"],
             "term_end": ob["term_end"],
             "status": ob["status"],
-            "status_as_of": status_as_of,
-            "evidence_url": None,
+            "status_as_of": ob["status_as_of"],
+            "evidence_url": ob["evidence_url"],
             "proposed": order["proposed"],
         },
         "source_url": order["source_url"],

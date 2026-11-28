@@ -44,9 +44,24 @@ def resolve(clock: dict | None, anchors: dict[str, str]) -> str | None:
     return add(date.fromisoformat(start), clock["amount"], clock["unit"]).isoformat()
 
 
+CONTINUING_CATEGORIES = ("prohibition", "term")
+
+
+def has_clock(c: dict | None) -> bool:
+    return bool(c) and c.get("anchor") not in (None, "none")
+
+
 def status(ob: dict, anchors: dict[str, str], today: date, has_evidence: bool = False) -> str:
-    """Neutral status for one obligation. Overrides (modified, ended_early) are
-    set from events elsewhere and win over this."""
+    """Neutral status for one obligation, in this order of precedence:
+    1. status_override (modified, ended_early), set from events elsewhere
+    2. expired: the duration has a computed end before today
+    3. evidence_on_record
+    4. a deadline: not_yet_due (computed date today or later), no_public_evidence
+       (computed date passed), due_date_unknown (start date not public)
+    5. in_force: a continuing duty (no deadline; a prohibition, the order's term,
+       or any duty with a duration) whose end has not come or cannot be computed
+    6. no_public_evidence: a one-time duty with no deadline and no duration
+    Callers handle proposed orders themselves (they get no status)."""
     if ob.get("status_override"):
         return ob["status_override"]
     end = resolve(ob.get("duration"), anchors)
@@ -54,9 +69,11 @@ def status(ob: dict, anchors: dict[str, str], today: date, has_evidence: bool = 
         return "expired"
     if has_evidence:
         return "evidence_on_record"
-    due = resolve(ob.get("deadline"), anchors)
-    if due and date.fromisoformat(due) >= today:
-        return "not_yet_due"
-    if due is None and ob.get("deadline") and ob["deadline"].get("anchor") not in ("none", None):
-        return "not_yet_due"  # anchor date unknown: do not claim a due date has passed
+    if has_clock(ob.get("deadline")):
+        due = resolve(ob["deadline"], anchors)
+        if due is None:
+            return "due_date_unknown"  # never claim a due date has passed when its start is not public
+        return "not_yet_due" if date.fromisoformat(due) >= today else "no_public_evidence"
+    if ob.get("category") in CONTINUING_CATEGORIES or has_clock(ob.get("duration")):
+        return "in_force"
     return "no_public_evidence"
