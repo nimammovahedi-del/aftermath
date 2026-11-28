@@ -1,0 +1,608 @@
+{
+ "order_id": "ftc-x98-0069-982-3089-hold-billing-services-ltd-avery-communications-inc-veterans-america-association-ltd-et-al",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Hold Billing Services, Ltd.; Avery Communications, Inc.; Veterans of America Association, Ltd.; et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/160504holdbillingstip.pdf",
+ "source_sha256": "2a7bdb1f25331d632edcf8913662507f4eb8719e6f1a1c4444ed2c20251fa0b9",
+ "source_doc_id": "66c5c52013-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/x98-0069-982-3089-hold-billing-services-ltd-avery-communications-inc-veterans-america-association-ltd-et-al/66c5c52013-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2016-05-04",
+ "forum": "federal_court",
+ "court": "United States District Court, Western District of Texas, San Antonio Division",
+ "docket_numbers": [
+  "5:98-cv-00629-FB-HJB"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2016-05-04"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Billing Services Group Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Billing Services Group North America, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "BSG Clearing Solutions North America, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "HBS Billing Services Company",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Enhanced Services Billing, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Billing Concepts, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ACI Billing Services, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.B(1)",
+   "summary": "Defendants pay the first of ten equal quarterly installments of $520,000 within 30 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "with the initial such payment to be made within thirty (30) days from date of entry of this Stipulated Order.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "First installment."
+  },
+  {
+   "clause": "I.B(2)",
+   "summary": "Defendants pay installment 2 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "initial payment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 2 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(3)",
+   "summary": "Defendants pay installment 3 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 3 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(4)",
+   "summary": "Defendants pay installment 4 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 4 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(5)",
+   "summary": "Defendants pay installment 5 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 5 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(6)",
+   "summary": "Defendants pay installment 6 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 6 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(7)",
+   "summary": "Defendants pay installment 7 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 7 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(8)",
+   "summary": "Defendants pay installment 8 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 8 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(9)",
+   "summary": "Defendants pay installment 9 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 9 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "I.B(10)",
+   "summary": "Defendants pay installment 10 of ten equal quarterly installments of $520,000, due 90 days after the prior installment.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Following the initial payment, the Defendants shall make a payment of$520,000.00 every ninety (90) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "previous Quarterly Payment Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 520000,
+   "judgment_usd": 5200000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Installment 10 of 10; due every 90 days after the prior payment date (Quarterly Payment Date); if that date is a weekend or bank holiday, the next business day."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants are permanently barred from billing or causing to be billed any enhanced service on a line subscriber's local exchange carrier bill or any consumer wireless telephone bill.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby pennanently enjoined from billing or causing to be billed any Enhanced Service on any Line Subscriber's LEC bill or any consumer wireless telephone bill.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "When providing RADIUS interconnect services as non-consumer-facing activity, defendants offer each carrier or network provider customer services that follow the recommended RADIUS Mediation Rules, to the extent the other party provides the needed data.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Offer to provide to each of their wireless carrier or other network provider customers RADIUS interconnect services that comport with the recommended RADIUS Mediation Rules",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Defendants regularly monitor RADIUS data and give carrier customers monthly reports identifying the top 1% of outbound roaming interconnect sessions by data volume, with language that large volumes could indicate unauthorized use.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "Regularly monitor data obtained in providing such RADIUS interconnect services and provide monthly reports to their wireless carrier or other network provider customers",
+   "deadline": null,
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": "Wireless carrier or other network provider customers",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "When providing financial clearing services as non-consumer-facing activity, defendants compare usage data against the customer's roaming partner invoice to check for discrepancies.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Compare usage data against their wireless carrier or other network provider customer's roaming partner's invoice to check for any discrepancies",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "If discrepancies greater than ten percent are found, defendants notify the customer and its roaming partner before the customer approves any payment.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "If discrepancies greater than ten percent (1 0%) are found, notify their wireless carrier or other network provider customer and the customer's roaming partner of such discrepancies",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "customer approval of payment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Wireless carrier or other network provider customer and its roaming partner",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due before any payment is approved by the customer."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "If a roaming partner's invoices show discrepancies over ten percent for three consecutive months, defendants make reasonable inquiries of the roaming partner and report the results to the customer.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "make reasonable inquiries of the roaming partner and report the results of such inquiries to the wireless carrier or other network provider customer.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Wireless carrier or other network provider customer",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "In consumer-facing activity not covered by the enhanced services ban, defendants may not place charges on any consumer bill unless the consumer has expressly authorized the charge.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants shall not, directly or through an intennediary, place charges for any products or services on any bill to consumers unless the consumer has expressly authorized such charge.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each defendant submits a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years, each defendant delivers a copy of the order to principals, officers, managers, relevant employees and successor entities; within 7 days for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "For 20 years after entry of this Order, each Defendant must deliver a copy of this Order to",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each defendant obtains a signed and dated acknowledgment of receipt from each person given a copy of the order, within 30 days.",
+   "category": "affirmative_act",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, defendants submit a joint sworn compliance report with contact points, business descriptions, how each defendant complies with each section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, Defendants must submit a joint compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 20 years, defendants submit a sworn compliance notice within 14 days of any change in designated point of contact or in the structure of any defendant or controlled entity.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, Defendants must submit a compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or corporate structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Defendants notify the Commission of any bankruptcy, insolvency or similar proceeding by or against any defendant within 14 days of its filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against any Defendant within I 4 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 20 years, defendants create and keep for 5 years accounting, personnel, complaint and refund, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, each defendant submits sworn compliance reports or information, appears for depositions and produces documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants must permit Commission representatives to interview any affiliated employee or person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order resolving the FTC contempt motion; binds the BSG Entities (Billing Services Group Limited, Billing Services Group North America Inc., BSG Clearing, HBS, ESBI, Billing Concepts and ACI Billing Services) as defendants, not every defendant in FTC v. Hold Billing Services, Ltd., et al. The judge SO ORDERED date line is blank and no signature appears in the text, so is_proposed_or_unsigned is true although the page header shows Filed 05/04/16 (Document 251); entry date is null. Signature block names differ slightly from the findings (BBS/HBS Billing Services Company; Enhanced Billing Services/Enhanced Services Billing, Inc.). The order supersedes and vacates the 1999 order. No sunset clause; 20-year durations stated per clause. Installment deadlines after the first run 90 days from the prior Quarterly Payment Date."
+ }
+}

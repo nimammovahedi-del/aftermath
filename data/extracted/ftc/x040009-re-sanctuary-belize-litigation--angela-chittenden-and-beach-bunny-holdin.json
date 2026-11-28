@@ -1,0 +1,244 @@
+{
+ "order_id": "ftc-x040009-re-sanctuary-belize-litigation--angela-chittenden-and-beach-bunny-holdin",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "In re Sanctuary Belize Litigation",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/x040009_chittenden_beach_bunny_stipulated_order.pdf",
+ "source_sha256": "0bdf51e1bfb8942365484be8e33589b839c38426eb7b2a7ae7ffcac0fc2fea60",
+ "source_doc_id": "e5bb42f82b-stipulated-order-for-final-judgment-against-reli",
+ "text_path": "data/text/ftc/x040009-re-sanctuary-belize-litigation/e5bb42f82b-stipulated-order-for-final-judgment-against-reli.txt",
+ "catalog_timeline_date": "2020-01-14",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Maryland, Southern Division",
+ "docket_numbers": [
+  "18-cv-3309-PJM",
+  "1:18-cv-03309-PJM"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2020-01-14"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Angela Chittenden",
+   "role": "relief_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Beach Bunny Holdings LLC",
+   "role": "relief_defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Settling Relief Defendants relinquish any rights to the $150,000 and $115,000 they previously transferred to the Receiver.",
+   "category": "payment",
+   "who": "Settling Relief Defendants",
+   "quote": "Settling Relief Defendants shall relinquish any rights to the funds they have already transferred to the Receiver.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": 265000,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Funds were transferred before the Order ($150,000 by Angela Chittenden and $115,000 by Beach Bunny Holdings LLC); amount_usd is the combined relinquished sum. No monetary judgment amount is entered."
+  },
+  {
+   "clause": "I.B",
+   "summary": "Settling Relief Defendants and the AAC Family HYCET Trust must turn over to the Receiver within 14 days of entry all rights in listed real estate, Individual Defendants, Receivership Entities and named businesses, if not already done.",
+   "category": "affirmative_act",
+   "who": "Settling Relief Defendants and AAC Family HYCET Trust",
+   "quote": "shall, if they have not already, within fourteen ( 14) days of entry of this Order tum over or otherwise relinquish to the Receiver any and all rights they may have in, including investments in or related to, or rights to payment from:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote reproduces the source's OCR spelling."
+  },
+  {
+   "clause": "I.C(1)",
+   "summary": "Settling Relief Defendants must turn over to the Receiver or FTC any Asset derived from Defendants' real estate sale conduct before November 7, 2018 or from another Defendant, immediately upon identifying it.",
+   "category": "affirmative_act",
+   "who": "Settling Relief Defendants",
+   "quote": "The Settling Relief Defendants shall tum over such Assets pursuant to this paragraph immediately upon identifying such Assets.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "identifying such Assets"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver or Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "I.C(2)",
+   "summary": "When the Receiver or FTC identifies such Assets and makes a written request, Settling Relief Defendants must turn them over within 14 days, or within 14 days file a motion seeking clarification or objecting.",
+   "category": "affirmative_act",
+   "who": "Settling Relief Defendants",
+   "quote": "the Settling Relief Defendants shall tum over such Assets within fourteen (14) days of the written request from either the Receiver or the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Receiver or the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver or Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "I.E",
+   "summary": "Settling Relief Defendants and the AAC Family HYCET Trust must cooperate with the Receiver and FTC to complete transfers, taking additional steps within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendants and AAC Family HYCET Trust",
+   "quote": "shall take such additional steps to cooperate with the Receiver or FTC within fourteen ( 14) days of a written request for such cooperation made by a representative of either the Receiver or the FTC.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from the Receiver or the FTC"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Receiver or Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "During the receivership, Defendants and Relief Defendants and persons in concert are enjoined, except by leave of Court, from actions that interfere with the Court's jurisdiction over receivership assets.",
+   "category": "prohibition",
+   "who": "Defendants and Relief Defendants",
+   "quote": "are hereby enjoined from taking any action that would interfere with the exclusive jurisdiction of this Court over the Assets within the receivership",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "pendency of the receivership",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Stay binds a wider class than the Settling Relief Defendants."
+  },
+  {
+   "clause": "VII",
+   "summary": "Settling Relief Defendants must cooperate fully with the Commission, provide truthful and complete information, and appear for interviews, discovery and proceedings on reasonable notice without subpoena.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendants",
+   "quote": "Settling Relief Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Each Settling Relief Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Settling Relief Defendant",
+   "quote": "each Settling Relief Defendant, within seven (7) days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written Commission request, each Settling Relief Defendant must submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission each Settling Relief Defendant must: submit compliance reports or other requested information, which must be sworn under penalty of perjury;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Each Settling Relief Defendant must permit Commission representatives to interview any willing employee or affiliated person of entities it controls.",
+   "category": "cooperation",
+   "who": "Settling Relief Defendant",
+   "quote": "Each Settling Relief Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any entity either Settling Relief Defendant owns or controls",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Settling Relief Defendants Angela Chittenden and Beach Bunny Holdings LLC (and the AAC Family HYCET Trust, which joins for the transfer provisions); other defendants are covered by other orders. Judge's signature date is garbled in the text, so entry is null; clerk's Filed 01/14/20 stamp recorded as filed. No monetary judgment amount is entered. No sunset clause. Receiver duties (II-VI) not extracted."
+ }
+}

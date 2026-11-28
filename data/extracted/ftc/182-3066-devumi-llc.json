@@ -1,0 +1,349 @@
+{
+ "order_id": "ftc-182-3066-devumi-llc",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Devumi, LLC",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/x200003ord102219.pdf",
+ "source_sha256": "d18f3ce3f57850f6eba4d5d1cefc290d3525434f834b4b0b2bca6212e241e0f1",
+ "source_doc_id": "fb2826ab3a-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/182-3066-devumi-llc/fb2826ab3a-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "catalog_timeline_date": "2019-10-22",
+ "forum": "federal_court",
+ "court": "United States District Court for the Southern District of Florida",
+ "docket_numbers": [
+  "19-81419-CIV-ALTMAN/Brannon",
+  "9:19-cv-81419-RKA"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2019-10-22",
+  "signing": "2019-10-22",
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Devumi, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "German Calas, Jr.",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants and those in active concert must not sell, or assist others in selling, Indicators of Social Media Influence to users of third-party social media platforms.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "must not sell, or assist others in selling, Indicators of Social Media Influence to users of third-party social media platforms.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not misrepresent, or assist others in misrepresenting, the social media influence of any person or entity, or any review or endorsement.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "must not make any misrepresentation, or assist others in making any misrepresentation, expressly or by implication: A. About the social media influence of any person or entity",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B(1)",
+   "summary": "German Calas, Jr. must pay $50,000 to the Commission on or before July 22, 2019 or within 7 days of entry, whichever is later.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "$50,000 dollars on or before July 22, 2019 or within 7 days of entry of this Order, whichever is later",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 50000,
+   "judgment_usd": 2500000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment of $2.5 million is entered against Individual Defendant German Calas, Jr.; remainder suspended on making both payments, subject to financial-statement conditions. The July 22, 2019 date precedes the printed entry date, so the 7-day clock is recorded."
+  },
+  {
+   "clause": "III.B(2)",
+   "summary": "German Calas, Jr. must pay $200,000 to the Commission within 365 days of entry.",
+   "category": "payment",
+   "who": "Individual Defendant",
+   "quote": "$200,000 dollars within 365 days of entry of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 365,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 200000,
+   "judgment_usd": 2500000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment of $2.5 million is entered against Individual Defendant German Calas, Jr.; remainder suspended on making both payments, subject to financial-statement conditions."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendants are permanently barred from disclosing, using or benefitting from customer information obtained in connection with selling Indicators of Social Media Influence.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendants must destroy such customer information within 30 days after receiving written direction from the Commission, subject to the stated exception.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to destroy such customer information in all forms in his possession, custody or control within 30 days after receipt of written direction to do so from a representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 3 years Individual and Corporate Defendants must deliver the Order to principals, managers, employees and agents: within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Individual Defendant and Corporate Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment from each recipient of the Order within 30 days.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant must submit a sworn compliance report 90 days after entry.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "Ninety days after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years each Defendant must submit a sworn compliance notice within 14 days of any change in contacts or structure.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change reported"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Defendants must create specified records for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request, each Defendant must submit sworn reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Caption lists DEVUMI, LLC, et al.; the order binds the Corporate Defendant (Devumi, LLC) and the Individual Defendant (German Calas, Jr.). Monetary judgment is against the Individual Defendant only. Judge signature date October 22, 2019 is printed. Prohibitions run without stated sunset."
+ }
+}
