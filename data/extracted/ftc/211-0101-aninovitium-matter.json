@@ -1,0 +1,833 @@
+{
+ "order_id": "ftc-211-0101-aninovitium-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "ANI/Novitium, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/ani_novitium_do_4_2021.10.25.pdf",
+ "source_sha256": "c5529622594b2549b831c6c9ee7be2d4d5d47d9f739b51f588efebb336773b22",
+ "source_doc_id": "091b2b86f8-decision-and-order",
+ "text_path": "data/text/ftc/211-0101-aninovitium-matter/091b2b86f8-decision-and-order.txt",
+ "catalog_timeline_date": "2022-01-12",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "ANI PHARMACEUTICALS, INC.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "210 Main Street West, Baudette, Minnesota 56623",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "NOVITIUM PHARMA LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "70 Lake Drive, East Windsor, New Jersey 08520",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ESJAY LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "16732 Strasbourg Lane, Delray Beach, Florida 33446",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "No later than 10 days after the Acquisition Date, divest the dexamethasone and sulfamethoxazole/trimethoprim Divestiture Assets to Prasco and grant a perpetual, non-exclusive, royalty-free license to related Licensed Intellectual Property.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall, absolutely and in good faith, divest the Dexamethasone Divestiture Assets and the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Heading 'A.' letter missing in source text."
+  },
+  {
+   "clause": "II.B",
+   "summary": "If the Commission notifies that the Acquirer is not acceptable, rescind the transaction as directed and divest within 180 days after the Order Date to a different Commission-approved Acquirer.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall immediately rescind the transaction with that Acquirer as directed by the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Order Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional; unlettered paragraph in the source, cited as II.B. Order Date is defined as the date the final Decision and Order is issued."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Before the Divestiture Date, give the Acquirer the opportunity to review Product Contracts so it can decide whether to assume each one.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Prior to the Divestiture Date, Respondents shall provide the Acquirer with the opportunity to review Product Contracts related to each of the Divestiture Products",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due before the Divestiture Date."
+  },
+  {
+   "clause": "II.D",
+   "summary": "Before the Divestiture Date, secure all non-governmental third-party approvals and consents needed to divest and for the Acquirer to continue the business without interruption.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Prior to the Divestiture Date, Respondents shall secure all approvals, consents, ratifications, waivers, or other authorizations from all non-governmental third parties",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due before the Divestiture Date."
+  },
+  {
+   "clause": "II.E-release",
+   "summary": "Do not enforce agreements that limit the Acquirer's access to manufacturing technology or ingredients, and grant releases to affected third parties no later than 10 days after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall grant a release to each third party that is subject to any such agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E-copy",
+   "summary": "Within 5 days of executing each such release, give the Acquirer a copy.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 5 days of the execution of each such release, Respondents shall provide a copy of the release to that Acquirer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "execution of each release"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.F",
+   "summary": "Transfer the Product Manufacturing Technology to the Acquirer or its Manufacturing Designee consistent with the Technology Transfer Standards, at Respondents' cost.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall transfer the Product Manufacturing Technology related to the Divestiture Products to the Acquirer, or at the Acquirer’s option, to its Manufacturing Designee",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "No later than 10 days after the Divestiture Date, designate knowledgeable employees to help the Acquirer transfer and integrate the business.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall designate employees of Respondents knowledgeable about the marketing, distribution, warehousing, and sale",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.H",
+   "summary": "No later than 10 days after the Divestiture Date, give the Acquirer the listed batch, pricing, inventory, reorder, NDC and open-order information for each Divestiture Product.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Divestiture Date, Respondents shall provide the following to the relevant Acquirer of each of the Divestiture Products:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.I",
+   "summary": "Do not sue the Product Releasees under any patent in existence on or before the Acquisition Date in a way that would limit the Acquirer's freedom to research, make, or sell the Divestiture Products.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not join, file, prosecute, or maintain any suit, in law or equity, against the Product Releasees under any Patent that was pending or issued on or before the Acquisition Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "On the Acquirer's written request, provide knowledgeable employees to help defend third-party litigation about Product Intellectual Property, at the agreed fee or no more than Direct Cost.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Upon reasonable written request from the Acquirer to a Respondent, that Respondent shall provide, in a timely manner, assistance of knowledgeable employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.K",
+   "summary": "For patent suits filed or planned before the Divestiture Date over a Divestiture Product, cooperate with the Acquirer, waive conflicts for outside counsel, and transfer litigation files.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with the Acquirer and provide any and all necessary technical and legal assistance, documentation, and witnesses from that Respondent in connection with obtaining resolution",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Include in the Divestiture Agreements a specific reference to this Order and provisions reflecting the full scope of Respondents' obligations to the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall include in the Divestiture Agreements a specific reference to this Order, the remedial purposes thereof, and provisions to reflect the full scope and breadth",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Do not modify or amend any Divestiture Agreement without the Commission's prior approval, except as Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend any of the terms of any Divestiture Agreement without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A-B",
+   "summary": "At the Acquirer's request, provide transition services and manufacture and supply the Divestiture Products and active ingredients at no greater than Direct Cost or Supply Cost (or the Divestiture Agreement price).",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall provide transition services sufficient to enable the Acquirer of each of the Divestiture Products to operate",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "expiry or termination of the supply agreement",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Terms IV.C to IV.O (warranties, indemnity, priority supply, alternate facility, training, technology transfer, API source change at Respondents' cost) are part of the same supply program and not itemized."
+  },
+  {
+   "clause": "V",
+   "summary": "Until the Divestiture Assets are physically transferred, operate and maintain each Divestiture Product Business in the ordinary course and preserve its viability, marketability and competitiveness.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall operate and maintain each of the respective Divestiture Assets and each of the respective Divestiture Product Businesses in the ordinary course",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "physical transfer of the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Until 2 years after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to Relevant Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until 2 years after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B.1",
+   "summary": "No later than 10 days after the Acquirer's request, provide a list of all Relevant Employees with Employee Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide to that Acquirer a list of all Relevant Employees and provide Employee Information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B.2",
+   "summary": "No later than 10 days after the Acquirer's request, give the Acquirer or its Manufacturing Designee an opportunity to meet Relevant Employees privately and make offers.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide that Acquirer or its Manufacturing Designee an opportunity to meet individually",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B.3-4",
+   "summary": "Remove impediments to Relevant Employees joining the Acquirer, make no counteroffers, and do not interfere with the Acquirer's hiring or recruiting.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 2,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Duration not separately stated; recorded as the Section VI.A two-year period."
+  },
+  {
+   "clause": "VI.C-D",
+   "summary": "Continue Relevant Employees' compensation and benefits until the Divestiture Date or as needed for supply and transition services, and provide reasonable retention incentives.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall continue to provide Relevant Employees compensation and benefits, including regularly scheduled raises and bonuses, until the Divestiture Date",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.F",
+   "summary": "For one year after the Divestiture Date, do not solicit or induce Relevant Employees who accepted Acquirer offers to leave, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of one year following the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any of the Relevant Employees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Deliver all Business Information to the Acquirer at Respondents' expense in a timely and complete manner, and keep Confidential Business Information from retained-business employees under firewalls and controls.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall transfer and deliver all Business Information related to a Divestiture Product Business to the Acquirer pursuant to the following:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "As a condition of continued employment after the Divestiture Date, require relevant marketing, sales and development employees and their supervisors with access to Confidential Business Information to sign confidentiality agreements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall require each employee that has had responsibilities related to the marketing or sales of the Divestiture Products",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "No later than 30 days after the Divestiture Date, give written notice of the confidentiality restrictions to employees who may hold or access the information, keep receipts for 2 years, and certify to the Commission.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "No later than 30 days after the Divestiture Date, Respondents shall provide written notification of the restrictions on the use and disclosure",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Receipt file kept for 2 years after the Divestiture Date; officer's certification to Commission."
+  },
+  {
+   "clause": "VII.D",
+   "summary": "Ensure Respondents' own counsel do not retain unredacted copies of, or access original, documents given to the Acquirer, except for listed purposes.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Each Respondent shall assure that its own counsel (including its own in-house counsel under appropriate confidentiality arrangements) shall not retain unredacted copies",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D",
+   "summary": "Cooperate with the appointed Monitor (Denise Smart of Smart Consulting Group, LLC), give access to personnel, information and facilities, pay the Monitor's fees and expenses, and indemnify the Monitor.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing the Monitor’s duties for the purpose of reviewing Respondents’ compliance with their obligations under the",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Monitor's final report after supply obligations expire or terminate",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor appointed in VIII.A; reports 30 days after the Order to Maintain Assets and every 90 days."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "No later than 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring the rights and powers needed to divest.",
+   "category": "assessment",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X",
+   "summary": "Do not acquire any rights or interests in the Dexamethasone, Sulfamethoxazole/Trimethoprim or Erythromycin/Ethylsuccinate Products, or their Therapeutic Equivalents or Biosimilars, without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "each Respondent shall not, directly or indirectly, through subsidiaries, partnerships, or otherwise, acquire any rights or interests in the Dexamethasone Products",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "For 3 years after the Divestiture Date, Prasco or any other Acquirer shall not sell or license the divested FDA Authorizations without prior Commission approval.",
+   "category": "prohibition",
+   "who": "Prasco or any other Acquirer",
+   "quote": "For a period of 3 years after the Divestiture Date, Prasco or any other Acquirer shall not sell or license, through subsidiaries or otherwise",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds the Acquirer (Prasco), which is not a named respondent."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 7 years after XI.A ends, the Acquirer shall not sell or license the divested FDA Authorizations without prior approval to a person holding or seeking a Therapeutic Equivalent authorization.",
+   "category": "prohibition",
+   "who": "Prasco or any other Acquirer",
+   "quote": "For a period of 7 years after the term of Paragraph XI.A ends, Prasco or any other Acquirer shall not sell or license, through subsidiaries or otherwise",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Runs 7 years after the 3-year period ends, 10 years after the Divestiture Date in total."
+  },
+  {
+   "clause": "XII.A.1",
+   "summary": "Notify Commission staff of the Acquisition Date and each Divestiture Date no later than 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Dates no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date and each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A.2",
+   "summary": "Submit complete copies of each Divestiture Agreement to the Commission no later than 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the complete copies of each of the Divestiture Agreements to the Commission at ElectronicFilings@ftc.gov bccompliance@ftc.gov and no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B.1-interim",
+   "summary": "Submit verified interim Compliance Reports within 30 days after the Order to Maintain Assets issues and every 90 days until transfers, technology transfer and FDA-approved manufacturing at a non-Respondent facility are complete.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit interim Compliance Reports within 30 days after the Order to Maintain Assets is issued, and every 90 days thereafter",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "issuance of the Order to Maintain Assets"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B.1-annual",
+   "summary": "Submit annual Compliance Reports one year after the Order Date and annually for the following 4 years, including prior-year market information, and others on request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit annual Compliance Reports one year after the Order Date, and annually for the following 4 years on the anniversary of the Order Date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Order Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "Order Date"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B.4",
+   "summary": "For 5 years after filing a Compliance Report, retain material communications and non-privileged internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, each Respondent shall retain all material written communications",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "5 years runs from filing of each report."
+  },
+  {
+   "clause": "XIII",
+   "summary": "Notify the Commission at least 30 days before any dissolution, proposed acquisition, merger, consolidation, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "dissolution, merger, or other change in Respondents (notice due before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Notice is due at least 30 days before the event."
+  },
+  {
+   "clause": "XIV",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to access facilities and records, copy them, and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request, and upon 5 days’ notice to a Respondent made to its principal United States offices",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "This Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Pharmaceutical merger divestiture order (ANI/Novitium; two products to Prasco). The docket line reads 'Docket No. C-' with no number and 'ISSUED:' is blank, so docket_numbers is empty, no issuance date is printed, and is_proposed_or_unsigned is true (the file name suggests a 2021-10-25 draft). Deadlines keyed to Acquisition Date, Divestiture Date or Order Date use anchor event. Supply and transition terms IV.C-IV.O summarized in one obligation. Sections XI binds Prasco, who is not a respondent. Monitor named: Denise Smart of Smart Consulting Group, LLC."
+ }
+}

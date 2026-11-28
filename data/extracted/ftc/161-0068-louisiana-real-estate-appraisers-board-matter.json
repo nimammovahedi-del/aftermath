@@ -1,0 +1,366 @@
+{
+ "order_id": "ftc-161-0068-louisiana-real-estate-appraisers-board-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Louisiana Real Estate Appraisers Board, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/D09374LREABFinalDecisionOrder.pdf",
+ "source_sha256": "ad0fa206cd490e4eefb1d946ffd1f31d8dae94e5214286b31bce9a419cec293f",
+ "source_doc_id": "9bffaaf0e5-decision-and-order",
+ "text_path": "data/text/ftc/161-0068-louisiana-real-estate-appraisers-board-matter/9bffaaf0e5-decision-and-order.txt",
+ "catalog_timeline_date": "2022-04-05",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9374"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-04-01",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2042-04-01",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on April 1, 2042."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Louisiana Real Estate Appraisers Board",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "9071 Interline Avenue, Baton Rouge, Louisiana 70809",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Must cease adopting, promulgating or enforcing any rule that sets or fixes compensation for Real Estate Appraisal Services, including enforcing Rule 31101.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Adopting, promulgating, or enforcing any regulation or rule that sets, determines, or fixes compensation or compensation levels for Real Estate Appraisal Services, including enforcing Rule 31101",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-04-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration from the fixed termination date in Provision VIII."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Must cease raising, fixing or stabilizing appraisal prices or payment terms, including fee schedules and advising companies or appraisers on specific fees.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Raising, fixing, maintaining, or stabilizing prices or price levels, compensation or compensation levels, rates or rate levels, or payment terms",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-04-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Must cease discriminating against an Appraisal Management Company based on the fees it pays, including through information requests, audits, investigations or enforcement hearings.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Discriminating against an Appraisal Management Company based, in whole or part, on the fees the company pays for Real Estate Appraisal Services",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-04-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C-proviso",
+   "summary": "When acting on specific written ASC instructions, send Commission staff a copy of the instructions and a description of planned compliance no later than 15 days after receiving them.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "no later than 15 days after receiving such instructions, Respondent shall provide Commission staff with a copy of the instructions and a description of how Respondent will comply with them.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 15,
+    "unit": "days",
+    "event": "receipt of ASC written instructions"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "No later than 30 days from issuance, rescind Rule 31101 and any enforcement order based on an alleged violation of Rule 31101.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "No later than 30 days from the date this Order is issued, Respondent shall rescind (1) Rule 31101 and (2) any enforcement order that Respondent has entered",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "No later than 60 days after implementation, notify the Commission of any new or amended rule on appraisal compensation, with its text and reasons.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "No later than 60 days after the date of implementation, Respondent shall notify the Commission of a new rule or an amendment to an existing rule relating to compensation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "date of implementation of the new or amended rule"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.1",
+   "summary": "No later than 30 days from issuance, post and maintain for one year on the LREAB website homepage a Clear and Conspicuous Notice about the rescission, with a link to the Order.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Post and maintain for one year on the homepage of LREAB’s website a Clear and Conspicuous Notice",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "posting of the notice"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.2",
+   "summary": "No later than 30 days from issuance, send a copy of the Order and complaint to each LREAB member and employee by first-class mail or email with confirmation.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Send a copy of this Order and the Commission’s complaint by first-class mail with delivery confirmation or electronic mail with return confirmation to each LREAB member and each LREAB Employee",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.3",
+   "summary": "No later than 30 days from issuance, send the Appendix A letter to each Louisiana-licensed Appraisal Management Company by mail or email with confirmation.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Send a letter on LREAB’s official letterhead containing only the text shown in Appendix A of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 5 years from issuance, send a copy of the Order and complaint to each new member and employee no later than 10 days after the person assumes the position.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "send a copy of this Order and the Commission’s complaint by first-class mail with delivery confirmation or electronic mail with return confirmation to each new LREAB member and each new LREAB Employee",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "new member or employee assumes position"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A.1-interim",
+   "summary": "Submit a verified interim compliance report 60 days after issuance, and additional reports as the Commission or staff may request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall submit an interim compliance report 60 days after the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A.1-annual",
+   "summary": "Submit verified annual compliance reports one year after issuance and annually for the next 4 years on the anniversary.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "annual compliance reports one year after the date this Order is issued, and annually for the next 4 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years after filing a compliance report, retain material communications and non-privileged internal memoranda concerning compliance, and give copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a compliance report, Respondent shall retain all material written communications",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "5 years runs from the filing of each compliance report."
+  },
+  {
+   "clause": "VI",
+   "summary": "Notify the Commission at least 30 days before any proposed dissolution or other change that may affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution or change in Respondent (notice due before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice is due at least 30 days before the event, not after."
+  },
+  {
+   "clause": "VII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to access facilities and records, copy them, and interview members or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "upon written request and upon 5 days’ notice to Respondent made to its principal place of business as identified in this Order, Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-04-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "This Order terminates on April 1, 2042.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on April 1, 2042.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2042-04-01"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Respondent is a state agency/industry regulatory board of Louisiana (state of incorporation not applicable, so state field null). Antitrust consent order in an administrative docket (Docket No. 9374). Order has no separate effective-date clause; deadlines run from issuance. Appendix A/B letter and envelope text not extracted."
+ }
+}

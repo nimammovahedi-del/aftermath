@@ -1,0 +1,518 @@
+{
+ "order_id": "ftc-222-3023-lions-not-sheep",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lions Not Sheep",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/C4772%20Decision%20and%20Order.pdf",
+ "source_sha256": "c041a427145597c919f7bc8cba121d2d0884d584c392f674b6606ed0b74d9b0f",
+ "source_doc_id": "80024bae28-decision-and-order",
+ "text_path": "data/text/ftc/222-3023-lions-not-sheep/80024bae28-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4772"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2022-07-28",
+ "anchor_dates": {
+  "issuance": "2022-07-28",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission's seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Lions Not Sheep Apparel, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "UT",
+   "address": "14572 S 790 W #C Bluffdale, Utah 84065",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lions Not Sheep Products, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "UT",
+   "address": "14572 S 790 W #C Bluffdale, Utah 84065",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lions Not Sheep Ventures, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "UT",
+   "address": "14572 S 790 W #C Bluffdale, Utah 84065",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Lions Not Sheep LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "UT",
+   "address": "14572 S 790 W #C Bluffdale, Utah 84065",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Sean Whalen",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": "14572 S 790 W #C Bluffdale, Utah 84065",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondents must not claim a product is Made in the United States unless it is all or virtually all made and sourced in the U.S., carries a clear and conspicuous qualification, or meets the stated assembly test.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, that a product is Made in the United States unless",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance, or from the latest federal complaint alleging a violation, whichever is later."
+  },
+  {
+   "clause": "II",
+   "summary": "Respondents must not make any representation, including about country of origin, unless it is non-misleading and they possess and rely on a reasonable basis for it when made.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "must not make any representation, expressly or by implication, including any representation regarding the country of origin of any Product or Service, unless the representation is non-misleading",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance, or from the latest federal complaint alleging a violation, whichever is later."
+  },
+  {
+   "clause": "III.A",
+   "summary": "For imported Textile Fiber Products, Respondents must label the product with the name of the country where it was processed or manufactured.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "If such Textile Fiber Product is imported, label such Textile Fiber Product with the name of the country where the imported product was processed or manufactured.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance, or from the latest federal complaint alleging a violation, whichever is later."
+  },
+  {
+   "clause": "III.B",
+   "summary": "For Textile Fiber Products made in the U.S., made in the U.S. of imported materials, or partly made abroad and partly in the U.S., Respondents must disclose those facts on the product label.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "disclose those facts on the product label",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Term runs 20 years from issuance, or from the latest federal complaint alleging a violation, whichever is later."
+  },
+  {
+   "clause": "III.C",
+   "summary": "In mail order catalog or promotional product descriptions, Respondents must clearly and conspicuously state whether the Textile Fiber Product is Made in the United States, imported, or both, consistent with its origin labeling.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "In any product description in any mail order catalog or mail order promotional material, Clearly and Conspicuously state whether the Textile Fiber Product is Made in the United States, imported, or both",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Term runs 20 years from issuance, or from the latest federal complaint alleging a violation, whichever is later."
+  },
+  {
+   "clause": "IV",
+   "summary": "Respondents must pay the Commission $211,335.00 by electronic fund transfer within 8 days of the order's effective date; the sum is held in escrow by counsel, to be escrowed within three weeks of signing the Consent Agreement.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Respondents must pay to the Commission $211,335.00, which Respondents stipulate their undersigned counsel holds in escrow for no purpose other than payment to the Commission",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 8,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 211335.0,
+   "judgment_usd": 211335.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "IV.A states the sum and escrow; IV.B sets payment within 8 days of the effective date by electronic fund transfer. Effective date is publication on ftc.gov as a final order."
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondents must provide customer information, including identification of resellers, sufficient for consumer redress, and respond to a written Commission request within 14 days.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondents must provide it, in the form prescribed by the Commission representative, within 14 days",
+   "deadline": {
+    "anchor": "event",
+    "event": "written request from a Commission representative",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondents must identify all consumers who bought any Lions Not Sheep product online on or after May 1, 2020 through the date the Consent Agreement was signed, including those identified during a 1-year eligibility period.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must identify all consumers who purchased any Lions Not Sheep product from lionsnotsheep.com or any other website, online sales platform, or business profile controlled or maintained by any Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Eligibility period for identifying Affected Customers runs 1 year after the issuance date."
+  },
+  {
+   "clause": "VII.B-C",
+   "summary": "Respondents must notify identified Affected Customers by mail or email using the Attachment A notice within 30 days after issuance, and later-identified customers within 30 days of identification.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents must notify all Affected Customers within 30 days after the issuance date of this Order and any Affected Customers identified thereafter within 30 days of their identification",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Two start points with the same 30-day length: issuance, and identification for later-identified customers."
+  },
+  {
+   "clause": "VII.D(1)",
+   "summary": "Respondents must submit a sworn report within 60 days of entry of the order and at the conclusion of the notification program, summarizing compliance to date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents must submit a report within 60 days of entry of this Order and at the conclusion of the program summarizing its compliance to date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'entry of this Order'; the order is an FTC administrative order with an ISSUED date, so issuance is used."
+  },
+  {
+   "clause": "VII.D(2)",
+   "summary": "If the Commission requests information about the customer notification program, including underlying customer data, Respondents must submit it within 10 days of the request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "If a representative of the Commission requests any information regarding the program, including any of the underlying customer data, Respondents must submit it within 10 days of the request",
+   "deadline": {
+    "anchor": "event",
+    "event": "request from a Commission representative",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Each Respondent must submit to the Commission a sworn acknowledgment of receipt of the order within 10 days after the order's effective date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondents must deliver a copy of the order to principals, officers, directors, LLC managers and members, managerial employees and agents; current personnel within 10 days after the effective date, and others before they assume their responsibilities.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Later hires: delivery before they assume responsibilities."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Respondents must obtain a signed and dated acknowledgment of receipt of the order, within 30 days, from each person to whom they delivered a copy.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "From each individual or entity to which a Respondent delivered a copy of this Order, that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "event",
+    "event": "delivery of a copy of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after issuance, each Respondent must submit a sworn compliance report with contact points, business descriptions, a detailed account of compliance, and copies of acknowledgments; the Individual Respondent has additional items.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Each Respondent must submit a sworn compliance notice within 14 days of any change in designated point of contact or in the structure of a Corporate Respondent; the Individual Respondent has added notice items.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "event": "change in point of contact or entity structure",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Respondent must submit notice of the filing of any bankruptcy or insolvency proceeding by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing",
+   "deadline": {
+    "anchor": "event",
+    "event": "filing of bankruptcy petition or similar proceeding",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 20 years after issuance, Respondents must create, and retain each record for 5 years, accounting, personnel, complaint and refund, compliance, and advertising records, and materials relied on for claims.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "Respondents must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 10 days of a written Commission request, each Respondent must submit additional sworn compliance reports or requested information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury, and produce records for inspection and copying",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of a written request from a Commission representative",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with any Respondent who has agreed to an interview; the interviewee may have counsel present.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "The order is final and effective on publication on ftc.gov, and terminates 20 years from issuance or 20 years from the latest federal complaint alleging a violation of the order, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission's seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Final consumer-protection Decision and Order (Made in USA claims; textile labeling). Order is effective on publication on ftc.gov, so effective-date clocks use the effective anchor; no effective date is printed. Section V (additional monetary provisions) and the Commission's own rights not recorded. Source file ends with a staff response letter to a commenter, ignored. Sean Whalen's address is the company's business address as written."
+ }
+}

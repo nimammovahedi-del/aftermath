@@ -7,6 +7,7 @@
  "source_sha256": "53f4be58c206b55c077c92a5de7dcd7f03df98e4a36416d82f1d578527438824",
  "source_doc_id": "5afa411c17-decision-and-order",
  "text_path": "data/text/ftc/202-3111-kushly-industries-llc-matter/5afa411c17-decision-and-order.txt",
+ "catalog_timeline_date": "2021-07-06",
  "forum": "administrative",
  "court": null,
  "docket_numbers": [
@@ -17,13 +18,14 @@
  "anchor_dates": {
   "issuance": "2021-06-29",
   "entry": null,
-  "signing": null
+  "signing": null,
+  "filed": null
  },
  "term": {
   "anchor": "issuance",
   "amount": 20,
   "unit": "years",
-  "quote": "This Order will terminate 20 years from the date of its issuance"
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
  },
  "respondents": [
   {
@@ -46,105 +48,128 @@
  "obligations": [
   {
    "clause": "I",
-   "summary": "Respondents must not claim a covered product treats, mitigates or cures listed diseases and conditions unless they have randomized, double-blind, placebo-controlled human clinical testing substantiating it.",
+   "summary": "Respondents must not represent that a Covered Product effectively treats, mitigates or cures listed diseases or conditions unless non-misleading and supported by randomized, double-blind, placebo-controlled human clinical testing.",
    "category": "prohibition",
    "who": "Respondents",
-   "quote": "must not make, or assist others in making, expressly or by implication, any representation that such Covered Product effectively treats, mitigates, or cures diseases or health conditions",
+   "quote": "must not make, or assist others in making, expressly or by implication, any representation that such Covered Product effectively treats, mitigates, or cures diseases or health conditions including:",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "II",
-   "summary": "Respondents must not make other health, performance, efficacy, safety or side-effect claims about covered products without competent and reliable scientific evidence.",
+   "summary": "Respondents must not make other health benefit, performance, efficacy, safety or side-effect representations about a Covered Product unless non-misleading and supported by competent and reliable scientific evidence.",
    "category": "prohibition",
    "who": "Respondents",
-   "quote": "must not make, or assist others in making, any representation, other than representations covered under the",
+   "quote": "about the health benefits, performance, or efficacy, safety, or side effects of such Covered Product, unless the representation is non-misleading",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "III",
-   "summary": "Respondents must secure and preserve underlying data and documents for any human clinical test they rely on, and protect participants' personal information in tests they sponsor.",
+   "summary": "Respondents must secure and preserve underlying data and documents for any human clinical test relied on to substantiate a covered claim, and maintain written safeguards for participant personal information in tests they sponsor.",
    "category": "recordkeeping",
    "who": "Respondents",
-   "quote": "with regard to any human clinical test or study (“test”) upon which Respondents rely to substantiate any claim covered by this Order, Respondents must secure and preserve all underlying or supporting data and documents",
+   "quote": "Respondents must secure and preserve all underlying or supporting data and documents generally accepted by experts in the field as relevant to an assessment of the test",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": null
+   "confidence": 0.85,
+   "notes": "No retention period stated; order term used."
   },
   {
    "clause": "IV",
-   "summary": "Respondents must not misrepresent that a covered product is clinically proven to treat listed conditions, that benefits are scientifically proven, or the existence or results of any study.",
+   "summary": "Respondents must not misrepresent that a Covered Product is clinically proven for listed conditions, that its benefits are scientifically proven, or the existence or results of any test or study.",
    "category": "prohibition",
    "who": "Respondents",
    "quote": "must not misrepresent, in any manner, expressly or by implication:",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "VI",
-   "summary": "Respondents must pay $30,583.14 to the Commission within 5 days of the effective date.",
+   "summary": "Respondents must pay the Commission $30,583.14, held in escrow by their counsel, within 5 days of the effective date by electronic funds transfer.",
    "category": "payment",
    "who": "Respondents",
-   "quote": "Respondents must pay to the Commission $30,583.14, which Respondents stipulate their undersigned counsel holds in escrow",
+   "quote": "Respondents must pay to the Commission $30,583.14, which Respondents stipulate their undersigned counsel holds in escrow for no purpose other than payment to the Commission.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 5,
     "unit": "days"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
-   "amount_usd": 30583,
+   "amount_usd": 30583.14,
+   "judgment_usd": 30583.14,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Amount is $30,583.14; amount_usd is the whole-dollar integer. Due within 5 days of the effective date (publication on ftc.gov); anchored to issuance."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "VIII",
-   "summary": "Respondents must provide customer information sufficient for consumer redress for CBD purchasers from May 26, 2019 through August 27, 2020, and give requested redress information within 14 days.",
+   "summary": "Respondents must provide customer information sufficient for the Commission to administer redress to purchasers of Kushly CBD Products from May 26, 2019 through August 27, 2020, and respond to written requests within 14 days.",
    "category": "cooperation",
    "who": "Respondents",
-   "quote": "Respondents must directly or indirectly provide sufficient customer information to enable the Commission to efficiently administer consumer redress",
+   "quote": "Respondents must directly or indirectly provide sufficient customer information to enable the Commission to efficiently administer consumer redress to all purchasers of Kushly Industries LLC’s CBD Products",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "written request from a Commission representative"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "14-day deadline runs from a Commission representative's written request."
+   "confidence": 0.85,
+   "notes": "14-day deadline applies to written requests for redress information; no deadline for the initial customer information."
   },
   {
-   "clause": "IX.A-C",
-   "summary": "Respondents must identify eligible CBD customers and mail each the Attachment A notice within 180 days after issuance (30 days for later-identified customers).",
+   "clause": "IX.B-C",
+   "summary": "Respondents must mail the Attachment A notice to all identified eligible customers within 180 days after issuance, and to later-identified customers within 30 days of identification.",
    "category": "notice",
    "who": "Respondents",
    "quote": "Respondents must notify all eligible customers within 180 days after the issuance date of this Order and any eligible customers identified thereafter within 30 days of their identification.",
@@ -157,56 +182,65 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": null
+   "notes": "Customers identified later: 30 days from identification. Returned mail must be re-sent within 8 days (IX.B.4)."
   },
   {
    "clause": "IX.D",
-   "summary": "Respondents must post a website and social media notice linking to the order, with a dedicated phone and email for redress inquiries, within 3 days of the effective date and for at least 1 year after the redress period ends.",
+   "summary": "Respondents must post a redress notice on kushly.com and listed social media accounts not later than 3 days after the effective date and for at least 1 year after the redress period ends.",
    "category": "notice",
    "who": "Respondents",
    "quote": "The notice must be posted not later than 3 days after the effective date of the Order and for at least 1 year after the redress period ends.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 3,
     "unit": "days"
    },
    "duration": {
     "anchor": "event",
     "amount": 1,
-    "unit": "years"
+    "unit": "years",
+    "event": "end of the redress period"
    },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Duration runs from the end of the redress period."
+   "confidence": 0.85,
+   "notes": null
   },
   {
    "clause": "IX.E",
-   "summary": "Respondents must file a sworn report on the notification program at its conclusion and give requested underlying data within 10 days of request.",
+   "summary": "Respondents must report under penalty of perjury on the customer notification program at its conclusion and submit requested program information within 10 days of request.",
    "category": "reporting",
    "who": "Respondents",
-   "quote": "Respondents must submit a report at the conclusion of the program summarizing their compliance to date",
-   "deadline": null,
+   "quote": "Respondents must submit a report at the conclusion of the program summarizing their compliance to date, including the total number of eligible customers identified and notified.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "conclusion of the notification program"
+   },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Further information is due within 10 days of a Commission request."
+   "confidence": 0.85,
+   "notes": "Requests for information must be answered within 10 days."
   },
   {
    "clause": "X",
-   "summary": "Within 30 days of the effective date, Respondents must send the Attachment A notice and a copy of the order to affiliates and resellers of their CBD products.",
+   "summary": "Within 30 days of the effective date, Respondents must send Attachment A and a copy of the Order to affiliates and resellers who bought, sold, distributed or promoted CBD Products for them.",
    "category": "notice",
    "who": "Respondents",
-   "quote": "within 30 days of the effective date of this Order, Respondents must notify all affiliates or other resellers",
+   "quote": "within 30 days of the effective date of this Order, Respondents must notify all affiliates or other resellers who either (1) purchased CBD Products from Respondents or (2) sold, distributed, or promoted CBD Products on behalf of Respondents",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 30,
     "unit": "days"
    },
@@ -214,18 +248,19 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XI.A",
-   "summary": "Each Respondent must submit a sworn acknowledgment of receipt of the order to the Commission within 10 days of the effective date.",
+   "summary": "Each Respondent must submit a sworn acknowledgment of receipt within 10 days after the effective date.",
    "category": "notice",
-   "who": "Respondents",
+   "who": "Each Respondent",
    "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -233,21 +268,18 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
-   "clause": "XI.B-C",
-   "summary": "For 5 years Respondents must deliver the order to principals, managers, relevant employees and agents (within 10 days for current personnel) and obtain signed acknowledgments within 30 days.",
-   "category": "notice",
-   "who": "Respondents",
-   "quote": "For 5 years after the issuance date of this Order, the Individual Respondent for any business that such Respondent",
-   "deadline": {
-    "anchor": "issuance",
-    "amount": 10,
-    "unit": "days"
-   },
+   "clause": "XI.B(1)",
+   "summary": "For 5 years after issuance the Individual Respondent (for businesses he controls) and the Corporate Respondent must deliver the order to principals, officers, relevant employees and agents, and successor entities.",
+   "category": "affirmative_act",
+   "who": "Individual Respondent and Corporate Respondent",
+   "quote": "For 5 years after the issuance date of this Order, the Individual Respondent for any business that such Respondent, individually or collectively with Corporate Respondent, is the majority owner or controls directly or indirectly",
+   "deadline": null,
    "duration": {
     "anchor": "issuance",
     "amount": 5,
@@ -256,15 +288,57 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "10-day delivery deadline applies to current personnel; signed acknowledgments within 30 days."
+   "notes": null
+  },
+  {
+   "clause": "XI.B(2)",
+   "summary": "Delivery to current personnel must occur within 10 days after the effective date; for all others, before they assume their responsibilities.",
+   "category": "affirmative_act",
+   "who": "Individual Respondent and Corporate Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Respondent must obtain a signed, dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "affirmative_act",
+   "who": "Each Respondent",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor inferred as delivery."
   },
   {
    "clause": "XII.A",
-   "summary": "One year after issuance, each Respondent must submit a sworn compliance report.",
+   "summary": "One year after issuance each Respondent must submit a sworn compliance report; the Individual Respondent has additional items.",
    "category": "reporting",
-   "who": "Respondents",
+   "who": "Each Respondent",
    "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
    "deadline": {
     "anchor": "issuance",
@@ -275,20 +349,22 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XII.B",
-   "summary": "For 10 years each Respondent must submit a sworn compliance notice within 14 days of any change in contact points, corporate structure or (for Alt) name, residence or business role.",
+   "summary": "For 10 years after issuance each Respondent must submit a sworn compliance notice within 14 days of any change in point of contact or corporate structure (and, for the individual, name, address or role).",
    "category": "notice",
-   "who": "Respondents",
-   "quote": "For 10 years after the issuance date of this Order, each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "who": "Each Respondent",
+   "quote": "For 10 years after the issuance date of this Order, each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
    },
    "duration": {
     "anchor": "issuance",
@@ -298,32 +374,39 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Event: any reportable change."
+   "notes": null
   },
   {
    "clause": "XII.C",
-   "summary": "Each Respondent must notify the Commission within 14 days of filing of any bankruptcy, insolvency or similar proceeding by or against it.",
+   "summary": "Each Respondent must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of filing.",
    "category": "notice",
-   "who": "Respondents",
+   "who": "Each Respondent",
    "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "filing"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Event: filing of the proceeding."
+   "notes": null
   },
   {
    "clause": "XIII",
-   "summary": "Respondents must create records for 10 years after issuance and retain each for 5 years: accounting, personnel, complaints and refund requests, advertisements, substantiation, and compliance records.",
+   "summary": "Respondents must create records for 10 years after issuance and retain each for 5 years: accounting, personnel, complaints, advertisements, substantiation materials, law enforcement communications, non-compliance and compliance records.",
    "category": "recordkeeping",
    "who": "Respondents",
    "quote": "Respondents must create certain records for 10 years after the issuance date of the Order and retain each such record for 5 years.",
@@ -336,50 +419,42 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
    "clause": "XIV.A",
-   "summary": "Within 10 days of a written Commission request, each Respondent must submit sworn compliance reports or information and produce records for inspection and copying.",
+   "summary": "Within 10 days of receipt of a written Commission request, each Respondent must submit sworn compliance reports and produce records for inspection and copying.",
    "category": "cooperation",
-   "who": "Respondents",
-   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested information",
+   "who": "Each Respondent",
+   "quote": "each Respondent must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury, and produce records for inspection and copying.",
    "deadline": {
     "anchor": "event",
     "amount": 10,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of a written request from the Commission"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: receipt of a written request."
-  },
-  {
-   "clause": "XIV.B",
-   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with a Respondent who agrees to be interviewed.",
-   "category": "cooperation",
-   "who": "Respondents",
-   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": "Commission",
-   "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "XV",
-   "summary": "The order terminates 20 years from issuance (or 20 years from the latest federal complaint alleging a violation, if later), subject to stated exceptions.",
-   "category": "term",
+   "clause": "XIV.B",
+   "summary": "Respondents must permit Commission representatives to interview anyone affiliated with any Respondent who has agreed to an interview.",
+   "category": "cooperation",
    "who": "Respondents",
-   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -389,14 +464,36 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The order terminates 20 years from issuance, or 20 years from the latest federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
    "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Printed ISSUED date is June 29, 2021 (batch metadata says 2021-07-06). Docket C-4749 in caption. Cody Alt is named as an individual respondent, role set to respondent (allowed role values for administrative orders). Effective upon publication on ftc.gov; effective-date clocks anchored to issuance. Chair Khan not participating."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Issued June 29, 2021 per the text; the catalog timeline date (2021-07-06) is the web page entry. The single $30,583.14 payment is recorded once. Effective upon publication on ftc.gov."
  }
 }

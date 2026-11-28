@@ -1,0 +1,541 @@
+{
+ "order_id": "ftc-1523213-electronic-payment-systems-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Electronic Payment Systems, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/152%203213%20-%20Electronic%20Payment%20Systems%20Package%20Decision%20and%20Order.pdf",
+ "source_sha256": "df52d1b7c09592eda1b2b80660ab29143993d779b582abd6c75e29c8e2be236d",
+ "source_doc_id": "e2e96cd684-decision-and-order",
+ "text_path": "data/text/ftc/1523213-electronic-payment-systems-matter/e2e96cd684-decision-and-order.txt",
+ "catalog_timeline_date": "2022-05-24",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4764"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2022-05-10",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Electronic Payment Systems, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "CO",
+   "address": "6472 S. Quebec St., Englewood, CO 80111",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Electronic Payment Transfer, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "CO",
+   "address": "6472 S. Quebec St., Englewood, CO 80111",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "John Dorsey",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Thomas McCann",
+   "role": "respondent",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Must not engage in Credit Card Laundering when offering Payment Processing services.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "in connection with offering Payment Processing services, must not: A. Engage in Credit Card Laundering;",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "Must not use tactics to evade fraud or risk monitoring programs, such as false statements to obtain accounts, multiple accounts to conceal a merchant's identity, or misrepresenting telemarketing.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Engage in tactics to evade any Fraud Monitoring or Risk Monitoring Program, including:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.C",
+   "summary": "Must not provide Payment Processing services to a Merchant engaged in deceptive or unfair acts, including unauthorized charging, misrepresentation of costs, or concealment of identity.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Provide Payment Processing services to any Merchant that is engaged in any act or practice that is, or is likely to be, deceptive or unfair",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.D",
+   "summary": "Must not provide Payment Processing services or act as an ISO or Sales Agent for a Merchant listed on the MasterCard MATCH list for the specified reasons.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Provide Payment Processing services or acting as an ISO or Sales Agent for any Merchant that is listed on the MasterCard Member Alert to Control High-Risk Merchants (MATCH) list",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Engage in reasonable screening of Additional Review Merchants to confirm identity and assess whether practices are deceptive or unfair, including collecting listed information and verifying it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "must engage in reasonable screening of Additional Review Merchants to confirm each Additional Review Merchant’s identity, and to determine whether each Additional Review Merchant’s business practices are, or are likely to be, deceptive or unfair.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Monitor sales activity of current EPS Merchants to identify Additional Review Merchants, and complete additional screening within 10 days of the determination.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "complete the additional screening process described in Section II of this Order within 10 days of the date the EPS Merchant is determined to be an Additional Review Merchant",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "date the EPS Merchant is determined to be an Additional Review Merchant"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B-C",
+   "summary": "Monitor each Additional Review Merchant's marketing practices, transactions and accounts for deceptive or unfair practices, Credit Card Laundering, identity concealment and monitoring evasion.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Monitor each Additional Review Merchant’s marketing practices and sales transactions to determine whether the Additional Review Merchant is engaged in practices that are deceptive or unfair in violation of Section 5 of the FTC Act.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D",
+   "summary": "Calculate and update the Chargeback Rate for each Additional Review Merchant at least monthly, separately per payment mechanism and per account and in aggregate.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Calculate and update the Chargeback Rate at least on a monthly basis for each Additional Review Merchant.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "months"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E",
+   "summary": "Immediately investigate the cause of Chargeback Rates for any Additional Review Merchant whose monthly rate exceeds 1% and whose chargebacks exceed 55 per month in any two of the past six months.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Immediately conduct a reasonable investigation of the cause of Chargeback Rates for any Additional Review Merchant whose monthly Chargeback",
+   "deadline": {
+    "anchor": "none"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "'Immediately' is stated without a numeric clock."
+  },
+  {
+   "clause": "III.E.8",
+   "summary": "Stop processing and close all accounts of an investigated Additional Review Merchant within 30 days of commencing the investigation, unless a written report establishes its practices are not deceptive, unfair or in violation of the TSR.",
+   "category": "affirmative_act",
+   "who": "EPS Respondents",
+   "quote": "Stopping the processing of sales transactions and closing all processing accounts for any Additional Review Merchant investigated pursuant to this Subsection III.E within 30 days of commencing the investigation",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "commencement of the investigation under Section III.E"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.F",
+   "summary": "Immediately stop processing and close all Merchant Accounts for any Additional Review Merchant known or that should be known to be engaged in Credit Card Laundering, identity concealment or monitoring evasion.",
+   "category": "affirmative_act",
+   "who": "EPS Respondents",
+   "quote": "Immediately stop processing sales transactions and close all Merchant Accounts for any Additional Review Merchant that the EPS Respondents know or should know is engaged in Credit Card Laundering",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Monitor each Sales Agent's past referrals and existing merchant portfolio for merchants concealing identity or related to other merchants referred by the same Sales Agent.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Monitor each Sales Agent’s past referral of Merchants and existing Merchant portfolio to determine whether any Merchant referred by the Sales Agent",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Terminate the relationship with any Sales Agent known or that should be known to have supplied false information, referred concealing or deceptive merchants, or engaged in laundering or evasion, within no more than 3 days.",
+   "category": "affirmative_act",
+   "who": "EPS Respondents",
+   "quote": "Immediately terminate the EPS Respondents’ relationship with any Sales Agent as soon as practicable and in no more than 3 days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "days",
+    "event": "knowing or having reason to know of the listed Sales Agent conduct"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Each Respondent submits a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Each Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 5 years after issuance, deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents; current personnel within 10 days after the effective date, others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each recipient of the Order.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "that Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after issuance, each Respondent submits a sworn compliance report; Individual Respondents add personal contact and business details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, each Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after issuance, submit a sworn compliance notice within 14 days of any change in point of contact, corporate structure, or an individual's name, residence or business role.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "each Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated contact, structure, or an individual's name, residence or role"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against a Respondent.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Create records for 10 years after issuance and retain each for 5 years: accounting, personnel, merchant files and transactions, complaints and chargebacks, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "must create or receive, as applicable, certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request, submit sworn compliance reports and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to communicate directly with each Respondent and to interview anyone affiliated who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Order terminates 20 years from issuance, or 20 years from the most recent federal-court complaint alleging a violation, whichever is later.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Four respondents: two Colorado LLCs (d/b/a EPS) and two individuals (Dorsey, McCann), each also described as an officer. Order enters no money. Individuals' addresses stated only as same as the companies', so recorded null. Provisions II-IV mix 'Respondent' and 'EPS Respondents' wording; who recorded per text. Effective upon ftc.gov publication. Provision VIII.D (consumer reporting agency) is not a respondent duty and was skipped."
+ }
+}
