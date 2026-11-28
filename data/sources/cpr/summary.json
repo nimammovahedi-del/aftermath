@@ -1,0 +1,228 @@
+{
+ "bulk_bytes": 15347226,
+ "bulk_fields": [
+  "ACCEPTS_RESPONSIBILITY",
+  "ACCEPTS_RESPONSIBILITY_DESC",
+  "ADDITIONAL_REGULATORY_FINE_OR_PAYMENT",
+  "AGREEMENT_LENGTH",
+  "AGREEMENT_REQUIRED_NEW_POSITIONS",
+  "AGREEMENT_REQUIRED_NEW_POSITIONS_DESC",
+  "AGREEMENT_REQUIRED_OUTSIDE_AUDITORS_OR_EXPERTS",
+  "AGREEMENT_REQUIRED_OUTSIDE_AUDITORS_OR_EXPERTS_DESC",
+  "CASE_ID",
+  "CASE_NAME",
+  "CITATION_AND_DESCRIPTION",
+  "CIVIL_JUDGMENT_OR_SETTLEMENT",
+  "CIVIL_JUDGMENT_OR_SETTLEMENT_AMT",
+  "CIVIL_JUDGMENT_OR_SETTLEMENT_DESC",
+  "COMMUNITY_SERVICE_OR_OTHER",
+  "COMPANY",
+  "COMPLIANCE_PROGRAM_DESC",
+  "COMPLIANCE_PROGRAM_REQUIRED_BY_AGREEMENT",
+  "COMPLIANCE_REQUIRED_BY_REGULATORS",
+  "COMPLIANCE_REQUIRED_BY_REGULATORS_DESC",
+  "COUNTRY",
+  "DATE",
+  "DESCRIPTION_OF_PAYMENTS",
+  "DISPOSITION_TYPE",
+  "DOJ_CAN_UNILATERALLY_TERMINATE",
+  "DOJ_CAN_UNILATERALLY_TERMINATE_DESC",
+  "FINANCIAL_INSTITUTION",
+  "FINE",
+  "FINE_CALCULATION_INCLUDED",
+  "FINE_CALCULATION_INCLUDED_DESC",
+  "FINE_DESCRIPTION",
+  "FORFEITURE_DISGORGEMENT",
+  "INDEP_MONITOR_REQ",
+  "INDEP_MONITOR_REQ_DESC",
+  "JUDGMENT_DATE",
+  "JURISDICTION",
+  "MONITOR_FORMER_PROSECUTOR",
+  "MONITOR_LENGTH",
+  "MONITOR_NAME",
+  "MONITOR_SELECTOR",
+  "MUST_COMPORT_WITH_USSG_OR_AUDIT_COMPLIANCE",
+  "MUST_COMPORT_WITH_USSG_OR_AUDIT_COMPLIANCE_DESC",
+  "NAICS",
+  "NOTES",
+  "OTHER_AGREEMENT_REQUIRED_GOVERNANCE_CHANGES",
+  "OTHER_AGREEMENT_REQUIRED_GOVERNANCE_CHANGES_DESC",
+  "OTHER_COMPLIANCE_OFFICER_OR_CONSULTANT_REQUIRED",
+  "OTHER_COMPLIANCE_OFFICER_OR_CONSULTANT_REQUIRED_DESC",
+  "PARALLEL_CIVIL_SUIT",
+  "PARALLEL_REGULATORY_ACTION_OR_LOCAL_PROSECUTOR",
+  "PARALLEL_REGULATORY_ACTION_OR_LOCAL_PROSECUTOR_DESC",
+  "PLEA_DATE",
+  "PRE_AGREEMENT_COMPLIANCE",
+  "PRE_AGREEMENT_COMPLIANCE_DESC",
+  "PRIMARY_CRIME_CODE",
+  "PRIVACY_WAIVER",
+  "PRIVACY_WAIVER_DESC",
+  "PROBATION_LENGTH",
+  "REASONS_OR_RELEVANT_CONSIDERATIONS_FOR_LENIENCY",
+  "REASONS_OR_RELEVANT_CONSIDERATIONS_FOR_LENIENCY_DESC",
+  "REGULATORY_DISGORGEMENT_RESTITUTION_FORFEITURE",
+  "REGULATORY_FINE",
+  "REG_AGENCY",
+  "RESTITUTION",
+  "STATEMENT_OF_FACTS",
+  "STATEMENT_OF_FACTS_DESC",
+  "SWISS_BANK_PROGRAM",
+  "TICKER",
+  "TOTAL_PAYMENT",
+  "TOTAL_REGULATORY",
+  "UNRELATED_TERMS",
+  "UNRELATED_TERMS_DESC",
+  "US_PUBLIC_CO"
+ ],
+ "bulk_rows_all_dispositions": 5312,
+ "bulk_sha256": "ed6968a4e3f728d80a41329b3bbe5ef65e0a65dcc48a245dd2bc23ec7df25fdf",
+ "by_type": {
+  "DPA": 346,
+  "NPA": 372
+ },
+ "by_year": {
+  "1992": {
+   "NPA": 1
+  },
+  "1993": {
+   "DPA": 1,
+   "NPA": 2
+  },
+  "1994": {
+   "DPA": 1,
+   "NPA": 1
+  },
+  "1996": {
+   "DPA": 1,
+   "NPA": 2
+  },
+  "1998": {
+   "DPA": 2
+  },
+  "1999": {
+   "NPA": 1
+  },
+  "2000": {
+   "DPA": 1,
+   "NPA": 2
+  },
+  "2001": {
+   "DPA": 2,
+   "NPA": 1
+  },
+  "2002": {
+   "DPA": 1,
+   "NPA": 2
+  },
+  "2003": {
+   "DPA": 4,
+   "NPA": 1
+  },
+  "2004": {
+   "DPA": 5,
+   "NPA": 5
+  },
+  "2005": {
+   "DPA": 7,
+   "NPA": 12
+  },
+  "2006": {
+   "DPA": 11,
+   "NPA": 12
+  },
+  "2007": {
+   "DPA": 21,
+   "NPA": 21
+  },
+  "2008": {
+   "DPA": 9,
+   "NPA": 16
+  },
+  "2009": {
+   "DPA": 11,
+   "NPA": 11
+  },
+  "2010": {
+   "DPA": 22,
+   "NPA": 18
+  },
+  "2011": {
+   "DPA": 15,
+   "NPA": 16
+  },
+  "2012": {
+   "DPA": 25,
+   "NPA": 14
+  },
+  "2013": {
+   "DPA": 16,
+   "NPA": 13
+  },
+  "2014": {
+   "DPA": 17,
+   "NPA": 10
+  },
+  "2015": {
+   "DPA": 11,
+   "NPA": 90
+  },
+  "2016": {
+   "DPA": 17,
+   "NPA": 18
+  },
+  "2017": {
+   "DPA": 16,
+   "NPA": 12
+  },
+  "2018": {
+   "DPA": 11,
+   "NPA": 13
+  },
+  "2019": {
+   "DPA": 21,
+   "NPA": 15
+  },
+  "2020": {
+   "DPA": 29,
+   "NPA": 11
+  },
+  "2021": {
+   "DPA": 22,
+   "NPA": 9
+  },
+  "2022": {
+   "DPA": 8,
+   "NPA": 4
+  },
+  "2023": {
+   "DPA": 12,
+   "NPA": 7
+  },
+  "2024": {
+   "DPA": 14,
+   "NPA": 9
+  },
+  "2025": {
+   "DPA": 9,
+   "NPA": 7
+  },
+  "2026": {
+   "DPA": 4
+  },
+  "????": {
+   "NPA": 16
+  }
+ },
+ "dpa_npa_rows": 718,
+ "mode": "links_only",
+ "retrieved_at": "2026-11-28T06:30:43Z",
+ "table_bytes": 1959821,
+ "table_rows_all_dispositions": 5312,
+ "table_sha256": "6168ea877a25c99165bc69e166c9075e28f4102b78b3e810ad3f5a4f3116c2a6",
+ "with_agreement_link": 646,
+ "with_agreement_link_by_type": {
+  "DPA": 333,
+  "NPA": 313
+ }
+}
