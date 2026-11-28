@@ -89,8 +89,9 @@ def primary_order(docs: list[dict]) -> dict | None:
 
     def rank(d):
         lab = d["label"].lower()
-        pref = 2 if ("final" in lab or "stipulated" in lab or "modified decision" in lab) else 1
-        return (d.get("timeline_date") or "", pref, -len(lab))
+        main = lab.startswith(("stipulated", "final", "decision", "modified decision", "consent decree",
+                               "order for permanent", "corrected final", "amended final", "default judgment"))
+        return (main, d.get("timeline_date") or "", -len(lab))
     return max(orders, key=rank)
 
 
@@ -107,7 +108,7 @@ def classify_case(case: dict) -> dict:
     }
 
 
-def pick(slugs: list[str], n=50, n_admin=30, want_mergers=5) -> list[str]:
+def pick(slugs: list[str], n=50, n_admin=30, want_mergers=7) -> list[str]:
     admin, fed = [], []
     for s in slugs:
         c = load_case(s)
@@ -118,16 +119,19 @@ def pick(slugs: list[str], n=50, n_admin=30, want_mergers=5) -> list[str]:
             continue
         info = classify_case(c)
         (admin if info["type"] == "administrative" else fed).append((s, info, po))
-    # administrative: mergers first (up to want_mergers), then alternate missions
-    mergers = [x for x in admin if x[1]["merger"]][:want_mergers]
-    rest = [x for x in admin if x not in mergers]
-    comp = [x for x in rest if x[1]["mission"] == "competition"]
-    cons = [x for x in rest if x[1]["mission"] != "competition"]
-    chosen_admin = list(mergers)
+    # administrative: a few mergers, the rest alternating consumer protection / competition
+    mergers = [x for x in admin if x[1]["merger"]]
+    nonmerger = [x for x in admin if not x[1]["merger"]]
+    comp = [x for x in nonmerger if x[1]["mission"] == "competition"]
+    cons = [x for x in nonmerger if x[1]["mission"] != "competition"]
+    chosen_admin = mergers[:want_mergers]
+    spare_mergers = mergers[want_mergers:]
     while len(chosen_admin) < n_admin and (comp or cons):
         for pool in (cons, comp):
             if pool and len(chosen_admin) < n_admin:
                 chosen_admin.append(pool.pop(0))
+    while len(chosen_admin) < n_admin and spare_mergers:
+        chosen_admin.append(spare_mergers.pop(0))
     chosen_fed = fed[: n - len(chosen_admin)]
     if len(chosen_admin) + len(chosen_fed) < n:  # top up from whatever is left
         left = [x for x in admin if x not in chosen_admin]

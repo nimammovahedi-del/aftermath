@@ -160,6 +160,20 @@ def test_case_documents_dedupe_and_stable_ids():
     ("Order Approving Divestiture", "other"),
     ("Petition to Quash Civil Investigative Demand", "other"),
     ("", "other"),
+    ("Decision andOrder", "order"),
+    ("Decision and Order [Including Exhibits A-D]", "order"),
+    ("Exhibit A", "other"),
+    ("Order Attachment A – The Telemarketing Sales Rule", "other"),
+    ("Order To Maintain Assets [Redacted Public Version]", "other"),
+    ("Joint Motion for Entry of Stipulated Order for Permanent Injunction and Equitable Monetary Relief", "other"),
+    ("Exhibit A: Jointly Proposed Stipulated Order for Permanent Injunction, Civil Penalty Judgment, and Other Relief", "proposed_order"),
+    ("Motion Exhibit A – (Proposed) Stipulated Final Judgment and Permanent Injunction Against Help the Vets, Inc.", "proposed_order"),
+    ("[Proposed] Stipulated Order For Permanent Injunction As To Teikoku Pharma USA, Inc. [Exhibit 1 to the Joint Motion]", "proposed_order"),
+    ("Stipulated [Proposed] Order for Permanent Injunction and Other Equitable Relief", "proposed_order"),
+    ("Federal Register Notice Containing Proposed Consent Agreement", "other"),
+    ("Commission Letter Approving Proposed Divestiture of Three Former Cardinal Nuclear Pharmacies", "other"),
+    ("Petition of Cardinal Health, Inc. for Approval of Proposed Divestiture", "other"),
+    ("Protective Order Governing Confidential Material", "other"),
 ])
 def test_classify(label, kind):
     assert classify(label) == kind
