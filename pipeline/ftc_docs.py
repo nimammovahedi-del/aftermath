@@ -38,7 +38,8 @@ ANALYSIS = _R(r"\banalysis\b|\baid public comment\b")
 NOT_ORDER = _R(r"temporary restraining|\btro\b|preliminary injunction|protective order|scheduling"
                r"|show cause|withdraw|\bmotion\b|\bdenying\b|\bextension\b|\bstay(ing)?\b|asset freeze"
                r"|appointing|receiver|\bcivil investigative demand\b|\bcid\b|\bquash\b|briefing"
-               r"|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|\bexhibit")
+               r"|court of appeals|\bcircuit\b|supreme court|certiorari|\bbrief\b|verdict|contempt|incarcerat"
+               r"|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b")
 MODIFICATION = _R(r"order (modifying|reopening|setting aside|vacating|granting (the )?(petition|request))"
                   r"|modifying (the )?(decision and )?order|reopen(ing)? and (modify|modifying|set(ting)? aside)"
                   r"|order to (modify|reopen|set aside)|order terminating|set(ting)? aside (the )?order")
@@ -47,7 +48,7 @@ COMPLAINT = _R(r"\bcomplaint\b")
 ORDERISH = _R(r"\b(order|judgment|decree|injunction)\b")
 PROPOSED = _R(r"agreement containing (a )?consent|\[proposed\]|\bproposed\b.*\b(order|judgment|decree|injunction)\b"
               r"|consent agreement")
-ORDER = _R(r"decision and order|final order|\bstipulated\b.*\b(order|judgment)\b|consent decree"
+ORDER = _R(r"decision\s*and\s*order|final order|\bstipulated\b.*\b(order|judgment)\b|consent decree"
            r"|final judgment|\bjudgment\b|permanent injunction|consent order|order to cease and desist"
            r"|cease and desist order|\border\b.*\b(for|of) (civil penalt|permanent|monetary|equitable|settlement)"
            r"|modified decision and order|^order$|^decision$|settlement order|\border (approving|entering)\b")
@@ -71,7 +72,11 @@ def classify(label: str) -> str:
     if LEADING_COMPLAINT.search(s):
         return "complaint"
     if REQUESTER.search(s) and not LEADING_ORDER.search(s):
+        if re.search(r"\bexhibit\b", s, re.I) and PROPOSED.search(s):
+            return "proposed_order"  # the proposed order attached to a motion
         return "petition" if PETITION.search(s) else "other"
+    if re.match(r"(public |motion )?(exhibit|attachment|appendix|appendices)\b", s, re.I):
+        return "proposed_order" if PROPOSED.search(s) else "other"
     if MODIFICATION.search(s):
         return "order_modification"
     if APPROVAL.search(s):
