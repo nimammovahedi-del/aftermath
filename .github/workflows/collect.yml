@@ -1,0 +1,43 @@
+name: collect
+# Runs one collection stage (index | cases | docs) with the parameters in
+# .github/triggers/collect.json and commits changed files under data/ back to
+# the branch it ran on. Triggered by pushing a change to the trigger file.
+on:
+  push:
+    paths: [".github/triggers/collect.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      - name: Run stage
+        run: python3 -m pipeline.collect .github/triggers/collect.json
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "aftermath-bot"
+          git config user.email "aftermath-bot@users.noreply.github.com"
+          git add -A data/
+          if git diff --cached --quiet; then echo "no data changes"; exit 0; fi
+          stage=$(python3 -c "import json;print(json.load(open('.github/triggers/collect.json'))['stage'])")
+          git commit -q -m "data: ftc ${stage} stage (run ${{ github.run_id }})"
+          for i in 1 2 3; do
+            git pull --rebase -q origin "${{ github.ref_name }}" && git push -q origin "HEAD:${{ github.ref_name }}" && exit 0
+            sleep 10
+          done
+          exit 1
