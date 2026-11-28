@@ -1,0 +1,273 @@
+import io
+import json
+import os
+import urllib.error
+
+import pytest
+
+from pipeline import fetch, ftc_case, ftc_docs, ftc_index
+from pipeline.ftc_docs import classify
+
+FX = os.path.join(os.path.dirname(__file__), "fixtures")
+CASES = "https://www.ftc.gov/legal-library/browse/cases-proceedings/"
+
+
+def fx(name):
+    with open(os.path.join(FX, name), "rb") as f:
+        return f.read()
+
+
+# --- listing -------------------------------------------------------------------
+def test_listing_first_page():
+    p = ftc_index.parse_listing(fx("ftc_list0.html"))
+    assert p["has_next"] and p["total"] == 6131
+    assert len(p["rows"]) == 6 and p["skipped"] == 1  # a commissioner statement is skipped
+    r = p["rows"][0]
+    assert r == {
+        "slug": "2610091-berettaruger", "url": CASES + "2610091-berettaruger",
+        "title": "Beretta/Ruger", "type_of_action": "Administrative", "last_updated": "2026-11-25",
+        "matter_numbers": ["2610091"], "docket_numbers": ["C4842"], "case_status": "Pending",
+        "summary": r["summary"]}
+    assert r["summary"].startswith("The Federal Trade Commission took action")
+    assert "\n\n" in r["summary"]  # two paragraphs kept apart
+    northrop = p["rows"][1]
+    assert northrop["matter_numbers"] == ["181 0005", "C-4652"] and northrop["case_status"] is None
+
+
+def test_listing_last_page_stops():
+    p = ftc_index.parse_listing(fx("ftc_list_last.html"))
+    assert not p["has_next"] and p["rows"] == [] and p["skipped"] == 4
+
+
+class FakeFetcher:
+    def __init__(self, pages):
+        self.pages = pages
+        self.urls = []
+
+    def get(self, url, use_cache=True, max_age=None):
+        self.urls.append(url)
+        return fetch.Response(url=url, status=200, body=self.pages[url])
+
+
+def test_crawl_stops_sorts_and_is_stable(tmp_path):
+    pages = {ftc_index.page_url(0): fx("ftc_list0.html"), ftc_index.page_url(1): fx("ftc_list_last.html")}
+    ff = FakeFetcher(pages)
+    res = ftc_index.crawl(ff, str(tmp_path), deadline=1e12)
+    assert res == {"complete": True, "cases": 6, "pages": 2}
+    assert ff.urls == [ftc_index.LIST_URL, ftc_index.LIST_URL + "?page=1"]
+    assert all("items_per_page" not in u for u in ff.urls)  # disallowed by robots.txt
+    text1 = (tmp_path / "cases.jsonl").read_text()
+    slugs = [json.loads(line)["slug"] for line in text1.splitlines()]
+    assert slugs == sorted(slugs)
+    meta1 = (tmp_path / "index_meta.json").read_text()
+    ftc_index.crawl(FakeFetcher(pages), str(tmp_path), deadline=1e12)
+    assert (tmp_path / "cases.jsonl").read_text() == text1
+    assert (tmp_path / "index_meta.json").read_text().split("crawl_started_at")[1] == meta1.split("crawl_started_at")[1]
+
+
+def test_crawl_resumes_after_time_budget(tmp_path):
+    pages = {ftc_index.page_url(0): fx("ftc_list0.html"), ftc_index.page_url(1): fx("ftc_list_last.html")}
+    import time as _t
+    # budget already spent: nothing fetched, state saved
+    res = ftc_index.crawl(FakeFetcher(pages), str(tmp_path), deadline=_t.time() - 1)
+    assert res["complete"] is False and (tmp_path / "index_state.json").exists()
+    assert not (tmp_path / "cases.jsonl").exists()
+    res = ftc_index.crawl(FakeFetcher(pages), str(tmp_path), deadline=1e12)
+    assert res["complete"] and not (tmp_path / "index_state.json").exists()
+
+
+# --- case pages ----------------------------------------------------------------
+def test_case_admin_consent():
+    c = ftc_case.parse_case(fx("ftc_case_beretta.html"), CASES + "2610091-berettaruger")
+    assert c["title"] == "Beretta/Ruger"
+    assert c["long_title"] == "In the Matter of Beretta Holding S.A., a privately held corporation"
+    assert c["enforcement_types"] == ["Part 2 Consents"]
+    assert c["docket_numbers"] == ["C4842"] and c["matter_numbers"] == ["2610091"]
+    assert c["case_status"] == "Pending" and c["last_updated"] == "2026-11-25"
+    assert "Merger" in c["tags"]
+    assert [t["date"] for t in c["timeline"]] == ["2026-11-25", "2026-09-16"]
+    d = c["timeline"][0]["documents"][1]
+    assert d == {"label": "Final Decision and Order",
+                 "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2610091c4842berettarugerfinalorder.pdf",
+                 "size": "155.95 KB"}
+    pr = c["timeline"][0]["press_releases"][0]
+    assert pr["url"].startswith("https://www.ftc.gov/news-events/news/press-releases/2026/11/")
+
+
+def test_case_federal():
+    c = ftc_case.parse_case(fx("ftc_case_progress.html"), CASES + "2423073-progress-residential-llc")
+    assert c["civil_action_numbers"] == ["1:26-cv-06782-VMC"]
+    assert c["federal_courts"] == ["Northern District of Georgia"]
+    assert c["enforcement_types"] == ["Federal Injunctions"]
+    labels = [d["label"] for d in c["timeline"][0]["documents"]]
+    assert labels[1] == "Stipulated Order for Permanent Injunction, Monetary Judgment, and Other Relief"
+
+
+def test_case_link_files_and_modification():
+    c = ftc_case.parse_case(fx("ftc_case_northrop.html"), CASES + "181-0005-c-4652-northrop-grumman-orbital-atk-matter")
+    assert len(c["timeline"]) == 5
+    fr = c["timeline"][3]["documents"][0]
+    assert fr["link"] is True and fr["size"] is None and fr["url"].endswith("northrop_published_analysis_frn_6-14-18.pdf")
+    kinds = {d["label"]: d["kind"] for d in ftc_docs.case_documents(dict(c, slug="n"))}
+    assert kinds["Commission Order Modifying Order"] == "order_modification"
+    assert kinds["Petition of Northrop Grumman to Reopen and Set Aside Decision and Order"] == "petition"
+    assert kinds["Modified Decision and Order [Redacted Public Version]"] == "order"
+    assert kinds["Agreement Containing Consent Order"] == "proposed_order"
+    assert kinds["Statement of the Bureau of Competition"] == "other"
+
+
+def test_case_documents_dedupe_and_stable_ids():
+    c = ftc_case.parse_case(fx("ftc_case_shein.html"), CASES + "shein")
+    docs = ftc_docs.case_documents(c)
+    assert [d["kind"] for d in docs] == ["complaint", "proposed_order"]
+    again = ftc_docs.case_documents(ftc_case.parse_case(fx("ftc_case_shein.html"), CASES + "shein"))
+    assert [d["doc_id"] for d in docs] == [d["doc_id"] for d in again]
+    assert docs[1]["doc_id"].split("-", 1)[1].startswith("proposed-stipulated-order-for-permanent")
+
+
+# --- classifier ----------------------------------------------------------------
+@pytest.mark.parametrize("label,kind", [
+    ("Decision and Order", "order"),
+    ("Final Decision and Order", "order"),
+    ("Decision and Order [Public Version]", "order"),
+    ("Final Order", "order"),
+    ("Stipulated Order for Permanent Injunction, Monetary Judgment, and Other Relief", "order"),
+    ("Stipulated Order for Civil Penalties, Permanent Injunction and Other Relief", "order"),
+    ("Stipulated Final Judgment", "order"),
+    ("Consent Decree", "order"),
+    ("Final Judgment and Order for Permanent Injunction", "order"),
+    ("Order for Permanent Injunction and Monetary Judgment as to Defendant John Doe", "order"),
+    ("Commission Order Modifying Order", "order_modification"),
+    ("Order Reopening and Setting Aside Order", "order_modification"),
+    ("Order Granting Petition to Reopen and Modify", "order_modification"),
+    ("Petition of Northrop Grumman to Reopen and Set Aside Decision and Order", "petition"),
+    ("Request to Reopen and Modify Order", "petition"),
+    ("Agreement Containing Consent Order", "proposed_order"),
+    ("Agreement Containing Consent Orders", "proposed_order"),
+    ("Proposed Stipulated Order For Permanent Injunction, Monetary Judgment, and Other Relief", "proposed_order"),
+    ("Complaint", "complaint"),
+    ("Final Complaint", "complaint"),
+    ("Complaint for Permanent Injunction, Monetary Judgment, and Other Relief", "complaint"),
+    ("Analysis of Agreement Containing Consent Order to Aid Public Comment", "analysis"),
+    ("Federal Register Notice Containing Analysis to Aid Public Comment", "analysis"),
+    ("Letters to Commenters", "comment_letters"),
+    ("Letter to Commenter Guns Down America", "comment_letters"),
+    ("Statement of the Bureau of Competition", "other"),
+    ("Temporary Restraining Order", "other"),
+    ("Stipulated Preliminary Injunction", "other"),
+    ("Order Denying Petition to Reopen", "other"),
+    ("Order Withdrawing Matter from Adjudication", "other"),
+    ("Order Approving Divestiture", "other"),
+    ("Petition to Quash Civil Investigative Demand", "other"),
+    ("", "other"),
+])
+def test_classify(label, kind):
+    assert classify(label) == kind
+
+
+# --- fetcher -------------------------------------------------------------------
+class FakeResp(io.BytesIO):
+    def __init__(self, body, status=200, headers=None):
+        super().__init__(body)
+        self.status = status
+        self.headers = _Headers(headers or {})
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+class _Headers(dict):
+    def items(self):
+        return list(super().items())
+
+
+def test_fetcher_retries_429_then_caches(tmp_path):
+    calls, sleeps = [], []
+
+    def opener(req, timeout):
+        calls.append(req)
+        if len(calls) == 1:
+            raise urllib.error.HTTPError(req.full_url, 429, "busy", _Headers({"Retry-After": "7"}), io.BytesIO(b""))
+        return FakeResp(b"%PDF-1.4 x", headers={"Last-Modified": "Wed, 25 Nov 2026 10:00:00 GMT"})
+
+    f = fetch.Fetcher(cache_dir=str(tmp_path), opener=opener, sleep=sleeps.append, backoff=1, log=lambda *a: None)
+    r = f.get("https://www.ftc.gov/system/files/a.pdf")
+    assert r.status == 200 and r.body.startswith(b"%PDF") and not r.from_cache
+    assert calls[0].get_header("User-agent") == fetch.USER_AGENT
+    assert 7 in sleeps  # Retry-After honoured
+    assert fetch.http_date_to_iso(r.header("last-modified")) == "2026-11-25T10:00:00Z"
+    r2 = f.get("https://www.ftc.gov/system/files/a.pdf")
+    assert r2.from_cache and len(calls) == 2
+
+
+def test_fetcher_per_host_delay(tmp_path):
+    sleeps = []
+    f = fetch.Fetcher(cache_dir=str(tmp_path), opener=lambda req, timeout: FakeResp(b"ok"),
+                      sleep=sleeps.append, log=lambda *a: None)
+    f.get("https://www.ftc.gov/a", use_cache=False)
+    f.get("https://www.ftc.gov/b", use_cache=False)
+    assert sleeps and 4.5 < sleeps[-1] <= 5.0
+
+
+def test_fetcher_returns_404_without_retry(tmp_path):
+    calls = []
+
+    def opener(req, timeout):
+        calls.append(1)
+        raise urllib.error.HTTPError(req.full_url, 404, "nf", _Headers({}), io.BytesIO(b""))
+
+    f = fetch.Fetcher(cache_dir=str(tmp_path), opener=opener, sleep=lambda s: None, log=lambda *a: None)
+    assert f.get("https://x.example/a").status == 404 and len(calls) == 1
+
+
+# --- PDF text ------------------------------------------------------------------
+def make_pdf(pages):
+    """A minimal valid PDF with one line of Helvetica text per page ('' = blank page)."""
+    objs = ["<< /Type /Catalog /Pages 2 0 R >>", None,
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+    kids = []
+    for text in pages:
+        stream = f"BT /F1 12 Tf 72 720 Td ({text}) Tj ET".encode() if text else b""
+        objs.append(f"<< /Length {len(stream)} >>\nstream\n".encode() + stream + b"\nendstream")
+        objs.append(f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] "
+                    f"/Resources << /Font << /F1 3 0 R >> >> /Contents {len(objs)} 0 R >>")
+        kids.append(len(objs))
+    objs[1] = f"<< /Type /Pages /Kids [{' '.join(f'{k} 0 R' for k in kids)}] /Count {len(kids)} >>"
+    out, offsets = io.BytesIO(), []
+    out.write(b"%PDF-1.4\n")
+    for i, o in enumerate(objs, 1):
+        offsets.append(out.tell())
+        body = o if isinstance(o, bytes) else o.encode()
+        out.write(f"{i} 0 obj\n".encode() + body + b"\nendobj\n")
+    xref = out.tell()
+    out.write(f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n".encode())
+    for off in offsets:
+        out.write(f"{off:010d} 00000 n \n".encode())
+    out.write(f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode())
+    return out.getvalue()
+
+
+def test_process_doc_text_and_ocr_flag(tmp_path, monkeypatch):
+    monkeypatch.setattr(ftc_docs, "DATA_DIR", str(tmp_path))
+    line = "IT IS ORDERED that Respondent shall divest the Assets within ten days. " * 4
+    good = make_pdf([line, line])
+    scan = make_pdf(["", "", ""])
+
+    class F:
+        def get(self, url, use_cache=True):
+            body = good if url.endswith("good.pdf") else scan
+            return fetch.Response(url=url, status=200, body=body, fetched_at="2026-11-28T00:00:00Z",
+                                  headers={"Content-Type": "application/pdf",
+                                           "Last-Modified": "Tue, 01 Sep 2026 12:00:00 GMT"})
+
+    base = {"case_slug": "acme", "label": "Decision and Order", "kind": "order", "timeline_date": "2026-09-01"}
+    rec = ftc_docs.process_doc(F(), dict(base, doc_id="aaa-decision-and-order", url="https://www.ftc.gov/good.pdf"))
+    assert rec["status"] == "ok" and rec["pages"] == 2 and rec["needs_ocr"] is False
+    assert rec["http_last_modified"] == "2026-09-01T12:00:00Z" and len(rec["sha256"]) == 64
+    text = open(os.path.join(str(tmp_path), "text", "ftc", "acme", "aaa-decision-and-order.txt")).read()
+    assert text.count("\f") == 1 and "IT IS ORDERED" in text
+    rec2 = ftc_docs.process_doc(F(), dict(base, doc_id="bbb-scan", url="https://www.ftc.gov/scan.pdf"))
+    assert rec2["status"] == "ok" and rec2["needs_ocr"] is True and rec2["text_path"] is None
