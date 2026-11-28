@@ -1,0 +1,380 @@
+{
+ "order_id": "ftc-donotpay",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "DoNotPay",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+ "source_sha256": "56525fb1f7d74cdb2c276cf359cbf6373c677f3e5c9b6084b6f08575c2d74233",
+ "source_doc_id": "61494eab4f-decision-and-order",
+ "text_path": "data/text/ftc/donotpay/61494eab4f-decision-and-order.txt",
+ "catalog_timeline_date": "2025-01-17",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4812"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-14",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "DoNotPay, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "167-169 Great Portland Street, 5th Floor, London W1W 5PF, United Kingdom",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent may not represent that a Covered Product or Service operates like a human lawyer, or make performance claims about it, unless the claim is non-misleading and backed by competent and reliable evidence at the time.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "in connection with the advertising, promotion, offering for sale, or sale of any Covered Product or Service must not make any representation expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must not misrepresent a Covered Product or Service's ability to analyze websites or documents for legal violations, that it will save legal fees, or its features, benefits or attributes.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication; A. the ability of the Covered Product or Service to analyze or evaluate a website or any other Document for federal and state law violations",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Respondent pays $193,000.00 to the Commission by electronic fund transfer within 30 days of the effective date.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Respondent must pay to the Commission one-hundred-ninety-three-thousand dollars ($193,000.00)",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 193000.0,
+   "judgment_usd": 193000.0,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Payment deadline is in III.B; the effective date is the date of publication on ftc.gov per Provision XI."
+  },
+  {
+   "clause": "V",
+   "summary": "Respondent provides customer information the Commission requests for redress, in the form prescribed, within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Respondent must provide it, in the form prescribed by the Commission representative, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.A-C",
+   "summary": "Respondent identifies new DoNotPay subscribers from Jan 1, 2021 to Dec 31, 2023 and emails each the Attachment A notice within 180 days of issuance, or within 30 days of later identification.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must notify all eligible customers within 180 days after the issuance date of this Order and any eligible customers identified thereafter within 30 days of their identification.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Later-identified customers have a separate 30-day clock from identification; eligibility period runs 1 year after issuance."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "One year after issuance Respondent submits a sworn report on its notification program and responds to Commission data requests within 10 days.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must report on its notification program under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "VI.D.2 adds a 10-day response to Commission requests about the program; kept within this obligation."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondent submits to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Respondent delivers a copy of the Order to principals, officers, directors, managers, relevant employees and agents within 10 days of the effective date, and to others before they assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Respondent obtains a signed and dated acknowledgment of receipt of the Order from each recipient within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "From each individual or entity to which Respondent delivered a copy of this Order, Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after issuance and annually for 3 years, Respondent submits a sworn compliance report with contact information, business details and compliance description.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, and annually thereafter for 3 years, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years after issuance Respondent submits a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For 10 years after the issuance date of this Order, Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in: (a) any designated point of contact",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Respondent notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years after issuance Respondent creates, and retains for 5 years, accounting, personnel, complaint, compliance, advertising and substantiation records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 10 days of a written request from the Commission, Respondent submits sworn compliance reports or information and produces records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, each Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Respondent permits Commission representatives to interview anyone affiliated with it who has agreed to an interview; counsel may be present.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation of the Order, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order is effective on publication on ftc.gov, so deadlines run from effective use the effective anchor. Provision XI also lets the term extend if a later complaint is filed. Provisions IV and VIII.D/E not split out."
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "order_id": "ftc-232-3023-intellivision-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Intellivision, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323023c4809intellivisionfinalorder.pdf",
+ "source_sha256": "e8815c2db9b41721b3958ab245b7a3abeb7a51769debd8ff75a5248d50993a3e",
+ "source_doc_id": "8747130dc8-decision-and-order",
+ "text_path": "data/text/ftc/232-3023-intellivision-matter/8747130dc8-decision-and-order.txt",
+ "catalog_timeline_date": "2025-01-13",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4809"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-08",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "IntelliVision Technologies Corp.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "6203 San Ignacio Avenue, San Jose, California 95119",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not misrepresent the accuracy or efficacy of its Facial Recognition Technology, its comparative performance across genders, ethnicities and skin tones, or its spoofing and Liveness detection.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "in connection with advertising, promotion, offering for sale, sale or distribution of Facial Recognition Technology, must not make any misrepresentation, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must not make claims about the effectiveness, accuracy, lack of bias or spoofing detection of its Facial Recognition Technology unless it has and relies on competent and reliable testing, which it must document.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not make any representation, expressly or by implication, about the effectiveness, accuracy, or lack of bias of such Facial Recognition Technology",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Respondent submits to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the effective date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 20 years Respondent delivers a copy of the Order to principals, officers, directors, relevant managers and agents, within 10 days of the effective date for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "For 20 years after the issuance date of this Order, Respondent for any business that such Respondent is the majority owner or controls directly or indirectly must deliver a copy of",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Respondent obtains a signed and dated acknowledgment of receipt of the Order from each recipient within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after issuance Respondent submits a sworn compliance report with contact points, business details and a description of compliance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Respondent submits a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure of Respondent"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Respondent notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "For 15 years after issuance Respondent creates, and retains for 5 years, accounting, personnel, complaint, compliance, advertising, testing and substantiation records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 15 years after the issuance date of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 10 days of a written request from the Commission Respondent submits sworn compliance reports or information and produces records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Respondent permits Commission representatives to interview anyone affiliated with it who has agreed to an interview; counsel may be present.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation of the Order, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order effective on publication on ftc.gov. Caption writes name in capitals; definition gives IntelliVision Technologies Corp. Submission mechanics (IV.D/E) not split out. Prohibitions in I and II apply to Facial Recognition Technology only."
+ }
+}

@@ -7,6 +7,7 @@
  "source_sha256": "4de6593b1a9e773f150e0f706dddfe913668fedc3c3c21dc234315f5a17e9627",
  "source_doc_id": "5f72df31f2-decision-and-order",
  "text_path": "data/text/ftc/192-3022-marriott-international-inc-starwood-hotels-resorts-worldwide-llc-matter/5f72df31f2-decision-and-order.txt",
+ "catalog_timeline_date": "2024-12-20",
  "forum": "administrative",
  "court": null,
  "docket_numbers": [
@@ -17,17 +18,18 @@
  "anchor_dates": {
   "issuance": "2024-12-20",
   "entry": null,
-  "signing": null
+  "signing": null,
+  "filed": null
  },
  "term": {
   "anchor": "issuance",
   "amount": 20,
   "unit": "years",
-  "quote": "This Order will terminate 20 years from the date of its issuance"
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
  },
  "respondents": [
   {
-   "name_as_written": "MARRIOTT INTERNATIONAL, INC.",
+   "name_as_written": "Marriott International, Inc.",
    "role": "respondent",
    "entity_type": "company",
    "state": "DE",
@@ -35,7 +37,7 @@
    "identifiers": {}
   },
   {
-   "name_as_written": "STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",
+   "name_as_written": "Starwood Hotels & Resorts Worldwide, LLC",
    "role": "respondent",
    "entity_type": "company",
    "state": "MD",
@@ -46,10 +48,10 @@
  "obligations": [
   {
    "clause": "I",
-   "summary": "Respondents must not misrepresent how they collect, use, delete or disclose Personal Information or how they protect its privacy and security.",
+   "summary": "Respondents must not misrepresent their collection, maintenance, use, deletion or disclosure of Personal Information, or the extent to which they protect its privacy, security, confidentiality or integrity.",
    "category": "prohibition",
    "who": "Respondents",
-   "quote": "must not misrepresent in any manner, expressly or by implication:",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. Respondents\u2019 collection, maintenance, use, deletion, or disclosure of Personal Information",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -59,18 +61,19 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "No separate duration; the Order terminates 20 years from issuance."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "II",
-   "summary": "Within 180 days of the effective date, establish, implement and maintain a written comprehensive information security program with specified risk assessment, safeguards, testing, vendor and franchise requirements.",
+   "summary": "Within 180 days of the effective date Respondents establish, implement and maintain a comprehensive information security program for Personal Information, with risk assessments, safeguards, testing, vendor controls and franchisee requirements.",
    "category": "affirmative_act",
    "who": "Respondents",
-   "quote": "must, within 180 days of the effective date of this Order, establish, implement and maintain a comprehensive information security program",
+   "quote": "must, within 180 days of the effective date of this Order, establish, implement and maintain a comprehensive information security program (\u201cInformation Security Program\u201d) that protects the security, confidentiality, and integrity of such Personal Information.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 180,
     "unit": "days"
    },
@@ -82,21 +85,18 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Anchored to issuance; the Order becomes effective upon publication on ftc.gov."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "III",
-   "summary": "Obtain initial and biennial independent third-party assessments of the security program, the first covering 365 days after issuance, then every 2 years for 20 years.",
+   "summary": "Respondents obtain an initial and biennial Third-Party Assessment of the Information Security Program from a qualified independent Assessor, covering the first 365 days after issuance and each 2-year period for 20 years.",
    "category": "assessment",
    "who": "Respondents",
-   "quote": "Respondents must obtain initial and biennial assessments (\u201cThird-Party Assessments\u201d):",
-   "deadline": {
-    "anchor": "event",
-    "amount": 60,
-    "unit": "days"
-   },
+   "quote": "Respondents must obtain initial and biennial assessments (\u201cThird-Party Assessments\u201d)",
+   "deadline": null,
    "duration": {
     "anchor": "issuance",
     "amount": 20,
@@ -106,108 +106,86 @@
     "amount": 2,
     "unit": "years"
    },
-   "reports_to": "Commission",
+   "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Each assessment completed within 60 days after the end of its reporting period; initial assessment submitted to the Commission within 10 days of receipt. Event: end of the relevant reporting period. Assessor requires Associate Director approval."
+   "notes": "Assessor must be approved by the FTC's Associate Director for Enforcement (III.B)."
   },
   {
-   "clause": "IV",
-   "summary": "Give the third-party Assessor all relevant non-privileged information and asset information, and disclose all material facts without misrepresentation.",
-   "category": "cooperation",
+   "clause": "III.E(1)",
+   "summary": "Each Third-Party Assessment must be completed within 60 days after the end of its reporting period.",
+   "category": "assessment",
    "who": "Respondents",
-   "quote": "Provide or otherwise make available to the Assessor all information and material in their possession, custody, or control that is relevant to the Third-Party",
-   "deadline": null,
+   "quote": "Each Third-Party Assessment must be completed within 60 days after the end of the reporting period to which the Third-Party Assessment applies.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period to which the Third-Party Assessment applies"
+   },
    "duration": null,
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
    "notes": null
   },
   {
-   "clause": "V.A",
-   "summary": "One year after issuance and each year after, provide the Commission a CEO certification of compliance with the Order.",
+   "clause": "III.E(2)",
+   "summary": "Respondents submit the initial Third-Party Assessment to the Commission within 10 days after receiving it.",
    "category": "reporting",
    "who": "Respondents",
-   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from the Chief Executive Officer",
-   "deadline": {
-    "anchor": "issuance",
-    "amount": 1,
-    "unit": "years"
-   },
-   "duration": null,
-   "recurring": {
-    "amount": 1,
-    "unit": "years"
-   },
-   "reports_to": "Commission",
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.9,
-   "notes": null
-  },
-  {
-   "clause": "VI",
-   "summary": "Within 10 days of notifying any government entity of a Covered Incident, submit a report on the incident to the Commission.",
-   "category": "reporting",
-   "who": "Respondents",
-   "quote": "within 10 days of any notification to a United States federal, state, or local government entity of a Covered Incident, Respondents must submit a report to the Commission.",
+   "quote": "Respondents must submit the initial Third-Party Assessment to the Commission within 10 days after Respondents\u2019 receipt of the Third-Party Assessment.",
    "deadline": {
     "anchor": "event",
     "amount": 10,
-    "unit": "days"
+    "unit": "days",
+    "event": "Respondents' receipt of the Third-Party Assessment"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: notification of a government entity about a Covered Incident."
-  },
-  {
-   "clause": "VII",
-   "summary": "Provide a clear method for U.S. consumers to request a review of their loyalty account for unauthorized activity, review accounts after relevant security events, and restore points reduced by unauthorized activity.",
-   "category": "affirmative_act",
-   "who": "Respondents",
-   "quote": "Establish, implement, and provide a Clear and Conspicuous method by which a U.S. consumer can request that Respondents review the requesting consumer\u2019s",
-   "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.85,
-   "notes": "Provision lists option (A) a request method or (B) review after a credential-misuse Security Event, followed by restoration of reduced points."
-  },
-  {
-   "clause": "VIII.A",
-   "summary": "Within 180 days after issuance, provide a clear link on the website and mobile apps for U.S. consumers to request deletion of their Personal Information, and respond to each request within 60 days.",
-   "category": "affirmative_act",
-   "who": "Respondents",
-   "quote": "Within 180 days after issuance of this Order, Respondents shall provide a Clear and Conspicuous link on Marriott\u2019s website and on their mobile applications",
-   "deadline": {
-    "anchor": "issuance",
-    "amount": 180,
-    "unit": "days"
-   },
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": null,
-   "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
-   "clause": "VIII.B",
-   "summary": "Maintain a policy to retain Personal Information only as long as reasonably necessary and disclose the purpose and business need for retention in the terms of use or privacy policy.",
-   "category": "affirmative_act",
+   "clause": "III.E(3)",
+   "summary": "Respondents retain each later biennial Third-Party Assessment until the Order terminates and provide it to the Associate Director for Enforcement within 10 days of request.",
+   "category": "recordkeeping",
    "who": "Respondents",
-   "quote": "Respondents shall maintain a policy designed to retain Personal Information for only as long as is reasonably necessary to fulfill the purpose for which the",
+   "quote": "by Respondents until the Order is terminated and provided to the Associate Director for Enforcement within 10 days of request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Associate Director for Enforcement"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote begins on the line after a page marker in the source."
+  },
+  {
+   "clause": "IV",
+   "summary": "Respondents give the Assessor all relevant information, access to Marriott IT asset information, and all material facts, and must not misrepresent material facts to the Assessor.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Provide or otherwise make available to the Assessor all information and material in their possession, custody, or control that is relevant to the Third-Party Assessment",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -217,18 +195,160 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
+   "clause": "V.A",
+   "summary": "One year after issuance, and each year after, Respondents provide the Commission a CEO certification of compliance and of no uncorrected, undisclosed material noncompliance.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from the Chief Executive Officer",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 10 days of any notification to a government entity of a Covered Incident, Respondents submit a report to the Commission with specified details.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "within 10 days of any notification to a United States federal, state, or local government entity of a Covered Incident, Respondents must submit a report to the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "notification to a United States federal, state, or local government entity of a Covered Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Respondents provide a clear method for U.S. consumers to request review of Loyalty Rewards Program accounts for unauthorized activity, or review accounts after a credential-misuse Security Event, and restore points reduced by unauthorized activity.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Establish, implement, and provide a Clear and Conspicuous method by which a U.S. consumer can request that Respondents review the requesting consumer\u2019s Loyalty Rewards Program account for suspected unauthorized account activity",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Provision offers alternatives (A) or (B), followed by a points-restoration duty."
+  },
+  {
+   "clause": "VIII.A(1)",
+   "summary": "Within 180 days of issuance Respondents provide a clear link on Marriott's website and mobile apps to an online process for U.S. consumers to request deletion of their Personal Information.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Within 180 days after issuance of this Order, Respondents shall provide a Clear and Conspicuous link on Marriott\u2019s website and on their mobile applications",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(2)",
+   "summary": "Respondents verify receipt of each deletion request and explain the deletion process within 60 days of the request.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents must verify receipt of each such request and explain the process of deletion within 60 days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "consumer's deletion request"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondents maintain a policy to retain Personal Information only as long as reasonably necessary and disclose the purpose and business need for retention in their terms of use or privacy policy.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall maintain a policy designed to retain Personal Information for only as long as is reasonably necessary to fulfill the purpose for which the Personal Information was collected",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Exceptions for government requests, legal requirements and documented legitimate business needs other than marketing."
+  },
+  {
    "clause": "IX.A",
-   "summary": "Within 10 days after the effective date, submit a sworn acknowledgment of receipt of the Order to the Commission.",
-   "category": "notice",
+   "summary": "Respondents submit to the Commission a sworn acknowledgment of receipt of the Order within 10 days after the Effective Date.",
+   "category": "reporting",
    "who": "Respondents",
    "quote": "Respondents, within 10 days after the Effective Date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -236,18 +356,19 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Anchored to issuance; the Order becomes effective upon publication on ftc.gov."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "IX.B",
-   "summary": "Deliver the Order to principals, managers, relevant employees, agents and successor entities, within 10 days for current personnel.",
-   "category": "notice",
+   "summary": "Respondents deliver a copy of the Order to principals, officers, directors, relevant managers and agents, within 10 days of the Effective Date for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
    "who": "Respondents",
-   "quote": "Respondents must deliver a copy of this Order to:  (1) Respondents\u2019 principals, officers, directors, and LLC managers and members;",
+   "quote": "Delivery must occur within 10 days after the Effective Date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
    "deadline": {
-    "anchor": "issuance",
+    "anchor": "effective",
     "amount": 10,
     "unit": "days"
    },
@@ -255,32 +376,35 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Ten days applies to current personnel; others before they assume responsibilities."
+   "notes": null
   },
   {
    "clause": "IX.C",
-   "summary": "Obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each recipient.",
-   "category": "notice",
+   "summary": "Respondents obtain a signed and dated acknowledgment of receipt of the Order from each recipient within 30 days.",
+   "category": "affirmative_act",
    "who": "Respondents",
    "quote": "Respondents must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
    "deadline": {
     "anchor": "event",
     "amount": 30,
-    "unit": "days"
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
    },
    "duration": null,
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
    "confidence": 0.9,
-   "notes": "Event: delivery of the Order to the individual or entity."
+   "notes": null
   },
   {
    "clause": "X.A",
-   "summary": "One year after issuance, submit a sworn compliance report identifying contacts, businesses, activities and how Respondents comply with each Provision.",
+   "summary": "One year after issuance Respondents submit a sworn compliance report with contact points, business details and a description of compliance.",
    "category": "reporting",
    "who": "Respondents",
    "quote": "One year after the issuance date of this Order, Respondents must submit a compliance report, sworn under penalty of perjury",
@@ -293,51 +417,60 @@
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
    "clause": "X.B",
-   "summary": "Submit a sworn compliance notice within 14 days of any change in point of contact or in the structure of any Respondent or controlled entity.",
+   "summary": "Respondents submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
    "category": "notice",
    "who": "Respondents",
-   "quote": "Respondents must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "quote": "Respondents must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "change in designated point of contact or structure of any Respondent"
    },
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: the change."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "X.C",
-   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against a Respondent.",
+   "summary": "Each Respondent notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
    "category": "notice",
    "who": "Respondents",
-   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent",
+   "quote": "Each Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Respondent within 14 days of its filing.",
    "deadline": {
     "anchor": "event",
     "amount": 14,
-    "unit": "days"
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: the filing."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "XI",
-   "summary": "Create accounting, personnel, complaint, representation, assessment and compliance records for 20 years and retain each for 5 years.",
+   "summary": "For 20 years after issuance Respondents create, and retain for 5 years, accounting, personnel, complaint, representation, assessment, law-enforcement, non-compliance and compliance records.",
    "category": "recordkeeping",
    "who": "Respondents",
    "quote": "Respondents must create certain records for 20 years after the issuance date of the Order, and retain each such record for 5 years.",
@@ -350,50 +483,58 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
    "clause": "XII.A",
-   "summary": "Within 10 days of a written request, submit sworn compliance reports and produce records for inspection and copying.",
+   "summary": "Within 10 days of a written request from the Commission Respondents submit sworn compliance reports or information and produce records for inspection and copying.",
    "category": "cooperation",
    "who": "Respondents",
-   "quote": "Respondents must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury, and",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondents must: submit additional compliance reports or other requested information",
    "deadline": {
     "anchor": "event",
     "amount": 10,
-    "unit": "days"
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
-   "notes": "Event: receipt of a written request from a Commission representative."
+   "confidence": 0.95,
+   "notes": null
   },
   {
    "clause": "XII.B",
-   "summary": "Permit Commission representatives to interview anyone affiliated with a Respondent who has agreed to be interviewed.",
+   "summary": "Respondents permit Commission representatives to interview anyone affiliated with any Respondent who has agreed to an interview; counsel may be present.",
    "category": "cooperation",
    "who": "Respondents",
    "quote": "Respondents must permit representatives of the Commission to interview anyone affiliated with any Respondent who has agreed to such an interview.",
    "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
    "recurring": null,
-   "reports_to": null,
+   "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   },
   {
    "clause": "XIII",
-   "summary": "The Order terminates 20 years from issuance, or 20 years from the latest federal complaint alleging a violation, whichever is later.",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation of the Order, whichever is later, subject to stated provisos.",
    "category": "term",
    "who": "Respondents",
-   "quote": "This Order will terminate 20 years from the date of its issuance",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
    "deadline": null,
    "duration": {
     "anchor": "issuance",
@@ -403,14 +544,16 @@
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.9,
+   "confidence": 0.95,
    "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Final Decision and Order issued December 20, 2024; the Order is effective on publication on ftc.gov. Clocks stated from the 'Effective Date' are anchored to issuance per the guide. Termination can be extended by a later federal complaint. Provision II is split only at the program level (one obligation); Provision VII has alternative (A or B) duties captured as one obligation."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order effective on publication on ftc.gov. No monetary relief in this order. Text has 'Page N of 16' markers; quotes avoid them. Sub-items of II (A-K) kept in one program obligation; some program elements carry 120-day, 24-hour or quarterly cadences not split out. Commissioners Holyoak and Ferguson recused."
  }
 }

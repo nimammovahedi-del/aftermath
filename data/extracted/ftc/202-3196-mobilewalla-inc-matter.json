@@ -1,0 +1,687 @@
+{
+ "order_id": "ftc-202-3196-mobilewalla-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Mobilewalla, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Mobilewalla-D%26O.pdf",
+ "source_sha256": "68791090a359fc4043785a2112f5a2fa5281b079f1d225471463e4331a165506",
+ "source_doc_id": "7cf0282562-decision-and-order",
+ "text_path": "data/text/ftc/202-3196-mobilewalla-inc-matter/7cf0282562-decision-and-order.txt",
+ "catalog_timeline_date": "2025-01-14",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4811"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-13",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 20,
+  "unit": "years",
+  "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Mobilewalla, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5170 Peachtree Road, Bldg 100, Suite 100, Chamblee, Georgia 30341",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Respondent must not misrepresent the extent to which it collects, uses, maintains, discloses or deletes Covered Information, or the extent to which Location Data it handles is Deidentified.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. The extent to which Respondent collects, uses, maintains, discloses, or deletes any Covered Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Respondent must not collect, acquire or retain Covered Information accessed through online advertising auctions for any purpose other than participating in those auctions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not collect, purchase, or otherwise acquire or retain Covered Information that Respondent accesses while participating in online advertising auctions for any other purpose than participating in such auctions.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Respondent must not sell, license, share, disclose, transfer or otherwise use Sensitive Location Data tied to Sensitive Locations identified under its Sensitive Location Data Program, except data Converted so it is no longer Sensitive Location Data or Location Data.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not sell, license, share, disclose, transfer, or otherwise use in any products or services Sensitive Location Data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 180 days of issuance Respondent establishes, implements and maintains a Sensitive Location Data Program with a list of Sensitive Locations, an accountable senior officer, six-monthly assessments and testing, and prompt deletion steps.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 180 days of the issuance of this Order, must establish and implement, and thereafter maintain, a Sensitive Location Data Program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Respondent must not sell, license or disclose Location Data that may determine the identity or location of an individual's private residence.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not sell, license, or disclose Location Data that may determine the identity or the location of an individual\u2019s private residence",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Within 90 days of the effective date Respondent implements and maintains a Supplier Assessment Program to ensure consumer consent for Location Data, with initial and annual supplier assessments and records.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent, within 90 days of the effective date of this Order, must implement a program designed to ensure that consumers have provided consent for the collection and use of Location Data obtained by Respondent",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Initial assessment of existing suppliers is due within 60 days of the effective date (VI.B); kept within this program obligation."
+  },
+  {
+   "clause": "VII",
+   "summary": "Respondent provides a clear and conspicuous means for consumers to request the identity of entities to which their Location Data was disclosed in the preceding year.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must provide a Clear and Conspicuous means for consumers to request the identity of any entity, business, or individual to whom Respondent has sold, transferred, licensed, or otherwise disclosed their Location Data",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Respondent provides a simple, easily-located means for consumers to withdraw consent for Location Data that is no more burdensome than the means used to give consent.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Provide a simple, easily-located means for consumers to withdraw any consent provided in accordance with Provision VI.B",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Respondent must not unreasonably limit a consumer's ability to withhold or withdraw consent for Location Data, such as by degrading a product or service as a penalty.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Not unreasonably limit a consumer\u2019s ability to withhold or withdraw any consent provided in accordance with Provision VI.B",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Respondent deletes all Location Data tied to a consumer or device within 30 days after notice of withdrawn consent and immediately ceases further collection or use, subject to stated retention exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "within 30 days after Respondent receives notice that the consumer withdraws their consent using the means that Respondent provided under Provision VIII.A and immediately cease further collection or use of Location Data",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Respondent receives notice that the consumer withdraws their consent"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote is split across a page break in the source; shortened. Exceptions i-iii permit limited retention."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Respondent provides a clear and conspicuous means for consumers to request deletion of their device's Location Data, subject to stated retention exceptions.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Provide a Clear and Conspicuous means for consumers to request deletion of their device\u2019s Location Data held, stored, or under the control of Respondent.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Respondent creates and maintains a process for its Suppliers to give it notice of consumers' deletion requests.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Create and maintain a process by which Respondent\u2019s Suppliers may provide Respondent with notice of consumers\u2019 deletion requests.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 60 days of the effective date Respondent documents, follows and publicly posts a retention schedule for Covered Information, with no indefinite retention.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within 60 days of effective date of this Order, document, adhere to, and make publicly available through a link on the home page of their website(s), in a manner that is Clear and Conspicuous, a retention schedule for Covered Information",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Within 60 days of the effective date Respondent gives the Commission a written statement describing the published retention schedule.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Within 60 days of the effective date of this Order, Respondent shall provide a written statement to the Commission",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Before collecting or using a new type of Covered Information, Respondent updates its retention schedule with purpose, business need and a deletion timeframe.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Prior to collecting or using any new type of Covered Information related to consumers that was not being collected as of the issuance date of this Order",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "collecting or using any new type of Covered Information"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duty precedes the event; amount 0 is the closest available clock."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 90 days of the effective date Respondent deletes or destroys all Historic Location Data and phone numbers and confirms in writing to the Commission, unless an exception applies.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within 90 days after the effective date of this Order, delete or destroy all Historic Location Data and consumers\u2019 unhashed and hashed phone numbers",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Exceptions apply for consent records, Deidentified data, security retention and legal holds."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Within 120 days of the effective date Respondent deletes or destroys all Data Products and confirms in writing to the Commission.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within 120 days after the effective date of this Order, delete or destroy all Data Products",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 120,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XII.C(i)",
+   "summary": "Within 90 days of the effective date Respondent informs customers who received Historic Location Data in the 3 years before issuance of the FTC's deletion requirement.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within 90 days after the effective date of this Order, (i) inform Respondent\u2019s customers that received Historic Location Data within 3 years prior to the issuance date of this Order",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.C(ii)",
+   "summary": "Respondent submits copies of the customer notices to the Commission under penalty of perjury within 10 days of sending them.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall promptly submit, within 10 days of sending to its customers, all such notices to the Commission under penalty of perjury",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "sending notices to customers"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Within 60 days of the effective date Respondent establishes, implements and maintains a comprehensive privacy program for Covered Information, with documentation, risk assessments, safeguards, training and annual testing.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must establish and implement, and thereafter maintain, a comprehensive privacy program (the \u201cProgram\u201d) that protects the privacy of such Covered Information. Respondent must comply with this provision within 60 days of effective date of this Order.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "Respondent submits a sworn acknowledgment of receipt of the Order to the Commission within 10 days after the effective date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "For 10 years Respondent delivers a copy of the Order to principals, officers, directors, relevant managers and agents, within 10 days of the effective date for current personnel and before others assume responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "For 10 years after the issuance date of this Order, Respondent must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.C",
+   "summary": "Respondent obtains a signed and dated acknowledgment of receipt of the Order from each recipient within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent must obtain, within thirty (30) days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.A",
+   "summary": "One year after issuance Respondent submits a sworn compliance report with contact points, business details and a description of compliance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "For 10 years Respondent submits a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure of Respondent"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Text says 10 years after the date of this Order; read as issuance."
+  },
+  {
+   "clause": "XV.C",
+   "summary": "Respondent notifies the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy petition or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "For 10 years after issuance Respondent creates, and retains for 5 years, accounting, personnel, complaint, government-communication, representation, Supplier Assessment, Sensitive Location and compliance records.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records for 10 years after the issuance date of the Order, and retain each such record for 5 years, unless otherwise specified below.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XVII.A",
+   "summary": "Within 14 days of a written request from the Commission Respondent submits sworn compliance reports or information and produces records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XVII.B",
+   "summary": "Respondent permits Commission representatives to interview anyone affiliated with it who has agreed to an interview; counsel may be present.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "XVIII",
+   "summary": "The Order terminates 20 years from issuance, or 20 years from the most recent federal court complaint alleging a violation of the Order, whichever is later, subject to stated provisos.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 20 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission\u2019s seal), or 20 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order effective on publication on ftc.gov, so effective-anchored deadlines use the effective anchor. Source text is OCR with some garbling; quotes taken from clean stretches. Commissioner Holyoak dissenting noted. Provisions XV.A-E submission mechanics and XV.D/E not split out."
+ }
+}

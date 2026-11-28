@@ -1,0 +1,554 @@
+{
+ "order_id": "ftc-201-0031-welsh-carson-anderson-stowe-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Welsh, Carson, Anderson & Stowe, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2010031c4818welshcarsonorder.pdf",
+ "source_sha256": "101667160f33e047fc54006df5b61348c2aaf2d785080bfffcea327f2f781076",
+ "source_doc_id": "1926fb539b-decision-and-order",
+ "text_path": "data/text/ftc/201-0031-welsh-carson-anderson-stowe-matter/1926fb539b-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4818"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-05-20",
+ "anchor_dates": {
+  "issuance": "2025-05-19",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Welsh, Carson, Anderson & Stowe XI, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "WCAS XI Associates, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Welsh, Carson, Anderson & Stowe XII, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "WCAS XII Associates, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "WCAS Management Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "WCAS Management, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "WCAS Management, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "599 Lexington Ave. Suite 1800, New York, New York, 10022",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "The WCAS Parties must not increase their Pro Rata Ownership or Pro Rata Control of USAP, including through new financing, apart from passive increases from ordinary-course share repurchases.",
+   "category": "prohibition",
+   "who": "WCAS Parties",
+   "quote": "shall not, either directly or indirectly or through any corporate or other device, individually or collectively, increase their Pro Rata Ownership of USAP and their Pro Rata Control of USAP",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "The WCAS Parties collectively must not have Management Rights over USAP and may have no more than one USAP board member, who may not be chairperson.",
+   "category": "prohibition",
+   "who": "WCAS Parties",
+   "quote": "The WCAS Parties, collectively, shall not have Management Rights over USAP and shall have no more than one board member on the USAP board of directors",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C(1)",
+   "summary": "The WCAS Parties must allow USAP to terminate immediately, on written notice and without damages or penalties, any contract under which a WCAS Party provides services to USAP.",
+   "category": "affirmative_act",
+   "who": "WCAS Parties",
+   "quote": "The WCAS Parties will allow USAP to terminate immediately upon written notice any contract under which any WCAS Party provides services to USAP",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C(2)",
+   "summary": "Within 45 days of issuance, the applicable WCAS Party must work in good faith to ask USAP to amend existing agreements to reflect USAP's termination rights.",
+   "category": "affirmative_act",
+   "who": "WCAS Parties",
+   "quote": "work in good faith to request that USAP amend any existing agreement within 45 days of issuance of this Order to reflect USAP",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(1)",
+   "summary": "Without prior Commission approval, no WCAS Party may invest in or acquire any interest in any Anesthesia Business in the United States.",
+   "category": "prohibition",
+   "who": "WCAS Parties",
+   "quote": "No WCAS Party shall invest in or acquire any ownership interest or any other interest, in whole or in part, in any Anesthesia Business in the United States",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A(2)",
+   "summary": "Without prior Commission approval, no Controlled Anesthesia Business may acquire an interest in an Anesthesia Business operating in the same state or MSA as itself or another controlled or Other WC Anesthesia Business.",
+   "category": "prohibition",
+   "who": "WCAS Parties",
+   "quote": "No Controlled Anesthesia Business shall invest in or acquire directly or indirectly, through subsidiaries or otherwise, any ownership interest or any other interest",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 10 days after a Transaction between an Other WC Anesthesia Business and an Anesthesia Business in the same state or MSA is consummated, email notice to the Commission with transaction details.",
+   "category": "notice",
+   "who": "WCAS Parties",
+   "quote": "within 10 days after a Transaction is consummated between an Other WC Anesthesia Business and an Anesthesia Business operating in the same state or MSA",
+   "deadline": {
+    "anchor": "event",
+    "event": "consummation of the Transaction",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Not required where the WCAS Parties own 10% or less and do not participate in basic business decisions."
+  },
+  {
+   "clause": "IV",
+   "summary": "At least 30 days before closing a Transaction giving a WCAS Party a Controlling Interest in a Hospital-Based Physician Practice in the same state or MSA as a controlled practice of the same type, give the Commission Advance Notice.",
+   "category": "notice",
+   "who": "WCAS Parties",
+   "quote": "At least 30 days prior to the closing of any Transaction that results in a WCAS Party or a Controlled Hospital-Based Physician Practice acquiring",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Due 30 days before closing; closing date is not fixed by the Order."
+  },
+  {
+   "clause": "V",
+   "summary": "WCAS Management L.P. must notify the Commission of any New WCAS Fund or New WCAS Management Entity within 10 business days of the fund's first closing or the entity's formation.",
+   "category": "notice",
+   "who": "WCAS Management, L.P.",
+   "quote": "Such notice shall be delivered to the Commission within 10 business days of (x) such New WCAS Fund",
+   "deadline": {
+    "anchor": "event",
+    "event": "first closing of the New WCAS Fund or formation of the New WCAS Management Entity",
+    "amount": 10,
+    "unit": "business_days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "In any Commission proceeding arising from File No. 2010031, accept service of Commission subpoenas and not object based on witness distance from the trial location.",
+   "category": "cooperation",
+   "who": "WCAS Parties",
+   "quote": "Agree to service of process of all Commission subpoenas issued under Rule 45 of the Federal Rules of Civil Procedure or Rule 3.34",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies in connection with any legal proceeding brought by the Commission arising out of File No. 2010031."
+  },
+  {
+   "clause": "VI.B-C",
+   "summary": "Not move to quash subpoenas for deposition or trial testimony of up to two WCAS Party officers, directors, agents, employees or corporate representatives on grounds that the WCAS Parties are third parties.",
+   "category": "cooperation",
+   "who": "WCAS Parties",
+   "quote": "Not object to or file a motion to quash, on the grounds that the subpoenas are unduly burdensome because the WCAS Parties are third parties",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "On Commission request, provide a former employee's most recent contact information and waive non-disclosure agreements that would affect the former employee's ability to cooperate or testify.",
+   "category": "cooperation",
+   "who": "WCAS Parties",
+   "quote": "Upon request by the Commission, provide a former employee\u2019s most recent contact information and waive any non-disclosure agreement(s)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.E",
+   "summary": "Do not object on timeliness grounds to motions to compel production of documents withheld as privileged during the FTC investigation.",
+   "category": "cooperation",
+   "who": "WCAS Parties",
+   "quote": "Not object on grounds of timeliness to any motion(s) to compel the production of documents that the WCAS Parties withheld as privileged",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.F",
+   "summary": "Use reasonable best efforts to help authenticate documents and negotiate in good faith to provide a declaration, affidavit or sponsoring witness.",
+   "category": "cooperation",
+   "who": "WCAS Parties",
+   "quote": "Use reasonable best efforts to assist the Commission in authenticating documents under the Federal Rules of Evidence",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(1)",
+   "summary": "WCAS Management, L.P. must file an interim verified compliance report 60 days after issuance.",
+   "category": "reporting",
+   "who": "WCAS Management, L.P.",
+   "quote": "Interim Compliance Report 60 days after the date this Order is issued",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(2)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "WCAS Management, L.P.",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A(3)",
+   "summary": "File additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "WCAS Management, L.P.",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Each report must contain enough documentation to show compliance, including measures taken, a list of operating WCAS Investment Funds and their controlling interests in hospital-based physician practices.",
+   "category": "reporting",
+   "who": "WCAS Management, L.P.",
+   "quote": "Each Compliance Report shall contain sufficient information and documentation to enable the Commission to determine independently whether each WCAS Party is in compliance",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "For 5 years after each compliance report, retain related communications and non-privileged internal documents, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "WCAS Parties",
+   "quote": "For a period of 5 years after filing a Compliance Report, the WCAS Parties shall retain all material written communications",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "filing a Compliance Report",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change in Respondents that might affect compliance.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify the Commission at least 30",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due 30 days before the change; no calendar anchor."
+  },
+  {
+   "clause": "IX",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and to interview directors, officers or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "WCAS Parties",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Most duties bind the 'WCAS Parties' (Respondents plus other WCAS Investment Funds as defined). Compliance reporting is filed by WCAS Management, L.P. on behalf of the WCAS Parties."
+ }
+}

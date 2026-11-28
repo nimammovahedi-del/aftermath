@@ -1,0 +1,816 @@
+{
+ "order_id": "ftc-251-0093-ascensionamsurg-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Ascension/AMSURG, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2510093c4832ascension_amsurgfinalorder.pdf",
+ "source_sha256": "6bf9e469c00082fed8ddb07c069e21940b7452caa35788945acb0add00be3ffe",
+ "source_doc_id": "b9ffee5343-final-decision-and-order-public-version",
+ "text_path": "data/text/ftc/251-0093-ascensionamsurg-matter/b9ffee5343-final-decision-and-order-public-version.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4832"
+ ],
+ "catalog_timeline_date": "2026-08-25",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-08-24",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Ascension Health Alliance",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "MO",
+   "address": "4600 Edmundson Road, St. Louis, MO 63134",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ambulatory Topco, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1-A Burton Hills Boulevard, Suite 300, Nashville, TN 37215",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "AMSURG, LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1-A Burton Hills Boulevard, Suite 300, Nashville, TN 37215",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Within 10 days after the Acquisition Date, Respondents must divest AMSURG ASC Divestiture Location assets to SC Affiliates and the Panama City location assets to the Panama City Doctors.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)(a)",
+   "summary": "If the Commission finds an already-divested-to Acquirer unacceptable, Respondents must rescind that divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall immediately rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "notification by the Commission that an Acquirer is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies only if divestiture occurred before the Order became final and the Commission gives notice."
+  },
+  {
+   "clause": "II.B(1)(b)",
+   "summary": "In that case Respondents must divest the assets within 180 days of issuance, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall divest the AMSURG ASC Assets no later than 180 days from the date this Order is issued, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on the Commission finding an Acquirer unacceptable."
+  },
+  {
+   "clause": "II.C",
+   "summary": "By the Divestiture Date and at their own expense, Respondents must obtain all third-party Consents and Governmental Authorizations needed to transfer and operate the divested assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at their sole expense, all Consents from third parties and all Governmental Authorizations that are necessary",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Respondents must assist the Acquirers' due diligence, giving timely access to information, personnel, assets, Contracts, authorizations and Business Information.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist the Acquirers to conduct a due diligence investigation of the AMSURG ASC Assets the Acquirers seek to purchase",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondents may not modify or amend a Divestiture Agreement after the Order issues without Commission approval, except as Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreement after the Commission issues the Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all Business Information and assets are transferred, Respondents must maintain and update Business Information in the ordinary course and give Acquirers access to it and to employees who hold it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business and shall provide the Acquirers with access to that Business Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "transfer of all Business Information and AMSURG ASC Assets to the applicable Acquirer"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "At the Acquirers' option, Respondents must provide Transition Assistance at the agreement price or no more than Direct Cost, for up to 12 months after the Divestiture Date, extendable 6 months for payor contracts.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirers, Respondents shall provide the Acquirer with Transition Assistance sufficient to (1) transfer efficiently the AMSURG ASC Assets to the Acquirers",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 12,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Paragraph IV.C sets price (agreement price or no more than Direct Cost) and period of up to 12 months after the Divestiture Date, plus a 6-month extension option for transitioning payor contracts."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Respondents must allow the Acquirers to terminate Transition Assistance, in whole or part, on commercially reasonable notice without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirers to terminate, in whole or part, any Transition Assistance of the Divestiture Agreement upon commercially reasonable notice and without cost or penalty.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 12,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Respondents may not stop providing Transition Assistance because of an Acquirer breach, nor limit damages the Acquirers could recover for Respondents' breach.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transition Assistance due to a breach by the Acquirers of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 12,
+    "unit": "months",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "For 90 days after the Divestiture Date, Respondents may not solicit ASC Employees at the divested locations to end their employment, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 90 days after Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any ASC Employee at an AMSURG ASC Divestiture Location or at the Panama City Divestiture Location to terminate his or her employment",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 180 days after the Divestiture Date, Respondents may not solicit persons employed above the divested-location level to end their employment, subject to listed exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 180 days after the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed above the AMSURG ASC Divestiture Location level",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until the assets are fully transferred, Respondents must operate and maintain the AMSURG ASC Assets and divestiture locations in the ordinary course, preserving viability, marketability and competitiveness.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall, subject to their obligations under the Order to Maintain Assets, ensure that the AMSURG ASC Assets, the Panama City Divestiture Location, and the AMSURG ASC Divestiture Locations are operated and maintained in the ordinary course of business consistent with past practices",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "full transfer of the AMSURG ASC Assets to the Acquirers"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Respondents may not disclose or use Confidential Business Information, except to perform the Orders or Divestiture Agreements or for listed legal and reporting purposes.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall (x) not disclose (including as to Respondents’ employees), and (y) not use, for any reason or purpose, any Confidential Business Information received or maintained by Respondents",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Respondents may disclose Confidential Business Information only to persons who signed a confidentiality agreement, and must enforce the section through access controls and training.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall only disclose Confidential Business Information to an employee or any other Person if disclosure is permitted in Paragraph VII.A and the employee or other Person has signed an agreement to maintain the confidentiality of such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(1)",
+   "summary": "Respondents must cooperate with and assist the Monitor, giving full access to personnel, information and facilities, and arranging third-party access.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Commission staff determination that all obligations under Sections II and IV are satisfied and a final Monitor report is filed"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(2)",
+   "summary": "Respondents may not interfere with the Monitor's performance of his or her duties.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not interfere with the ability of the Monitor to perform his or her duties pursuant to the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Commission staff determination that all obligations under Sections II and IV are satisfied and a final Monitor report is filed"
+   },
+   "recurring": null,
+   "reports_to": "Monitor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.D(3)",
+   "summary": "Respondents must pay the Monitor's fees and expenses under a Commission-approved agreement or, absent one, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Commission staff determination that all obligations under Sections II and IV are satisfied and a final Monitor report is filed"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No dollar amount stated."
+  },
+  {
+   "clause": "VIII.D(5)",
+   "summary": "Respondents must indemnify and hold the Monitor harmless against losses and expenses connected with a claim about the Monitor's duties, except gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Indemnify and hold the Monitor harmless against any loss, claim, damage, liability, and expense",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Commission staff determination that all obligations under Sections II and IV are satisfied and a final Monitor report is filed"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "If divestiture obligations are not fully met, the Commission may appoint a Divestiture Trustee, and in any court action Respondents must consent to the appointment of such a trustee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action to assign, grant,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Condition: Commission or Attorney General brings an enforcement action under Section 5(l). Section is numbered IX in the text but cross-refers to XIV."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Not later than 10 days after a Divestiture Trustee is appointed, Respondents must execute a trust agreement transferring to the trustee the rights and powers needed to effect the divestitures.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Respondents must give a Divestiture Trustee access to personnel, records and facilities, develop requested information, cooperate, and not interfere with the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "IX.D(6)",
+   "summary": "If a Divestiture Trustee is appointed, Respondents must indemnify and hold the trustee harmless against losses and expenses from the trustee's duties, except gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall indemnify the Divestiture Trustee and hold the Divestiture Trustee harmless against any losses, claims, damages, liabilities, or expenses",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years, Respondents must give the Commission advance written notice, on the HSR form, at least 30 days before acquiring any interest in an ASC performing specified services in the Nashville, Panama City, Tulsa, Waco or Wichita areas.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "For a period of 10 years from the date this Order is issued, Respondents shall not, without providing advance written notification to the Commission (“Notification”), acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Paragraph X.C requires notice at least 30 days before consummation, with a further 30 days after any request for additional information. Not required where HSR notification is made."
+  },
+  {
+   "clause": "XI",
+   "summary": "For 10 years, Respondents may not acquire any interest in the divested AMSURG ASC Divestiture Locations or the Panama City Divestiture Location.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest, in whole or in part, in any AMSURG ASC Divestiture Location",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(1)",
+   "summary": "Respondents must notify Commission staff by email of the Acquisition Date and each Divestiture Date within 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and each Divestiture Date no later than 5 days after the occurrence of each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date and each Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(2)",
+   "summary": "Respondents must submit the complete Divestiture Agreement to the Commission within 30 days after the relevant Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the complete Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(a)",
+   "summary": "Respondents must submit verified interim compliance reports 30 days after issuance and every 60 days thereafter until they fully comply with Sections II, IV and VI.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Interim compliance reports 30 days after the Order is issued, and every 60 days thereafter until Respondents have fully complied with the provisions of Sections II, IV, and VI;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 60,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(b)",
+   "summary": "Respondents must submit annual compliance reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Annual compliance reports one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)(c)",
+   "summary": "Respondents must submit additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Additional compliance reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(2)",
+   "summary": "Each compliance report must contain enough information and documentation for the Commission to determine compliance independently, including a description of compliance measures.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each compliance report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondents are in compliance with this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(3)",
+   "summary": "For 5 years after filing a compliance report, each Respondent must retain related communications and internal memoranda and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, each Respondent shall retain all material written communications with each party identified in the compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Retention period runs from each report's filing."
+  },
+  {
+   "clause": "XII.B(4)",
+   "summary": "Compliance reports must be verified under 28 U.S.C. 1746 by the CEO or an authorized officer or employee, filed with the Secretary and Compliance Division, and copied to the Monitor.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall verify each Compliance Report in the manner set forth in 28 U.S.C. § 1746 by the Chief Executive Officer or another officer or employee specifically authorized to perform this function.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Ascension must notify the Commission at least 30 days before its dissolution, acquisition, merger, consolidation or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent Ascension Health Alliance",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due 30 days before the event."
+  },
+  {
+   "clause": "XIV.A",
+   "summary": "On written request and 5 days' notice, Respondents must give Commission representatives access to facilities and records related to compliance, with copying at Respondents' expense.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Access, during business office hours of the Respondents and in the presence of counsel, to all facilities and access to inspect and copy all books, ledgers, accounts, correspondence, memoranda and all other records",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV.B",
+   "summary": "On request, Respondents must make officers, directors or employees available for interview by Commission representatives, who may have counsel present.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "To interview officers, directors, or employees of the Respondents, who may have counsel present, regarding such matters.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Public version of Decision and Order issued August 24, 2026; nonpublic appendices (divestiture agreements) not in text. The text numbers its sections inconsistently with its own cross-references (trustee section is IX but cited as XIV); clause ids follow printed headings. Several clocks tied to Divestiture Date, a defined event."
+ }
+}

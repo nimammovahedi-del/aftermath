@@ -1,0 +1,896 @@
+{
+ "order_id": "ftc-251-0058-valvoline-incgreenbriar-equity-fund-v-lp",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Valvoline Inc./Greenbriar Equity Fund V, L.P",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Valvoline-FinalOrder.pdf",
+ "source_sha256": "df87e988131c5e8dc77b54531cd670410ee83da786b2c6de730fd6bc979e74cb",
+ "source_doc_id": "96fe46dbbd-decision-and-order",
+ "text_path": "data/text/ftc/251-0058-valvoline-incgreenbriar-equity-fund-v-lp/96fe46dbbd-decision-and-order.txt",
+ "catalog_timeline_date": "2026-05-07",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4824"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2026-05-07",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Valvoline Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "KY",
+   "address": "100 Valvoline Way, Lexington, Kentucky 40509",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Greenbriar Equity Fund V, L.P.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "c/o Greenbriar Equity Group, L.P., 1 Greenwich Plaza, Greenwich, Connecticut 06830",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "OC IntermediateCo, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "4511 Willow Road Suite 1, Pleasanton, California 94588",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Divest the Retail Assets as ongoing Retail Businesses, absolutely and in good faith, to Main Street Auto within 10 days after the Acquisition Date.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "No later than 10 days after the Acquisition Date, Respondents shall divest the Retail Assets as ongoing Retail Businesses, absolutely and in good faith, to Main Street Auto.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Acquisition Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)-rescind",
+   "summary": "If the Commission notifies at finalization that the Acquirer is not acceptable, rescind the divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Commission notification that the Acquirer is not acceptable"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.B(1)-divest",
+   "summary": "In that event, divest the relevant Retail Assets no later than 180 days from issuance, at no minimum price, to a Commission-approved Person.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "and shall divest the relevant Retail Assets no later than 180 days from the date this Order is issued, absolutely and in good faith, at no minimum price",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional duty."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Obtain, at Respondents' sole expense, all third-party Consents and Governmental Authorizations needed for the divestiture no later than the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date and at their sole expense, all Consents from third parties and all Governmental Authorizations that are necessary to affect the complete transfer",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Assist the Acquirer's due diligence by giving timely access to information, personnel, assets, Contracts and Business Information.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist the Acquirer to conduct a due diligence investigation of the Retail Assets the Acquirer seeks to purchase",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not modify or amend the Divestiture Agreement after issuance without prior Commission approval, except as the Commission Rules allow.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreement after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all assets are divested and Business Information transferred, keep Business Information maintained and updated and give the Acquirer access to it and to employees who hold it.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Until Respondents have transferred all Business Information and divested all Retail Assets to the Acquirer, Respondents shall ensure that the Business Information is maintained and updated",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "transfer of all Business Information and divestiture of all Retail Assets",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "At the Acquirer's option, provide Transitional Assistance at the price in the Divestiture Agreement (or no more than Direct Cost), for up to six months after the Divestiture Date at the Acquirer's option.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirer, Respondents shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Retail Assets to the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 6,
+    "unit": "months",
+    "event": "applicable Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Period is one sufficient to meet Section IV, up to six months after the Divestiture Date at the Acquirer's option."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Allow the Acquirer to terminate Transitional Assistance in whole or part on commercially reasonable notice and without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance of the Divestiture Agreement upon commercially reasonable notice",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Do not stop providing Transitional Assistance because of an Acquirer breach, and do not limit damages the Acquirer could receive for Respondents' breach.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transitional Assistance due to a breach by the Acquirer of the Divestiture Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of Transitional Assistance",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until one year after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to any Relevant Employee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until one year after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment to any Relevant Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 1,
+    "unit": "years",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 10 days of an Acquirer request, provide a list of requested Relevant Employees and Employee Information, until 90 days after the Divestiture Date.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide a list of the requested Relevant Employees and provide Employee Information for each;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Within 10 days of an Acquirer request, provide an opportunity to privately interview Relevant Employees and make offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide an opportunity to privately interview any of the Relevant Employees outside the presence or hearing of any employee or agent of Respondents",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Acquirer"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)-(6)",
+   "summary": "Until 90 days after the Divestiture Date, remove impediments to employees joining the Acquirer, keep benefits and incentives in place, and not interfere with hiring.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer, including removal of any non-compete or confidentiality provisions",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 90,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Covers items 3 to 6 of V.B, which share one 90-day period."
+  },
+  {
+   "clause": "V.C(1)",
+   "summary": "For 180 days after the Divestiture Date, do not solicit or induce Acquirer employees at a Divested Retail Location to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 180 days after Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed by the Acquirer at a Divested Retail Location to terminate his or her employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C(2)",
+   "summary": "For 180 days after the Divestiture Date, do not solicit or induce Acquirer employees above the Divested Retail Location level to leave, subject to stated exceptions.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "For a period of 180 days after the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce any Person employed by the Acquirer above the Divested Retail Location level to terminate his or her employment with the Acquirer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 180,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until the assets are fully transferred, operate the Retail Business and Retail Assets in the ordinary course and maintain their viability, staffing, relationships and condition.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Operate the Retail Business and the Retail Assets in the ordinary course of business consistent with past practices, including couponing and customer discounts for services",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer each of the Retail Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Do not disclose or use Confidential Information, except as permitted by the Orders, legal proceedings or law.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including to Respondents’ respective employees) or (y) use for any reason or purpose, any Confidential Information received or maintained by Respondents",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Limit permitted disclosure of Confidential Information to the extent required, to those who need it, and only after they sign a confidentiality agreement.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall limit such disclosure or use (1) only to the extent such information is required; (2) only to those employees or Persons who require such information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Enforce the confidentiality terms and take steps such as access and data controls and training to ensure employees and others comply.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VII and take necessary actions to ensure that their respective employees and other Persons comply with the terms of this Section VII",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.E(1)",
+   "summary": "Cooperate with and assist any Monitor, including full access to personnel, information and facilities.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondents’ compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II and IV and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "VIII.E(3)",
+   "summary": "Pay any Monitor's fees and expenses under a Commission-approved agreement or, if none, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor’s fees and expenses as set forth in an agreement approved by the Commission, or if such agreement has not been approved, pay the Monitor’s customary fees",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied all obligations under Sections II and IV and files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Applies if the Commission appoints a Monitor."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring necessary rights and powers to the Trustee.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement that, subject to the prior approval of the Commission, transfers",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "appointment of a Divestiture Trustee"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Cooperate with any Divestiture Trustee and do not interfere with or impede the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Conditional on a trustee appointment."
+  },
+  {
+   "clause": "X.A.1",
+   "summary": "Give the Commission advance written notification before acquiring any interest in a facility within 3 miles of a Divested Retail Location that operated as a quick lube oil change facility within the prior 6 months.",
+   "category": "notice",
+   "who": "Respondent Valvoline",
+   "quote": "Shall not, without providing advance written notification to the Commission (“Notification”), acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest, in whole or in part, in any facility located within a 3-mile radius of any Divested Retail Location",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A.2",
+   "summary": "Give the Commission email notice at least 30 days in advance before acquiring any interest in a quick lube facility between 3 and 5 miles from a Divested Retail Location.",
+   "category": "notice",
+   "who": "Respondent Valvoline",
+   "quote": "Shall not, without providing advance written notification to the Commission via email at ElectronicFilings@ftc.gov and bccompliance@ftc.gov at least 30 days in advance, acquire directly or indirectly",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed acquisition (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days in advance of the acquisition."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Provide the Notification at least 30 days before consummating the transaction, and wait 30 days after submitting any requested additional information.",
+   "category": "notice",
+   "who": "Respondent Valvoline",
+   "quote": "Respondent Valvoline shall provide the Notification required under Paragraph X.A.1 to the Commission at least 30 days prior to consummating the transaction",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "consummation of the transaction (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before consummation."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Do not acquire any leasehold, ownership or other interest in any Divested Retail Location.",
+   "category": "prohibition",
+   "who": "Respondent Valvoline",
+   "quote": "Acquire, directly or indirectly, through subsidiaries or otherwise, any leasehold, ownership interest, or any other interest, in whole or in part, in any Divested Retail Location",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order does not state a separate period for Section XI; the Order term is used."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Do not have any franchise, co-branding or similar business agreement (including under Valvoline Express Care) covering any Divested Retail Location.",
+   "category": "prohibition",
+   "who": "Respondent Valvoline",
+   "quote": "Have any franchise, co-branding, or similar business agreement (including under its Valvoline Express Care program) covering any Divested Retail Location.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order does not state a separate period for Section XI; the Order term is used."
+  },
+  {
+   "clause": "XII.A(1)",
+   "summary": "Notify Commission staff by email of the Acquisition Date and the Divestiture Date within 5 days after each occurs.",
+   "category": "notice",
+   "who": "Respondent Valvoline",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "Acquisition Date; Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A(2)",
+   "summary": "Submit the Divestiture Agreement to the Commission no later than 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondent Valvoline",
+   "quote": "Submit the Divestiture Agreement to the Commission at ElectronicFilings@ftc.gov and bccompliance@ftc.gov no later than 30 days after the Divestiture Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Divestiture Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(1)a",
+   "summary": "File verified Interim Compliance Reports 30 days after issuance and every 30 days after until the Acquisition Date.",
+   "category": "reporting",
+   "who": "Respondent Greenbriar",
+   "quote": "Interim Compliance Reports 30 days after this Order is issued, and every 30 days thereafter until the Acquisition Date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Clause text is in XII.B(1)a; the same wording appears in XII.B(2)a for Valvoline with a different end point."
+  },
+  {
+   "clause": "XII.B(1)b",
+   "summary": "File additional Compliance Reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondent Greenbriar",
+   "quote": "Additional Compliance Reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Identical wording also appears in XII.B(2)c for Respondent Valvoline."
+  },
+  {
+   "clause": "XII.B(2)a",
+   "summary": "File verified Interim Compliance Reports 30 days after issuance and every 30 days after until Sections II and IV are fully complied with.",
+   "category": "reporting",
+   "who": "Respondent Valvoline",
+   "quote": "Respondent Valvoline shall submit: a. Interim Compliance Reports 30 days after this Order is issued, and every 30 days thereafter until Respondents have complied fully with Sections II and IV of this Order",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents have complied fully with Sections II and IV",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(2)b",
+   "summary": "File verified Annual Compliance Reports one year after issuance and annually for the next 9 years.",
+   "category": "reporting",
+   "who": "Respondent Valvoline",
+   "quote": "Annual Compliance Reports one year after the date this Order is issued, and annually thereafter for the next 9 years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B(4)",
+   "summary": "For 5 years after filing each Compliance Report, retain material written communications and internal memoranda about compliance and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a Compliance Report, Respondents shall retain all material written communications with each party identified in each Compliance Report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of Valvoline Inc., or other changes that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent Valvoline",
+   "quote": "Respondent Valvoline shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs backward: at least 30 days before the change."
+  },
+  {
+   "clause": "XIV",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and facilities and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "upon written request and 5 days’ notice to Respondents, made to their principal places of business as identified in this Order, registered offices of United States subsidiaries, or their headquarters offices, Respondents shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order paired with an Order to Maintain Assets (not in this text). Monitor is optional ('may appoint'); monitor duties are recorded as conditional. Backward-running notice deadlines are noted in the event."
+ }
+}

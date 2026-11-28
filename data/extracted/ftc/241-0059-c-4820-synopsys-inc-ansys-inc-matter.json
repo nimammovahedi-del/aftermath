@@ -1,0 +1,1181 @@
+{
+ "order_id": "ftc-241-0059-c-4820-synopsys-inc-ansys-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Synopsys, Inc. and ANSYS, Inc., In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/c4820synopsysansysfinalorderpublic.pdf",
+ "source_sha256": "ec9f7761ba60c79dd424c822dbcea39f26ef6fe9cf52513f6371ed7e77aae570",
+ "source_doc_id": "cf10dba840-final-decision-and-order",
+ "text_path": "data/text/ftc/241-0059-c-4820-synopsys-inc-ansys-inc-matter/cf10dba840-final-decision-and-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4820"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-10-17",
+ "anchor_dates": {
+  "issuance": "2025-10-16",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Synopsys, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "675 Almanor Avenue, Sunnyvale, California 94085",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "ANSYS, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "2600 Ansys Drive, Canonsburg, Pennsylvania 15317",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Within 10 days after the Acquisition Date, divest the Divestiture Assets to the Acquirer and grant a perpetual, royalty-free, non-exclusive license to related Licensed Intellectual Property.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "Respondents shall, no later than 10 days after the Acquisition Date, divest, absolutely and in good faith, the Divestiture Assets to the Acquirer, and grant a perpetual, non-exclusive",
+   "deadline": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B(1)(a)",
+   "summary": "If the Commission finds an Acquirer unacceptable before the Order is final, rescind the divestiture within 5 days of notification.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "then Respondents shall rescind the divestiture to that Acquirer within 5 days of notification",
+   "deadline": {
+    "anchor": "event",
+    "event": "notification by the Commission that the Acquirer is not acceptable",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if Respondents divested before the Order became final and the Commission gives the notice described."
+  },
+  {
+   "clause": "II.B(1)(b)",
+   "summary": "In that case, divest to a Commission-approved buyer no later than 180 days from issuance, at no minimum price.",
+   "category": "divestiture",
+   "who": "Respondents",
+   "quote": "shall divest the Divestiture Assets no later than 180 days from the date this Order is issued, as ongoing businesses, absolutely and in good faith,",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on the Commission finding the Acquirer not acceptable."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Before the Divestiture Date, provide the Identified Synopsys IP to the Acquirer and maintain a Sentaurus TCAD interface that automates data exchange with RSoft.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Prior to the Divestiture Date, Respondents shall provide the Identified Synopsys IP to the Acquirer.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Within 60 days after the Divestiture Date, give the Acquirer a copy of the Identified Timing Aware Ansys IP, with a license to relevant Retained Assets until 60 days after delivery.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 60 days after the Divestiture Date, Respondents shall provide to the Acquirer a copy of the Identified Timing Aware Ansys IP",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E",
+   "summary": "From the Divestiture Date, grant the Acquirer the Identified Ansys IP License for 2 years, and within 15 days of the Acquirer's request ask the Commission for 12-month extensions.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Starting on the Divestiture Date, Respondents shall grant to the Acquirer the Identified Ansys IP License for a period of 2 years",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Extension requests are due within 15 days after an Acquirer request, up to 3 extensions."
+  },
+  {
+   "clause": "II.F",
+   "summary": "No later than the Divestiture Date, obtain at Respondents' expense all third-party Consents and Governmental Authorizations needed to transfer the Divestiture Assets.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall obtain, no later than the Divestiture Date, at their sole expense, all Consents from third parties and all Governmental Authorizations",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.G",
+   "summary": "From the Divestiture Date, give the Acquirer the economic benefit of Shared Contracts, help obtain customer consent, and remove impediments to assignment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Starting on the Divestiture Date, take all action necessary to provide the Acquirer with at a minimum the economic benefit and operational equivalent",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duty continues for each Shared Contract until assigned or replaced; no fixed length."
+  },
+  {
+   "clause": "II.H(1)",
+   "summary": "Within 10 days of the Divestiture Date, send written notice to customers on Shared Contracts listed in Nonpublic Appendices F and G, in the form of Exhibit 1.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Within 10 days of the Divestiture Date, provide written notification to the applicable customer of each such Shared Contract",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.H(2)",
+   "summary": "From the Divestiture Date, pay the Acquirer as set out in Nonpublic Appendix H until the Shared Contract portion is assigned or replaced.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "make payments to the Acquirer in the manner set forth in Nonpublic Appendix H",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Amounts are in a nonpublic appendix; no dollar figure stated."
+  },
+  {
+   "clause": "II.H(3)-(4)",
+   "summary": "Do not modify listed Shared Contracts to add Lumerical, Speos, Zemax (Appendix F) or PrimePower RTL (Appendix G) products until assigned or replaced.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not modify any Shared Contract in Nonpublic Appendix F to include Lumerical, Speos, Zemax or successor products",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.I",
+   "summary": "Designate employees responsible for ensuring compliance with Paragraphs II.G and II.H.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall designate Person(s) employed by each Respondent responsible for ensuring compliance with the requirements of Paragraphs II.G and H",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "II.J",
+   "summary": "Assist each prospective Acquirer's due diligence with timely access to information, personnel, assets, contracts and records.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall assist each prospective Acquirer to conduct a due diligence investigation of the applicable Divestiture Assets and Divestiture Businesses",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.K",
+   "summary": "From the Divestiture Date, do not use the PowerArtist name or any derivation in marketing, promotion, sale or servicing of any product.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Starting on the Divestiture Date, Respondents shall not use the \u201cPowerArtist\u201d name or any derivation thereof",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 0,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Do not modify or amend the Divestiture Agreements after issuance without prior Commission approval, except as Rule 2.41(f)(5) provides.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not modify or amend the terms of the Divestiture Agreements after the Commission issues this Order without the prior approval of the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Until all Business Information is transferred, maintain and update it and give the Acquirer access to untransferred records and employees who hold them.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that the Business Information is maintained and updated in the ordinary course of business",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents have transferred all Business Information",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B-C",
+   "summary": "At the Acquirer's option, provide Transitional Assistance at the Divestiture Agreement price or at no more than Direct Cost, for a sufficient period.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "At the option of the Acquirer, Respondents shall provide the Acquirer with Transitional Assistance sufficient to (1) transfer efficiently the Divestiture Assets",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No fixed length; period is 'sufficient to meet the requirements of this Section IV'."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Allow the Acquirer to terminate any Transitional Assistance, in whole or part, on commercially reasonable notice without cost or penalty.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall allow the Acquirer to terminate, in whole or part, any Transitional Assistance provisions of the Divestiture Agreements",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.E",
+   "summary": "Do not stop Transitional Assistance because of an Acquirer breach, and do not limit damages the Acquirer may recover for Respondents' breach.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not cease providing Transitional Assistance due to a breach by the Acquirer of the Divestiture Agreements",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the period sufficient to meet the requirements of Section IV",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Until one year after the Divestiture Date, cooperate with and assist the Acquirer to evaluate and offer employment to Relevant Employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Until one year after the Divestiture Date, Respondents shall cooperate with and assist the Acquirer to evaluate independently and offer employment to any Relevant Employee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(1)",
+   "summary": "Within 10 days of the Acquirer's request, provide a list of all Relevant Employees and Employee Information for each.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide a list of all Relevant Employees and provide Employee Information for each",
+   "deadline": {
+    "anchor": "event",
+    "event": "request from the Acquirer",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(2)",
+   "summary": "Within 10 days of the Acquirer's request, allow private interviews of Relevant Employees and offers of employment.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "No later than 10 days after a request from the Acquirer, provide the Acquirer an opportunity to privately interview any of the Relevant Employees",
+   "deadline": {
+    "anchor": "event",
+    "event": "request from the Acquirer",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(3)",
+   "summary": "Remove and do not enter impediments, including non-compete provisions, that may deter Relevant Employees from joining the Acquirer, and make no counteroffers.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Remove and not enter into any impediments within the control of Respondents that may deter Relevant Employees from accepting employment with the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(4)-(5)",
+   "summary": "Continue Relevant Employees' compensation and benefits and provide reasonable financial incentives to stay or to move to the Acquirer.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Continue to provide Relevant Employees employed by Respondents with compensation and benefits, including regularly scheduled raises and bonuses",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B(6)",
+   "summary": "Do not interfere with the Acquirer's hiring of Relevant Employees or offer incentives to decline employment with the Acquirer.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Not interfere, directly or indirectly, with the hiring or employing by the Acquirer of any Relevant Employee",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 1,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "For 3 years after the Divestiture Date, do not solicit former Synopsys or Ansys employees now employed by the Acquirer in the divested businesses to leave.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not, for a period of 3 years following the Divestiture Date, directly or indirectly, solicit or otherwise attempt to induce",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D",
+   "summary": "Do not enforce non-compete agreements against individuals who seek or obtain positions with the divested businesses, except certain employees in Nonpublic Appendix D.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not enforce any noncompete provision or noncompete agreement against any individual who seeks or obtains a position with either the Optics and",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Do not enforce a non-solicit agreement against the Acquirer except as to certain Appendix D employees, and not as to employees not intentionally targeted or who left voluntarily 180 days earlier or were terminated without cause.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not enforce a non-solicit agreement against the Acquirer except in respect to those employees both (1) identified in Nonpublic Appendix D",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Until assets are fully transferred, operate and maintain the Divestiture Assets in the ordinary course and preserve the viability, marketability and competitiveness of the Divestiture Businesses.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that the Divestiture Assets are operated and maintained in the ordinary course of business consistent with past practices until such assets are fully transferred",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents fully transfer the Divestiture Assets to the Acquirer",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Single obligation covering VI.A through VI.D."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Do not disclose or use Confidential Information except as the Orders or Divestiture Agreements permit or for listed legal and reporting purposes.",
+   "category": "prohibition",
+   "who": "Respondents",
+   "quote": "Respondents shall not (x) disclose (including as to Respondents\u2019 employees) or (y) use for any reason or purpose, any Confidential Information",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Where disclosure is permitted, limit it to what is required, to those who need it, and only after they sign confidentiality agreements.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall limit such disclosure or use (1) only to the extent such information is required",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Enforce the confidentiality terms, including access and data controls and employee training.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall enforce the terms of this Section VII and take necessary actions to ensure that their employees and other Persons comply",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.D",
+   "summary": "If the Acquirer exercises its option on the Separated Marlborough Facility, physically separate Respondents' employees there from the Acquirer's employees as Nonpublic Appendix E describes.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Respondents shall ensure that Respondents\u2019 employees located at the Separated Marlborough Facility are physically separated from the Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Conditional on the Acquirer exercising its option; details in nonpublic appendix."
+  },
+  {
+   "clause": "VIII.D(1)-(2)",
+   "summary": "Cooperate with the Monitor, giving full access to personnel, information and facilities, and do not interfere with the Monitor's duties.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Cooperate with and assist the Monitor in performing its duties for the purpose of reviewing Respondents\u2019 compliance with their obligations under the Orders",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied Sections II, IV and VI and the Monitor files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Monitor named as S&W Partners LLP (formerly Evelyn Partners LLP)."
+  },
+  {
+   "clause": "VIII.D(3)",
+   "summary": "Pay the Monitor's fees and expenses under a Commission-approved agreement or, absent one, the Monitor's customary fees and expenses.",
+   "category": "payment",
+   "who": "Respondents",
+   "quote": "Pay the Monitor\u2019s fees and expenses as set forth in an agreement approved by the Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied Sections II, IV and VI and the Monitor files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No dollar figure stated."
+  },
+  {
+   "clause": "VIII.D(5)",
+   "summary": "Indemnify and hold the Monitor harmless against losses and expenses from claims about the Monitor's duties, except gross negligence or willful misconduct.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Indemnify and hold the Monitor harmless against any loss, claim, damage, liability, and expense",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Commission staff determines Respondents have satisfied Sections II, IV and VI and the Monitor files a final report",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "If the Commission or Attorney General brings a Section 5(l) action, Respondents must consent to appointment of a Divestiture Trustee.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall consent to the appointment of a Divestiture Trustee in such action",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies if divestiture obligations are not fully complied with and an action is brought."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Within 10 days after a Divestiture Trustee is appointed, execute a trust agreement transferring needed rights and powers, subject to Commission approval.",
+   "category": "affirmative_act",
+   "who": "Respondents",
+   "quote": "Not later than 10 days after the appointment of a Divestiture Trustee, Respondents shall execute a trust agreement",
+   "deadline": {
+    "anchor": "event",
+    "event": "appointment of a Divestiture Trustee",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D(3)",
+   "summary": "Develop information the Divestiture Trustee requests, cooperate, and do not interfere with the divestitures.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "Respondents shall develop such financial or other information as the Divestiture Trustee may request and shall cooperate with the Divestiture Trustee.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "the Divestiture Trustee's power terminates",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Applies only if a Divestiture Trustee is appointed."
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years from issuance, Synopsys must not acquire any interest in the Divestiture Assets.",
+   "category": "prohibition",
+   "who": "Respondent Synopsys",
+   "quote": "for a period of 10 years from the date this Order is",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Binds Synopsys only."
+  },
+  {
+   "clause": "XI.A(1)(a)",
+   "summary": "Notify Commission staff by email of the Acquisition Date within 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and of the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "event": "Acquisition Date",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A(1)(b)",
+   "summary": "Notify Commission staff by email of the Divestiture Date within 5 days after it occurs.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Notify Commission staff via email at bccompliance@ftc.gov of the Acquisition Date and of the Divestiture Date no later than 5 days after the occurrence of each",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A(2)",
+   "summary": "Submit the complete Divestiture Agreements to the Commission within 30 days after the Divestiture Date.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Submit the complete Divestiture Agreements to the Commission at",
+   "deadline": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(a)",
+   "summary": "File interim verified compliance reports 30 days after issuance and every 30 days afterward until Section II is fully complied with, and Sections IV and VI.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Respondents shall submit interim compliance reports 30 days after this Order is issued, and every 30 days thereafter until Respondents have fully complied with",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "Respondents have fully complied with Sections II, IV and VI",
+    "until_event": true
+   },
+   "recurring": {
+    "amount": 30,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Exceptions apply for Paragraphs II.C, II.H.2 and Identified Ansys IP License extensions."
+  },
+  {
+   "clause": "XI.B(1)(b)",
+   "summary": "File annual compliance reports one year after issuance and annually for the next nine years.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "annual compliance reports one year after the date this Order is issued, and annually for the next nine years on the anniversary of that date",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(1)(c)",
+   "summary": "File additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "additional compliance reports as the Commission or its staff may request",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(2)",
+   "summary": "Each report must contain enough documentation to show compliance, including measures taken and descriptions of transition services given and received and progress on II.C, II.D and II.G.",
+   "category": "reporting",
+   "who": "Respondents",
+   "quote": "Each compliance report shall contain sufficient information and documentation to enable the Commission to determine independently whether Respondents are in compliance with the Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(3)",
+   "summary": "For 5 years after the Divestiture Date, retain a copy of all Shared Contracts not assigned to the Acquirer and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after the Divestiture Date, Respondents shall retain a copy of all Shared Contracts not assigned to Acquirer",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "Divestiture Date",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B(4)",
+   "summary": "For 5 years after each compliance report, retain related communications and non-privileged internal documents, and give copies to staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondents",
+   "quote": "For a period of 5 years after filing a compliance report, each Respondent shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "filing a compliance report",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Synopsys must notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent Synopsys",
+   "quote": "Respondent Synopsys shall notify the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Due 30 days before the change; no calendar anchor."
+  },
+  {
+   "clause": "XII.B",
+   "summary": "Synopsys must notify the Commission no later than 10 days after Synopsys, Inc. files a bankruptcy petition.",
+   "category": "notice",
+   "who": "Respondent Synopsys",
+   "quote": "No later than 10 days after Synopsys, Inc. files a petition for bankruptcy.",
+   "deadline": {
+    "anchor": "event",
+    "event": "Synopsys, Inc. files a petition for bankruptcy",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII",
+   "summary": "On written request and 5 days' notice, permit Commission representatives to inspect and copy records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondents",
+   "quote": "shall, without restraint or interference, permit any duly authorized representative of the Commission:",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Companion Order to Maintain Assets not in this file. Appendices A-H nonpublic or not reproduced. Section X (No Reacquisition) binds Synopsys only."
+ }
+}

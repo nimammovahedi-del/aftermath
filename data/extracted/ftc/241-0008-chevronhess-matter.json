@@ -1,0 +1,261 @@
+{
+ "order_id": "ftc-241-0008-chevronhess-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Chevron/Hess, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2410008c4814chevronhessorder.pdf",
+ "source_sha256": "bec0c9d1d8b285f394f3f0ec2421afbb2dfca9ec81abbc289bd25a7ca0bf4450",
+ "source_doc_id": "277410f61e-decision-and-order",
+ "text_path": "data/text/ftc/241-0008-chevronhess-matter/277410f61e-decision-and-order.txt",
+ "catalog_timeline_date": "2025-01-17",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4814"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2025-01-16",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order shall terminate 10 years from the date it is issued"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Chevron Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "5001 Executive Parkway, Suite 200, San Ramon, California 94583",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Hess Corporation",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "1185 Avenue of the Americas, New York, New York 10036",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Chevron may not nominate, designate or appoint John Hess to its board, or let him serve as advisor, consultant or representative, except for limited Guyana and Salk Institute matters.",
+   "category": "prohibition",
+   "who": "Respondent Chevron",
+   "quote": "Respondent Chevron shall not, directly or indirectly, A. nominate, designate, or appoint John Hess to the Chevron Board; or B. allow John Hess to serve in an advisory or consulting capacity",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Proviso permits consultation limited to Guyanese government officials and the Salk Institute's Harnessing Plants Initiative."
+  },
+  {
+   "clause": "III",
+   "summary": "Chevron distributes a copy of the Order to each of its Officers and Directors.",
+   "category": "affirmative_act",
+   "who": "Respondent Chevron",
+   "quote": "within 10 days from the date this Order is issued, Respondent Chevron shall distribute a copy of this Order to each of Chevron's Officers and Directors",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Respondents notify Commission staff by email of the Merger Date.",
+   "category": "notice",
+   "who": "Respondents",
+   "quote": "Respondents shall notify Commission staff via email at bccompliance@ftc.gov of the Merger Date.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Merger Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "No deadline is stated for the notice."
+  },
+  {
+   "clause": "IV.B(1)",
+   "summary": "Chevron submits a verified initial compliance report 60 days after issuance.",
+   "category": "reporting",
+   "who": "Respondent Chevron",
+   "quote": "Respondent Chevron shall submit an initial compliance report 60 days after this Order is issued;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(2)",
+   "summary": "Chevron submits annual compliance reports for ten years after the first anniversary, plus additional reports on request.",
+   "category": "reporting",
+   "who": "Respondent Chevron",
+   "quote": "Respondent Chevron shall submit an annual compliance report one year after the date this Order is issued, and annually for the next 9 years on the anniversary of that date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "IV.B(4)",
+   "summary": "Chevron retains compliance-report communications and internal memoranda for 5 years after filing each report and provides copies on request.",
+   "category": "recordkeeping",
+   "who": "Respondent Chevron",
+   "quote": "For a period of 5 years after filing a compliance report, Respondent Chevron shall retain all material written communications with each party identified in each compliance report",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Duration runs from each report filing."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Chevron notifies the Commission at least 30 days before dissolution, acquisition, merger, or other change that may affect compliance.",
+   "category": "notice",
+   "who": "Respondent Chevron",
+   "quote": "Respondent Chevron shall notify the Commission: A. At least 30 days prior to: 1. The proposed dissolution of Chevron Corporation, 2. The proposed acquisition, merger, or consolidation of Chevron Corporation",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "Deadline is 30 days before the event; no anchor in the schema fits."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Chevron notifies the Commission within 10 days after filing a bankruptcy petition.",
+   "category": "notice",
+   "who": "Respondent Chevron",
+   "quote": "No later than 10 days after Chevron Corporation files a petition for bankruptcy.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Chevron Corporation files a petition for bankruptcy"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Chevron permits Commission representatives access to facilities and records and to interview officers, directors or employees, on written request and 5 days' notice.",
+   "category": "cooperation",
+   "who": "Respondent Chevron",
+   "quote": "upon written request and 5 days' notice to the Respondent Chevron, made to its principal place of business as identified in this Order, registered office of its United States subsidiary, or its headquarters office",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates 10 years from the date it is issued.",
+   "category": "term",
+   "who": "Respondents",
+   "quote": "this Order shall terminate 10 years from the date it is issued.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order IV.B(3) and (5) content/verification requirements folded into reporting obligations; not split. Obligation V.A deadline not expressible (prior notice)."
+ }
+}
