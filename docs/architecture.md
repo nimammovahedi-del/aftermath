@@ -15,6 +15,16 @@
 - `data/sources/ftc/orders.jsonl` (`python3 -m pipeline.ftc_orders`) one row per operative order instrument, with status `entered | proposed | unknown`, the scored signals behind it, and links to modifications, petitions and interim orders. See the module docstring for the rules.
 - `data/batches/ftc/batch-NNNN.json` (`python3 -m pipeline.make_batches`) reading batches for model readers.
 
+- `data/sources/ftc/merger_orders.jsonl` (`python3 -m pipeline.ftc_mergers`) one row per parsed case tagged Merger: its order rows, interim orders (Order to Maintain Assets, Hold Separate) and later documents that show what happened after the order (approval letters, applications, monitor agreements, reopen petitions). Summary and the estimate of merger cases not yet parsed in `merger_orders_summary.json`.
+
+## DOJ collection files (Federal Register)
+- `data/sources/doj/decrees.jsonl` (`collect` stage `doj_decrees`, `pipeline/fr_doj.py`) Antitrust Division Tunney Act notices from the Federal Register API, 1994 on: proposed final judgments with competitive impact statements, responses to comments, modifications, terminations. Each row has `notice_kind`, `case_id` linking notices of one case, court and civil action numbers parsed from the text, `matter_type` (`merger` when the text cites Clayton Act section 7) with the pattern counts behind it.
+- `data/text/doj/<document_number>.txt` the GPO text of each notice from 2010 on (`raw_text_url`). No PDFs.
+- `data/batches/doj/batch-NNNN.json` (`python3 -m pipeline.fr_doj batches`) reading batches, order_id `doj-<document_number>`.
+
+## Prosecution agreements (Corporate Prosecution Registry)
+- The Registry's database is licensed CC BY-NC 4.0 (`data/sources/cpr/licence.json` keeps the text). Until the owner decides otherwise, `data/sources/cpr/agreements.jsonl` (`collect` stage `cpr`, `pipeline/cpr.py`) is an index of links only: company as written, date, DPA or NPA, Registry and agreement URLs. The agreements themselves are U.S. government works; `data/text/cpr/` holds the text of a sample.
+
 ## Objects
 `order`, `obligation`, `event`, `evidence`, plus respondents carried as written. Company matching belongs to the Priors lane.
 
