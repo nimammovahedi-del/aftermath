@@ -1,29 +1,40 @@
-name: probe-sources
+name: fetch-samples
 on:
   workflow_dispatch:
   push:
     paths: [".github/workflows/probe.yml"]
 permissions:
-  contents: read
+  contents: write
 jobs:
-  probe:
+  fetch:
     runs-on: ubuntu-latest
     steps:
-      - name: Probe source hosts
+      - name: Fetch sample pages
         run: |
           UA="aftermath-ledger-bot/0.1 (public-records research)"
-          BR="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
-          probe() { printf "%s -> " "$1"; curl -gsS -L -o body.tmp -w "%{http_code} %{size_download} %{content_type}\n" -m 40 -A "${2:-$UA}" "$1" || true; head -c 300 body.tmp | tr '\n' ' '; echo; echo ---; sleep 1; }
-          probe "https://www.ftc.gov/robots.txt"
-          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings?items_per_page=100&page=1"
-          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings/2610091-berettaruger"
-          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings" "$BR"
-          probe "https://www.justice.gov/robots.txt"
-          probe "https://www.justice.gov/atr/antitrust-case-filings-alpha"
-          probe "https://www.justice.gov/atr/antitrust-case-filings-alpha" "$BR"
-          probe "https://www.justice.gov/api/v1/press_releases.json?pagesize=1"
-          probe "https://www.federalregister.gov/api/v1/documents.json?per_page=2&conditions[agencies][]=federal-trade-commission&conditions[term]=consent+order"
-          probe "https://www.govinfo.gov/robots.txt"
-          probe "https://corporate-prosecution-registry.com/"
-          probe "https://www.courtlistener.com/api/rest/v4/"
-          probe "https://web.archive.org/wayback/available?url=ftc.gov"
+          mkdir -p s && cd s
+          get() { curl -gsS -L -o "$1" -w "$1 %{http_code} %{size_download}\n" -m 60 -A "$UA" "$2" || true; sleep 2; }
+          get list0.html "https://www.ftc.gov/legal-library/browse/cases-proceedings?items_per_page=100&page=0"
+          get list_last.html "https://www.ftc.gov/legal-library/browse/cases-proceedings?items_per_page=100&page=61"
+          get case_beretta.html "https://www.ftc.gov/legal-library/browse/cases-proceedings/2610091-berettaruger"
+          get case_shein.html "https://www.ftc.gov/legal-library/browse/cases-proceedings/shein"
+          get case_northrop.html "https://www.ftc.gov/legal-library/browse/cases-proceedings/181-0005-c-4652-northrop-grumman-orbital-atk-matter"
+          get case_progress.html "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423073-progress-residential-llc"
+          get ftc_robots.txt "https://www.ftc.gov/robots.txt"
+          get fr_doj.json "https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=antitrust-division&conditions[term]=%22proposed+final+judgment%22"
+          get fr_ftc.json "https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=federal-trade-commission&conditions[term]=%22analysis+of+agreement+containing+consent%22"
+          get cpr.html "https://corporate-prosecution-registry.com/browse/"
+          # strip scripts/styles to keep the samples small
+          python3 - <<'PY'
+          import re,glob
+          for f in glob.glob('*.html'):
+              t=open(f,encoding='utf-8',errors='replace').read()
+              t=re.sub(r'<(script|style|svg)\b.*?</\1>','',t,flags=re.S)
+              open(f,'w').write(t)
+          PY
+          ls -la
+      - name: Push samples to a scratch branch
+        run: |
+          cd s && git init -q -b raw-samples && git config user.name "aftermath-bot" && git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -qm "samples"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" raw-samples
