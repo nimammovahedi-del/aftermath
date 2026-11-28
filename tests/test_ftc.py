@@ -174,6 +174,9 @@ def test_case_documents_dedupe_and_stable_ids():
     ("Commission Letter Approving Proposed Divestiture of Three Former Cardinal Nuclear Pharmacies", "other"),
     ("Petition of Cardinal Health, Inc. for Approval of Proposed Divestiture", "other"),
     ("Protective Order Governing Confidential Material", "other"),
+    ("(Unsealed) Complaint for Permanent Injunction and Other Equitable Relief", "complaint"),
+    ("United States’ Explanation of Consent Decree Procedures", "other"),
+    ("Order of United States Court of Appeals for the Eleventh Circuit Affirming Judgment of the District Court", "other"),
 ])
 def test_classify(label, kind):
     assert classify(label) == kind
