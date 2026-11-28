@@ -1,0 +1,29 @@
+name: probe-sources
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe source hosts
+        run: |
+          UA="aftermath-ledger-bot/0.1 (public-records research)"
+          BR="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+          probe() { printf "%s -> " "$1"; curl -gsS -L -o body.tmp -w "%{http_code} %{size_download} %{content_type}\n" -m 40 -A "${2:-$UA}" "$1" || true; head -c 300 body.tmp | tr '\n' ' '; echo; echo ---; sleep 1; }
+          probe "https://www.ftc.gov/robots.txt"
+          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings?items_per_page=100&page=1"
+          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings/2610091-berettaruger"
+          probe "https://www.ftc.gov/legal-library/browse/cases-proceedings" "$BR"
+          probe "https://www.justice.gov/robots.txt"
+          probe "https://www.justice.gov/atr/antitrust-case-filings-alpha"
+          probe "https://www.justice.gov/atr/antitrust-case-filings-alpha" "$BR"
+          probe "https://www.justice.gov/api/v1/press_releases.json?pagesize=1"
+          probe "https://www.federalregister.gov/api/v1/documents.json?per_page=2&conditions[agencies][]=federal-trade-commission&conditions[term]=consent+order"
+          probe "https://www.govinfo.gov/robots.txt"
+          probe "https://corporate-prosecution-registry.com/"
+          probe "https://www.courtlistener.com/api/rest/v4/"
+          probe "https://web.archive.org/wayback/available?url=ftc.gov"
