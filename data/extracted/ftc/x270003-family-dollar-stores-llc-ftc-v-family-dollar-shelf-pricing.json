@@ -1,0 +1,781 @@
+{
+ "order_id": "ftc-x270003-family-dollar-stores-llc-ftc-v-family-dollar-shelf-pricing",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Family Dollar Stores LLC, FTC v. (Family Dollar Shelf Pricing)",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ECF1-ProposedFinalOrder.pdf",
+ "source_sha256": "39d770047a09417a85f822707347566e634d657f2aaa28d331f1dff87f6e33fa",
+ "source_doc_id": "45c518bae4-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/x270003-family-dollar-stores-llc-ftc-v-family-dollar-shelf-pricing/45c518bae4-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2026-11-12",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Virginia",
+ "docket_numbers": [
+  "2:26-cv-01267"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-11-12"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Family Dollar Stores, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those acting with it are permanently barred from misrepresenting the price of any good or service or any other fact material to consumers.",
+   "category": "prohibition",
+   "who": "Defendant and persons in active concert",
+   "quote": "are permanently restrained and\nenjoined from misrepresenting or assisting others in misrepresenting, expressly or by\nimplication, the price of any individual good or service or any other fact material to consumers.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Within 90 days of entry, establish, implement and maintain a written Pricing Accuracy Program, including a designated Qualified Individual, a lowest-price policy and price-adjustment policy, register signage, point-of-sale controls, training, audits of every store twice a year, annual evaluation and itemized receipts.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "within 90 days of entry of this Order, must\nestablish and implement, and thereafter maintain, a comprehensive pricing accuracy program",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Obtain initial and annual assessments of the Pricing Accuracy Program from a qualified, independent third-party Assessor, covering the first twelve months after implementation and each twelve-month period thereafter for four additional years.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Defendant must obtain initial and annual assessments\n(“Assessments”)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Reporting periods run from implementation of the Pricing Accuracy Program and four further years after entry; no single fixed duration is stated."
+  },
+  {
+   "clause": "III.B",
+   "summary": "For each Assessment, give the FTC's Associate Director for Enforcement the name, affiliation and qualifications of the proposed Assessor, who requires the Associate Director's approval.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For each Assessment, Respondents must provide the Associate Director for\nEnforcement for the Bureau of Consumer Protection at the Federal Trade Commission with the\nname, affiliation, and qualifications of the proposed Assessor",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text says 'Respondents' although the order defines only Defendant; applied to Defendant."
+  },
+  {
+   "clause": "III.E(1)",
+   "summary": "Each Assessment must be completed within 60 days after the end of the reporting period to which it applies.",
+   "category": "assessment",
+   "who": "Defendant",
+   "quote": "Each Assessment must be completed within 60 days after the end of the reporting period to which the Assessment applies.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period to which the Assessment applies"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E(2)",
+   "summary": "Within 14 days after the initial Assessment is completed, submit an unredacted copy and a proposed redacted public copy to the Commission.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Defendant must submit an unredacted copy of the initial Assessment\nand a proposed redacted copy suitable for public disclosure of the initial Assessment to the\nCommission within 14 days after the Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "completion of the initial Assessment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E(3)",
+   "summary": "Retain an unredacted and a proposed redacted copy of each subsequent annual Assessment for five years and provide each to the Associate Director for Enforcement within ten days of request.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must retain an unredacted copy of each subsequent annual\nAssessment as well as a proposed redacted copy of each subsequent annual Assessment suitable\nfor public disclosure for five (5) years and must provide each such Assessment to the Associate\nDirector for Enforcement within ten (10) days of request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request from the Associate Director for Enforcement"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "completion of each subsequent annual Assessment"
+   },
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The five-year retention start is not stated; recorded from completion of each Assessment."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "In connection with any Assessment, provide or make available to the Assessor all relevant information and material in Defendant's possession, custody or control for which there is no reasonable claim of privilege.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Provide or otherwise make available to the Assessor all information and material\nin their possession, custody, or control that is relevant to the Assessment",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Disclose all material facts to the Assessor and not misrepresent any fact material to the Assessor's determinations about implementation, effectiveness and gaps in the Pricing Accuracy Program.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Disclose all material facts to the Assessor, and not misrepresent in any manner,\nexpressly or by implication, any fact material to the Assessor’s",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after the issuance date, and each year for four more years, give the Commission and State Plaintiffs a certification from the senior officer responsible for the Pricing Accuracy Program covering compliance, uncorrected noncompliance and Reportable Incidents.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after the issuance date of this Order, and each year thereafter for four (4)\nadditional years, provide the Commission and State Plaintiffs with a certification from the senior\nofficer responsible for Defendant’s Pricing Accuracy Program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and State Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'issuance date of this Order' although this is a court order; anchor recorded as written."
+  },
+  {
+   "clause": "VI",
+   "summary": "For five years after the issuance date, submit a report to the Commission and the Assessor within 30 days of determining that a Reportable Incident occurred, describing date, facts, causes and remediation.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "for five (5) years after the issuance date of this Order,\nDefendant, within thirty (30) days of Defendant’s determination of the occurrence of a\nReportable Incident, must submit a report to the Commission and the Assessor.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Defendant's determination of the occurrence of a Reportable Incident"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and Assessor",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'issuance date of this Order'; anchor recorded as written."
+  },
+  {
+   "clause": "VII",
+   "summary": "Within 14 days of entry, post the Attachment A notice Clearly and Conspicuously on store front doors, at registers and on first-access screens of websites or apps, and keep it up until the earlier of the close of the claims period or distribution of $40,000,000.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "within 14 days of entry of this Order, Defendant must\npost Clearly and Conspicuously on the front door of its stores, at each register of its stores",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "earlier of the close of the claims submission period or distribution of $40,000,000 in Redress Payments",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(1)",
+   "summary": "Within 14 days of entry, establish a Consumer Redress Fund to offer $40,000,000 in Redress Payments to Eligible Consumers. Part of a $60,000,000 judgment entered for the Commission.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Within 14 days of entry of this Order, Defendant must establish a\nConsumer Redress Fund through which Defendant or its independent, third-party claims\nadministrator will offer Forty Million Dollars ($40,000,000) in Redress Payments to Eligible\nConsumers",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 40000000,
+   "judgment_usd": 60000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The $60,000,000 judgment is satisfied by $40,000,000 in Redress Payments here and $20,000,000 in discounts under VIII.A(2)."
+  },
+  {
+   "clause": "VIII.A(2)",
+   "summary": "Within 90 days of entry, implement and complete a Discount Program offering consumers $20,000,000 in discounts at a fixed 15% for two consecutive days, with discounts counted only if specifically part of the program.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Within 90 days of entry of this Order, Defendant must implement and\ncomplete a Discount Program under which Defendant will offer consumers a total of Twenty\nMillion Dollars ($20,000,000) in discounts on goods or services purchased at Defendant’s stores.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 20000000,
+   "judgment_usd": 60000000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "In-kind discounts rather than a cash payment; part of the $60,000,000 judgment."
+  },
+  {
+   "clause": "VIII.A(2)(d)",
+   "summary": "Maintain records sufficient to show the total dollar value of qualifying Discount Program discounts and how each was calculated, reconciled with point-of-sale and accounting records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must maintain records sufficient to show the total dollar\nvalue of qualifying discounts provided under the Discount Program",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A(2)(e)",
+   "summary": "Before implementing the Discount Program, submit to the FTC's Associate Director for Enforcement a written description of the proposed program; the program is subject to the Associate Director's review and approval.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Before implementing the Discount Program, Defendant must\nsubmit, in writing, to the Associate Director for Enforcement, Bureau of Consumer Protection,\nFederal Trade Commission, a description of the proposed program",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "implementing the Discount Program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Pay $3,000,011.36 to the State Plaintiffs by electronic fund transfer within 7 days of entry, divided as set out in Attachment B; counsel holds the sum in escrow for that purpose.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay the State Plaintiffs $3,000,011.36, which, as Defendant\nstipulates, their undersigned counsel holds in escrow for no purpose other than payment to the\nState Plaintiffs. [...] Such payment shall be made within 7 days of entry of the\nOrder by electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "State Plaintiffs",
+   "amount_usd": 3000011.36,
+   "judgment_usd": 3000011.36,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Separate judgment from the $60,000,000 Commission judgment; total judgments $63,000,011.36."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of entry, notify Eligible Consumers of the settlement, their rights and how to get and submit a claims form, including links on the website and app and notices in stores and weekly circulars; content needs FTC approval.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Within 14 days of entry of this Order, provide notice to Eligible Consumers of\nthis Settlement, their rights under this Order, instructions for accessing or requesting a claims\nform",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Establish a settlement website for the Claims Process with settlement information, claim instructions, re-issuance requests and a dedicated phone number; keep it live for the program or until $40,000,000 is distributed, with FTC approval of content.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Establish a settlement website through which Defendant will administer a Claims\nProcess and provide Eligible Consumers with information about the settlement of this action",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Settlement Program or distribution of $40,000,000 in Redress Payments, whichever is earlier",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Within 30 days of entry, give notice of the Discount Program on the website, app, digital circulars and store entrances or registers, posted at least 14 days before the program starts and kept until it is completed.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Within 30 days of entry of this Order, provide notice of the Discount Program,\nincluding by displaying the notice on the landing page of https://www.familydollar.com",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "event": "completion of the Discount Program",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "Pay all costs, fees and expenses of operating the Settlement Program; they may not be paid from or deducted from the Consumer Redress Fund or the Discount Program.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Pay for all costs, fees, and expenses relating to the operation of the Settlement\nProgram for its entire duration.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Settlement Program",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.E",
+   "summary": "Distribute redress to Eligible Consumers from the Consumer Redress Fund through Redress Payments.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Distribute redress to Eligible Consumers from the Consumer Redress Fund\nthrough Redress Payments",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.F",
+   "summary": "Refrain from any effort to dissuade Eligible Consumers from participating in the Settlement Program.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Refrain from engaging in any effort to dissuade Eligible Consumers from\nparticipating in the Settlement Program",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "event": "end of the Settlement Program",
+    "until_event": true
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.G",
+   "summary": "Within 90 days of entry, every 90 days after, and at completion, report to the Commission on how the Settlement Program complies, with monthly figures on claims received, approved, paid and Redress Payments issued.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "Within 90 days of the entry of this Order, every 90 days thereafter, and at the\ncompletion of the Settlement Program, submit a report to the Commission describing in detail",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.H",
+   "summary": "Within 12 months of entry, complete all requirements of the Settlement Program and the Consumer Redress Fund Distribution Process.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 12 months from the date of entry of this Order, complete all requirements\nfor the Settlement Program and Consumer Redress Fund Distribution Process.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 12,
+    "unit": "months"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 30 days of entry, establish and administer a Claims Process offering Redress Payments to Eligible Consumers from the Consumer Redress Fund.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Within 30 days of entry of this Order, Defendant shall establish and administer a\nClaims Process that offers Redress Payments to Eligible Consumers from the Consumer\nRedress Fund.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Operate the Claims Process through an independent claims administrator and an FTC-approved claims form, with 180 days for consumers to submit and 30 days for review, and issue Redress Payments on a rolling basis for valid claims up to $40,000,000.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant shall issue Redress Payments, on a rolling basis, for any valid claim made by an Eligible Consumer, up to $40,000,000 in Redress Payments from the\nConsumer Redress Fund.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Operative step is XI.B(5); steps XI.B(1)-(4) (hire administrator, claims form, 180-day window, 30-day review) are folded in."
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Submit to the Commission and State Plaintiffs a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission\nand State Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and State Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.B",
+   "summary": "For 10 years after entry, deliver a copy of the order to principals, officers, directors, LLC managers and members, regional and district managers with relevant responsibilities, and successor entities; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must deliver a copy of this Order\nto: (1) all principals, officers, directors, and LLC managers and members",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery to current personnel is due within 7 days of entry; others before they assume their responsibilities."
+  },
+  {
+   "clause": "XII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt of the order within 30 days from each person or entity given a copy.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of\nreceipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 30 days run from delivery of the copy."
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "One year after entry, submit a sworn compliance report with contact points, business details, description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report,\nsworn under penalty of perjury",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and State Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in designated point of contact or in structure of a controlled entity that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy\npetition, insolvency proceeding, or similar proceeding by or against such Defendant within 14\ndays of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Create records for 10 years after entry and retain each for 5 years: accounting, personnel, consumer complaint and refund, and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years\nafter entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Creation runs 10 years from entry; each record is retained 5 years."
+  },
+  {
+   "clause": "XV.A",
+   "summary": "Within 14 days of a written request from the Commission or State Plaintiffs, submit sworn compliance reports or information, appear for depositions and produce documents; specified discovery is allowed without leave of court.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the\nCommission or State Plaintiffs, Defendant must: submit additional compliance reports or other\nrequested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission or State Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and State Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XV.B",
+   "summary": "Permit representatives of the Commission and State Plaintiffs to interview any employee or other person affiliated with Defendant who has agreed to be interviewed; the person may have counsel present.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of\nthe Commission and State Plaintiffs to interview any employee or other person affiliated with\nDefendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order filed 11/12/26 as Document 3-1 (ECF 1 attachment); the judge's SO ORDERED line and defendant signature lines are blank, so unsigned. Plaintiffs are the FTC and 17 state plaintiffs; one defendant bound. No sunset clause (injunction permanent; other duties run 5 or 10 years). Several clocks run from the 'issuance date' as the text says. Judgments: $60,000,000 for the Commission (satisfied by $40,000,000 Redress Payments plus $20,000,000 Discount Program, recorded as two obligations carrying the same judgment figure) and $3,000,011.36 for the State Plaintiffs; total $63,000,011.36. Attachment A (consumer notice) and B (state payment split) read as reference. Findings, definitions, waivers, additional monetary provisions, the plaintiffs' own rights and retention of jurisdiction skipped. In the OCR, paragraph letters/bullets are missing in places; clause ids follow the order's sequence."
+ }
+}

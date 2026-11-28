@@ -1,0 +1,329 @@
+{
+ "order_id": "ftc-222-3028-lyft-inc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Lyft, Inc., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/lyft_proposed_order.pdf",
+ "source_sha256": "c9740ad69adc329f08c3843619278feb51a7fa118a4d5b2895052887a128febd",
+ "source_doc_id": "dd3b18f9ea-proposed-stipulated-order-for-permanent-injuncti",
+ "text_path": "data/text/ftc/222-3028-lyft-inc-us-v/dd3b18f9ea-proposed-stipulated-order-for-permanent-injuncti.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of California",
+ "docket_numbers": [
+  "3:24-cv-07443-PHK"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2024-10-25",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-10-25"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Lyft, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant must not make Driver earnings representations unless non-misleading and backed by competent and reliable evidence that the claimed earnings are typical.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "making any representation, or assisting others in making any representation, expressly or by implication, regarding Driver earnings, unless the representation is non-misleading, and, at the time such representation is made, Defendant possesses and relies upon competent and reliable evidence",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant must not make representations about hourly Driver earnings that are based in part on tips paid to Drivers.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "expressly or by implication, to Drivers or prospective Drivers regarding Driver earnings on an hourly basis that is based in part on the tips paid to Drivers.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendant must clearly disclose, when representing guaranteed minimum Driver earnings, that eligible Drivers receive the difference between their earnings and the guaranteed amount, unless the minimum is set by law.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "regarding guaranteed minimum Driver earnings without disclosing, Clearly and Conspicuously, that eligible Drivers will receive the difference, between their earnings and the guaranteed amount.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Within 30 days of entry, Defendant must publish the Exhibit A notice to Drivers in its App notification interface, keeping it there for 60 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "within 30 days of entry of this Order, Defendant shall publish a notice, in the exact wording set forth in Exhibit A to this Order and in an easily legible format consistent with the format set forth in Exhibit A",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "initial publication of the notice"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The notice stays in the interface for 60 days from initial publication."
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendant is ordered to pay $2,100,000 civil penalty to the Treasurer of the United States within 7 days of entry, from funds held in escrow by counsel.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Defendant is ordered to pay to Plaintiff, by making payment to the Treasurer of the United States, Two Million One Hundred Thousand Dollars ($2,100,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Treasurer of the United States",
+   "amount_usd": 2100000,
+   "judgment_usd": 2100000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after entry, Defendant must deliver a copy of the Order to principals, officers, managers and relevant employees and agents: within 7 days for current personnel, before assuming duties for others.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 5 years after entry of this Order, Defendant must deliver a copy of this Order to:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline applies to current personnel."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom it delivered a copy.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "From each individual or entity to which Defendant delivered a copy of this Order, Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contact points, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 10 years after entry, Defendant must submit a sworn compliance notice within 14 days of any change in its point of contact or corporate structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy or similar proceeding by or against it.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 10 years after entry, Defendant must create specified records (accounting, personnel, Driver records, complaints, earnings substantiation, compliance, advertising) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Each record retained for 5 years."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request, Defendant must submit additional sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission or Plaintiff, Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline runs from receipt of a written request."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendant must permit the Commission and Plaintiff to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed stipulated order; judge's signature and date lines are blank, so is_proposed_or_unsigned is true. Plaintiff is the United States on referral from the FTC. No sunset clause; injunctive provisions are permanent. 'Filed 10/25/24' is the clerk header. Section V.A is folded into V.B. Defendant signature page text is garbled."
+ }
+}

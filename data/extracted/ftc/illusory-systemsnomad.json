@@ -1,0 +1,536 @@
+{
+ "order_id": "ftc-illusory-systemsnomad",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Illusory Systems/Nomad",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/NomadOrder.pdf",
+ "source_sha256": "d5ddd45a40acd8cc01502f14c77b7c8d8688b46b3661f9a71517b3422b824505",
+ "source_doc_id": "1d6177aae5-agreement-containing-consent-order",
+ "text_path": "data/text/ftc/illusory-systemsnomad/1d6177aae5-agreement-containing-consent-order.txt",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "catalog_timeline_date": "2025-12-16",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "issuance",
+  "amount": 10,
+  "unit": "years",
+  "quote": "This Order will terminate 10 years from the date of its issuance"
+ },
+ "respondents": [
+  {
+   "name_as_written": "Illusory Systems, Inc., also doing business as Nomad",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "331 W Parish Lane Suite 106-317, Centerville, Utah 84014",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Must not misrepresent the extent of secure software development practices or protection of consumers' financial assets.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "must not misrepresent in any manner, expressly or by implication: A. the extent to which they implement secure software development practices; or B. the extent to which they protect the security of consumers’ financial assets.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Within 30 days of issuance, establish, implement and maintain a written comprehensive information security program protecting consumers' financial assets, with the listed minimum elements.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "must, within thirty (30) days of issuance of this order, establish and implement, and thereafter maintain, a comprehensive information security program",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.E(4)",
+   "summary": "If a pause-or-limit mechanism for irrevocable-action systems is technically infeasible, the responsible executive provides a sworn written statement to the Commission within 90 days of entry of the order.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "must provide a written statement to the Commission within ninety (90) days of entry of this order, sworn under penalty of perjury, certifying that such measures are technically infeasible",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional duty; text says \"entry\" though Commission orders are issued. Anchor kept as written."
+  },
+  {
+   "clause": "III",
+   "summary": "Obtain initial and biennial information security assessments from a qualified independent third-party Assessor, covering the first 365 days and each 2-year period for ten years.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Respondent must obtain initial and biennial assessments (“Assessments”): A. The Assessments must be obtained from a qualified, objective, independent [...] professional (“Assessor”)",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "amount": 2,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For each Assessment, give the Associate Director for Enforcement the proposed Assessor's name, affiliation and qualifications for approval.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must provide the Associate Director for Enforcement for the Bureau of Consumer Protection at the Federal Trade Commission with the name, affiliation, and qualifications of the proposed Assessor",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Associate Director for Enforcement, Bureau of Consumer Protection",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.E(1)",
+   "summary": "Each Assessment must be completed within 60 days after the end of its reporting period.",
+   "category": "assessment",
+   "who": "Respondent",
+   "quote": "Each Assessment must be completed within sixty (60) days after the end of the reporting period to which the Assessment applies.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "end of the reporting period"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.E(2)",
+   "summary": "Submit the initial Assessment to the Commission within 10 days after it is completed; retain later biennial Assessments and provide them within 10 days of request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must submit the initial Assessment to the Commission within ten (10) days after the Assessment has been completed",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "completion of the initial Assessment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Give the Assessor all relevant information, access to network, IT assets and code, and disclose all material facts without misrepresentation.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Provide or otherwise make available to the Assessor all information and material in its possession, custody, or control that is relevant to the Assessment for which there is no reasonable claim of privilege.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "One year after issuance and each year after, provide a CEO certification of compliance to the Commission.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, and each year thereafter, provide the Commission with a certification from Respondent’s Chief Executive Officer",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Make available the assets recovered after the Breach, about $37,500,000 in nominal value, or their liquidated value, to consumers through the specified processes.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "make available the assets it recovered after the Breach for the benefit of consumers—approximately $37,500,000 in nominal value as of the date of the Breach—or the liquidated value of such assets or asset equivalents",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Amount is approximate nominal value of assets, not a monetary judgment; amount_usd left null."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For eleven months after the effective date, display notice of the refund on the nomad.xyz website.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "For a period of eleven months after the effective date of this order, provide notice to consumers of the refund required by Provision VI.A. of this order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "effective",
+    "amount": 11,
+    "unit": "months"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Within one year after the effective date, or 30 days after related litigation ends if later, return remaining recovered assets where technically feasible.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within one year after the effective date of this Order, or 30 days after the end of any litigation involving or relating to the Breach, whichever is later in time, Respondent must, where technically feasible, return any remaining assets",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Deadline is the later of one year after effective date or 30 days after end of litigation; only the first limb is encoded."
+  },
+  {
+   "clause": "VI.D(1)",
+   "summary": "Submit a sworn report at the conclusion of the refund program with total transactions and value of assets returned.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent must submit a report at the conclusion of the program summarizing its compliance, including the total number of transactions and value of assets returned.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "conclusion of the refund program"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.D(2)",
+   "summary": "Provide requested refund-program information, including customer data, within ten business days of a Commission request.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "If a representative of the Commission requests any information regarding the program, including any of the underlying customer data, Respondent must submit it within ten business days of the request.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 10 days after the effective date, submit an acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent, within 10 days after the effective date of this Order, must submit to the Commission an acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents within 10 days of the effective date for current personnel; before others assume their responsibilities.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Delivery must occur within 10 days after the effective date of this Order for current personnel. For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "effective",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient of the Order within 30 days.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "From each individual or entity to which Respondent delivered a copy of this Order, Respondent must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to that recipient"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after issuance, submit a sworn compliance report with contact details, business descriptions and a description of compliance with each Provision.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One year after the issuance date of this Order, Respondent must submit a compliance report, sworn under penalty of perjury",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Submit a sworn compliance notice within 14 days of any change in designated contact or in corporate structure affecting compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or structure of Respondent"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Submit notice of any bankruptcy or insolvency filing within 14 days of the filing.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent must submit notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Respondent within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Create and retain specified records (accounting, personnel, complaints, representations, assessment materials, law-enforcement communications, compliance records) for 5 years.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Respondent must create certain records, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 10 days of a written Commission request, submit sworn compliance reports or information and produce records for inspection and copying.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Within 10 days of receipt of a written request from a representative of the Commission, Respondent must: submit additional compliance reports or other requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receipt of written request from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Permit Commission representatives to interview anyone affiliated with Respondent who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent must permit representatives of the Commission to interview anyone affiliated with Respondent who has agreed to such an interview.",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Order terminates 10 years from issuance, or 10 years from the latest federal complaint alleging violation of the Order, whichever is later.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "This Order will terminate 10 years from the date of its issuance (which date may be stated at the end of this Order, near the Commission’s seal), or 10 years from the most recent date that the United States or the Commission files a complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed Decision and Order attached to an unsigned Agreement Containing Consent Order; docket number blank (File No. 2323016); issuance date blank. Order effective on publication on ftc.gov."
+ }
+}

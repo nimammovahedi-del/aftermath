@@ -1,0 +1,316 @@
+{
+ "order_id": "ftc-chase-nissanmanchester-city-nissan--fred-mojica",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Chase Nissan/Manchester City Nissan",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/x240018manchesternissanstipordermoj.pdf",
+ "source_sha256": "62f4fa2b3c533f55d6f374bf59af9a42ce87cfd09ef9edb464436279ff1a2712",
+ "source_doc_id": "3726171307-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/chase-nissanmanchester-city-nissan/3726171307-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Connecticut",
+ "docket_numbers": [
+  "3:24-cv-00012-JCH"
+ ],
+ "catalog_timeline_date": "2025-09-05",
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2025-09-05"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Fred Mojica, aka Freddy Mojica",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those in active concert are permanently barred, in connection with motor vehicle advertising, sale, lease or financing, from misrepresenting costs, terms, availability, certification, whether charges are optional, authorization, amounts, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting expressly or by implication:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In connection with motor vehicle sale, lease or financing, Defendant may not charge a consumer without first obtaining the consumer's Express, Informed Consent.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "are permanently restrained and enjoined from charging a consumer without having obtained the consumer’s Express, Informed Consent.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Judgment of $4,888,658 is entered in favor of the State of Connecticut and is suspended, based on the truthfulness of Defendant's financial statement and compliance with Parts I and II. Suspension may be lifted on motion, making the full judgment due with interest.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Four Million, Eight Hundred Eighty-Eight Thousand, Six Hundred Fifty-Eight Dollars ($4,888,658) is entered in favor of the State of Connecticut against Defendant as monetary relief.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "State of Connecticut",
+   "amount_usd": 0,
+   "judgment_usd": 4888658,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Judgment is entered in favor of the State of Connecticut (not the FTC). Financial statement signed March 28, 2025."
+  },
+  {
+   "clause": "IV",
+   "summary": "On written request from the State of Connecticut, provide customer information needed to administer consumer redress within 14 days.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "If a representative of the State of Connecticut requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the State of Connecticut",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the State of Connecticut"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The 14-day period is stated in the sentence that follows the quoted text."
+  },
+  {
+   "clause": "V",
+   "summary": "Cooperate with the Commission and the State of Connecticut, provide truthful and complete information and testimony, and appear on 5 days written notice without subpoena.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must cooperate with representatives of the Commission and State of Connecticut in this case and in any investigation related to or associated with the transactions or occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Submit to the Plaintiffs a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Plaintiffs an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 5 years after entry, deliver a copy of the Order to principals, officers, directors, managers and relevant employees and agents of businesses he majority-owns or controls, within 7 days for current personnel and before others assume responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 5 years after entry of this Order, Defendant for any business that such Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "From each person who received a copy of the Order, obtain a signed and dated acknowledgment of receipt within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, submit a sworn compliance report identifying contacts, businesses and activities and describing compliance with each Section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years after entry, submit a sworn compliance notice within 14 days of any change in contact, name, address, business role, or structure of controlled entities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 20 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in point of contact, name, address, role or structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Notify the Plaintiffs of the filing of any bankruptcy or similar proceeding by or against Defendant within 14 days of filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to Plaintiffs notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Create specified accounting, personnel, complaint, compliance, advertising and deal-negotiation records for 20 years after entry and retain each record for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Plaintiffs, submit sworn compliance reports or information, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Plaintiffs"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Permit Plaintiffs' representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Plaintiffs to interview any employee or other person affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Fred Mojica, aka Freddy Mojica; other defendants in FTC and State of Connecticut v. Chase Nissan LLC et al. (Chase Nissan LLC, Patrick Dibre, Refaat Soboh, Michael Hamadi, Aiham Alkhatib and the remaining individual) are not bound. Judge's date line is blank and the document is an attached proposed order, so treated as proposed or unsigned; filed date 09/05/25 from page header. Monetary judgment is in favor of the State of Connecticut and wholly suspended. No sunset clause; injunctions are permanent. Bullet glyphs in the text prevented quoting across list items; quotes taken from lead-in text."
+ }
+}

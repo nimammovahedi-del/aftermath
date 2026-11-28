@@ -1,0 +1,389 @@
+{
+ "order_id": "ftc-x2123082-hey-dude-inc-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Hey Dude Inc., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/heydude_stipulated_proposed_judgment.pdf",
+ "source_sha256": "c78fc741c35ef45bb1c358fb1910a4e2c4e56618f45390fb0e45b8764954a3b7",
+ "source_doc_id": "db07d19ea4-stipulated-and-proposed-order-for-permanent-inju",
+ "text_path": "data/text/ftc/x2123082-hey-dude-inc-ftc-v/db07d19ea4-stipulated-and-proposed-order-for-permanent-inju.txt",
+ "catalog_timeline_date": "2023-09-11",
+ "forum": "federal_court",
+ "court": "United States District Court, District of Nevada",
+ "docket_numbers": [
+  "2:23-cv-1412"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-09-11"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "HEY DUDE INC.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I.A",
+   "summary": "Do not solicit orders unless there is a reasonable basis to expect shipment by the stated or 30-day date, and do not give revised shipping dates without a reasonable basis.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Soliciting any order for the sale of merchandise unless, at the Time of Solicitation, Defendant has a reasonable basis to expect that it will be able to ship any ordered merchandise to the buyer by that",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "I.B",
+   "summary": "When unable to ship on time, clearly offer buyers, without prior demand, the option to consent to a delay or cancel for a Prompt Refund, with required disclosures and a no-cost response mechanism.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "failing to offer to the buyer, Clearly and Conspicuously and without prior demand, an option either to consent to a delay in shipping or to cancel the buyer’s order and receive a Prompt Refund.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "original Shipment date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Offer due within a reasonable time after Defendant becomes aware of the inability to ship, and no later than the original Shipment date."
+  },
+  {
+   "clause": "I.C",
+   "summary": "Treat an order as cancelled and make a Prompt Refund (within 7 days under the definition) when the buyer cancels or the specified delay conditions occur.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Failing to treat an order as cancelled and to make a Prompt Refund to the buyer whenever:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Prompt Refund is defined as within 7 days of the date the buyer's right to refund vests; the trigger varies by case so no single anchor is recorded."
+  },
+  {
+   "clause": "I.D",
+   "summary": "Failure to have records establishing systems and procedures that assure timely shipment creates a rebuttable presumption of noncompliance in an FTC action.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "the failure of Defendant to have records or other documentary proof establishing its use of systems and procedures which assure, in the ordinary course of business, the",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Evidentiary presumption rather than a stand-alone duty; recorded because it implies a records expectation."
+  },
+  {
+   "clause": "II",
+   "summary": "Do not claim shipping faster than 30 days without disclosing the ship date or days beforehand; provide an easy cancellation mechanism; offer only a Prompt Refund (not a gift card); do not misrepresent shipping or refund terms.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "Making any representation, expressly or by implication, that the merchandise will be shipped faster than 30 days, without disclosing, Clearly and Conspicuously, and before payment,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Do not misrepresent product reviews, including that reviews reflect all purchasers' views, are unedited, are presented regardless of rating, or how reviews factor into an overall rating.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "must not make any misrepresentation, expressly or by implication, about product reviews or endorsements of the product, including any misrepresentation:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "Display on each of its websites showing product reviews all reviews submitted by consumers for products currently offered, including those previously withheld, subject to listed exceptions.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must display, on each of its websites displaying product reviews, all reviews related to products currently offered for sale that are or were submitted by consumers to such website",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Pay $1,953,967.08 to the Commission by electronic fund transfer within 7 days of entry of the order.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1953967.08,
+   "judgment_usd": 1953967.08,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Provide sufficient customer information to administer redress; give requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendant must provide it, in the form prescribed by the Commission, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Submit to the Commission a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 3 years, deliver the order to principals, managers, relevant employees, agents and successor entities; current personnel within 7 days of entry, others before assuming responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.  For all others, delivery must occur before they assume their responsibilities.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact points, businesses, activities, compliance with each Section, and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years, submit a sworn compliance notice within 14 days of any change in contact points or entity structure affecting compliance.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change reportable under Section IX.B"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X",
+   "summary": "For 10 years after entry, create and retain for 5 years accounting, personnel, complaint and refund, compliance and marketing records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for 10 years after entry of this Court Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written Commission request, submit sworn compliance reports, appear for depositions and produce documents; Commission may use discovery tools.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Defendant must:  submit additional compliance reports or other requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Permit Commission representatives to interview any employee or other person affiliated with Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit representatives of the Commission to interview any employee or other person affiliated with",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated and proposed order (Doc 2 filed 09/11/23); judge's signature and date lines blank, so unsigned/proposed. Defendant is Hey Dude Inc. f/k/a Happy One, LLC, successor to Lucky Top, Inc. No sunset clause; term null. Prohibitions have no stated duration. I.D is an evidentiary presumption recorded at lower confidence. Judgment equals the amount payable; counsel holds it in escrow."
+ }
+}

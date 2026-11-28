@@ -1,0 +1,893 @@
+{
+ "order_id": "ftc-221-0114-caremark-rx-zinc-health-services-et-al-matter-insulin",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Caremark Rx, Zinc Health Services, et al., In the Matter of (Insulin)",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/d09437caremarkproporder-esiresps.pdf",
+ "source_sha256": "a252f089ffa9427be4cf9c2d17e7f8dcd7169f80f39907f6bbb098cd6b256252",
+ "source_doc_id": "d9a37beaa7-proposed-decision-and-order-esi-respondents",
+ "text_path": "data/text/ftc/221-0114-caremark-rx-zinc-health-services-et-al-matter-insulin/d9a37beaa7-proposed-decision-and-order-esi-respondents.txt",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [
+  "9437"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "catalog_timeline_date": "2026-02-04",
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "event",
+  "event": "Implementation Date",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Order will remain in effect for a term of 10 years following the Implementation Date."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Express Scripts, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One Express Way, St. Louis, Missouri",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Evernorth Health, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One Express Way, St. Louis, Missouri",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Medco Health Services, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "One Express Way, St. Louis, Missouri",
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Ascent Health Services LLC",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "DE",
+   "address": "Muhlentalstrasse 36, 8200 Schaffhausen, Switzerland",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Not offer or administer a Standard Formulary that covers a High-WAC Version of a drug but omits, disfavors by tier, or adds restrictions to the Low-WAC Version, subject to stated conditions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent shall not offer or administer any Standard Formulary on which the High-WAC Version is covered and a Low-WAC Version is (i) omitted; (ii) placed on a less favorable tier",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Offer Member out-of-pocket costs no higher than Net Unit Cost, not based on List Price, and with full access to cost-reducing programs, under Cigna Healthcare Fully Insured Health Plans and the Standard Offering to Plan Sponsors.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Shall provide that Member Out-Of-Pocket Costs for each covered drug are no higher than the Net Unit Cost of each drug regardless of plan type",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Clause II.A-C are terms of one standard offering; treated as one obligation."
+  },
+  {
+   "clause": "III",
+   "summary": "Provided specified legislative or regulatory changes are made, ensure Members receive direct-to-consumer pricing through the TrumpRx platform and count those payments toward deductibles and out-of-pocket maximums.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "shall ensure that Members receive the benefit of direct-to-consumer pricing through the TrumpRx platform",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Conditional on legislative or regulatory change stated in the clause."
+  },
+  {
+   "clause": "IV",
+   "summary": "Provide full access to the Patient Assurance Program for covered Insulin Products unless the Plan Sponsor opts out in writing, with Member out-of-pocket costs lower than under the plan.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall provide full access to the Patient Assurance Program for such Insulin Products to all Members purchasing such an Insulin Product unless a Member's Plan Sponsor has opted out in writing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "Include in the Standard Offering to Plan Sponsors point-of-sale rebates, no guarantee of pre-determined compensation, and no Spread Pricing.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent shall include the following terms in the Standard Offering to Plan Sponsors",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "As soon as commercially feasible but no later than January 1, 2028."
+  },
+  {
+   "clause": "VI",
+   "summary": "Compensation from Drug Manufacturers related to the Standard Offering to Plan Sponsors must not be based on List Price or a related benchmark.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "compensation received by Respondent from Drug Manufacturers (including any administrative fees, data fees, or other fees) related to the Standard Offering to Plan Sponsors will not be based, directly or indirectly, on the List Price of any Drug Product",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Provide Plan Sponsors additional automated reporting, including an annual report disclosing each Drug Product cost and pharmacy claim-level reporting.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent will provide as part of its Standard Offering to Plan Sponsors additional automated reporting for Plan Sponsors including an annual report disclosing each Drug Product costs and pharmacy claim-level reporting",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "Provide Plan Sponsors the data needed to comply with the Transparency in Coverage regulations.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent will provide Plan Sponsors with any data or other information necessary for Plan Sponsors to comply with the Transparency in Coverage regulations",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Fully disclose to each Plan Sponsor any compensation paid or facilitated to consultants or brokers in connection with pharmacy benefit services.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent will fully disclose to each Plan Sponsor any such compensation paid or facilitated.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Include in the Standard Offering to Retail Community Pharmacies reimbursement at actual acquisition cost plus a dispensing fee, conditioned on quarterly cost data, with a methodology disclosure if data cannot be provided.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent will compensate each Retail Community Pharmacy based upon its actual cost of acquiring prescription drugs plus a dispensing fee",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Include in the Standard Offering to Retail Community Pharmacies additional payments for Non-Dispensing Services performed by Retail Community Pharmacies.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Respondent will agree to make additional payments for all Non-Dispensing Services performed by Retail Community Pharmacies",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Not exclude any willing Retail Community Pharmacy from the Standard Offering to Retail Community Pharmacies.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Respondent will not exclude any Retail Community Pharmacy willing to agree to the terms and conditions for participation",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-01-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Spend at least $10 million annually for five years after the Implementation Date to promote the Standard Offerings to Plan Sponsors and Retail Community Pharmacies.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Spend a minimum annual amount of $10 million to advertise, market, and otherwise promote the Standard Offering to Plan Sponsors",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Minimum annual promotional spend, not a payment to the Commission; amount_usd left null."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Disclose, clearly and conspicuously, the Standard Offering to Plan Sponsors in promotional materials directed to Plan Sponsors.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Disclose, Clearly and Conspicuously, the existence and availability of Respondent's Standard Offering to Plan Sponsors in any material created by Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Disclose, clearly and conspicuously, the Standard Offering to Retail Community Pharmacies in promotional materials directed to those pharmacies.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Disclose, Clearly and Conspicuously, the existence and availability of Respondent's Standard Offering to Retail Community Pharmacies in any material created by Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.D",
+   "summary": "In response to any request for proposal from a Plan Sponsor or its representative, disclose clearly and conspicuously an explanation of the benefits of the Standard Offering (Exhibit A).",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Disclose, Clearly and Conspicuously, in response to any request for proposal to Respondent for a Pharmacy Benefit Plan from a Plan Sponsor or any entity acting on behalf of a Plan Sponsor",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.E",
+   "summary": "Not disparage the Standard Offering to Plan Sponsors in promotional materials to Plan Sponsors.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Not disparage Respondent's Standard Offering to Plan Sponsors in any material created by Respondent to advertise, market, or otherwise promote its products and services to Plan Sponsors",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.F",
+   "summary": "Not disparage the Standard Offering to Retail Community Pharmacies in promotional materials to those pharmacies.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Not disparage Respondent's Standard Offering to Retail Community Pharmacies in any material created by Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.G",
+   "summary": "Not require or coerce a Plan Sponsor to adopt a plan with terms that differ from the Standard Offering to Plan Sponsors.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Not require or coerce any Plan Sponsor to adopt a Pharmacy Benefit Plan that includes terms that differ from Respondent's Standard Offering to Plan Sponsors",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.H",
+   "summary": "Not require or coerce a Retail Community Pharmacy to adopt terms that differ from the Standard Offering to Retail Community Pharmacies.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Not require or coerce any Retail Community Pharmacy to adopt terms that differ from Respondent's Standard Offering to Retail Community Pharmacies",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Implementation Date"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "By July 1, 2028, move Ascent's rebate negotiating and contracting activities, employees, functions and assets from Switzerland to the United States.",
+   "category": "divestiture",
+   "who": "Respondent",
+   "quote": "All activities, employees, functions, and assets used by Respondent Ascent for the purpose ofrebate negotiating and contracting will be moved from Switzerland to the United States.",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-07-01"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Category chosen as nearest fit (relocation of functions and assets)."
+  },
+  {
+   "clause": "X.B",
+   "summary": "Any Rebate GPO owned or controlled by Respondent must comply with the GPO Safe Harbor reporting and disclosure obligations in 42 C.F.R. 1001.952.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Any Rebate GPO owned or controlled by Respondent will comply with the GPO Safe Harbor reporting and disclosure obligations",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2028-07-01"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.A",
+   "summary": "Within 30 days of issuance, notify the Bureau Directors of three proposed Monitor candidates; appoint a Monitor with their consent and enter a Monitor Agreement approved by the Commission.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within 30 days of the date this Order is issued, Respondent shall notify the BC and BCP Bureau Directors via email at bccompliance@ftc.gov of the identity of three proposed Monitor candidates.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "BC and BCP Bureau Directors",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII.E(1)",
+   "summary": "Cooperate with and assist the Monitor, including full access to personnel, information and facilities, and not interfere with the Monitor.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Cooperate with and assist the Monitor in performing his or her duties for the purpose of reviewing Respondent's compliance with its obligations under this Order",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.E(3)",
+   "summary": "Pay the Monitor's fees and expenses as set out in the Monitor Agreement.",
+   "category": "payment",
+   "who": "Respondent",
+   "quote": "Pay the Monitor fees and expenses as set forth in the Monitor Agreement",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.E(4)",
+   "summary": "Indemnify and hold the Monitor harmless for claims connected with the Monitor's duties, except for gross negligence or willful misconduct by the Monitor.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Indemnify and hold the Monitor harmless against any loss, claim, damage, liability, and expense",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XII.E(5)",
+   "summary": "Not terminate the Monitor except with Bureau Directors' consent or for serious misconduct; propose a replacement within 30 days after any termination or departure.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Not terminate the Monitor except (a) with the consent of the BC and BCP Bureau Directors or (b) for serious misconduct",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A(1)",
+   "summary": "File a verified interim compliance report 30 days after issuance and every 90 days thereafter until the Implementation Date.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "An interim compliance report 30 days after the date this Order is issued, and every 90 days thereafter until the Implementation Date;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 90,
+    "unit": "days"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A(2)",
+   "summary": "File annual verified compliance reports on each anniversary of issuance.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Annual compliance reports, to be filed on the anniversary of the date this Order is issued;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A(3)",
+   "summary": "File additional compliance reports as the Commission or its staff request.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Additional compliance reports as the Commission or its staff may request.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.C",
+   "summary": "Retain, for 5 years after filing each compliance report, documents with relevant information on compliance, and provide copies to Commission staff on request.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "For a period of 5 years after filing a compliance report, Respondent shall retain documents that are within its custody or control and contain relevant information",
+   "deadline": null,
+   "duration": {
+    "anchor": "none",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIV",
+   "summary": "Notify the Commission at least 30 days before dissolution, acquisition, merger or consolidation of a Respondent entity, or any other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the change in Respondent (notice due at least 30 days before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice due before the event, not after."
+  },
+  {
+   "clause": "XV",
+   "summary": "On written request and 5 business days' notice, permit Commission representatives access to facilities and records and to interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall, without restraint or interference, permit any duly authorized representative",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "written request and notice from the Commission"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XVI",
+   "summary": "In related Commission legal proceedings, cooperate: authenticate documents, accept subpoenas, produce employees for testimony, bear its own costs, and consent to jurisdiction in D.D.C.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall cooperate with the Commission and its staff and shall: A. Use reasonable best efforts to authenticate documents promptly upon request;",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "XVII",
+   "summary": "Order remains in effect for 10 years following the Implementation Date.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "this Order will remain in effect for a term of 10 years following the Implementation Date.",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "years",
+    "event": "Implementation Date"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Proposed Decision and Order as to the ESI respondents only (Express Scripts, Evernorth, Medco, Ascent); does not cover Caremark Rx, Zinc Health Services, OptumRx, OptumRx Holdings or Emisar Pharma Services. Issued date blank in the text; unsigned proposed copy. Docket No. 9437. Source text is OCR with spacing errors (for example \"Evemorth\" for Evernorth). XI (meeting competition) is a permission and not encoded. Monitor duties of the Monitor itself and Exhibit A letter text are not encoded."
+ }
+}
