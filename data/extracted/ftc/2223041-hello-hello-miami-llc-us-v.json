@@ -1,0 +1,374 @@
+{
+ "order_id": "ftc-2223041-hello-hello-miami-llc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Hello Hello Miami, LLC., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/HHM-DefaultJudgment.pdf",
+ "source_sha256": "11a6a7fda94b1655c8451b17367fb4cae564d5e0943909a13ab074310989c41b",
+ "source_doc_id": "e02047ac56-default-final-judgment-and-permanent-injunction",
+ "text_path": "data/text/ftc/2223041-hello-hello-miami-llc-us-v/e02047ac56-default-final-judgment-and-permanent-injunction.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida, Miami Division",
+ "docket_numbers": [
+  "23-cv-22553-BLOOM/Torres"
+ ],
+ "catalog_timeline_date": "2023-12-22",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-12-22",
+  "signing": "2023-12-22",
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Hello Hello Miami, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Luis E. Leon Amaris",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants are permanently barred from assisting or substantially supporting any person they know or should know is transmitting telemarketing calls that deliver prerecorded messages, go to Do Not Call Registry numbers, or impersonate another person.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Defendants, whether acting directly or indirectly, are permanently\nrestrained and enjoined from Assisting or providing substantial assistance or support to any\nPerson that Defendants know, or should know, is engaged in initiating, causing the initiation of,\nor transmitting Telemarketing calls",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those in active concert are permanently barred, in connection with telemarketing, from violating or assisting others to violate the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently\nrestrained and enjoined from engaging in, causing others to engage in, or Assisting others\nengaging in violating the Telemarketing Sales Rule",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III(1)",
+   "summary": "Defendants must not provide VoIP telephony services or telephone numbers to a new or prospective customer without first carrying out a reasonable screening that collects and checks specified customer information.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "providing VoIP telephony services or telephone numbers to any new or prospective customer,\nwithout first engaging in a reasonable screening of that customer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III(2)",
+   "summary": "Defendants must complete reasonable screening of existing customers within 60 days of entry, and repeat the screening for all customers annually.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "For existing customers, such\nreasonable screening must occur and be completed within 60 days of the entry of this Order. For\nall customers, such reasonable screening must recur annually.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Defendants must immediately terminate, or decline to enter, a business relationship with any customer whose screening shows specified problems, such as no DNC Registry account number or false information.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must immediately terminate, or refrain from entering into, any [...] business relationship with a customer if a review under Section III reveals that:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Defendants must immediately terminate, or decline to enter, a business relationship with any customer when they learn of information suggesting the customer is engaging in conduct prohibited by Sections I or II.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants must also immediately terminate, or refrain from entering into, any\nbusiness relationship with a customer if Defendants become aware of or obtain any information\nsuggesting that the customer is engaging in conduct prohibited in Sections I or II of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Judgment of $211,275.69 is entered as a civil penalty against Luis Leon and Hello Hello Miami, jointly and severally; Defendants must pay it to the Treasurer of the United States within 7 days of entry.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Defendants are ordered to pay to Plaintiff, by making payment to the Treasurer of\nthe United States, $211,275.69. Such payment must be made within 7 days of entry of this Order\nby electronic fund transfer",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 211275.69,
+   "judgment_usd": 211275.69,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Section V.A enters the $211,275.69 judgment as a civil penalty; recorded once here."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Each Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an\nacknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C(1)",
+   "summary": "For 20 years after entry, Luis Leon (for businesses he controls) and Hello Hello Miami must deliver a copy of the Order to managerial employees and VoIP agents, within 7 days of entry for current personnel and before others assume their responsibilities.",
+   "category": "notice",
+   "who": "Luis Leon and Hello Hello Miami",
+   "quote": "For 20 years after entry of this Order, Luis Leon, for any business that he, individually or\ncollectively with any other Defendant is the majority owner or controls directly or\nindirectly, and Hello Hello Miami, must deliver a copy of this Order to all employees\nhaving managerial responsibilities for VoIP services",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery within 7 days of entry applies to current personnel; for all others, before they assume their responsibilities."
+  },
+  {
+   "clause": "VI.C(2)",
+   "summary": "Defendants must obtain a signed and dated acknowledgment of receipt of the Order within 30 days from each person to whom they delivered a copy.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a\nDefendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a\nsigned and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order to the individual or entity"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report covering contact points, businesses, a description of compliance with each Section, and copies of acknowledgments, plus personal and business details.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance\nreport, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B(1)",
+   "summary": "For 20 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in contact point or in the structure of Hello Hello Miami or an affiliated entity; Luis Leon must also report changes in name, residence, title or role.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a compliance\nnotice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure of an entity"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B(2)",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against that Defendant.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant\nwithin 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Paragraph numbering and letters are partly lost in the text; clause id follows the order's own numbering (item 2 under the compliance-notice paragraph)."
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 20 years after entry, Hello Hello Miami and Luis Leon must create, and retain each record for 5 years, accounting, personnel and compliance records.",
+   "category": "recordkeeping",
+   "who": "Hello Hello Miami and Luis Leon",
+   "quote": "Defendants must create certain records for 20 years\nafter entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the Plaintiff or the Commission, each Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Plaintiff\nor the Commission, each Defendant must: submit additional compliance reports or other requested\ninformation, which must be sworn under penalty of perjury; appear for depositions; and produce\ndocuments for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Plaintiff or the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendants must permit representatives of the Plaintiff and the Commission to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendant must permit representatives of the\nPlaintiff and the Commission to interview any employee or other person affiliated with any\nDefendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "United States v. Hello Hello Miami, LLC; default final judgment and permanent injunction signed by Judge Bloom, 'DONE AND ORDERED ... December 22, 2023' (docket header 'Entered on FLSD Docket 12/22/2023'). No sunset clause; injunctions permanent; reporting and recordkeeping run 20 years from entry. Paragraph letters in Sections VI-VIII are partly lost in the text, so clause ids follow the order's section numbers."
+ }
+}

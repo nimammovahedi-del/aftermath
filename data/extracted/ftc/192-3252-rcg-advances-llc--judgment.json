@@ -1,0 +1,112 @@
+{
+ "order_id": "ftc-192-3252-rcg-advances-llc--judgment",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "RCG Advances, LLC",
+ "catalog_timeline_date": "2024-02-14",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/217-finaljudgment.pdf",
+ "source_sha256": "7fd53cccc6c71671e8b3f37088749bf2766c9073ba230198a7e0160657e811f3",
+ "source_doc_id": "0487549715-final-judgment",
+ "text_path": "data/text/ftc/192-3252-rcg-advances-llc/0487549715-final-judgment.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of New York",
+ "docket_numbers": [
+  "20-cv-4432"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-02-06"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Jonathan Braun",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "III.1",
+   "summary": "Judgment of $3,421,067 is entered against Jonathan Braun as monetary relief under Section 19, joint and several with earlier judgments against RAM Capital Funding LLC, Tzvi Reich, RCG Advances, LLC and Robert Giardina; no payment date is stated.",
+   "category": "payment",
+   "who": "Defendant Jonathan Braun",
+   "quote": "Judgment in the amount of THREE MILLION, FOUR HUNDRED AND TWENTY-ONE THOUSAND, AND SIXTY-SEVEN Dollars ($3,421,067) is entered in favor of the FTC against defendant Jonathan Braun",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 3421067,
+   "judgment_usd": 3421067,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text states no payment deadline; amount_usd set to the judgment figure."
+  },
+  {
+   "clause": "III.4",
+   "summary": "Judgment of $16,956,000 is entered against Jonathan Braun as a civil penalty, with post-judgment interest at the legal rate; no payment date is stated.",
+   "category": "payment",
+   "who": "Defendant Jonathan Braun",
+   "quote": "Judgment in the amount of SIXTEEN MILLION, NINE HUNDRED AND FIFTY-SIX THOUSAND dollars ($16,956,000) is entered in favor of the FTC against defendant Jonathan Braun",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": 16956000,
+   "judgment_usd": 16956000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text states no payment deadline."
+  },
+  {
+   "clause": "III.3",
+   "summary": "Any institution or person holding Braun's accounts or assets must turn them over to the FTC within ten business days of receiving a copy of the judgment, in partial satisfaction of the $3,421,067 judgment.",
+   "category": "affirmative_act",
+   "who": "Any person or institution holding Braun's assets",
+   "quote": "shall, within ten (10) business days from receipt of a copy of this Judgment, turn over such account or assets to the FTC or its designated agent.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "receipt of a copy of this Judgment"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Third-party duty. Clause III.6 is the parallel duty for the civil penalty judgment and has the same wording; recorded once here."
+  },
+  {
+   "clause": "III.7",
+   "summary": "Braun gives up all rights in assets transferred under the judgment and may not seek their return.",
+   "category": "affirmative_act",
+   "who": "Defendant Jonathan Braun",
+   "quote": "Defendant Jonathan Braun relinquishes dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Findings of fact, conclusions of law and Final Judgment against Jonathan Braun only; co-defendants RCG Advances, LLC, Ram Capital Funding, LLC, Robert Giardina and Tzvi Reich were resolved by earlier judgments (ECF 102, 127) and are not bound by this document. Judge's date line reads 'February _, 2024' (day blank), so entry is null; clerk header shows Filed 02/06/24. No injunction here: the permanent injunction is a separate earlier order (ECF 183). No sunset clause. Clauses III.2, III.5 (enforceability), III.8 (use of funds) and III.9 are not separate respondent duties."
+ }
+}

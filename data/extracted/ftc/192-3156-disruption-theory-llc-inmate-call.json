@@ -1,0 +1,292 @@
+{
+ "order_id": "ftc-192-3156-disruption-theory-llc-inmate-call",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Disruption Theory LLC (Inmate Call)",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/dkt._108_stipulated_settlement_and_final_order.pdf",
+ "source_sha256": "aaab1ac12a8307a0c5a163828af9a7cacc422a954bd44155d3229c934bc419bd",
+ "source_doc_id": "670bd879b1-stipulated-settlement-agreement-and-order-for-pe",
+ "text_path": "data/text/ftc/192-3156-disruption-theory-llc-inmate-call/670bd879b1-stipulated-settlement-agreement-and-order-for-pe.txt",
+ "catalog_timeline_date": "2021-10-14",
+ "forum": "federal_court",
+ "court": "United States District Court for the Northern District of California",
+ "docket_numbers": [
+  "Case No. 20-CV-06919-VC",
+  "3:20-cv-06919-VC"
+ ],
+ "is_proposed_or_unsigned": true,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2021-10-14"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Marc Grisham",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Grisham and those in concert are permanently barred from misrepresenting affiliation or endorsement, quantity (including that a service is unlimited), price, or other material facts in marketing any good or service.",
+   "category": "prohibition",
+   "who": "Grisham",
+   "quote": "are permanently restrained and enjoined from misrepresenting, or assisting others in misrepresenting, expressly or by implication",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.A",
+   "summary": "Within 14 days of entry, Grisham must post the prescribed notice about the FTC lawsuit on his consumer-facing websites, and keep it posted until two years after entry.",
+   "category": "affirmative_act",
+   "who": "Grisham",
+   "quote": "Within fourteen (14) days after the date of entry of this Order post a Clear and Conspicuous notice on",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 14,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 2,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Within 30 days of entry, Grisham must email the Attachment A notice individually to each consumer the FTC identifies, with the prescribed subject line and sender name.",
+   "category": "notice",
+   "who": "Grisham",
+   "quote": "Within 30 days after the date of entry of this Order, Grisham must notify all consumers identified by the FTC by emailing each consumer a notice as shown in Attachment A.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Consumers identified by the FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Grisham must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Grisham",
+   "quote": "Grisham, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "For 5 years, Grisham must deliver the Order to principals, officers, directors, managers and managerial personnel and agents of businesses he majority-owns or controls; within 7 days of entry for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Grisham",
+   "quote": "Delivery must occur within 7 days of entry of this Order for current personnel.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Grisham must obtain a signed and dated acknowledgment of receipt of the Order from each person given a copy, within 30 days.",
+   "category": "notice",
+   "who": "Grisham",
+   "quote": "he must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Anchor read as delivery of the Order copy."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "One year after entry, Grisham must submit a sworn compliance report covering contacts, businesses, activities and compliance with each Section.",
+   "category": "reporting",
+   "who": "Grisham",
+   "quote": "One year after entry of this Order, Grisham must submit a compliance report,",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "For 15 years, Grisham must submit a sworn compliance notice within 14 days of any change in name, residence, business role, contact point or entity structure.",
+   "category": "reporting",
+   "who": "Grisham",
+   "quote": "For 15 years after entry of this Order, Grisham must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in name, residence, business role, designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Grisham must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of filing.",
+   "category": "notice",
+   "who": "Grisham",
+   "quote": "Grisham must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Grisham within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V",
+   "summary": "For 15 years Grisham must create accounting, personnel, complaint, compliance and advertising records for businesses he majority-owns or controls, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Grisham",
+   "quote": "Grisham must create certain records for 15 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Within 14 days of a written request Grisham must submit further sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Grisham",
+   "quote": "Within 14 days of receipt of a written request from a representative of the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "Grisham must permit Commission representatives to communicate directly with him and to interview affiliated employees or persons who agree to be interviewed.",
+   "category": "cooperation",
+   "who": "Grisham",
+   "quote": "Grisham must permit representatives of the Commission to interview any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Covers only Defendant Marc Grisham (a/k/a Mark Grisham, d/b/a inmatecall.com and inmatecallsolutions.com); Disruption Theory LLC, Emergent Technologies LLC and Courtney Grisham are not covered. Footer reads 'Stipulated Settlement Agreement and [Proposed] Order'; text shows no judge signature or entry date (signature pages are blank in text), so marked proposed/unsigned; filed 10/14/21 from Document 108 header. No monetary relief. No sunset clause. The FTC's step in II.B (identify consumers within 10 days) is the Commission's own duty and not recorded."
+ }
+}

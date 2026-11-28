@@ -1,0 +1,387 @@
+{
+ "order_id": "ftc-x240021-restoro-reimage",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Restoro-Reimage",
+ "catalog_timeline_date": "2024-03-18",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Restoro.SignedOrder.pdf",
+ "source_sha256": "92c726e94473618d0f82ffd8e781bb0f84f79733237b68277ef8c07d12bd52af",
+ "source_doc_id": "d98df5ff77-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/x240021-restoro-reimage/d98df5ff77-stipulated-order-for-permanent-injunction-moneta.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the District of Columbia",
+ "docket_numbers": [
+  "1:24-cv-00735-JMC"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-03-12",
+  "signing": "2024-03-12",
+  "filed": "2024-03-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Restoro Cyprus Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Reimage Cyprus Limited",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants and those in active concert are permanently barred from misrepresenting that a security or performance issue was detected on a consumer's device, or any other material fact about any good or service.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "In telemarketing, Defendants are permanently barred from making false or misleading statements to induce payment and from violating the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby permanently restrained and enjoined from: A. Making a false or misleading statement to induce any person to pay for goods or services or to induce a charitable contribution; or B. Violating the TSR",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote spans II.A and II.B."
+  },
+  {
+   "clause": "III",
+   "summary": "Judgment of $26,000,000 is entered jointly and severally; Defendants must pay it to the Commission by electronic fund transfer within 7 days of entry (funds held in escrow by their counsel).",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 26000000,
+   "judgment_usd": 26000000,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": "The first paragraph of Section III enters the same judgment; recorded once."
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendants give up all rights in assets transferred under the order and may not seek their return.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants relinquish dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendants must give the Commission customer information it requests in writing for redress administration, in the form it prescribes, within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related to redress, Defendants must provide it, in the form prescribed by the Commission, within 14 days;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendants may not disclose, use or benefit from pre-order customer information from Tech Support Products or Services, except use until August 31, 2024 only as needed to provide the product or service or refunds; no selling to those customers.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "However, Defendants may use customer information until August 31, 2024 and only as necessary to provide a Tech Support Product or Service or refunds to customers.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.88,
+   "notes": "Limited use permitted until 2024-08-31 (date printed in text)."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Defendants must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants must fully cooperate with the Commission in this case and related investigations, provide truthful information, and produce officers and employees for proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with representatives of the Commission in this case and in any investigation related to or associated with the transactions or the occurrences that are the subject of the Complaint.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Each Defendant must submit a sworn acknowledgment of receipt of the order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 5 years each Defendant must deliver a copy of the order to principals, officers, directors, managers and relevant employees and agents; within 7 days for current personnel, otherwise before they start.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 5 years after entry of this Order, each Defendant must deliver a copy of this Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Defendants must obtain a signed and dated acknowledgment of receipt from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "From each individual or entity to which a Defendant delivered a copy of this Order, that Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities, compliance description and acknowledgments.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One year after entry of this Order, each Defendant must submit a compliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For 10 years each Defendant must submit a sworn compliance notice within 14 days of any change in contact point or in the structure of related entities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For 10 years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any change in the listed matters"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.92,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For 10 years Defendants must create accounting, personnel, complaint and refund, compliance, advertising and call records, and keep each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 14 days of a written Commission request, each Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or other requested information, which must be sworn under penalty of perjury; appear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.93,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Stipulated order signed by the judge (date 'March 12, 2024' printed, partly garbled glyphs near the signature); clerk header shows Filed 03/15/24. Letter and number markers for sub-paragraphs are lost in the text, so clause ids follow the section and paragraph order. Attachment A (16 CFR Part 310 text) is not extracted. No sunset clause; prohibitions are permanent. Duplicate first paragraph of III (judgment) merged with the payment duty."
+ }
+}

@@ -1,0 +1,471 @@
+{
+ "order_id": "ftc-2023128-trend-deploy",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Trend Deploy",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/063-Final-Judgment-and-Order-for-Permanent-Injunction.pdf",
+ "source_sha256": "c78fc73ed8e2442f274f6e0cc3e888a3c929df2d6bcce043868f253d0dbd210d",
+ "source_doc_id": "e6b06aaed7-final-judgment-and-order-for-permanent-injunctio",
+ "text_path": "data/text/ftc/2023128-trend-deploy/e6b06aaed7-final-judgment-and-order-for-permanent-injunctio.txt",
+ "catalog_timeline_date": "2023-06-05",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida, Ocala Division",
+ "docket_numbers": [
+  "Case No. 5:21-cv-343-BJD-PRL"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-05-15"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Frank Romero",
+   "role": "defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant is permanently barred from advertising, marketing, promoting or offering for sale any Protective Goods and Services, or assisting others in doing so.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "permanently is Defendant that ORDERED FURTHER IS IT\nor promoting, marketing, advertising, the from enjoined and restrained",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "II.A",
+   "summary": "In selling goods ordered by mail, internet or telephone, Defendant must not represent without a reasonable basis that goods will ship within the stated time, within 30 days if none is stated, or by a revised date.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "will: Defendant that basis, reasonable a without Representing, A.\nShip (2) solicitation; his in stated time the within ordered Ship (1) goods",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Section II.B (informing buyers of inability to make a representation about delay) folded into II.A/II.C."
+  },
+  {
+   "clause": "II.C",
+   "summary": "If Defendant cannot ship within the stated time, he must offer buyers an option to consent to the delay or cancel and receive a prompt refund, within a reasonable time after learning of it and no later than the stated period.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "the to consent to either Option the with buyers provide to Failing C.\nwhere Refund Prompt a receive and order the cancel to or Shipping in delay",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "Applicable Time Period"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Deadline is a reasonable time after learning of inability, no later than the end of the Applicable Time Period; summarised as event."
+  },
+  {
+   "clause": "II.D",
+   "summary": "If a buyer has agreed to a revised shipping date and Defendant becomes unable to ship by it, he must offer a renewed option to consent to further delay or cancel with a prompt refund.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Shipping revised definite a to consented has buyer the Where D.\nto unable is he aware becomes Defendant the and II.C, Section under date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "expiration of the revised definite Shipping date"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "II.E",
+   "summary": "Defendant must cancel orders and give a Prompt Refund when a buyer requests cancellation, when an option required by II.C is not provided, or when Defendant decides not to ship.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Prompt a with buyer the provide and order any cancel to Failing E.\nRefund:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Prompt Refund is defined as sent within 7 days (first-class mail or equivalent)."
+  },
+  {
+   "clause": "IV",
+   "summary": "Defendant is permanently barred from misrepresenting shipping or delivery times, refund policy, nature or quality of a good, certifications, endorsements, or other material facts about any good or service.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "others assisting or from, enjoined and restrained permanently are service, or\nmisrepresenting: implication, by or expressly in,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "V",
+   "summary": "Defendant is barred from making health benefit, performance, efficacy, safety or side effect claims about any good or service unless he has competent and reliable scientific evidence substantiating them.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "any making from enjoined and restrained permanently are service, or\nbenefits, health the about implication, by or expressly representation,",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "VI",
+   "summary": "Civil penalty judgment of $2,562.21 is entered for the Plaintiff against Defendant.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "for entered is ($2,562.21) cents twenty-one and dollars sixty-two hundred\nof violations Defendant's for penalty civil a as Defendant against Plaintiff",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 2562.21,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Payment deadline and method not stated in text."
+  },
+  {
+   "clause": "VII",
+   "summary": "Monetary judgment of $989,483.69 is entered for the Commission against Defendant as monetary relief under Section 19.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "cents sixty-nine and dollars eighty-three four-hundred thousand, nine\nmonetary as Defendant against Commission the for entered is ($989,483.69)",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 989483.69,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Payment deadline and method not stated in text; no suspension stated."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Unless already done, Defendant must furnish his taxpayer identifying numbers to the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "so, done has already he unless Defendant, 7701, \u00a7 U.S.C. 31 Under\nwhich numbers, identifying taxpayer his Commission the to furnish must",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "On written request, Defendant must provide customer information needed for redress, in the Commission's prescribed form, within 14 days.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "within Commission, the by prescribed form the in it, provide must\ndays; 14",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Defendant must not disclose, use or benefit from customer information obtained before entry in connection with the sale of Protective Goods and Services.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "including information, customer from benefitting or using, Disclosing, B.\nnumber, security social address, email number, telephone address, name, the",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Defendant must destroy such customer information within 30 days after written direction from the Commission.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "his in forms all in information customer such destroy to Failing C.\nwritten of receipt after days 30 within control or custody, possession,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "X.A",
+   "summary": "Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "the to submit must Order, this of entry of days 7 within Defendant, A.\npenalty under sworn Order this of receipt of acknowledgment an Commission",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 20 years after entry, Defendant must deliver a copy of the Order to managerial employees, relevant agents and representatives, and successor entities; current personnel within 7 days, others before they start.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "of copy a deliver must Defendant Order, this of entry after years 20 For\nconduct for responsibilities managerial having employees all (1) to: Order this",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "X.C",
+   "summary": "Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each recipient of the Order.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "of copy a delivered Defendant a which to entity or individual each From C.\ndated and signed a days, 30 within obtain, must Defendant that Order, this",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file. Anchor is delivery, not a defined term."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contacts, businesses, activities and how he complies with each Section.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "a submit must Defendant Order, this of entry after year One A.\nperjury: of penalty under sworn report, compliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 20 years after entry, Defendant must submit a sworn compliance notice within 14 days of any change in contact point, entity structure, name, residence or business role.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "a submit must Defendant Order, this of entry after years 20 For B.\nany of days 14 within perjury, of penalty under sworn notice, compliance",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in the listed items"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Defendant must notify the Commission of any bankruptcy or insolvency filing by or against him within 14 days of its filing.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "any filing of notice Commission the to submit must Defendant C.\nor by proceeding similar or proceeding, insolvency petition, bankruptcy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "XII",
+   "summary": "For 20 years after entry, Defendant must create specified records (accounting, personnel, complaints and refunds, compliance, marketing materials) and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "certain create must Defendant that ORDERED FURTHER IS IT\n5 for record such each retain and Order the of entry after years 20 for records",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written Commission request, Defendant must submit additional compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "of representative a from request written a of receipt of days 14 Within A.\nor reports compliance additional submit must: Defendant Commission, the",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendant must permit Commission representatives to interview any consenting employee or affiliated person.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "the of representatives permit must Defendant Defendant. with directly\nany with affiliated person other or employee any interview to Commission",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text has each line's words in reverse order; quote copied exactly as it appears in the text file."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Defendant Frank Romero, sole proprietor doing business as Trend Deploy. Source text extraction has the words of every line in reverse order; quotes are copied verbatim from that scrambled text and read backwards line by line. Judge's day of signing is garbled ('this l day of May 2023'); entry left null, clerk 'Filed 05/15/23' in filed. Section III (records creating a rebuttable presumption) not extracted as an obligation. No sunset clause (20-year reporting/recordkeeping durations only). Summary judgment order, not a stipulated order."
+ }
+}

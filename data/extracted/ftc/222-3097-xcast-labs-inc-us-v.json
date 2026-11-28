@@ -1,0 +1,377 @@
+{
+ "order_id": "ftc-222-3097-xcast-labs-inc-us-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "XCast Labs, Inc., U.S. v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ECF38-Stipulated%20Order-XCastLabs.pdf",
+ "source_sha256": "3331bb8a767770567cefb9586030068007378c2ca1a1288b340289f9a6431279",
+ "source_doc_id": "c97e2d2076-stipulated-order-for-permanent-injunction-civil",
+ "text_path": "data/text/ftc/222-3097-xcast-labs-inc-us-v/c97e2d2076-stipulated-order-for-permanent-injunction-civil.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Central District of California",
+ "docket_numbers": [
+  "2:23-cv-03646-ODW-JC"
+ ],
+ "catalog_timeline_date": "2024-01-02",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2023-12-28",
+  "signing": "2023-12-28",
+  "filed": "2023-12-28"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "XCast Labs, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendant and those in active concert are permanently barred, in connection with telemarketing, from violating the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "in connection with Telemarketing, are\npermanently restrained and enjoined from violating the Telemarketing Sales Rule,\n16 C.F.R. Part 310",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II",
+   "summary": "Defendant is permanently barred from providing substantial assistance to any high-risk customer it knows or should know is making prerecorded or Do Not Call Registry telemarketing calls, or calls showing a caller ID it lacks authority to use.",
+   "category": "prohibition",
+   "who": "Defendant",
+   "quote": "is permanently restrained and enjoined from providing substantial\nassistance or support to any High-Risk Customer that Defendant knows, or should\nknow, is engaged in:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendant must not provide interconnected VoIP services or assign telephone numbers without ongoing automated procedures to block calls showing unassigned or invalid caller ID numbers or lacking STIR/SHAKEN authentication.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "is permanently restrained and enjoined from providing\ninterconnected VoIP telephony services or provisioning or assigning telephone\nnumbers without having ongoing automated procedures in place to block calls that:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV(1)",
+   "summary": "Defendant must complete a reasonable screening of each new or prospective customer, collecting and checking specified information, before beginning to provide services.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For new\nor  prospective  Customers,  such reasonable screening must occur and be completed\nbefore beginning to provide  services to the new  Customer.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Screening content is listed in IV.A-C; customers receiving only certain IPPBX services are excluded under IV.D."
+  },
+  {
+   "clause": "IV(2)",
+   "summary": "Defendant must begin and complete screening of existing customers within 60 days of entry, and repeat screening of all customers annually.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "For existing Customers,\nsuch review must begin and be completed within 60 days of entry of this Order.   For\nall Customers, such reasonable screening must recur annually.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Defendant must immediately terminate, or decline to enter, a relationship with any customer whose screening shows specified problems, such as no Do Not Call account number, false information, or repeated traceback requests.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must immediately terminate or refrain from entering into a\nrelationship with a Customer if a review under Section IV reveals that the Customer:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Defendant must immediately terminate, or decline to enter, a business relationship with any customer when it learns of information suggesting the customer is engaging in conduct prohibited by Sections I, II or III.",
+   "category": "affirmative_act",
+   "who": "Defendant",
+   "quote": "Defendant must also immediately terminate, or refrain from entering\ninto, any business relationship with a Customer if Defendant becomes aware of or\nobtains any information suggesting that the Customer is engaging in conduct\nprohibited in Sections I, II, or III of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Judgment of $10,000,000 is entered against Defendant as a civil penalty and is suspended on the basis of Defendant's financial representations; it becomes due if the Court later lifts the suspension.",
+   "category": "payment",
+   "who": "Defendant",
+   "quote": "Judgment in the amount of Ten Million Dollars ($10,000,000) is\nentered in favor of Plaintiff against Defendant as a civil penalty.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": 0,
+   "judgment_usd": 10000000,
+   "suspended": true,
+   "confidence": 0.9,
+   "notes": "Section VII.B suspends the whole judgment; VII.D-E provide that it becomes immediately due, plus interest, if the Court finds material misstatement or omission in the financial representations."
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendant must cooperate fully with Plaintiff and the Commission, provide truthful and complete information, and cause its personnel to appear for interviews and proceedings on 5 days written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must fully cooperate\nwith representatives of Plaintiff and the Commission in this case and in any investigation\nrelated to or associated with the transactions or the occurrences that are the subject\nof the Complaint.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Defendant must submit to the Commission a sworn acknowledgment of receipt of the Order within 7 days of entry.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant, within 7 days of entry of this Order, must submit to the\nCommission an acknowledgment of receipt of this Order sworn under penalty of\nperjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 5 years after entry, Defendant must deliver a copy of the Order to principals, officers, managers and relevant personnel, within 7 days of entry for current personnel and before others assume their responsibilities.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 5 years after entry of this Order, Defendant must deliver a copy of\nthis Order to: (1) all principals, officers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Delivery within 7 days of entry applies to current personnel; for all others, before they assume their responsibilities."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, Defendant must submit a sworn compliance report covering contact points, businesses, a description of compliance with each Section, and copies of acknowledgments.",
+   "category": "reporting",
+   "who": "Defendant",
+   "quote": "One year after entry of this Order, Defendant must submit a compliance\nreport, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 10 years after entry, Defendant must submit a sworn compliance notice within 14 days of any change in a designated point of contact or in the structure of Defendant or an affiliated entity.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "For 10 years after entry of this Order, Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any change in\nthe following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or in structure of an entity"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Defendant must notify the Commission within 14 days of the filing of any bankruptcy, insolvency or similar proceeding by or against Defendant.",
+   "category": "notice",
+   "who": "Defendant",
+   "quote": "Defendant must submit to the Commission notice of the filing of any\nbankruptcy petition, insolvency proceeding, or similar proceeding by or against\nDefendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy petition, insolvency proceeding or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For 10 years after entry, Defendant must create, and retain each record for 5 years, accounting, personnel and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendant",
+   "quote": "Defendant must create certain records for\n10 years after entry of the Order, and retain each such record for five years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request from the Commission or Plaintiff, Defendant must submit additional sworn compliance reports or information, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Commission or Plaintiff, Defendant must:  submit additional compliance reports\nor other requested information, which must be sworn under penalty of perjury;\nappear for depositions; and produce documents for inspection and copying.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of written request from a representative of the Commission or Plaintiff"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendant must permit representatives of the Commission and Plaintiff to interview any employee or other affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendant",
+   "quote": "Defendant must permit\nrepresentatives of the Commission and Plaintiff to interview any employee or other\nperson affiliated with Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "United States v. XCast Labs, Inc.; stipulated order marked 'NOTE: CHANGES MADE BY THE COURT', signed by Judge Wright with printed date December 28, 2023 (also Filed 12/28/23). Single defendant. No sunset clause; injunctions are permanent; reporting notices and recordkeeping run 10 years from entry. Appendix A (Telemarketing Sales Rule text) not extracted. Docket number as printed in the page header is 2:23-cv-03646-ODW-JC."
+ }
+}

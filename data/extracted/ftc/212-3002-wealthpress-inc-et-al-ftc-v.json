@@ -1,0 +1,420 @@
+{
+ "order_id": "ftc-212-3002-wealthpress-inc-et-al-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "WealthPress, Inc., et al., FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/12_-_final_stipulated_order.pdf",
+ "source_sha256": "1dda56a71e090ec02ca5980a6008c9ed4d46fe4fb0dec084781d818c7d39f217",
+ "source_doc_id": "3b95e5df13-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/212-3002-wealthpress-inc-et-al-ftc-v/3b95e5df13-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2023-01-13",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of Florida",
+ "docket_numbers": [
+  "Case No. 3:23-cv-00046-MMH-LLL"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2023-03-28"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "WealthPress Holdings LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "InvestPub LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Conor Lynch",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Roger Scott",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants must not make earnings claims, or assist others in making them, unless the claims are non-misleading, backed by a reasonable basis and written substantiation of typical results available on request, and based on earnings achieved lawfully.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "making any Earnings Claims or assisting\nothers in making any Earnings Claims, expressly or by implication, unless:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order states the injunction is permanent; no separate term."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants must not misrepresent, or assist others in misrepresenting, who selects or approves recommended trades, who developed the algorithm or strategy behind them, or the cost of developing it.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined\nfrom misrepresenting or assisting others in misrepresenting, expressly or by\nimplication:\nA. That any person is personally involved in selecting or approving trades",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants must not misrepresent, or assist others in misrepresenting, the description of goods or services, past performance, testimonials, personalized advice, profits, risk, required experience, effort or capital, or any other material fact.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined\nfrom misrepresenting or assisting others in misrepresenting, expressly or by\nimplication:\nA. The description of the good or service;",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "WealthPress Holdings, LLC, Conor Lynch and Roger Scott, jointly and severally, must pay the Commission $1,272,356.22 by electronic fund transfer within 7 days of entry; the amount is held in escrow by their counsel for that purpose.",
+   "category": "payment",
+   "who": "WealthPress Holdings, LLC, Conor Lynch and Roger Scott",
+   "quote": "Such payment must be made within 7 days of entry of this Order by\nelectronic fund transfer in accordance with instructions previously provided by a\nrepresentative of the Commission.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 1272356.22,
+   "judgment_usd": 1272356.22,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Same payment-timing sentence appears in Section V; quote taken from Section IV.B, which continues across a page break."
+  },
+  {
+   "clause": "V",
+   "summary": "WealthPress Holdings, LLC must pay the Commission a civil penalty of $500,000 by electronic fund transfer within 7 days of entry; the amount is held in escrow by its counsel for that purpose.",
+   "category": "payment",
+   "who": "WealthPress Holdings, LLC",
+   "quote": "Defendant WealthPress Holdings, LLC is ordered to pay the\nCommission Five Hundred Thousand Dollars ($500,000)",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 500000,
+   "judgment_usd": 500000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Defendants must not fail to provide customer information sufficient for the Commission to administer redress, and must provide requested redress information in the prescribed form within 14 days of a written request.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "If a representative of the Commission requests in writing any information related\nto redress, Defendants must provide it, in the form prescribed by the Commission,\nwithin 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII(1)",
+   "summary": "Within 7 days of entry, WealthPress Holdings, LLC must email the Attachment A notice, with a stated subject line, to all persons who purchased its goods or services from January 1, 2018 through entry.",
+   "category": "notice",
+   "who": "WealthPress Holdings, LLC",
+   "quote": "within 7 days of entry of this Order,\nDefendant W ealthPress Holdings, LLC, shall email notice in the form shown in\nAttachment A to all persons who purchased goods or services",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Source text OCR spells WealthPress as 'W ealthPress'; quote matched ignoring spaces."
+  },
+  {
+   "clause": "VIII(2)",
+   "summary": "Within 15 days of entry, Defendants must mail the Attachment A notice by first-class mail to the last known address of any intended email recipient whose email delivery fails.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Within 15 days of entry of this Order, Defendants shall mail the form\nshown in Attachment A via first-class mail, postage prepaid with address",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "Defendants must fully cooperate with the Commission in this case and related investigations, provide truthful and complete information and testimony, and appear or cause personnel to appear on 5 days' written notice without subpoena.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Defendants must fully cooperate with\nrepresentatives of the Commission in this case and in any investigation related to\nor associated with the transactions",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "Within 7 days of entry, each Defendant must submit to the Commission a sworn acknowledgment of receipt of the order.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant, within 7 days of entry of this Order, must submit to\nthe Commission an acknowledgment of receipt of this Order",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For 10 years after entry, Corporate Defendants and each Individual Defendant, for businesses they majority-own or control, must deliver a copy of the order to principals, officers, directors, managers, relevant personnel and successor entities: current personnel within 7 days, others before they assume responsibilities.",
+   "category": "notice",
+   "who": "Corporate Defendants and each Individual Defendant",
+   "quote": "must deliver a copy of this Order to: (1) all principals,\nofficers, directors, and LLC managers and members;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.C",
+   "summary": "Within 30 days of delivery, each Defendant must obtain a signed and dated acknowledgment of receipt of the order from each recipient.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "that Defendant must obtain, within 30 days, a signed and dated\nacknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report with contact points, businesses, activities, a description of compliance with each Section and copies of acknowledgments; Individual Defendants must add residences, business activities and roles.",
+   "category": "reporting",
+   "who": "Each Defendant",
+   "quote": "One year after entry of this Order, each Defendant must submit a\ncompliance report, sworn under penalty of perjury:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.B",
+   "summary": "For 20 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in its designated contact or in the structure of a Corporate Defendant or controlled entity that may affect compliance; Individual Defendants must also report name, residence and role changes.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "For 20 years after entry of this Order, each Defendant must submit a\ncompliance notice, sworn under penalty of perjury, within 14 days of any change",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "a change in designated contact, structure, name, residence or role"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI.C",
+   "summary": "Each Defendant must notify the Commission within 14 days of the filing of any bankruptcy or insolvency proceeding by or against it.",
+   "category": "notice",
+   "who": "Each Defendant",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of\nany bankruptcy petition, insolvency proceeding, or similar proceeding by or\nagainst such Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "the filing of a bankruptcy or insolvency proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XII",
+   "summary": "For 20 years after entry, Corporate Defendants and each Individual Defendant, for businesses they majority-own or control, must create accounting, personnel, complaint and refund, compliance and advertising records, and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Corporate Defendants and each Individual Defendant",
+   "quote": "Defendants must create certain records for\n20 years after entry of the Order and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.A",
+   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit sworn additional compliance reports or information, appear for depositions, and produce documents for inspection and copying.",
+   "category": "cooperation",
+   "who": "Each Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of\nthe Commission, each Defendant must: submit additional compliance reports or\nother requested information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XIII.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or other person affiliated with a Defendant who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "representatives of the Commission to interview any employee or other person\naffiliated with any Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "All four defendants are bound (Section IV money judgment: WealthPress Holdings, Conor Lynch and Roger Scott; Section V civil penalty: WealthPress Holdings only). Judge's 'SO ORDERED' date is garbled in the text, so entry date left null; only the clerk's Filed 03/28/23 header is shown. Injunctive terms are permanent with no sunset clause. Some OCR noise in the source (e.g. 'W ealthPress')."
+ }
+}

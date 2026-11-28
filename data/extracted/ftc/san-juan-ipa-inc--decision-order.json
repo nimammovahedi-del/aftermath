@@ -1,0 +1,379 @@
+{
+ "order_id": "ftc-san-juan-ipa-inc--decision-order",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "San Juan IPA, Inc.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Stipulation%20Exhibit%20A%20filed.pdf",
+ "source_sha256": "2a5ace801c83abce4611e279f181dbf2d999f0c3bf172917fea32f9e8b60250d",
+ "source_doc_id": "b8afeb972e-decision-and-order",
+ "text_path": "data/text/ftc/0310181-san-juan-ipa-matter/b8afeb972e-decision-and-order.txt",
+ "catalog_timeline_date": "2022-09-30",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "C-4142"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2005-06-30",
+  "entry": null,
+  "signing": null,
+  "filed": "2022-09-30"
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2025-06-30",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 30, 2025."
+ },
+ "respondents": [
+  {
+   "name_as_written": "San Juan IPA, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": "NM",
+   "address": "2325 East 30th Street, Farmington, NM 87401",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II",
+   "summary": "Respondent must cease and desist from agreements among physicians to negotiate with, refuse to deal with, or set terms with payors, from exchanging physicians' payor-dealing information, and from encouraging such conduct, subject to a joint-arrangement proviso.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "cease and desist from: A. Entering into, adhering to, participating in, maintaining, organizing, implementing, enforcing, or otherwise facilitating any combination, conspiracy, agreement, or understanding between or among any physicians:",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2025-06-30"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Duration ends with the order's termination date of June 30, 2025."
+  },
+  {
+   "clause": "III.A",
+   "summary": "For 3 years from the date the Order becomes final, Respondent gives the Secretary written notice at least 60 days before discussing or negotiating price or terms with payors under a purported qualified joint arrangement; III.B lists the notice contents.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "for three (3) years from the date this Order becomes final, notify the Secretary of the Commission in writing (\u201cQualified Arrangement Notification\u201d) at least sixty (60) days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "proposed discussion, understanding or payor contact under a qualified arrangement (notice due at least this long before)"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": "Secretary of the Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Notice is due at least 60 days before the planned conduct; III.B contents folded into this obligation."
+  },
+  {
+   "clause": "III.C",
+   "summary": "If the Commission requests more information within 60 days of a notification, Respondent may not engage in the notified conduct until 30 days after substantially complying, or a shorter period the Bureau of Competition grants in writing.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "then Respondent shall not engage in any conduct described in Paragraph III.A.1 or Paragraph III.A.2 of this Order prior to the expiration of thirty (30) days after substantially complying with such request for additional information",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "Respondent substantially complying with a Commission request for additional information"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "For 3 years from the date the Order becomes final, Respondent gives the Secretary written Messenger Notification at least 60 days before acting as a messenger or agent for physicians with payors.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "for a period of three (3) years from the date this Order becomes final, Respondent shall notify the Secretary of the Commission in writing (\u201cMessenger Notification\u201d) at least sixty (60) days prior to entering into any arrangement",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "entering into a messenger or agent arrangement with physicians (notice due at least this long before)"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": "Secretary of the Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 30 days after the Order becomes final, Respondent mails a copy of the Order, the Complaint and Appendix A notice to participating physicians, its officers and employees, and payor chief executives.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within thirty (30) days from the date that this Order becomes final, send by first-class mail, return receipt requested, a copy of this Order and the Complaint to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date this Order becomes final"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Respondent terminates, without penalty, any preexisting payor contract at the earlier of the payor's requested date or the contract's earliest termination or renewal date, with limited extensions up to one year.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Terminate, without penalty or charge, and in compliance with any applicable laws, any preexisting contract with any payor for the provision of physician services",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Extension allowed to no later than one year from the date the Order becomes final if payor requests it in writing."
+  },
+  {
+   "clause": "V.C",
+   "summary": "Within 10 days of a payor's written termination request, Respondent mails a copy of that request to each participating physician.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within ten (10) days of receiving a written request from a payor, pursuant to Paragraph V.B(1) of the Order, distribute, by first-class mail, return receipt requested",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receiving a written request from a payor under Paragraph V.B(1)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D.1",
+   "summary": "For 3 years from the date the Order becomes final, Respondent mails the Order and Complaint to new physicians, contracting payors, and new officers and employees within 30 days of their joining or contracting.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "For a period of three (3) years from the date that this Order becomes final: 1. Distribute by first-class mail, return receipt requested, a copy of this Order and the Complaint to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "a physician begins participating, a payor contracts, or a person becomes an officer, director, manager or employee"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.D.2",
+   "summary": "For 3 years from the date the Order becomes final, Respondent annually publishes the Order and Complaint in an official annual report or newsletter sent to participating physicians, with regular-article prominence.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Annually publish a copy of this Order and the Complaint in an official annual report or newsletter sent to all physicians who participate in Respondent",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.E",
+   "summary": "Respondent files a verified compliance report within 60 days after the Order becomes final, annually for 3 years on the anniversary, and at other times the Commission requires.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "File a verified written report within sixty (60) days from the date that this Order becomes final, annually thereafter for three (3) years on the anniversary of the date this Order becomes final",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "date this Order becomes final"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.F",
+   "summary": "Respondent notifies the Commission at least 30 days before any proposed dissolution, acquisition, merger or consolidation, or other change that may affect compliance obligations.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Notify the Commission at least thirty (30) days prior to any proposed (1) dissolution of Respondent, (2) acquisition, merger or consolidation of Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, merger, or other change affecting compliance (notice due at least this long before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondent notifies the Commission of any change in its principal address within 20 days of the change.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission of any change in its principal address within twenty (20) days of such change in address.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "change in principal address"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "For compliance monitoring, Respondent permits Commission representatives to inspect and copy its books, records and documents relating to the Order during office hours, in the presence of counsel.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Access, during office hours and in the presence of counsel, to inspect and copy all books, ledgers, accounts, correspondence, memoranda, calendars, and other records and documents",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "On 5 days' notice, Respondent permits Commission representatives to interview its officers, directors or employees, in the presence of counsel.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Upon five (5) days\u2019 notice to Respondent, and in the presence of counsel, and without restraint or interference from it, to interview officers, directors, or employees of Respondent.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "notice to Respondent from the Commission"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The Order terminates on June 30, 2025.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on June 30, 2025.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2025-06-30"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.95,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Commission Decision and Order, Docket C-4142, stamped ISSUED June 30, 2005; this copy was filed as Exhibit (Document 1-3) in a 2022 federal case (1:22-cv-02961) on 09/30/22, so filed date is recorded separately from issuance. Many clocks run from 'the date this Order becomes final', recorded as an event because the text does not give a date. Order terminated on its own terms June 30, 2025. Appendix A notice not included in the text."
+ }
+}
