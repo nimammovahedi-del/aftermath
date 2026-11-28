@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>
+    Corporate Prosecution Registry
+  </title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans">
+  <script src="/static/js/jquery.min.js"></script>
+  <script src="/static/js/bootstrap.min.js"></script>
+  <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-3160578-2', 'auto');
+  ga('send', 'pageview');
+  </script>
+</head>
+<body id="bootstrap-overrides">
+
+  <div class="jumbotron-subpage text-center">
+    <div class="container">
+      <br/>
+      <h2 style="color:#b94c2f;">CORPORATE PROSECUTION REGISTRY</h2>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav">
+          <li><a href="/" class="navbar_item">HOME</a></li>
+          <li><a href="/about/" class="navbar_item">ABOUT</a></li>
+          <li><a href="/blog/" class="navbar_item">BLOG</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" href="/browse/">DATA &amp; DOCUMENTS<span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li><a href="/browse/">BROWSE</a></li>
+                <li><a href="/downloads/">DOWNLOADS</a></li>
+                <li><a href="/resources/">RESOURCES</a></li>
+              </ul>
+            </li>
+          <li>
+            <a href="/visuals/" class="navbar_item">VISUALS</a>
+          </li>
+          <li>
+            <form class="navbar-form navbar-right">
+              <div class="customsearch">
+                <div class="input-group">
+                </div>
+              </div>
+          </div>
+        </form> 
+          </li>
+        </ul>
+      </div><!-- /.navbar-collapse -->
+    </div><!-- /.container-fluid -->
+  </nav>
+
+  <div class="container">
+    <h3 class="page-title">DOWNLOADS</h3>
+    <br/>
+    <p>Below are links to CSV and JSON files for nearly all fields contained in the database.  
+      Please let us know if you find errors or omissions and we'll update the site.</p>
+    <br/>
+    <br/>
+  </div>
+  <div class="container">
+    <div class="row">
+      <a href="/media/corp-crime.csv">
+        <div class="col-md-3 text-center" style="background-color:#444;">
+          <br/>
+          <h4>CSV / Excel</h4>
+          <br/>
+        </div>
+      </a>
+      <div class="col-md-1 text-center"></div>
+      <a href="/data-dictionary/">
+        <div class="col-md-4 text-center" style="background-color:#444;">
+          <br/>
+          <h4>DATA DICTIONARY</h4>
+          <br/>
+        </div>
+      </a>
+      <div class="col-md-1 text-center"></div>
+      <a href="/media/corp-crime.json">
+        <div class="col-md-3 text-center" style="background-color:#444;">
+          <br/>
+          <h4>JSON</h4>
+          <br/>
+        </div>
+      </a>
+    </div>
+  </div>
+  <br/><br/><br/><br/><br/><br/><br/><br/>
+
+  <footer class="footer">
+    <div class="container">
+      <br/>
+      <br/>
+       <div class="row">
+          <div class="col-lg-2 col-md-2"></div>
+          <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+            <a href="https://law.duke.edu/"><img src="/media/img/duke-logo.png" ALIGN="center"></a><br/><br/>
+          </div>
+
+          <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+            <a href="http://legaldatalab.law.virginia.edu/"><img src="/media/img/legal-data-lab-logo.png" ALIGN="center" style="position: relative; top:-12px;"></a>
+          </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-8">
+          <div class="footer_info">
+            A joint project between <a href="https://law.duke.edu/" class="footer-link">Duke University School of Law</a>, the Univ. of Virginia's Darden School of Business, and the <a href="http://legaldatalab.law.virginia.edu/" class="footer-link">Legal Data Lab</a> at the <a href="https://www.law.virginia.edu/library" class="footer-link">University of Virginia Arthur J. Morris Law Library</a>.
+            <br/><br/>
+            Questions?  Contact either <a href="mailto:bgarrett@law.duke.edu" class="footer-link">Prof. Brandon Garrett</a> or <a href="mailto:ashleyj@darden.virginia.edu" class="footer-link">Jon Ashley</a> for more information.
+            <br/>
+            &copy; 2026 by the Rector &amp; Visitors of the University of Virginia.  Maintained by <a href="mailto:ashleyj@darden.virginia.edu" class="footer-link">Jon Ashley</a>.</div>
+          </div>
+        </div>
+        <div class="col-lg-2"></div>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="http://code.jquery.com/jquery-1.12.4.min.js"
+        integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
+        crossorigin="anonymous">
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/0.8.2/marked.min.js"></script>
+<script type="text/javascript">
+  $(document).ready(function(){
+    $("content-markdown").each(function(){
+      var content = $(this).text()
+      var markedContent = marked(content)
+      $(this).html(markedContent)
+    })
+  })
+</script>
+
+</body>
+</html>
