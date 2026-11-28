@@ -67,6 +67,8 @@ L_ENTERED = re.compile(r"\(entered\)|\bas entered\b|\bentered\b(?! into)|as appr
 L_CNUMBER = re.compile(r"\bC-?\s?\d{4}\b")
 FINAL_PRESS = re.compile(r"\bfinaliz|\bfinal (consent |administrative )?(order|approval)|approves? final|approved final"
                          r"|gives? final approval|\bmade final\b", _I)
+# the respondent's signed agreement: dates the comment stage, never an order row itself
+AGREEMENT = re.compile(r"^(\w+\s+)?agreement\b(?!.*\bstipulated\b)|agreement\b.{0,80}\bcontaining\b|consent agreement", _I)
 DECISION_ORDER = re.compile(r"decision\s*and\s*order|\bfinal order\b|^order$|cease and desist", _I)
 
 # text signals ----------------------------------------------------------------
@@ -135,14 +137,35 @@ PARTY_STOP = {"defendant", "defendants", "respondent", "respondents", "relief", 
               "ltd", "lp", "l", "p", "an", "a", "of", "as", "officer", "et", "al", "d", "b", "dba"}
 
 
+COPY_MARKER = re.compile(r"entered|redacted|public|version|signed|proposed|pdf|seal|without signatures|including"
+                         r"|exhibit|appendi|attachment|corrected|amended|modified|final", _I)
+GENERIC_PREFIX = re.compile(r"^(final|modified|proposed|corrected|amended|commission|revised|\[[^\]]*\])$", _I)
+
+
 def parties_note(label: str) -> str | None:
-    s = re.sub(r"\[[^\]]*\]|\((?:entered|redacted|public)[^)]*\)", "", label or "", flags=_I)
+    """Which parties an order binds, from its label, or None when it reads as the whole case.
+
+    Forms seen on ftc.gov: "... as to Defendant X", "... Against X", "Consent Judgment
+    (Defendant X)", "Judgment and Permanent Injunction - X", "Google LLC Decision and Order".
+    """
+    raw = label or ""
+    s = re.sub(r"\[[^\]]*\]", "", raw)
+    s = re.sub(r"\(([^)]*)\)", lambda m: "" if COPY_MARKER.search(m.group(1)) else m.group(0), s)
     m = PARTIES.search(s)
-    if not m:
-        return None
-    note = m.group(2).strip(" ,;:-")
-    # "... Against Help the Vets, Inc." but not "Order for Relief Against Unfair Practices"
-    return note or None
+    if m:
+        return m.group(2).strip(" ,;:-") or None
+    for par in re.findall(r"\(([^)]*)\)", s):
+        if re.search(r"[A-Z]", par):
+            return par.strip(" ,;:-") or None
+    s = re.sub(r"\([^)]*\)", "", s)
+    m = re.search(r"\s[-–]\s+([A-Z].+)$", s)
+    if m:
+        return m.group(1).strip(" ,;:-") or None
+    m = re.match(r"^(.+?)\s+(?:final\s+|modified\s+)?decision and orders?\b", s.strip(), _I)
+    if m and not GENERIC_PREFIX.match(m.group(1).strip()) \
+            and not re.search(r"\b(appendix|exhibit|attachment|to|text of)\b", m.group(1), _I):
+        return m.group(1).strip(" ,;:-")
+    return None
 
 
 def parties_key(note: str | None) -> str:
@@ -248,7 +271,7 @@ def _case_context(case: dict, docs: list[dict]) -> dict:
         if e.get("note") and FINAL_PRESS.search(e["note"]):
             final_press.add(e.get("date"))
     agreements = sorted(d["timeline_date"] for d in docs if d.get("timeline_date")
-                        and re.search(r"agreement containing|consent agreement", d["label"], _I))
+                        and AGREEMENT.search(d["label"]))
     complaints = sorted(d["timeline_date"] for d in docs if d["kind"] == "complaint" and d.get("timeline_date"))
     return {"final_press_dates": final_press, "agreement_date": agreements[0] if agreements else None,
             "complaint_date": complaints[0] if complaints else None}
@@ -263,7 +286,7 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
     read_text = read_text or (lambda rec: _read_text(rec))
     docs = case_documents(case)
     cands = [d for d in docs if d["kind"] in ("order", "proposed_order")
-             and not re.match(r"^agreement containing|^consent agreement", d["label"], _I)]
+             and not AGREEMENT.search(d["label"])]
     if not cands:
         return []
     ctx = _case_context(case, docs)

@@ -175,6 +175,24 @@ def test_case_documents_dedupe_and_stable_ids():
     ("[Proposed] Stipulated Order Resolving FTC’s Allegations of Contempt and Modifying Stipulated Final Judgment and Order", "order_modification"),
     ("Stipulation to Amend Complaint Pursuant to FRCP 15(a)(2); Proposed Order", "other"),
     ("Order Holding Andris Pukke and Peter Baker in Contempt of Court", "other"),
+    ("Order Modifying Fifth Revised Scheduling Order", "other"),
+    ("Order Modifying Preliminary Injunction", "other"),
+    ("Commission Order Extending Time Period for Issuing Final Decision and Order", "other"),
+    ("Stipulated Order to Extend Deadlines", "other"),
+    ("Administrative Law Judge's Order Entering Stipulations", "other"),
+    ("Order Granting Summary Judgment", "other"),
+    ("Federal Trade Commission’s Reply in Support of Partial Summary Judgment on Qualcomm’s Standard", "other"),
+    ("Plaintiff Federal Trade Commission’s Complaint for Permanent Injunction and Other Equitable Relief", "complaint"),
+    ("[Proposed] First Amended Complaint for Permanent Injunction and Other Equitable Relief", "complaint"),
+    ("Respondent's Proposed Order", "other"),
+    ("Stipulation and Proposed Order to Dismiss PartnerWeekly, LLC Without Prejudice", "other"),
+    ("Proposed Order on Non-Parties' Motions for In Camera Treatment", "other"),
+    ("Stipulation For Entry Of Consent Order Compelling Compliance With Civil Investigative Demand", "other"),
+    ("Stipulated Order Regarding Residual Payouts of Consumer Redress Fund [Entered by the Court]", "other"),
+    ("Stipulated Order Transferring Assets and Partially Modifying the Court’s Orders at Docket 12", "order_modification"),
+    ("Google LLC Decision and Order", "order"),
+    ("Motion in Opposition to Respondent's Request to Reopen the Record to Admit Additional Exhibits", "other"),
+    ("Consent Judgment (Defendant John Lucidi)", "order"),
     ("Joint Motion for Entry of Stipulated Order for Permanent Injunction and Equitable Monetary Relief", "other"),
     ("Exhibit A: Jointly Proposed Stipulated Order for Permanent Injunction, Civil Penalty Judgment, and Other Relief", "proposed_order"),
     ("Motion Exhibit A – (Proposed) Stipulated Final Judgment and Permanent Injunction Against Help the Vets, Inc.", "proposed_order"),
@@ -328,3 +346,36 @@ def test_cases_run_skips_current_files(tmp_path):
 def test_select_cases_date_from():
     idx = [{"slug": "a", "last_updated": "2020-12-31"}, {"slug": "b", "last_updated": "2021-01-01"}]
     assert [r["slug"] for r in ftc_case.select_cases(idx, filt={"date_from": "2021-01-01"})] == ["b"]
+
+
+def _with_pager(html: bytes, href: str) -> bytes:
+    marker = b'view-case-timeline-node view-id-case_timeline_node'
+    i = html.index(marker)
+    j = html.index(b">", i) + 1
+    pager = f'<nav class="pager"><a rel="next" href="{href}">Next</a></nav>'.encode()
+    return html[:j] + pager + html[j:]
+
+
+PAGE2 = (b'<html><body><div class="view-case-timeline-node"><article class="node--type-case-timeline-item">'
+         b'<div class="field--name-field-date"><time datetime="2001-01-01T12:00:00Z">Jan 1</time></div>'
+         b'</article></div></body></html>')
+
+
+def test_case_timeline_pager_followed_and_incomplete_marked():
+    url = CASES + "shein"
+    page1 = _with_pager(fx("ftc_case_shein.html"), "?page=1")
+    one = ftc_case.parse_case(fx("ftc_case_shein.html"), url)
+    ff = FakeFetcher({url: page1, url + "?page=1": PAGE2})
+    c = ftc_case.fetch_case(ff, url, log=lambda *a: None)
+    assert ff.urls == [url, url + "?page=1"]
+    assert len(c["timeline"]) == len(one["timeline"]) + 1 and c["timeline"][-1]["date"] == "2001-01-01"
+    assert "timeline_incomplete" not in c and "timeline_next" not in c
+
+    class Fail(FakeFetcher):
+        def get(self, u, use_cache=True, max_age=None):
+            if u.endswith("page=1"):
+                self.urls.append(u)
+                return fetch.Response(url=u, status=500, body=b"")
+            return super().get(u, use_cache, max_age)
+    c2 = ftc_case.fetch_case(Fail({url: page1}), url, log=lambda *a: None)
+    assert c2["timeline_incomplete"] is True and len(c2["timeline"]) == len(one["timeline"])

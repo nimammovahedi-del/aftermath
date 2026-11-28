@@ -191,6 +191,17 @@ def test_label_signals_and_parties():
     assert fo.parties_note("Order for Permanent Injunction as to Defendant John Doe") == "Defendant John Doe"
     assert fo.parties_key("Defendants Debtworks, Inc. and Andris Pukke") == \
         fo.parties_key("Defendants DebtWorks Inc and Andris Pukke")
+    assert fo.parties_note("Consent Judgment (Defendant John Lucidi)") == "Defendant John Lucidi"
+    assert fo.parties_note("Judgment and Permanent Injunction - Jay Wigdore") == "Jay Wigdore"
+    assert fo.parties_note("iHeart Decision and Order") == "iHeart"
+    assert fo.parties_note("Final Decision and Order (Public Version)") is None
+    assert fo.parties_note("Appendix A to Proposed Decision and Order") is None
+    assert fo.parties_note("Final Order ... as to Defendants Lanier Law LLC and Rogelio (Roger) Robles") == \
+        "Defendants Lanier Law LLC and Rogelio (Roger) Robles"
+    for a in ("Agreement Containing Consent Order", "Agreement with Respondent Google LLC Containing Consent Order",
+              "BetterHelp Agreement Containing Consent Order", "Agreement Regarding Final Order"):
+        assert fo.AGREEMENT.search(a), a
+    assert not fo.AGREEMENT.search("Stipulated Settlement Agreement and Order for Permanent Injunction")
     assert fo.status_from(2, "federal_court", []) == "unknown"  # weak signals alone are not enough
     assert fo.status_from(-3, "administrative", [("text_issued_blank", -1)]) == "unknown"
     assert fo.status_from(-3, "administrative", [("label_proposed", -3)]) == "proposed"

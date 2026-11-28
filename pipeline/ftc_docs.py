@@ -42,12 +42,17 @@ NOT_ORDER = _R(r"temporary restraining|\btro\b|preliminary injunction|protective
                r"|appointing|receiver|\bcivil investigative demand\b|\bcid\b|\bquash\b|briefing"
                r"|court of appeals|\bcircuit\b|supreme court|certiorari|\bbrief\b|verdict|contempt|incarcerat"
                r"|\bexplanation\b|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b"
-               r"|amend (the )?complaint|deposition|discovery|\bletter\b")
+               r"|amend (the )?complaint|deposition|discovery|\bletter\b|\bextend|\bdismiss|in camera|treatment of"
+               r"|administrative law judge|\bsummary judgment\b|\breply\b|\bopposition\b|\bresponse\b|residual"
+               r"|^respondents?['’]?s?\b|^complaint counsel")
+# procedural orders that "modify" something other than the final order
+PROCEDURAL_MOD = _R(r"scheduling|preliminary injunction|protective order|\btro\b|temporary restraining")
 MODIFICATION = _R(r"order (modifying|reopening|setting aside|vacating|granting (the )?(petition|request))"
                   r"|modifying (the )?(decision and )?order|reopen(ing)? and (modify|modifying|set(ting)? aside)"
                   r"|order to (modify|reopen|set aside)|order terminating|set(ting)? aside (the )?order"
                   r"|(modified|supplemental) order for permanent injunction"
-                  r"|modifying (the )?(stipulated )?(final )?(judgment|order)")
+                  r"|modifying (the )?(stipulated )?(final )?(judgment|order)"
+                  r"|partially modifying")
 INTERIM = _R(r"order\s*to\s*(hold\s+separate|maintain\s+assets)|\bhold separate (order|agreement)\b"
              r"|\binterim order\b")
 STIPULATION_FOR_ENTRY = _R(r"^stipulation (as to|for|regarding|re:?) (the )?entry of\b")
@@ -62,7 +67,8 @@ ORDER = _R(r"decision\s*and\s*order|final order|\bstipulated\b.*\b(order|judgmen
            r"|modified decision and order|^order$|^decision$|settlement order|\border (approving|entering)\b")
 
 
-LEADING_COMPLAINT = _R(r"^(final |amended |first amended |second amended |proposed |administrative |revised )?complaint\b")
+LEADING_COMPLAINT = _R(r"^(\[proposed\] )?(plaintiff\S* (federal trade commission\S* )?)?"
+                       r"(final |amended |first amended |second amended |proposed |administrative |revised )?complaint\b")
 LEADING_ORDER = _R(r"^(commission |final |modified )?(order|decision)\b")
 REQUESTER = _R(r"\b(petition|request|application|motion)\b")
 APPROVAL = _R(r"approv\w* (of )?(the )?(proposed )?(divest|application|appointment|monitor|acqui|buyer|sale|transfer)")
@@ -83,14 +89,16 @@ def classify(label: str) -> str:
     if REQUESTER.search(s) and not LEADING_ORDER.search(s):
         if re.search(r"\bexhibit\b", s, re.I) and PROPOSED.search(s):
             return "proposed_order"  # the proposed order attached to a motion
+        if re.search(r"\b(opposition|reply|response|answer)\b", s, re.I):
+            return "other"
         return "petition" if PETITION.search(s) else "other"
     if re.match(r"(public |motion )?(exhibit|attachment|appendix|appendices)\b", s, re.I):
         return "proposed_order" if PROPOSED.search(s) else "other"
     if MODIFICATION.search(s):
-        return "order_modification"
+        return "other" if PROCEDURAL_MOD.search(s) else "order_modification"
     if INTERIM.search(s):
         return "interim_order"
-    if STIPULATION_FOR_ENTRY.search(s):
+    if STIPULATION_FOR_ENTRY.search(s) and not NOT_ORDER.search(s):
         return "proposed_order"  # the parties' stipulation, carrying the order they ask the court to enter
     if APPROVAL.search(s):
         return "other"
