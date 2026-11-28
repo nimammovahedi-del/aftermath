@@ -25,7 +25,9 @@ from .ftc_docs import case_documents
 COMPANY = re.compile(r"\b(inc|llc|l\.l\.c|corp|corporation|company|co|ltd|holdings?|group|lp|l\.p|plc|"
                      r"partners|technologies|systems|international|bank|health|pharma\w*|labs?)\b\.?", re.I)
 ORDERY = re.compile(r"\border\b|settle|consent|agreed|divest|judgment|banned|will pay|required to", re.I)
-LITIGATING = re.compile(r"\bsued\b|filed a complaint|seeks? to block|administrative complaint", re.I)
+LITIGATING = re.compile(r"\bsued\b|seeks? to block|to block|preliminary injunction|abandon|administrative complaint"
+                        r"|challeng|trial|appeal", re.I)
+SETTLED = re.compile(r"stipulated|settle|agreed to|will pay|banned|consent", re.I)
 MERGER = re.compile(r"acqui|merger|divest", re.I)
 
 
@@ -39,14 +41,16 @@ def score(r: dict) -> float:
     summ = r.get("summary", "")
     if ORDERY.search(summ):
         s += 2
-    if LITIGATING.search(summ) and not ORDERY.search(summ):
-        s -= 2
+    if SETTLED.search(summ):
+        s += 2
+    if LITIGATING.search(summ):
+        s -= 3
     if not summ:
         s -= 1
     return s
 
 
-def candidates(index: list[dict], years=range(2012, 2027), per_cell=3, merger_extra=8) -> list[dict]:
+def candidates(index: list[dict], years=range(2012, 2027), per_cell=3, merger_extra=0) -> list[dict]:
     cells = defaultdict(list)
     for r in index:
         y = (r.get("last_updated") or "")[:4]
