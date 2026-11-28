@@ -35,6 +35,11 @@ How a case's order documents become rows
    stage copy is not called proposed unless its label says so), as the
    Commission's final order is normally posted without a label change.
 
+A case whose page posts no order but only the signed "Agreement Containing Consent
+Order" (its PDF carries the proposed Decision and Order) gets one row from the
+latest agreement, with the signal `only_consent_agreement_posted` (-3) and status
+`proposed`.
+
 Modifications (`order_modification`) are attached to the rows they modify
 (matching parties, else every row) as `modified_by`; earlier copies a row
 replaces are in `supersedes`. Petitions are listed as `petitions`, and interim
@@ -286,7 +291,8 @@ def status_from(score: int, forum: str, signals: list[tuple[str, int]]) -> str:
     if score >= ENTERED_AT:
         return "entered"
     if score <= PROPOSED_AT:
-        if forum == "administrative" and not any(n == "label_proposed" for n, _ in signals):
+        if forum == "administrative" and not any(n in ("label_proposed", "only_consent_agreement_posted")
+                                                 for n, _ in signals):
             return "unknown"
         return "proposed"
     return "unknown"
@@ -316,6 +322,12 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
     docs = case_documents(case)
     cands = [d for d in docs if d["kind"] in ("order", "proposed_order")
              and not AGREEMENT.search(d["label"])]
+    agreement_only = False
+    if not cands:
+        # the case page posts only the signed consent agreement, whose PDF carries the proposed
+        # Decision and Order: one row, always `proposed`
+        cands = [d for d in docs if d["kind"] == "proposed_order" and AGREEMENT.search(d["label"])]
+        agreement_only = bool(cands)
     if not cands:
         return []
     ctx = _case_context(case, docs)
@@ -349,6 +361,9 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
         scored = []
         for d in members:
             sig = score_candidate(d, ctx, texts[d["doc_id"]])
+            if agreement_only:
+                # dates relative to the agreement say nothing when the candidate is the agreement
+                sig = [("only_consent_agreement_posted", -3)] + [x for x in sig if "consent_agreement" not in x[0]]
             scored.append((d, sig, sum(w for _, w in sig)))
         if forum == "administrative":
             def rank(x):
@@ -363,7 +378,7 @@ def case_orders(case: dict, docs_index: dict, read_text=None) -> list[dict]:
                         bool(rec.get("text_path")) and not rec.get("needs_ocr"))
         scored.sort(key=rank, reverse=True)
         best, sig, sc = scored[0]
-        status = status_from(sc, forum, sig)
+        status = "proposed" if agreement_only else status_from(sc, forum, sig)
         reason = (f"{forum}: picked from {len(members)} candidate(s) in this party group; "
                   + ("latest-dated Decision and Order" if forum == "administrative" else "highest score")
                   + f"; score {sc:+d} ({', '.join(f'{n} {w:+d}' for n, w in sig) or 'no signals'}) -> {status}")
