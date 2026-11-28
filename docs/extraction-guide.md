@@ -3,11 +3,11 @@
 You read one order's text file and write one JSON file. Code then checks your file. Nothing publishes unless every quote is found verbatim in the source text, so copy quotes exactly from the text file and never from memory.
 
 ## Output file
-`data/extracted/ftc/<slug>.json`:
+The batch entry gives `output_path`: `data/extracted/ftc/<order_id without the "ftc-" prefix>.json` (for a case with one order that is `<slug>.json`; a second order in the same case is `<slug>--<label>.json`). Use the entry's `order_id`, `title`, `order_url`, `sha256`, `order_doc_id` and `text_path` for the fields below. If the entry's `status` is `proposed`, the text is the proposed or unsigned copy: read it, and set `is_proposed_or_unsigned` from the text as rule 6 says.
 
 ```json
 {
-  "order_id": "ftc-<slug>",
+  "order_id": "<order_id from the batch entry>",
   "record_type": "order",
   "agency": "FTC",
   "title": "<case title from the test set entry>",
@@ -36,7 +36,7 @@ You read one order's text file and write one JSON file. Code then checks your fi
      "reports_to": "Commission", "amount_usd": null, "judgment_usd": null, "suspended": false,
      "confidence": 0.9, "notes": null}
   ],
-  "extraction": {"reader": "<your model family>", "date": "2026-11-27", "notes": "<anything a reviewer should know>"}
+  "extraction": {"reader": "<your model family>", "guide": "v2", "date": "2026-11-27", "notes": "<anything a reviewer should know>"}
 }
 ```
 
@@ -64,4 +64,4 @@ You read one order's text file and write one JSON file. Code then checks your fi
 13. If `covers_only_some_parties` applies (the document settles with only some defendants), set it true and say which in `extraction.notes`.
 
 ## Check your work
-Run `python3 -m pipeline.check_extracted data/extracted/ftc/<slug>.json` from the repo root. It must print `OK` with every quote verified. Fix and re-run until it does. If a quote cannot be made to verify because the source text is damaged, lower that obligation's confidence, explain in `notes`, and leave it; do not invent text.
+Run `python3 -m pipeline.check_extracted <output_path>` from the repo root. It must print `OK` with every quote verified. Fix and re-run until it does. If a quote cannot be made to verify because the source text is damaged, lower that obligation's confidence, explain in `notes`, and leave it; do not invent text.

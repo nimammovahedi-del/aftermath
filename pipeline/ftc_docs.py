@@ -1,7 +1,9 @@
 """Classify FTC case documents, download the order-like ones, extract text.
 
-Kinds: order, order_modification, petition, proposed_order, complaint,
-analysis, comment_letters, other. Documents of the kinds in DOWNLOAD_KINDS are
+Kinds: order, order_modification, petition, proposed_order, interim_order
+(Order to Maintain Assets / Hold Separate: imposes duties while a merger
+order is pending, never the main order), complaint, analysis, comment_letters,
+other. Documents of the kinds in DOWNLOAD_KINDS are
 downloaded (PDFs are never committed), hashed and indexed in
 data/sources/ftc/docs.jsonl; their text goes to data/text/ftc/<slug>/<doc_id>.txt
 with one form feed between pages. PDFs with almost no extractable text get
@@ -26,9 +28,9 @@ import time
 from .fetch import Fetcher, FetchError, http_date_to_iso
 from .ftc_common import DATA_DIR, dumps, jsonl_text, read_jsonl, src_dir, write_if_changed
 
-KINDS = ("order", "order_modification", "petition", "proposed_order", "complaint",
+KINDS = ("order", "order_modification", "petition", "proposed_order", "interim_order", "complaint",
          "analysis", "comment_letters", "other")
-DOWNLOAD_KINDS = ("order", "order_modification", "proposed_order", "petition")
+DOWNLOAD_KINDS = ("order", "order_modification", "proposed_order", "petition", "interim_order")
 
 _R = lambda p: re.compile(p, re.I)  # noqa: E731
 
@@ -39,10 +41,16 @@ NOT_ORDER = _R(r"temporary restraining|\btro\b|preliminary injunction|protective
                r"|show cause|withdraw|\bmotion\b|\bdenying\b|\bextension\b|\bstay(ing)?\b|asset freeze"
                r"|appointing|receiver|\bcivil investigative demand\b|\bcid\b|\bquash\b|briefing"
                r"|court of appeals|\bcircuit\b|supreme court|certiorari|\bbrief\b|verdict|contempt|incarcerat"
-               r"|\bexplanation\b|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b")
+               r"|\bexplanation\b|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b"
+               r"|amend (the )?complaint|deposition|discovery|\bletter\b")
 MODIFICATION = _R(r"order (modifying|reopening|setting aside|vacating|granting (the )?(petition|request))"
                   r"|modifying (the )?(decision and )?order|reopen(ing)? and (modify|modifying|set(ting)? aside)"
-                  r"|order to (modify|reopen|set aside)|order terminating|set(ting)? aside (the )?order")
+                  r"|order to (modify|reopen|set aside)|order terminating|set(ting)? aside (the )?order"
+                  r"|(modified|supplemental) order for permanent injunction"
+                  r"|modifying (the )?(stipulated )?(final )?(judgment|order)")
+INTERIM = _R(r"order\s*to\s*(hold\s+separate|maintain\s+assets)|\bhold separate (order|agreement)\b"
+             r"|\binterim order\b")
+STIPULATION_FOR_ENTRY = _R(r"^stipulation (as to|for|regarding|re:?) (the )?entry of\b")
 PETITION = _R(r"\b(petition|request|application)\b.*\b(reopen|modif|set aside|vacate|terminat)")
 COMPLAINT = _R(r"\bcomplaint\b")
 ORDERISH = _R(r"\b(order|judgment|decree|injunction)\b")
@@ -80,6 +88,10 @@ def classify(label: str) -> str:
         return "proposed_order" if PROPOSED.search(s) else "other"
     if MODIFICATION.search(s):
         return "order_modification"
+    if INTERIM.search(s):
+        return "interim_order"
+    if STIPULATION_FOR_ENTRY.search(s):
+        return "proposed_order"  # the parties' stipulation, carrying the order they ask the court to enter
     if APPROVAL.search(s):
         return "other"
     if COMPLAINT.search(s) and not ORDERISH.search(s):
@@ -225,6 +237,11 @@ def run(fetcher: Fetcher, slugs: list[str], deadline: float, kinds=DOWNLOAD_KIND
     since_save = 0
     for i, d in enumerate(queue):
         old = by_id.get(d["doc_id"])
+        if old and not refresh and str(old.get("status", "")).startswith("http_4") \
+                and old.get("url") == d["url"]:
+            stats["skipped_known"] += 1  # a 404/410 is not retried on every run
+            by_id[d["doc_id"]] = {**old, **{k: d[k] for k in ("label", "kind", "timeline_date", "listed_size")}}
+            continue
         if old and old.get("status") == "ok" and not refresh:
             # metadata (label, kind) may have changed; keep the download fields
             by_id[d["doc_id"]] = {**old, **{k: d[k] for k in ("label", "kind", "timeline_date", "listed_size")}}
@@ -251,11 +268,27 @@ def run(fetcher: Fetcher, slugs: list[str], deadline: float, kinds=DOWNLOAD_KIND
     return stats
 
 
+def cases_since(date_from: str) -> list[str]:
+    """Slugs of parsed case files whose last_updated is on or after date_from."""
+    cdir = os.path.join(src_dir(), "cases")
+    out = []
+    for f in sorted(os.listdir(cdir)):
+        if not f.endswith(".json"):
+            continue
+        with open(os.path.join(cdir, f), encoding="utf-8") as fh:
+            c = json.load(fh)
+        if (c.get("last_updated") or "") >= date_from:
+            out.append(f[:-5])
+    return out
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--slugs", default="")
     ap.add_argument("--slugs-file", default="")
     ap.add_argument("--all-cases", action="store_true", help="every parsed case file")
+    ap.add_argument("--filter", default="", help='JSON {"date_from": "2021-01-01"}: parsed case files '
+                    'whose last_updated is on or after the date')
     ap.add_argument("--kinds", default=",".join(DOWNLOAD_KINDS))
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--minutes", type=float, default=40)
@@ -267,6 +300,8 @@ def main(argv=None) -> int:
     if a.all_cases:
         cdir = os.path.join(src_dir(), "cases")
         slugs += sorted(f[:-5] for f in os.listdir(cdir) if f.endswith(".json"))
+    if a.filter:
+        slugs += cases_since(json.loads(a.filter).get("date_from", ""))
     slugs = list(dict.fromkeys(slugs))
     stats = run(Fetcher(), slugs, time.time() + a.minutes * 60,
                 tuple(k for k in a.kinds.split(",") if k), a.refresh)
