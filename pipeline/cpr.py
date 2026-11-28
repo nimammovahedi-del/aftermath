@@ -214,8 +214,8 @@ def crosscheck(rows: list[dict], press: list[dict], since: str) -> dict:
 def doj_queries(fetcher: Fetcher, robots: Robots, log=print) -> dict:
     out = {}
     if not robots.allowed(DOJ_API):
-        return {"error": "justice.gov robots.txt disallows the API",
-                "robots_status": robots.status.get("https://www.justice.gov")}
+        return {"error": {"error": "justice.gov robots.txt disallows the API, or robots.txt could not be read",
+                          "robots_status": robots.status.get("https://www.justice.gov")}}
     for q in DOJ_QUERIES:
         try:
             r = fetcher.get(doj_url(q), use_cache=False)
@@ -232,6 +232,18 @@ def doj_queries(fetcher: Fetcher, robots: Robots, log=print) -> dict:
         except (FetchError, ValueError) as e:
             out[q] = {"error": str(e)[:200]}
     return out
+
+
+def run_doj(fetcher: Fetcher, robots: Robots, rows: list[dict], log=print) -> dict:
+    press = doj_queries(fetcher, robots, log)
+    titles = [i for q in press.values() if isinstance(q, dict) for i in q.get("items", [])]
+    xc = {"queries": press, "match": crosscheck(rows, titles, "2024-01-01"),
+          "robots_status": robots.status.get("https://www.justice.gov"),
+          "retrieved_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")}
+    write_if_changed(os.path.join(src_dir(), "doj_press_crosscheck.json"),
+                     json.dumps(xc, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+    return {"queries": {q: (v.get("count") if "count" in v else v.get("error")) for q, v in press.items()
+                        if isinstance(v, dict)}, "found_in_titles": xc["match"]["found_in_titles"]}
 
 
 def run(fetcher: Fetcher, n_texts: int, deadline: float, log=print) -> dict:
@@ -282,11 +294,7 @@ def run(fetcher: Fetcher, n_texts: int, deadline: float, log=print) -> dict:
         log(f"{r['date']} {r['disposition_type']} {d.get('status')} {d.get('pages', '-')}p ocr={d.get('needs_ocr')} "
             f"{(r['company_as_written'] or '')[:60]}")
     write_if_changed(docs_p, jsonl_text(sorted(docs.values(), key=lambda d: (d.get("date") or "", d["registry_slug"]))))
-    press = doj_queries(fetcher, robots, log)
-    titles = [i for q in press.values() if isinstance(q, dict) for i in q.get("items", [])]
-    xc = {"queries": press, "match": crosscheck(rows, titles, "2024-01-01"), "retrieved_at": tr.fetched_at}
-    write_if_changed(os.path.join(src_dir(), "doj_press_crosscheck.json"),
-                     json.dumps(xc, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+    run_doj(fetcher, robots, rows, log)
     return {"dpa_npa_rows": len(rows), "texts_ok": sum(1 for d in docs.values() if d.get("status") == "ok"),
             "requests": fetcher.requests_made}
 
@@ -295,8 +303,13 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--texts", type=int, default=30)
     ap.add_argument("--minutes", type=float, default=30)
+    ap.add_argument("--doj-only", action="store_true", help="only the DOJ press cross-check, against the committed index")
     a = ap.parse_args(argv)
-    f = Fetcher(host_delays={"www.ftc.gov": 5.0, "www.justice.gov": 5.0, "corporate-prosecution-registry.com": 3.0})
+    # justice.gov robots.txt asks Crawl-delay: 10
+    f = Fetcher(host_delays={"www.ftc.gov": 5.0, "www.justice.gov": 10.0, "corporate-prosecution-registry.com": 3.0})
+    if a.doj_only:
+        print(dumps(run_doj(f, Robots(f), read_jsonl(os.path.join(src_dir(), "agreements.jsonl")))))
+        return 0
     print(dumps(run(f, a.texts, time.time() + a.minutes * 60)))
     return 0
 
