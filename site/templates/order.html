@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}{{ order.title }} | Aftermath{% endblock %}
+{% block main %}
+<article>
+<h1>{{ order.title }}</h1>
+<dl>
+<dt>Forum</dt><dd>{{ order.forum_label }}{% if order.court %}, {{ order.court }}{% endif %}</dd>
+{% if order.docket_numbers %}<dt>Docket</dt><dd>{{ order.docket_numbers | join(", ") }}</dd>{% endif %}
+<dt>Order date</dt><dd>{% if order.order_date %}{{ order.order_date }} ({{ order.order_date_source_label }}){% else %}Not printed in the order{% endif %}</dd>
+<dt>Status in the FTC case catalog</dt><dd>{{ order.catalog_status_label }}{% if order.catalog_timeline_date %}, listed on the case page under {{ order.catalog_timeline_date }}{% endif %}</dd>
+{% if order.term_text %}<dt>Length of the order</dt><dd>{{ order.term_text }}</dd>{% endif %}
+<dt>Source</dt><dd><a href="{{ order.source_url }}">Order text (PDF, ftc.gov)</a>{% if order.case_url %} | <a href="{{ order.case_url }}">FTC case page</a>{% endif %}</dd>
+<dt>Source file sha256</dt><dd><code>{{ order.source_sha256 }}</code></dd>
+</dl>
+
+<h2>Parties bound, as written in the order</h2>
+<ul>
+{% for r in order.respondents %}
+<li>{{ r.name_as_written }} ({{ r.role_label }}{% if r.state %}, {{ r.state }}{% endif %}){% if r.address %}, {{ r.address }}{% endif %}</li>
+{% endfor %}
+</ul>
+
+{% if order.proposed or order.unsigned_but_entered or order.covers_only_some_parties or order.modifications or order.petitions or order.date_from_catalog or order.no_dates %}
+<section class="notice">
+<h2>Notices</h2>
+<ul>
+{% if order.proposed %}<li>{{ labels.notices.proposed }}</li>{% endif %}
+{% if order.unsigned_but_entered %}<li>{{ labels.notices.unsigned_but_entered }}</li>{% endif %}
+{% if order.covers_only_some_parties %}<li>{{ labels.notices.covers_only_some_parties }}</li>{% endif %}
+{% if order.date_from_catalog %}<li>{{ labels.notices.date_from_catalog.format(date=order.order_date) }}</li>{% endif %}
+{% if order.no_dates %}<li>{{ labels.notices.no_dates }}</li>{% endif %}
+{% for m in order.modifications %}
+<li>{{ labels.notices.modified.format(date=m.date or "an unknown date") }} {% if m.url %}<a href="{{ m.url }}">{{ m.label }}</a>{% else %}{{ m.label }}{% endif %}</li>
+{% endfor %}
+{% for p in order.petitions %}
+<li>{{ labels.notices.petition.format(date=p.date or "an unknown date") }} {% if p.url %}<a href="{{ p.url }}">{{ p.label }}</a>{% else %}{{ p.label }}{% endif %}</li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}
+
+<h2>Duties ({{ order.obligations | length }})</h2>
+{% for ob in order.obligations %}
+{% include "_obligation.html" %}
+{% endfor %}
+</article>
+{% endblock %}

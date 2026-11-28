@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Due dates | Aftermath{% endblock %}
+{% block main %}
+<h1>Due dates</h1>
+<p>One-time duties whose due date can be worked out from a known start date, from {{ window_start }} to {{ window_end }} ({{ window_days }} days either side of {{ today }}). Duties counted from a date that is not public, and proposed orders, are not listed.</p>
+{% for heading, rows in [("Upcoming", upcoming), ("Recent", past)] %}
+<h2>{{ heading }} ({{ rows | length }})</h2>
+{% if rows %}
+<table>
+<thead><tr><th>Due</th><th>Order</th><th>Clause</th><th>Duty</th><th>Status</th></tr></thead>
+<tbody>
+{% for x in rows %}
+<tr>
+<td>{{ x.date }}{% if x.order.date_from_catalog %} (start date taken from the FTC case page){% endif %}</td>
+<td><a href="{{ x.order.path }}">{{ x.order.title }}</a></td>
+<td><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
+<td>{{ x.ob.summary }}</td>
+<td>{{ x.ob.status_label }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<p>None.</p>
+{% endif %}
+{% endfor %}
+<p>What the statuses mean:</p>
+<dl>
+{% for key, s in labels.statuses.items() %}<dt>{{ s.label }}</dt><dd>{{ s.explanation }}</dd>{% endfor %}
+</dl>
+{% endblock %}
