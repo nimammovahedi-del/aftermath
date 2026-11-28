@@ -1,9 +1,7 @@
 {
- "stage": "docs",
- "minutes": 30,
- "slugs": [
-  "1923258-microsoft-corporation-us-v",
-  "202-3170-invitation-homes-inc-ftc-v"
- ],
- "note": "replacements for two ftc50 cases whose orders need OCR"
+ "stage": "cases",
+ "minutes": 42,
+ "filter": {"date_from": "2021-01-01"},
+ "skip_current": true,
+ "note": "2021-2026 cases, resumable chunk 1"
 }

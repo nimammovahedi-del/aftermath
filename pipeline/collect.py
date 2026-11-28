@@ -9,7 +9,9 @@ Trigger file fields:
   minutes  time budget for the stage (default 40)
   limit    max cases for "cases" (0 = no limit)
   slugs    list of case slugs for "cases" / "docs"
-  filter   for "cases": {"year_from", "year_to", "type_of_action"}
+  filter   for "cases": {"date_from", "year_from", "year_to", "type_of_action"}
+  skip_current  for "cases": skip cases already parsed at the index's last_updated
+                (makes a long run resumable: push the same trigger again)
   all_cases  for "docs": every parsed case file
   restart  for "index": discard a saved partial crawl
   refresh  for "docs": re-download documents already recorded
@@ -45,6 +47,8 @@ def main(argv=None) -> int:
             args += ["--limit", str(p["limit"])]
         if p.get("filter"):
             args += ["--filter", json.dumps(p["filter"])]
+        if p.get("skip_current"):
+            args.append("--skip-current")
         return ftc_case.main(args)
     if stage == "docs":
         args = ["--minutes", minutes, "--slugs", ",".join(p.get("slugs", []))]

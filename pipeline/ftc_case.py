@@ -159,6 +159,8 @@ def select_cases(index: list[dict], slugs=None, filt=None, limit=None) -> list[d
     if filt:
         def ok(r):
             y = int((r.get("last_updated") or "0000")[:4])
+            if "date_from" in filt and (r.get("last_updated") or "") < filt["date_from"]:
+                return False
             if "year_from" in filt and y < filt["year_from"]:
                 return False
             if "year_to" in filt and y > filt["year_to"]:
@@ -172,12 +174,32 @@ def select_cases(index: list[dict], slugs=None, filt=None, limit=None) -> list[d
     return rows
 
 
-def run(fetcher: Fetcher, rows: list[dict], out_dir: str, deadline: float, log=print) -> dict:
+def is_current(row: dict, out_dir: str) -> bool:
+    """True when a complete case file exists whose last_updated matches the index row.
+
+    Lets a long cases run resume: the next run skips what an earlier run already
+    parsed, and re-fetches a case only when the FTC has updated it since.
+    """
+    path = os.path.join(out_dir, f"{row['slug']}.json")
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8") as f:
+        old = json.load(f)
+    if old.get("timeline_incomplete"):
+        return False
+    return bool(row.get("last_updated")) and old.get("last_updated") == row.get("last_updated")
+
+
+def run(fetcher: Fetcher, rows: list[dict], out_dir: str, deadline: float, log=print,
+        skip_current: bool = False) -> dict:
     os.makedirs(out_dir, exist_ok=True)
-    stats = {"parsed": 0, "changed": 0, "failed": [], "not_reached": 0}
+    stats = {"parsed": 0, "changed": 0, "failed": [], "not_reached": 0, "skipped_current": 0}
     for i, row in enumerate(rows):
+        if skip_current and is_current(row, out_dir):
+            stats["skipped_current"] += 1
+            continue
         if time.time() > deadline:
-            stats["not_reached"] = len(rows) - i
+            stats["not_reached"] = sum(1 for r in rows[i:] if not (skip_current and is_current(r, out_dir)))
             log(f"time budget reached; {stats['not_reached']} cases left")
             break
         try:
@@ -204,6 +226,8 @@ def main(argv=None) -> int:
     ap.add_argument("--filter", default="", help='JSON, e.g. {"year_from":2015,"type_of_action":"Federal"}')
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--minutes", type=float, default=40)
+    ap.add_argument("--skip-current", action="store_true",
+                    help="skip cases whose saved file already matches the index last_updated (resume)")
     a = ap.parse_args(argv)
     slugs = [x for x in a.slugs.split(",") if x]
     if a.slugs_file:
@@ -211,7 +235,8 @@ def main(argv=None) -> int:
             slugs += [x.strip() for x in f if x.strip()]
     index = read_jsonl(os.path.join(src_dir(), "cases.jsonl"))
     rows = select_cases(index, slugs, json.loads(a.filter) if a.filter else None, a.limit or None)
-    stats = run(Fetcher(), rows, os.path.join(src_dir(), "cases"), time.time() + a.minutes * 60)
+    stats = run(Fetcher(), rows, os.path.join(src_dir(), "cases"), time.time() + a.minutes * 60,
+                skip_current=a.skip_current)
     print(dumps(stats))
     return 1 if stats["failed"] and not stats["parsed"] else 0
 

@@ -297,3 +297,24 @@ def test_primary_order_prefers_latest_final():
     assert po["label"] == "Final Decision and Order" and po["timeline_date"] == "2026-11-25"
     c = ftc_case.parse_case(fx("ftc_case_shein.html"), CASES + "shein")
     assert primary_order(ftc_docs.case_documents(c)) is None  # only a proposed order so far
+
+
+def test_cases_run_skips_current_files(tmp_path):
+    html = fx("ftc_case_shein.html")
+    url = CASES + "shein"
+    rows = [{"slug": "shein", "url": url, "last_updated": None}]
+    c = ftc_case.parse_case(html, url)
+    rows[0]["last_updated"] = c["last_updated"]
+    ff = FakeFetcher({url: html})
+    s1 = ftc_case.run(ff, rows, str(tmp_path), deadline=1e12, log=lambda *a: None, skip_current=True)
+    assert s1["parsed"] == 1 and len(ff.urls) == 1
+    s2 = ftc_case.run(ff, rows, str(tmp_path), deadline=1e12, log=lambda *a: None, skip_current=True)
+    assert s2["parsed"] == 0 and s2["skipped_current"] == 1 and len(ff.urls) == 1
+    rows[0]["last_updated"] = "2099-01-01"  # FTC updated the case: fetch again
+    s3 = ftc_case.run(ff, rows, str(tmp_path), deadline=1e12, log=lambda *a: None, skip_current=True)
+    assert s3["parsed"] == 1 and len(ff.urls) == 2
+
+
+def test_select_cases_date_from():
+    idx = [{"slug": "a", "last_updated": "2020-12-31"}, {"slug": "b", "last_updated": "2021-01-01"}]
+    assert [r["slug"] for r in ftc_case.select_cases(idx, filt={"date_from": "2021-01-01"})] == ["b"]
