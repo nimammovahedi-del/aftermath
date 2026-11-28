@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0010",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Zen-Noh Grain Corporation, et al.",
+   "civil_action_numbers": [
+    "1:21-cv-1482"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-11916",
+   "order_id": "doj-2021-11916",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/06/08/2021-11916/united-states-v-zen-noh-grain-corporation-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2021-11916.json",
+   "parties_note": null,
+   "related": [
+    "2021-19097"
+   ],
+   "sha256": "bf2c6c4d70a8f160bb95fb1d8f20898c186fa137b42b11438ac10395da5a2962",
+   "slug": "zen-noh-grain-2021",
+   "status": "proposed",
+   "text_length": 107152,
+   "text_path": "data/text/doj/2021-11916.txt",
+   "timeline_date": "2021-06-08",
+   "title": "United States v. Zen-Noh Grain Corporation, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Stone Canyon Industries Holdings LLC, et al.",
+   "civil_action_numbers": [
+    "21-cv-01067"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-09504",
+   "order_id": "doj-2021-09504",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/05/05/2021-09504/united-states-v-stone-canyon-industries-holdings-llc-et-al-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2021-09504.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "ed47ce00118929a77428ce2e0b40fe8606d7cc409b0b6feb35b268c23cc60c36",
+   "slug": "stone-canyon-industries-2021",
+   "status": "proposed",
+   "text_length": 122344,
+   "text_path": "data/text/doj/2021-09504.txt",
+   "timeline_date": "2021-05-05",
+   "title": "United States v. Stone Canyon Industries Holdings LLC, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 229496
+}

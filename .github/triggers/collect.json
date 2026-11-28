@@ -1,8 +1,9 @@
 {
- "stage": "multi",
- "note": "pack A: DOJ decree notices from the Federal Register (index 1994+, text 2010+); pack B: Corporate Prosecution Registry link index, 30 agreement texts, DOJ press API cross-check",
- "stages": [
-  {"stage": "doj_decrees", "minutes": 34, "year_from": 1994, "text_year_from": 2010},
-  {"stage": "cpr", "minutes": 8, "texts": 30}
+ "stage": "probe",
+ "name": "packs-2",
+ "minutes": 5,
+ "note": "read justice.gov robots.txt: the cpr stage found the press release API disallowed",
+ "urls": [
+  {"name": "doj_robots", "url": "https://www.justice.gov/robots.txt"}
  ]
 }

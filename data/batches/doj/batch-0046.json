@@ -1,0 +1,61 @@
+{
+ "batch": "batch-0046",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Baker Hughes Inc., et al.",
+   "civil_action_numbers": [
+    "1:10-cv-00659"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2010-10474",
+   "order_id": "doj-2010-10474",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2010/05/06/2010-10474/united-states-v-baker-hughes-inc-et-al",
+   "out_path": "data/extracted/doj/2010-10474.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "eaa6ab3d7c5e8756a705aebde0f3ec1db54a30cd9ac6172e2dea1ff727124c8b",
+   "slug": "baker-hughes-2010",
+   "status": "proposed",
+   "text_length": 123515,
+   "text_path": "data/text/doj/2010-10474.txt",
+   "timeline_date": "2010-05-06",
+   "title": "United States v. Baker Hughes Inc., et al."
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States, et al. v. Election Systems and Software, Inc.",
+   "civil_action_numbers": [
+    "10-00380"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2010-5519",
+   "order_id": "doj-2010-5519",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2010/03/15/2010-5519/united-states-et-al-v-election-systems-and-software-inc-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2010-5519.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "117ebe2787713e414793eb098aa1be05fcf2a1a69546650883f3c75761e605b6",
+   "slug": "election-systems-2010",
+   "status": "proposed",
+   "text_length": 106195,
+   "text_path": "data/text/doj/2010-5519.txt",
+   "timeline_date": "2010-03-15",
+   "title": "United States, et al. v. Election Systems and Software, Inc.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 229710
+}

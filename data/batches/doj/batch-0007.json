@@ -1,0 +1,62 @@
+{
+ "batch": "batch-0007",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. S&P Global Inc., et al.: Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:21-cv-03003",
+    "1:21-cv-3003"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-28484",
+   "order_id": "doj-2021-28484",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2022/01/04/2021-28484/united-states-v-sandp-global-inc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2021-28484.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "4f6cf7647de4c0f1d1bae04c8c434a23848abc0764c757ffede527f89284d2e6",
+   "slug": "sp-global-2022",
+   "status": "proposed",
+   "text_length": 107491,
+   "text_path": "data/text/doj/2021-28484.txt",
+   "timeline_date": "2022-01-04",
+   "title": "United States v. S&P Global Inc., et al.: Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. B.S.A. S.A., LAG Holding, Inc., and The Kraft Heinz Company",
+   "civil_action_numbers": [
+    "1:21-cv-02976"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2021-27959",
+   "order_id": "doj-2021-27959",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2021/12/27/2021-27959/united-states-v-bsa-sa-lag-holding-inc-and-the-kraft-heinz-company-complaint-proposed-final-judgment",
+   "out_path": "data/extracted/doj/2021-27959.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "f2bba1a89dbe8ae0f4677d7fa796a9bac4b88b9d8fecf902f1daa2771bdf7ad1",
+   "slug": "b-s-a-s-a-2021",
+   "status": "proposed",
+   "text_length": 172666,
+   "text_path": "data/text/doj/2021-27959.txt",
+   "timeline_date": "2021-12-27",
+   "title": "United States v. B.S.A. S.A., LAG Holding, Inc., and The Kraft Heinz Company; Complaint, Proposed Final Judgment, and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 280157
+}

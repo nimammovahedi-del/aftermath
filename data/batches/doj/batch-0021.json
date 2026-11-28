@@ -1,0 +1,63 @@
+{
+ "batch": "batch-0021",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. CRH plc, et al.: Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2018-14192",
+   "order_id": "doj-2018-14192",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2018/07/02/2018-14192/united-states-v-crh-plc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2018-14192.json",
+   "parties_note": null,
+   "related": [
+    "2018-25593"
+   ],
+   "sha256": "6b0e8eb505518b655709f9488b9dfb0337edc55a898f8be071629800c4a91c00",
+   "slug": "crh-2018",
+   "status": "proposed",
+   "text_length": 120294,
+   "text_path": "data/text/doj/2018-14192.txt",
+   "timeline_date": "2018-07-02",
+   "title": "United States v. CRH plc, et al.: Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States of America v. Bayer AG and Monsanto Company",
+   "civil_action_numbers": [
+    "1:18-cv-1241"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2018-12202",
+   "order_id": "doj-2018-12202",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2018/06/13/2018-12202/united-states-of-america-v-bayer-ag-and-monsanto-company-proposed-final-judgment-and-competitive",
+   "out_path": "data/extracted/doj/2018-12202.json",
+   "parties_note": null,
+   "related": [
+    "2019-00810"
+   ],
+   "sha256": "1a19578bbd6ebffd0687add2c887e3f93aff8da198c6878cc3f963881d1196cb",
+   "slug": "bayer-2018",
+   "status": "proposed",
+   "text_length": 205156,
+   "text_path": "data/text/doj/2018-12202.txt",
+   "timeline_date": "2018-06-13",
+   "title": "United States of America v. Bayer AG and Monsanto Company; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 325450
+}

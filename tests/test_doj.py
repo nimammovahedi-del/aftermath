@@ -25,6 +25,19 @@ def test_notice_kind_rules():
     assert k("Notice Pursuant to the National Cooperative Research and Production Act of 1993-Rust Foundation") == "ncrpa"
     assert k("Notice Pursuant to the National Cooperative Research and Production Act of 1993-Final Judgment Group") == "ncrpa"
     assert k("Antitrust Division Business Review Meeting") == "other"
+    assert k("Public Comments and Plaintiff's Response; United States of America v. The Thomson Corporation") \
+        == "response_to_comments"
+    assert k("United States v. Microsoft Corporation; Public Comments; Notice (MTC-00000001 - MTC-00003460)") \
+        == "response_to_comments"
+    assert k("United States v. Baker Hughes Inc., et al.") == "other_case_notice"
+
+
+def test_kind_from_text_for_bare_captions():
+    t = fd.fr_text((FIX / "raw_merger.html").read_bytes())
+    assert fd.kind_from_text("other_case_notice", t) == "pfj_cis"
+    assert fd.kind_from_text("other_case_notice", "Notice of a hearing on the motion.") == "other_case_notice"
+    assert fd.kind_from_text("response_to_comments", t) == "response_to_comments"
+    assert fd.kind_from_text("other_case_notice", None) == "other_case_notice"
 
 
 def test_case_name_and_key():
@@ -56,10 +69,23 @@ def test_matter_type_rules_and_parsed_fields():
     assert fd.matter_type(sc) == "conduct"
     assert fd.court(c) == "Southern District of New York"
     assert fd.civil_actions(c) == ["1:23-cv-04567"]
+    assert fd.civil_actions("Civil Action No. 1:09-cv-\n02268 and CASE NO.: 1:09-cv-02268; JUDGE") == ["1:09-cv-02268"]
+    assert fd.civil_actions("Case No. 1:18-cv-1473 ... Civil Action No. 18-cv-1473 ... Case No. 1:12-cv-01586") \
+        == ["1:18-cv-1473", "1:12-cv-01586"]
+    assert fd.court("the United States District Court for the District of Columbia. Copies of") == "District of Columbia"
+    assert fd.fr_text(b"<pre>a\x00\x00b\x0cc</pre>") == "ab\x0cc\n"
     h = fd.signals(fd.fr_text((FIX / "raw_hsr.html").read_bytes()))
     assert h["clayton7"] == 0 and h["hsr_7a"] == 3  # 18a is not section 7
     assert fd.matter_type(h) == "hsr_violation"
     assert fd.matter_type(None) == "unknown" and fd.matter_type({"divest": 3}) == "unknown"
+    # section 7 mentioned in passing in an HSR penalty or a conduct notice
+    assert fd.matter_type({"clayton7": 1, "hsr_7a": 30}) == "hsr_violation"
+    assert fd.matter_type({"clayton7": 5, "hsr_7a": 25}) == "hsr_violation"
+    assert fd.matter_type({"clayton7": 2, "sherman1": 39}) == "conduct"
+    assert fd.matter_type({"clayton7": 4, "hsr_7a": 4, "sherman1": 15, "sherman2": 15}) == "conduct"
+    assert fd.matter_type({"clayton7": 1, "hsr_7a": 35, "sherman1": 19}) == "hsr_violation"
+    assert fd.matter_type({"clayton7": 19, "sherman1": 11, "sherman2": 5}) == "merger"
+    assert fd.matter_type({"clayton7": 12, "hsr_7a": 2}) == "merger"
 
 
 def test_cases_cluster_by_key_and_time():

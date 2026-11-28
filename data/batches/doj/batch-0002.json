@@ -1,0 +1,35 @@
+{
+ "batch": "batch-0002",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 1,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Reddy Ice LLC, et al. Proposed Final Judgment and Competitive Impact Statement",
+   "civil_action_numbers": [
+    "1:26-cv-271"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2026-03102",
+   "order_id": "doj-2026-03102",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2026/02/18/2026-03102/united-states-v-reddy-ice-llc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2026-03102.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "fc4425f790d1f5adc4c802bbad6a27cac5603c1eb5f8f5145c27719a2246c832",
+   "slug": "reddy-ice-2026",
+   "status": "proposed",
+   "text_length": 414577,
+   "text_path": "data/text/doj/2026-03102.txt",
+   "timeline_date": "2026-02-18",
+   "title": "United States v. Reddy Ice LLC, et al. Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 414577
+}

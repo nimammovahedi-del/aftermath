@@ -1,0 +1,93 @@
+{
+ "batch": "batch-0030",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 3,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States et al. v. Springleaf Holdings, Inc., et al.",
+   "civil_action_numbers": [
+    "15-1992 (RMC)",
+    "1:15-cv-01992"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2015-29895",
+   "order_id": "doj-2015-29895",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2015/11/24/2015-29895/united-states-et-al-v-springleaf-holdings-inc-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2015-29895.json",
+   "parties_note": null,
+   "related": [
+    "2016-06238"
+   ],
+   "sha256": "0ea38f167d786f90dac077c8d1f597edeef5390a7b6ca4a0a707fe82eee261a4",
+   "slug": "springleaf-2015",
+   "status": "proposed",
+   "text_length": 125996,
+   "text_path": "data/text/doj/2015-29895.txt",
+   "timeline_date": "2015-11-24",
+   "title": "United States et al. v. Springleaf Holdings, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Cox Enterprises, Inc. et al.",
+   "civil_action_numbers": [
+    "1:15-cv-01583 (TFH)"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2015-26042",
+   "order_id": "doj-2015-26042",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2015/10/13/2015-26042/united-states-v-cox-enterprises-inc-et-al-proposed-final-judgment-and-competitive-impact-statement",
+   "out_path": "data/extracted/doj/2015-26042.json",
+   "parties_note": null,
+   "related": [],
+   "sha256": "8d936e6ac00fa86c44af13a69b788b9df767598a829d4b018760bb1246a5752c",
+   "slug": "cox-enterprises-2015",
+   "status": "proposed",
+   "text_length": 110188,
+   "text_path": "data/text/doj/2015-26042.txt",
+   "timeline_date": "2015-10-13",
+   "title": "United States v. Cox Enterprises, Inc. et al.; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. General Electric Company, et al.",
+   "civil_action_numbers": [
+    "15-1460",
+    "1:15-cv-01460"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2015-24044",
+   "order_id": "doj-2015-24044",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2015/09/22/2015-24044/united-states-v-general-electric-company-et-al-proposed-final-judgment-and-competitive-impact",
+   "out_path": "data/extracted/doj/2015-24044.json",
+   "parties_note": null,
+   "related": [
+    "2017-13327"
+   ],
+   "sha256": "5142cf356b6a8d48d443c9b6ba88f34b597b21c724db14385c8df3312daa3b52",
+   "slug": "general-electric-2015",
+   "status": "proposed",
+   "text_length": 87040,
+   "text_path": "data/text/doj/2015-24044.txt",
+   "timeline_date": "2015-09-22",
+   "title": "United States v. General Electric Company, et al.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 323224
+}

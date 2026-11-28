@@ -1,0 +1,65 @@
+{
+ "batch": "batch-0038",
+ "guide": "docs/extraction-guide.md",
+ "guide_version": "v2",
+ "order_count": 2,
+ "orders": [
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. United Technologies Corporation and Goodrich Corporation",
+   "civil_action_numbers": [
+    "1:12-cv-01230"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2012-18767",
+   "order_id": "doj-2012-18767",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2012/08/02/2012-18767/united-states-v-united-technologies-corporation-and-goodrich-corporation-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2012-18767.json",
+   "parties_note": null,
+   "related": [
+    "2013-08700"
+   ],
+   "sha256": "904c7ff6fc4c506ee609c04e2d3c47db37cfd7a1b8b939c95b1c3e3041098f7a",
+   "slug": "united-technologies-2012",
+   "status": "proposed",
+   "text_length": 202790,
+   "text_path": "data/text/doj/2012-18767.txt",
+   "timeline_date": "2012-08-02",
+   "title": "United States v. United Technologies Corporation and Goodrich Corporation; Proposed Final Judgment and Competitive Impact Statement"
+  },
+  {
+   "agency": "DOJ",
+   "case_matter_type": "merger",
+   "case_name": "United States v. Humana Inc. and Arcadian Management Services, Inc.",
+   "civil_action_numbers": [
+    "12-cv-00464"
+   ],
+   "court": "District of Columbia",
+   "forum_guess": "federal_court",
+   "is_merger": true,
+   "matter_type": "merger",
+   "order_doc_id": "2012-8070",
+   "order_id": "doj-2012-8070",
+   "order_label": "pfj_cis",
+   "order_url": "https://www.federalregister.gov/documents/2012/04/04/2012-8070/united-states-v-humana-inc-and-arcadian-management-services-inc-proposed-final-judgment-and",
+   "out_path": "data/extracted/doj/2012-8070.json",
+   "parties_note": null,
+   "related": [
+    "2012-22389"
+   ],
+   "sha256": "9535332d91773d4f06bdc704c70dffe78fcd6b589e721fb2574c82d591c9a583",
+   "slug": "humana-2012",
+   "status": "proposed",
+   "text_length": 112794,
+   "text_path": "data/text/doj/2012-8070.txt",
+   "timeline_date": "2012-04-04",
+   "title": "United States v. Humana Inc. and Arcadian Management Services, Inc.; Proposed Final Judgment and Competitive Impact Statement"
+  }
+ ],
+ "text_chars": 315584
+}
