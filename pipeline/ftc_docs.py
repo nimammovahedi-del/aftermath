@@ -39,7 +39,7 @@ NOT_ORDER = _R(r"temporary restraining|\btro\b|preliminary injunction|protective
                r"|show cause|withdraw|\bmotion\b|\bdenying\b|\bextension\b|\bstay(ing)?\b|asset freeze"
                r"|appointing|receiver|\bcivil investigative demand\b|\bcid\b|\bquash\b|briefing"
                r"|court of appeals|\bcircuit\b|supreme court|certiorari|\bbrief\b|verdict|contempt|incarcerat"
-               r"|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b")
+               r"|\bexplanation\b|\bnotice\b|\bstatement\b|\bopinion\b|\bmemorandum\b|^(public |motion )?(exhibit|attachment|appendix|appendices)\b")
 MODIFICATION = _R(r"order (modifying|reopening|setting aside|vacating|granting (the )?(petition|request))"
                   r"|modifying (the )?(decision and )?order|reopen(ing)? and (modify|modifying|set(ting)? aside)"
                   r"|order to (modify|reopen|set aside)|order terminating|set(ting)? aside (the )?order")
@@ -63,6 +63,7 @@ APPROVAL = _R(r"approv\w* (of )?(the )?(proposed )?(divest|application|appointme
 def classify(label: str) -> str:
     """Map a document label to one of KINDS. Rule order matters."""
     s = re.sub(r"\s+", " ", label or "").strip()
+    s = re.sub(r"^(\((?![^)]*proposed)[^)]*\)|\[(?![^\]]*proposed)[^\]]*\])\s*", "", s, flags=re.I)  # "(Unsealed) Complaint ..." / "[Seal Lifted] ..."
     if not s:
         return "other"
     if ANALYSIS.search(s):
@@ -136,9 +137,13 @@ def extract_pdf_text(data: bytes) -> tuple[list[str], str | None]:
         return [], f"{type(e).__name__}: {e}"[:300]
 
 
+OCR_MIN_CHARS_PER_PAGE = 200  # a typed legal page has ~1,500-3,000 non-space characters
+
+
 def needs_ocr(pages: list[str]) -> bool:
+    """True when the text layer is too thin to be the document (scans, image-only PDFs)."""
     chars = sum(len(re.sub(r"\s", "", p)) for p in pages)
-    return chars < max(200, 40 * len(pages))
+    return chars < max(200, OCR_MIN_CHARS_PER_PAGE * len(pages))
 
 
 def page_text(pages: list[str]) -> str:

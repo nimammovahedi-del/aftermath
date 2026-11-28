@@ -81,6 +81,14 @@ def load_case(slug: str) -> dict | None:
         return json.load(f)
 
 
+MAIN_LABEL = ("stipulated", "final", "decision", "modified decision", "consent decree", "order for permanent",
+              "corrected final", "amended final", "default judgment")
+
+
+def is_main_order(d: dict) -> bool:
+    return d["label"].lower().startswith(MAIN_LABEL)
+
+
 def primary_order(docs: list[dict]) -> dict | None:
     """The operative order: latest dated `order`, preferring final/stipulated labels."""
     orders = [d for d in docs if d["kind"] == "order"]
@@ -88,10 +96,7 @@ def primary_order(docs: list[dict]) -> dict | None:
         return None
 
     def rank(d):
-        lab = d["label"].lower()
-        main = lab.startswith(("stipulated", "final", "decision", "modified decision", "consent decree",
-                               "order for permanent", "corrected final", "amended final", "default judgment"))
-        return (main, d.get("timeline_date") or "", -len(lab))
+        return (is_main_order(d), d.get("timeline_date") or "", -len(d["label"]))
     return max(orders, key=rank)
 
 
@@ -150,6 +155,8 @@ def write(slugs: list[str], out: str) -> dict:
         good = [d for d in orders if docs.get(d["doc_id"], {}).get("status") == "ok"
                 and not docs[d["doc_id"]].get("needs_ocr") and docs[d["doc_id"]].get("text_path")]
         po = primary_order(good)
+        if po is not None and not is_main_order(po) and any(is_main_order(d) for d in orders):
+            po = None  # the operative order has no text; a supplement alone is not enough
         if po is None:
             rejected.append({"slug": s, "reason": "no order with extractable text",
                              "orders": [(d["label"], docs.get(d["doc_id"], {}).get("status"),
