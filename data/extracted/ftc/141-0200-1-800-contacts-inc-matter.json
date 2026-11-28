@@ -1,0 +1,505 @@
+{
+ "order_id": "ftc-141-0200-1-800-contacts-inc-matter",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "1-800 Contacts, Inc, In the Matter of",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/docket_no_9372_commission_final_order.pdf",
+ "source_sha256": "f028a6d0ea46be83aad72f089a1bd8d34e441334dc5e76c8fd10780b25a140ac",
+ "source_doc_id": "1d541f53b3-final-order",
+ "text_path": "data/text/ftc/141-0200-1-800-contacts-inc-matter/1d541f53b3-final-order.txt",
+ "forum": "administrative",
+ "court": null,
+ "docket_numbers": [
+  "9372"
+ ],
+ "catalog_timeline_date": "2018-11-14",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2018-11-07",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2038-11-07",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 7, 2038."
+ },
+ "respondents": [
+  {
+   "name_as_written": "1-800 Contacts, Inc.",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Respondent must not enter into any agreement with a seller limiting the seller's participation in search advertising auctions, including keyword or negative-keyword limits, subject to stated lawsuit-related exceptions.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Entering Into any combination, conspiracy, or agreement with a Seller to prohibit, restrict, regulate, or otherwise place a limitation on the ability of a Seller to participate in a Search Advertising auction,",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Respondent must not enter into any agreement with a seller limiting any search advertising, except written agreements on false claims, source or affiliation claims, confusing names, or clear seller identification.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Entering Into any combination, conspiracy, or agreement with a Seller to prohibit, restrict, regulate, or otherwise place a limitation on any Search Advertising; provided,",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Respondent must not enter into any agreement with a seller limiting truthful, non-deceptive and non-infringing advertising or promotion.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Entering Into any combination, conspiracy, or agreement with a Seller to prohibit, restrict, regulate, or otherwise place any limitation on",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Respondent must not attempt to engage in conduct prohibited by Paragraph II.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Attempting to engage in any conduct that is prohibited by Paragraph II of this Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Respondent must stop enforcing or attempting to enforce any term of an existing agreement or court order that places a condition on a seller inconsistent with Paragraph II.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Cease and desist from enforcing or attempting to enforce any and all provisions, terms, or requirements in an existing agreement or court order that impose a condition on a Seller",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Within 60 days after issuance, Respondent must take whatever action is needed to vacate or nullify terms in any court order or agreement that place a condition on a seller inconsistent with Paragraph II.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Within sixty (60) days after the date this Order is issued, take whatever action is necessary to vacate or nullify any and all provisions, terms, or requirements in any court",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 60,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.1",
+   "summary": "Within 30 days of issuance, Respondent must distribute a copy of the order and complaint to each of its officers, directors and managers.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Distribute by first-class mail, return receipt requested or by electronic mail with return confirmation, a copy of this Order and the Complaint to each of its officers, directors, and managers;",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A.2",
+   "summary": "Within 30 days of issuance, Respondent must send the Appendix A statement on its letterhead to each person it communicated with about trademark claims or entered a prohibited agreement with.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Send by first-class mail, return receipt requested or by electronic mail with return confirmation, on Respondent\u2019s official letterhead, the statement attached to this Order as Appendix A to each Person:",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B.1",
+   "summary": "For 5 years, Respondent must give Commission staff a copy of any communication with a person about suspected trademark infringement within 10 days of the communication.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Provide to Commission staff a copy of any Communication by Respondent with any Person regarding that Person\u2019s suspected trademark infringement no later than ten (10) days after Communicating with such Person;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "Communicating with such Person"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B.2",
+   "summary": "For 5 years, Respondent must send the Appendix A statement to each person it communicates with about suspected trademark infringement, no later than its initial communication.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Send by first-class mail, return receipt requested or by electronic mail with return confirmation, on Respondent\u2019s official letterhead, the statement attached to this Order as Appendix A to each Person referenced in Paragraph IV.B.1. of this",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "initial Communication with such Person"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Quote ends at a page break."
+  },
+  {
+   "clause": "IV.B.3",
+   "summary": "For 5 years, Respondent must give Commission staff a copy or description of any search advertising agreement with a seller within 30 days of entering into it.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Provide to Commission staff a copy of any agreement (or description, if the agreement is not in writing) that Respondent enters into with a Seller relating to Search Advertising, no later than thirty (30) days after it enters into such agreement;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "entering into the agreement"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B.4",
+   "summary": "For 5 years, Respondent must give Commission staff notice and a copy of any proposed stipulated litigation order limiting search advertising at least 10 days before requesting its entry.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Provide to Commission staff notice and a copy of any proposed stipulated order to settle litigation with provisions that prohibit, restrict, regulate, or otherwise place",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "request for entry of the proposed stipulated order (notice due 10 days before)"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission staff",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is 10 days before the request for entry; the guide's clock schema has no 'before' marker, so the direction is stated here and in the event name."
+  },
+  {
+   "clause": "IV.B.5",
+   "summary": "For 5 years, Respondent must give a copy of the order and complaint to each new officer, director or manager within 10 days of assuming the position.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Distribute by first-class mail, return receipt requested or by electronic mail with return confirmation, a copy of this Order and the Complaint to each Person who becomes an officer, director, or manager",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "date such Person assumes his or her position"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B.6",
+   "summary": "For 5 years, Respondent must provide a copy of the order to any court evaluating a request to approve or incorporate a litigation settlement relating to search advertising.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Provide a copy of this Order to any court evaluating a request that a litigation settlement agreement relating to Search Advertising be approved by the court",
+   "deadline": null,
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.C",
+   "summary": "Respondent must retain documents and records sufficient to record its compliance with Paragraph IV.",
+   "category": "recordkeeping",
+   "who": "Respondent",
+   "quote": "Retain documents and records sufficient to record Respondent\u2019s compliance with its obligations under this Paragraph IV.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "No separate retention period is stated; the order's term is used."
+  },
+  {
+   "clause": "V.A",
+   "summary": "No later than 90 days after issuance, Respondent must file a verified written report on how it intends to comply, is complying and has complied.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "Respondent shall file a verified written report with the Commission setting forth in detail the manner and form in which it intends to comply, is complying, and has complied with this Order: A. No later than ninety (90) days from the date this Order is issued,",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 90,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "One year after issuance, and annually for four years after, Respondent must file a verified compliance report, and at other times the Commission requests.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "One (1) year from the date this Order is issued and annually thereafter for four (4) years on the anniversary of the date on which this Order is issued, and at such other times as the Commission may request.",
+   "deadline": {
+    "anchor": "issuance",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": {
+    "anchor": "issuance",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Annual reports on the anniversary for four years after the first, plus others on Commission request."
+  },
+  {
+   "clause": "VI",
+   "summary": "Respondent must notify the Commission at least 30 days before any dissolution, acquisition, merger, consolidation, or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Respondent shall notify the Commission at least thirty (30) days prior to: A. Any proposed dissolution of Respondent;",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "proposed dissolution, acquisition, merger, consolidation or other change (notice due at least 30 days before)"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "On written request and 5 days' notice, Respondent must permit Commission representatives access to its facilities and to inspect and copy records relating to compliance.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Access, during office hours of Respondent and in the presence of counsel, to all facilities and access to inspect and copy all books, ledgers, accounts, correspondence, memoranda,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice to Respondent"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "On written request and 5 days' notice, Respondent must permit Commission representatives to interview its officers, directors or employees, who may have counsel present.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "To interview officers, directors, or employees of Respondent, who may have counsel present, regarding such matters.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice to Respondent"
+   },
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "The order terminates on November 7, 2038.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 7, 2038.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2038-11-07"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Commission final order in Docket No. 9372, issued November 7, 2018, sustaining the Initial Decision with modifications. Fixed termination date November 7, 2038 used for continuing duties. Clocks for 'before' events (IV.B.4, VI) use anchor event with the direction stated in notes/event name, since the schema has no before marker."
+ }
+}

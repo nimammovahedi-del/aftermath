@@ -1,0 +1,375 @@
+{
+ "order_id": "ftc-101-0079-c-4374-cooperativa-de-farmacias-puertorriquenas-coopharma",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Cooperativa de Farmacias Puertorriqueñas (\"Coopharma\")",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2012/11/121107coopharmado.pdf",
+ "source_sha256": "6d912921c11fa74353cd2976102a7222a7e11bcaa944d6a7f3764fea8ddf4ccb",
+ "source_doc_id": "454640ebe7-decision-and-order",
+ "text_path": "data/text/ftc/101-0079-c-4374-cooperativa-de-farmacias-puertorriquenas-coopharma/454640ebe7-decision-and-order.txt",
+ "catalog_timeline_date": "2012-11-07",
+ "forum": "administrative",
+ "court": "Federal Trade Commission",
+ "docket_numbers": [
+  "C-4374"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": "2012-11-06",
+  "entry": null,
+  "signing": null,
+  "filed": null
+ },
+ "term": {
+  "anchor": "fixed_date",
+  "date": "2032-11-06",
+  "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 6, 2032."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Cooperativa de Farmacias Puertorriqueñas (Coopharma)",
+   "role": "respondent",
+   "entity_type": "company",
+   "state": null,
+   "address": "2 Calle Colon, Aguada, Puerto Rico 00602",
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Respondent must not enter into, organize or facilitate agreements among pharmacies to negotiate with payers, refuse to deal with payers, set terms or prices with payers, or deal only through Respondent.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "cease and desist from: A. Entering into, adhering to, Participating in, maintaining, organizing, implementing, enforcing, or otherwise facilitating any combination, conspiracy, agreement, or understanding between or among any Pharmacies",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-11-06"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans the II lead-in and II.A."
+  },
+  {
+   "clause": "II.B",
+   "summary": "Respondent must not exchange or facilitate the exchange of information among pharmacies about their willingness to deal with a payer or the terms, including price, on which they will deal.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Exchanging or facilitating in any manner the exchange or transfer of information among Pharmacies concerning any Pharmacy's willingness to deal with a Payer",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-11-06"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C-D",
+   "summary": "Respondent must not attempt, encourage, pressure or induce any person to take an action barred by Paragraphs II.A or II.B.",
+   "category": "prohibition",
+   "who": "Respondent",
+   "quote": "Encouraging, suggesting, advising, pressuring, inducing, or attempting to induce any Person to engage in any action that would be prohibited by Paragraphs II.A through II.C above.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-11-06"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A.1",
+   "summary": "Within thirty days of the order becoming final, Respondent distributes the order and complaint to each current officer, director, member and employee.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Distribute this Order and the Complaint to each current officer, director, member, or employee of Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date this Order becomes final"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A.2",
+   "summary": "Within thirty days of the order becoming final, Respondent mails the Appendix letter, with the order, to the CEO of each payer it has contracted with since January 1, 2008.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Send by first-class mail, with return receipt requested, with the letter attached as the Appendix, to the chief executive officer of each Payer with which Respondent has contracted at any time since January 1, 2008.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "date this Order becomes final"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Respondent terminates, without penalty, each preexisting payer contract at the earlier of the payer's written request or the contract's earliest termination or renewal date, with a possible extension of up to one year if the payer asks.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Terminate, without penalty or charge, and in compliance with any applicable laws, any Preexisting Contract with any Payer, at the earlier of: (1) receipt by Respondent of a written request from a Payer to terminate such contract, or (2) the earliest termination or renewal date",
+   "deadline": {
+    "anchor": "event",
+    "amount": 0,
+    "unit": "days",
+    "event": "earlier of receipt of a Payer's written request to terminate or the earliest termination or renewal date of the contract"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Extension allowed to no later than one year from the date the order becomes final on payer request."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Within ten days of receiving a payer's termination notice, Respondent notifies in writing each pharmacy serving under that contract.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Within ten (10) days of receiving notification from a Payer to terminate, pursuant to Paragraph III.B of the Order, notify in writing, by first class mail with return receipt requested, each Pharmacy",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "days",
+    "event": "receiving notification from a Payer to terminate"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D.1",
+   "summary": "For three years, Respondent distributes the order and complaint to each new officer, director, member or employee within thirty days of their joining.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "Distribute this Order and the Complaint to each Person who becomes an officer, director, member, or employee of Respondent, and who did not previously receive a copy of this Order and the Complaint, within thirty (30) days",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the time that he or she becomes an officer, director, member, or employee"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D.2",
+   "summary": "For three years, Respondent mails the order and complaint to each new payer that contracts with it, within thirty days of the contract.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "send by first class mail, return receipt requested, a copy of this Order and the Complaint to each Payer who contracts with Respondent for the provision of Pharmacy services",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the time that such Payer enters into such contract"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.D.3",
+   "summary": "For three years, Respondent posts the order and complaint on its website and publishes them annually in an official report or newsletter to pharmacy members.",
+   "category": "affirmative_act",
+   "who": "Respondent",
+   "quote": "post and maintain on Respondent's website and annually publish in an official annual report or newsletter sent to all Pharmacy members of Respondent, this Order and the Complaint",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Respondent files a verified compliance report within sixty days of the order becoming final, annually for three years, and when the Commission requires.",
+   "category": "reporting",
+   "who": "Respondent",
+   "quote": "File a verified written report within sixty (60) days from the date this Order becomes final, annually thereafter for three (3) years on the anniversary of the date this Order becomes final",
+   "deadline": {
+    "anchor": "event",
+    "amount": 60,
+    "unit": "days",
+    "event": "date this Order becomes final"
+   },
+   "duration": {
+    "anchor": "event",
+    "amount": 3,
+    "unit": "years",
+    "event": "date this Order becomes final"
+   },
+   "recurring": {
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Report contents expanded in IV.B (sixty-day report) and IV.C (annual reports)."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Respondent notifies the Commission of any change in its primary business address within twenty days of the change.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "Of any change in its primary business address within twenty (20) days of such change in address",
+   "deadline": {
+    "anchor": "event",
+    "amount": 20,
+    "unit": "days",
+    "event": "such change in address"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Respondent notifies the Commission at least thirty days before any proposed dissolution, acquisition, merger, consolidation or other change that might affect compliance.",
+   "category": "notice",
+   "who": "Respondent",
+   "quote": "At least thirty (30) days prior to any proposed: (1) dissolution of Respondent; (2) acquisition, merger, or consolidation of Respondent",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "the proposed change (notice due at least 30 days before)"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "On written request and five days notice, Respondent permits Commission representatives to access facilities, inspect and copy records, and interview officers, directors or employees.",
+   "category": "cooperation",
+   "who": "Respondent",
+   "quote": "Respondent shall, without restraint or interference, permit any duly authorized representative of the Commission",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "days",
+    "event": "written request and notice to Respondent"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Subject to any legally recognized privilege."
+  },
+  {
+   "clause": "VII",
+   "summary": "The order terminates on November 6, 2032.",
+   "category": "term",
+   "who": "Respondent",
+   "quote": "IT IS FURTHER ORDERED that this Order shall terminate on November 6, 2032.",
+   "deadline": null,
+   "duration": {
+    "anchor": "fixed_date",
+    "date": "2032-11-06"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Original consent Decision and Order, ISSUED November 6, 2012. Respondent is a not-for-profit corporation organized under the laws of Puerto Rico (no two-letter US state given). Many clocks run from 'the date this Order becomes final', which the order does not define; encoded as an event. The 2024 order reopening and modifying this order is a separate document. Recordkeeping not required by this order. IV.B and IV.C report contents are folded into IV.A."
+ }
+}

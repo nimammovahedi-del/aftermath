@@ -1,0 +1,509 @@
+{
+ "order_id": "ftc-142-3141-vantage-point-services-llc-et-al-0",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Vantage Point Services, LLC, et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/295_vantage_point_services_final_order_mackinnon_burdorf_9-21-18.pdf",
+ "source_sha256": "9d80443cfc1f6285148d7ad9eeb242f1244a0d8952e31be19c81f96fb3b6cbe1",
+ "source_doc_id": "075e00527f-stipulated-order-for-permanent-injunction-and-mo",
+ "text_path": "data/text/ftc/142-3141-vantage-point-services-llc-et-al-0/075e00527f-stipulated-order-for-permanent-injunction-and-mo.txt",
+ "forum": "federal_court",
+ "court": "United States District Court for the Western District of New York",
+ "docket_numbers": [
+  "15-CV-0006-WMS-HKS"
+ ],
+ "catalog_timeline_date": "2018-09-21",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2018-09-17",
+  "signing": null,
+  "filed": "2018-09-17"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Gregory MacKinnon",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Vantage Point Services, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Angela Burdorf",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Payment Management Solutions, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Stipulating Defendants are permanently barred from debt collection activities and from advertising, selling, buying or processing payments for any debt or consumer debt information.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "are permanently restrained and enjoined from: A. Participating in debt collection activities, and B. Advertising, marketing, promoting, offering for sale, processing payments for, selling, or buying, any debt or any information regarding a consumer relating to a debt.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote spans the lead-in and paragraphs A and B."
+  },
+  {
+   "clause": "II.A",
+   "summary": "In selling credit, credit repair or debt relief products, Stipulating Defendants must not misrepresent material facts such as rates, credit improvement, savings, legal representation, guaranteed results or refund terms.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Misrepresenting or assisting others in misrepresenting, expressly or by implication, any material fact, including but not limited to:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Stipulating Defendants must not advertise credit terms other than those actually arranged or offered by a creditor or lender.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Advertising or assisting others in advertising credit terms other than those terms that actually are or will be arranged or offered by a creditor or lender.",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.A",
+   "summary": "Stipulating Defendants must provide consumer information needed for redress and, on written request from the FTC or NY AG, provide it within 14 days.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "If a representative of the FTC or the NY AG requests in writing any information related to redress, Stipulating Defendants must provide it, in the form prescribed by the FTC or the NY AG, within 14 days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a representative of the FTC or the NY AG"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Stipulating Defendants must not disclose, use or benefit from consumer information obtained before entry in connection with debt collection.",
+   "category": "prohibition",
+   "who": "Stipulating Defendants",
+   "quote": "Disclosing, using, or benefitting from consumer information, including the name, address, telephone number, email address, Social Security Number, or other",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III.C",
+   "summary": "Stipulating Defendants must destroy such consumer information within 30 days after written direction from the FTC or NY AG.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendants",
+   "quote": "Failing to destroy such consumer information in all forms in their possession, custody, or control within thirty (30) days after receipt of written direction to do so from a representative of the FTC or the NY AG.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a representative of the FTC or the NY AG"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Gregory MacKinnon and Vantage Point Services, LLC must pay $22,534,919 to Plaintiffs by electronic fund transfer within 7 days of entry.",
+   "category": "payment",
+   "who": "Gregory MacKinnon and Vantage Point Services, LLC",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": 22534919,
+   "judgment_usd": 22534919,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment entered jointly and severally under IV.A; recorded once here."
+  },
+  {
+   "clause": "IV.B.1",
+   "summary": "Gregory MacKinnon must turn over named bank accounts and other assets to the Commission within 5 business days of notice, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Gregory MacKinnon",
+   "quote": "Gregory MacKinnon and any financial or brokerage institution or depository, escrow agent, title company,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Turnover is in partial satisfaction of the judgment; the order does not state the amount, so amount_usd is null."
+  },
+  {
+   "clause": "IV.B.2",
+   "summary": "Vantage Point Services, LLC must turn over named accounts and other assets to the Commission within 5 business days of notice, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Vantage Point Services, LLC",
+   "quote": "In partial satisfaction of the judgment against Vantage Point Services, LLC and Gregory MacKinnon, Vantage Point Services, LLC, Raymond Fink, as Receiver,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Turnover is in partial satisfaction of the judgment; the order does not state the amount, so amount_usd is null."
+  },
+  {
+   "clause": "IV.D",
+   "summary": "Angela Burdorf and Payment Management Solutions, Inc. must pay $4,423,795 to Plaintiffs by electronic fund transfer within 7 days of entry.",
+   "category": "payment",
+   "who": "Angela Burdorf and Payment Management Solutions, Inc.",
+   "quote": "Such payment must be made within 7 days of entry of this Order by electronic fund transfer in accordance with instructions previously provided by a representative of either Plaintiff.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": 4423795,
+   "judgment_usd": 4423795,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Judgment entered jointly and severally under IV.C; recorded once here. Text spells the name 'Burdof' in IV.C-D."
+  },
+  {
+   "clause": "IV.D.1",
+   "summary": "Angela Burdorf must turn over a named account and other assets to the Commission within 5 business days of notice, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Angela Burdorf",
+   "quote": "In partial satisfaction of the judgment against Angela Burdorf and Payment Management Solutions, Inc., Angela Burdorf and any financial",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Turnover is in partial satisfaction of the judgment; the order does not state the amount, so amount_usd is null."
+  },
+  {
+   "clause": "IV.D.2",
+   "summary": "Payment Management Solutions, Inc. must turn over named accounts and other assets to the Commission within 5 business days of notice, in partial satisfaction of the judgment.",
+   "category": "payment",
+   "who": "Payment Management Solutions, Inc.",
+   "quote": "In partial satisfaction of the judgment against Payment Management Solutions, Inc. and Angela Burdorf, Payment Management Solutions, Inc.,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "business_days",
+    "event": "receipt of notice of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Turnover is in partial satisfaction of the judgment; the order does not state the amount, so amount_usd is null."
+  },
+  {
+   "clause": "V",
+   "summary": "Stipulating Defendants must cooperate fully with the FTC and NY AG, provide truthful information and testimony, and appear on 5 days' written notice or other reasonable notice.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "The Stipulating Defendants must appear for interviews, discovery, hearings, trials, and any other proceedings that a representative of the FTC or the NY AG may reasonably request upon 5 days",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "Stipulating Defendants must submit a sworn acknowledgment of receipt of the order to the FTC within 7 days of entry.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants, within 7 days of entry of this Order, must submit to the FTC an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "The order numbers two sections 'VI' (receiver and acknowledgments); the acknowledgments section is cited here as VI."
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 20 years, Stipulating Defendants must deliver a copy of the order to principals, managers and relevant personnel of businesses they control, within 7 days for current personnel.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "For 20 years after entry of this Order, Stipulating Defendants, for any business that they, individually or collectively with any other Defendants, is the majority owner or controls",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "7-day deadline is for current personnel; others before they assume responsibilities."
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Stipulating Defendants must obtain a signed, dated acknowledgment from each recipient of the order within 30 days.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendant must obtain, within 30 days, a signed and dated",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of this Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "One year after entry, Stipulating Defendants must submit a sworn compliance report with contact details, business activities and a description of compliance.",
+   "category": "reporting",
+   "who": "Stipulating Defendants",
+   "quote": "One year after entry of this Order, Stipulating Defendants must submit a compliance report, sworn under penalty of perjury, that must:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.B",
+   "summary": "For 20 years, Stipulating Defendants must submit a sworn compliance notice within 14 days of any change in name, residence, role, contact point or entity structure.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "For 20 years after entry of this Order, Stipulating Defendants must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "any listed change"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Stipulating Defendants must notify the FTC and NY AG within 14 days of the filing of any bankruptcy or similar proceeding by or against them.",
+   "category": "notice",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must submit to the FTC and NY AG notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against such",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of the proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "For 20 years, Stipulating Defendants must create specified business records for businesses they control and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must create certain records for 20 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 20,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.A",
+   "summary": "Within 14 days of a written request from the FTC or NY AG, Stipulating Defendants must submit sworn compliance reports, appear for depositions and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Within 14 days of receipt of a written request from a representative of the FTC or the NY AG, Stipulating Defendants must: submit additional compliance reports",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a representative of the FTC or the NY AG"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX.B",
+   "summary": "Stipulating Defendants must permit the FTC and NY AG to interview any employee or affiliated person who has agreed to be interviewed.",
+   "category": "cooperation",
+   "who": "Stipulating Defendants",
+   "quote": "Stipulating Defendants must permit representatives of the FTC or the NY AG to interview any employee or other person affiliated with Stipulating Defendants who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": "FTC and NY AG",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only the Stipulating Defendants (MacKinnon, Burdorf, Vantage Point Services, LLC, Payment Management Solutions, Inc.); Megan VanDeViver, Joseph Ciffa and Bonified Payment Solutions, Inc. are not covered. Plaintiffs are the FTC and the New York Attorney General. Entry date from the judge's printed 'IT IS SO ORDERED, this 17th of September, 2018'. No sunset clause. Receiver section (VI) not recorded."
+ }
+}

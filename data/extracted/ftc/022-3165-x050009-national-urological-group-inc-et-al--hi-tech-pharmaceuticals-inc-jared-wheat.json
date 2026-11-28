@@ -1,0 +1,131 @@
+{
+ "order_id": "ftc-022-3165-x050009-national-urological-group-inc-et-al--hi-tech-pharmaceuticals-inc-jared-wheat",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "National Urological Group, Inc., et al.",
+ "source_url": "https://www.ftc.gov/system/files/documents/cases/0223165hitechpharmaordergrantingjudgment.pdf",
+ "source_sha256": "9e9bde78c3cd407fe4fdd6d8f4700fe3a1628d1b555ca5065f1582860d95dac1",
+ "source_doc_id": "5bf1fcae28-order-granting-40-million-judgment-against-defen",
+ "text_path": "data/text/ftc/022-3165-x050009-national-urological-group-inc-et-al/5bf1fcae28-order-granting-40-million-judgment-against-defen.txt",
+ "forum": "federal_court",
+ "court": "United States District Court, Northern District of Georgia, Atlanta Division",
+ "docket_numbers": [
+  "1:04-CV-3294-CAP"
+ ],
+ "catalog_timeline_date": "2017-10-16",
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2017-10-10",
+  "signing": "2017-10-10",
+  "filed": "2017-10-10"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Hi-Tech Pharmaceuticals, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": "GA",
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Jared Wheat",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Stephen Smith",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Dr. Terrill Mark Wright",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "IV.1",
+   "summary": "Hi-Tech, Wheat and Smith are jointly and severally liable for $40,000,950 in compensatory sanctions, to be used to reimburse consumers.",
+   "category": "payment",
+   "who": "Hi-Tech, Wheat, and Smith",
+   "quote": "Hi-Tech, Wheat, and Smith are jointly and severally liable for\n$40,000,950.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 40000950,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Compensatory contempt sanction (disgorgement of gross receipts), not a civil penalty; total ordered across all defendants is $40,120,950. No payment deadline stated in the order."
+  },
+  {
+   "clause": "IV.2",
+   "summary": "Dr. Terrill Mark Wright is liable for $120,000 in compensatory sanctions, and the parties must administer the sanctions as directed.",
+   "category": "payment",
+   "who": "Terrill Mark Wright",
+   "quote": "Wright is liable for $120,000.  The parties are ORDERED to administer the compensatory sanctions as directed above.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": 120000,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Compensatory contempt sanction (disgorgement of gross receipts), not a civil penalty; total ordered across all defendants is $40,120,950. No payment deadline stated in the order."
+  },
+  {
+   "clause": "III.F",
+   "summary": "All funds voluntarily paid by the defendants or collected by the FTC must be paid into the Registry of the Court; the FTC may access them only with court permission.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "all funds, either voluntarily paid by the\ndefendants or otherwise collected by the FTC, must be paid into the Registry\nof the Court.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Directed at the parties generally (defendants and the FTC); no deadline stated."
+  },
+  {
+   "clause": "IV.3",
+   "summary": "Hi-Tech, Wheat and Smith must recall from retail outlets all Fastin, Lipodrene, Benzedrine and Stimerex-ES with violative packaging and labels, to the extent not already done.",
+   "category": "affirmative_act",
+   "who": "Hi-Tech, Wheat, and Smith",
+   "quote": "the\ncourt ORDERS Hi-Tech, Wheat, and Smith, to the extent it has not been\ndone already, to recall from retail outlets all Fastin, Lipodrene, Benzedrine,\nand Stimerex-ES with violative product packaging and labels.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated. The order text does not itself define which labels are 'violative'; refers to findings in the opinion."
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "FTC v. National Urological Group, Inc., et al. This is a 132-page contempt opinion and order (findings of fact, conclusions of law and compensatory sanctions), not a stipulated order or final judgment; it directs the FTC to submit a proposed judgment within 20 days, which is not in this document. Operative directives are only in Sections III.F and IV (pp. 130-132); the underlying 2008 injunction duties (Sections II, VI, VII) are quoted in the opinion but not restated as new duties and were not extracted. Order covers Hi-Tech, Wheat, Smith and Wright (other original defendants not covered); the batch label names only the first three. Hi-Tech's Georgia incorporation is stated in the findings."
+ }
+}

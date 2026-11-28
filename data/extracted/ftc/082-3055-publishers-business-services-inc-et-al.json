@@ -3,21 +3,23 @@
  "record_type": "order",
  "agency": "FTC",
  "title": "Publishers Business Services, Inc., et al.",
- "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/356%20Stipulated%20Order%20for%20Monetary%20Judgment.pdf",
- "source_sha256": "ede452434abbbfa7ee8a6eba61c50df7373afd363bc89824a3ce87ef92691bd9",
- "source_doc_id": "33d8b087ca-stipulated-order-for-monetary-judgment",
- "text_path": "data/text/ftc/082-3055-publishers-business-services-inc-et-al/33d8b087ca-stipulated-order-for-monetary-judgment.txt",
- "forum": "federal",
+ "source_url": "https://www.ftc.gov/sites/default/files/documents/cases/2010/04/100407pbsinjunction.pdf",
+ "source_sha256": "0ac3b58cd59141ce9ac5f2e123457b1e718482757f1e8b16aec643f95b0a19a4",
+ "source_doc_id": "50ae40448f-permanent-injunction",
+ "text_path": "data/text/ftc/082-3055-publishers-business-services-inc-et-al/50ae40448f-permanent-injunction.txt",
+ "catalog_timeline_date": "2010-04-07",
+ "forum": "federal_court",
  "court": "United States District Court for the District of Nevada",
  "docket_numbers": [
-  "2:08-cv-00620-APG-GWF"
+  "2:08-CV-00620-PMP-PAL"
  ],
  "is_proposed_or_unsigned": false,
  "covers_only_some_parties": false,
  "anchor_dates": {
   "issuance": null,
-  "entry": "2022-05-25",
-  "signing": null
+  "entry": "2010-04-07",
+  "signing": "2010-04-07",
+  "filed": "2010-04-07"
  },
  "term": null,
  "respondents": [
@@ -30,9 +32,25 @@
    "identifiers": {}
   },
   {
-   "name_as_written": "Ed Dantuma Enterprises, Inc.",
+   "name_as_written": "Ed Dantuma Enterprises, Inc., also doing business as Publishers Direct Services and Publishers Business Services",
    "role": "defendant",
    "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Persis Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Edward F. Dantuma",
+   "role": "individual_defendant",
+   "entity_type": "individual",
    "state": null,
    "address": null,
    "identifiers": {}
@@ -72,73 +90,498 @@
  ],
  "obligations": [
   {
-   "clause": "I.A-D",
-   "summary": "Judgment of $14,474,878 is entered jointly and severally; $191,219 already paid counts toward it and the remainder is suspended, to become due with interest if the court finds material misstatements in the financial representations.",
-   "category": "payment",
+   "clause": "I",
+   "summary": "In selling magazine subscriptions, Defendants are barred from misrepresenting material facts, survey or free-gift claims, costs, prior contracts, consent, or amounts remitted to publishers.",
+   "category": "prohibition",
    "who": "Defendants",
-   "quote": "Judgment in the amount of Fourteen Million Four Hundred Seventy-Four Thousand Eight Hundred Seventy-Eight Dollars ($14,474,878) is entered in favor of the Commission against Defendant Publishers Business",
+   "quote": "are hereby restrained and enjoined from, directly or indirectly, misrepresenting, expressly or by implication:",
    "deadline": null,
-   "duration": null,
-   "recurring": null,
-   "reports_to": null,
-   "amount_usd": 0,
-   "suspended": true,
-   "confidence": 0.85,
-   "notes": "Full judgment $14,474,878 entered jointly and severally against the two corporate defendants and four individual defendants. $191,219 previously paid is deemed paid toward it; the remainder is suspended, so no further sum is payable unless the suspension is lifted on the Commission's motion (I.C-D)."
-  },
-  {
-   "clause": "I.E",
-   "summary": "Defendants give up all right, title and interest in assets transferred under the order and may not seek their return.",
-   "category": "affirmative_act",
-   "who": "Defendants",
-   "quote": "Defendants relinquish dominion and all legal and equitable right, title, and interest in all assets transferred pursuant to this Order and may not seek the return of any assets.",
-   "deadline": null,
-   "duration": null,
+   "duration": {
+    "anchor": "none"
+   },
    "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.85,
-   "notes": "Applies to assets transferred under the order; the text transfers none in the suspended structure."
+   "confidence": 0.9,
+   "notes": null
   },
   {
    "clause": "II.A",
-   "summary": "Within 14 days of a written request from the Commission, each Defendant must submit sworn compliance reports, appear for depositions and produce documents.",
+   "summary": "In selling magazine subscriptions, Defendants must clearly and conspicuously disclose fees, cancellation and refund terms, material conditions, and payment plan terms when presenting an offer.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Failing to clearly and conspicuously disclose, contemporaneous with Defendants\u2019 presentation to any consumer of any terms of an offer to provide magazine subscriptions:",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "Defendants must not cause billing information to be submitted for payment without the consumer's express informed consent, shown by a signed written agreement or a complete audio-recorded oral authorization.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Directly or indirectly causing billing information to be submitted for payment unless Defendants first obtain the consumer\u2019s express informed consent to be charged for the goods or services",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.C",
+   "summary": "Defendants must not offer or sell magazine subscriptions for a term longer than the maximum term the publisher authorizes.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Offering to sell and selling magazine subscriptions to the consumer for a term which exceeds the maximum subscription term authorized by the publishers for that magazine",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.D",
+   "summary": "Defendants must not collect or try to collect money for a subscription term longer than the term they order from the publisher for the consumer.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "Collecting or attempting to collect money from the consumer for a subscription term which exceeds the term of the subscription which Defendants",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants are barred from violating, or assisting others to violate, the Telemarketing Sales Rule, 16 C.F.R. Part 310, including its purpose-of-call disclosure, cost and refund misrepresentation, false statement and harassing call provisions.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are hereby restrained and enjoined from directly or indirectly violating, or assisting others to violate, any provision of the FTC\u2019s Telemarketing Sales Rule, 16 C.F.R. Part 310",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV",
+   "summary": "In selling magazine subscriptions, Defendants must take reasonable steps to monitor that agents, employees and contractors comply with Sections I to IV, including giving them the Order, handling complaints, investigating, and taking corrective action.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Defendants shall take reasonable steps sufficient to monitor and ensure that all of Defendants\u2019 agents, representatives, employees, independent contractors, and contract employees comply with the requirements of Sections",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Text refers to Sections 'I, II, III, and IV' as written."
+  },
+  {
+   "clause": "V",
+   "summary": "For businesses a Defendant owns or controls, Defendants must take reasonable steps to monitor sales and customer service staff for compliance, including listening to calls, handling complaints, investigating complaints and taking corrective action.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "Failing to take reasonable steps sufficient to monitor and ensure that all employees, agents, and independent contractors engaged in sales or other customer service functions comply with Section",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI",
+   "summary": "Defendants are permanently barred from selling, renting, leasing, transferring or disclosing identifying information of past purchasers of magazine-subscription products, except to law enforcement or as required by law.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "are permanently restrained and enjoined from selling, renting, leasing, transferring, or otherwise disclosing the name, address, telephone number, credit card number",
+   "deadline": null,
+   "duration": {
+    "anchor": "none"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Within 10 days of written notice from the Commission, each Defendant must submit sworn reports, produce documents, appear for deposition, and allow entry to business locations.",
    "category": "cooperation",
    "who": "Defendants",
-   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, each Defendant must: submit additional compliance reports or",
+   "quote": "Within ten (10) days of receipt of written notice from a representative of the Commission, each Defendant shall submit additional written reports",
    "deadline": {
     "anchor": "event",
-    "amount": 14,
+    "event": "receipt of written notice from a representative of the Commission",
+    "amount": 10,
     "unit": "days"
    },
    "duration": null,
    "recurring": null,
    "reports_to": "Commission",
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
-   "notes": "Event: receipt of a written request from the Commission."
+   "confidence": 0.9,
+   "notes": null
   },
   {
-   "clause": "II.B",
-   "summary": "Permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "clause": "VII.C",
+   "summary": "Defendants must permit Commission representatives to interview any employer, consultant, contractor, agent or employee who agrees to be interviewed.",
    "category": "cooperation",
    "who": "Defendants",
-   "quote": "Defendants must permit representatives of the Commission to interview any employee or other person affiliated with any Defendant who has agreed to such an interview.",
+   "quote": "Defendants shall permit representatives of the Commission to interview any employer, consultant, independent contractor, representative, agent, or employee",
    "deadline": null,
    "duration": null,
    "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A.1(a)",
+   "summary": "For five years from entry, each Individual Defendant must notify the Commission of changes in residence, mailing address and telephone number within 10 days.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Any changes in such Defendant\u2019s residence, mailing addresses, and telephone numbers, within ten (10) days of the date of such change;",
+   "deadline": {
+    "anchor": "event",
+    "event": "the date of such change",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A.1(b)",
+   "summary": "For five years from entry, each Individual Defendant must notify the Commission within 10 days of changes in employment, self-employment or business ownership, with business details.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Any changes in such Defendant\u2019s employment status (including self-employment), and any change in such Defendant\u2019s ownership",
+   "deadline": {
+    "anchor": "event",
+    "event": "the date of such change",
+    "amount": 10,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A.1(c)",
+   "summary": "For five years from entry, each Individual Defendant must notify the Commission of changes in name or use of aliases or fictitious names.",
+   "category": "notice",
+   "who": "Individual Defendants",
+   "quote": "Any changes in such Defendant\u2019s name or use of any aliases or fictitious names;",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "No deadline stated for this item."
+  },
+  {
+   "clause": "VIII.A.2",
+   "summary": "For five years from entry, Defendants must notify the Commission at least 30 days before changes in structure of a Corporate Defendant or controlled entities that may affect compliance, or as soon as practicable if learned later.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Defendants shall notify the Commission of any changes in structure of any Corporate Defendant or any business entity that any Defendant directly or indirectly controls",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Notice due at least 30 days before the change."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "180 days after entry, and annually for five years, each Defendant must give the FTC a sworn written compliance report with contact and employment details and acknowledgment copies.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "One hundred eighty (180) days after the date of entry of this Order and annually thereafter for a period of five (5) years, Defendants each shall provide a",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 180,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "FTC",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must notify the Commission of the filing of a bankruptcy petition within 15 days of filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant shall notify the Commission of the filing of a bankruptcy petition by such Defendant within fifteen (15) days of filing.",
+   "deadline": {
+    "anchor": "event",
+    "event": "filing of a bankruptcy petition",
+    "amount": 15,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "For five years from entry, in selling magazine subscriptions, Defendants must create and retain accounting, personnel, customer, complaint, marketing and compliance records.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "for a period of five (5) years from the date of entry of this Order, in connection with the advertising, promotion, offering, or sale of magazine subscriptions, Defendants",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
    "reports_to": null,
    "amount_usd": null,
+   "judgment_usd": null,
    "suspended": false,
-   "confidence": 0.95,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.A",
+   "summary": "For five years from entry, each Corporate Defendant must deliver the Order to principals, officers, directors, managers and relevant staff: within 5 days of service for current personnel, before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Corporate Defendants",
+   "quote": "Each Corporate Defendant must deliver a copy of this Order to (1) all of its principals, officers, directors, and managers",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.B",
+   "summary": "For five years from entry, each Individual Defendant must deliver the Order to principals, officers, directors, managers and relevant staff of businesses he or she controls: within 5 days of service for current personnel, before new personnel start.",
+   "category": "affirmative_act",
+   "who": "Individual Defendants",
+   "quote": "such Defendant must deliver a copy of this Order to (1) all principals, officers, directors, and managers of that business",
+   "deadline": {
+    "anchor": "service",
+    "amount": 5,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "X.A(3)/B(3)",
+   "summary": "For any business entity resulting from a change in structure, Defendants must deliver the Order at least 10 days before the change.",
+   "category": "affirmative_act",
+   "who": "Defendants",
+   "quote": "delivery shall be at least ten (10) days prior to the",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Due at least 10 days before the change in structure (a deadline measured backward from an event), so no deadline clock is recorded."
+  },
+  {
+   "clause": "X.C",
+   "summary": "For five years from entry, where an Individual Defendant works at a business he or she does not control, that Defendant must deliver the Order to its principals and managers before engaging in related conduct.",
+   "category": "affirmative_act",
+   "who": "Individual Defendants",
+   "quote": "such Defendant must deliver a copy of this Order to all principals and managers of",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "X.D",
+   "summary": "Defendants must secure a signed, dated acknowledgment of receipt within 30 days of delivery from each person receiving the Order.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must secure a signed and dated statement acknowledging receipt of the Order, within thirty (30) days of delivery",
+   "deadline": {
+    "anchor": "event",
+    "event": "delivery of a copy of the Order",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "XI",
+   "summary": "Each Defendant must submit a truthful sworn acknowledgment of receipt of the Order to the Commission within five business days of receipt.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "each Defendant, within five (5) business days of receipt of this Order as entered by the Court, must submit to the Commission a truthful",
+   "deadline": {
+    "anchor": "event",
+    "event": "receipt of this Order as entered by the Court",
+    "amount": 5,
+    "unit": "business_days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
    "notes": null
   }
  ],
  "extraction": {
   "reader": "sonnet",
-  "date": "2026-11-27",
-  "notes": "Stipulated monetary-judgment order only; the underlying 2010 permanent injunction (dkt. 152) is a separate document and is not covered here. 'SO ORDERED this day of ___, 2022' is blank in the text, but each page header reads 'Filed 05/25/22' and a stamp reads '25th May', so entry date taken from the header. Persis Dantuma, Edward Dantuma not bound by this order (not remaining defendants). Signature blocks garbled by OCR. No sunset clause; retention of jurisdiction only."
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Permanent injunction entered after summary judgment against all defendants. Contains no monetary judgment; the separate document in this case (ftc-082-3055-publishers-business-services-inc-et-al--order) is expected to carry the monetary terms. Judge's signature dated 'this 7th day of April 2010'; page header also shows Filed 04/07/10. No sunset clause: permanent injunction with five-year reporting and recordkeeping periods. Individual defendants are listed in the definitions and named only there."
  }
 }
