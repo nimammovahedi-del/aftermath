@@ -1,0 +1,506 @@
+{
+ "order_id": "ftc-191-0031-syngenta-corteva-ftc-v",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Syngenta and Corteva, FTC v.",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Stipulated%20Order%28Corteva%29PUBLIC.pdf",
+ "source_sha256": "3032531a3c64ef92d584dfea3811b0f562c82e59e735c1b6c4867a1b8763723c",
+ "source_doc_id": "62b370caec-stipulated-order-for-injunctive-and-other-relief",
+ "text_path": "data/text/ftc/191-0031-syngenta-corteva-ftc-v/62b370caec-stipulated-order-for-injunctive-and-other-relief.txt",
+ "catalog_timeline_date": "2026-11-17",
+ "forum": "federal_court",
+ "court": "United States District Court for the Middle District of North Carolina",
+ "docket_numbers": [
+  "1:22-cv-00828-TDS-JEP"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2026-11-13"
+ },
+ "term": {
+  "anchor": "entry",
+  "amount": 10,
+  "unit": "years",
+  "quote": "this Stipulated Order shall terminate 10 years after entry."
+ },
+ "respondents": [
+  {
+   "name_as_written": "Corteva, Inc.",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "Corteva Agriscience LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "II.A",
+   "summary": "Corteva must stop entering into, offering, maintaining or enforcing any Prohibited Loyalty Program (conditions above 50% share, multi-ingredient share or multi-year conditions). It may honor benefits earned for the Market Year ending September 30, 2026.",
+   "category": "prohibition",
+   "who": "Corteva",
+   "quote": "Corteva shall cease and desist from entering into, offering, maintaining, or enforcing any Prohibited Loyalty Program",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "II.B",
+   "summary": "If Corteva requires a Customer to verify eligibility using data on purchases from another manufacturer, it must use a third-party auditor, receive only the eligibility result, not request the data directly, and not use it for other purposes.",
+   "category": "prohibition",
+   "who": "Corteva",
+   "quote": "Corteva shall (i) use a third-party auditor or accounting service",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "Quote ends where the page break falls; the rest of the clause continues on the next page."
+  },
+  {
+   "clause": "II.C",
+   "summary": "Corteva may not threaten or take action to harm or disadvantage a Customer because it does business with a Competitor or does not meet the terms of a Prohibited Loyalty Program.",
+   "category": "prohibition",
+   "who": "Corteva",
+   "quote": "Corteva shall be prohibited from threatening to take or taking",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Quote is kept to one page; the operative text continues across a page break with a stray line number."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Corteva must design, maintain and operate an antitrust compliance program and appoint or retain an Antitrust Compliance Officer to supervise it.",
+   "category": "affirmative_act",
+   "who": "Corteva",
+   "quote": "Appoint or retain an Antitrust Compliance Officer to supervise the design, maintenance, and operation of its",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "III.B",
+   "summary": "Corteva must train its Executive and Commercial Staff on the Order and the Antitrust Laws within 45 days of entry, within 60 days of an employee joining that group, and at least annually.",
+   "category": "affirmative_act",
+   "who": "Corteva",
+   "quote": "Provide in-person or online training concerning Corteva' s obligations under this Stipulated Order and an overview of the Antitrust Laws as they apply to Corteva's activities to Corteva's Executive and Commercial Staff:",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Three training clocks: 45 days after entry, 60 days after a new employee joins Executive and Commercial Staff, and at least annually; the 45-day initial deadline is recorded."
+  },
+  {
+   "clause": "III.C",
+   "summary": "Corteva must maintain policies for confidential reporting of violations, for discipline of staff who do not comply, and for retaining records showing compliance and training.",
+   "category": "recordkeeping",
+   "who": "Corteva",
+   "quote": "Maintain policies and procedures for:",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "IV.A",
+   "summary": "Within 30 days of entry, Corteva must post an Antitrust Compliance notice on its website home or menu page, with a link to the Order on the FTC website, and keep it for three years.",
+   "category": "notice",
+   "who": "Corteva",
+   "quote": "Post and maintain a notice, accessible by a link entitled \"Antitrust Compliance\" on the home or menu page of Corteva's website",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IV.B",
+   "summary": "Within 30 days of entry, Corteva must send the Appendix B letter, with the Order and the Amended Complaint, to the Customers identified in Appendix C that participated in its Prohibited Loyalty Programs.",
+   "category": "notice",
+   "who": "Corteva",
+   "quote": "Deliver a communication in the form of Appendix B, along with a copy of this Stipulated Order and the Amended Complaint, to the Customers that participated in Corteva's Prohibited Loyalty Programs",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Appendix C (customer list) is filed under seal."
+  },
+  {
+   "clause": "V.A",
+   "summary": "In any related litigation against another person, Corteva must not object to or move to quash subpoenas for the trial testimony of up to three of its officers, employees or representatives on grounds of third-party burden.",
+   "category": "cooperation",
+   "who": "Corteva",
+   "quote": "Not object to or file a motion to quash subpoenas from Plaintiffs for the trial testimony of up to three of Corteva's",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "Corteva must use reasonable best efforts to make former employees available for trial testimony, including providing contact information and waiving NDAs that would impair cooperation.",
+   "category": "cooperation",
+   "who": "Corteva",
+   "quote": "Agree to use reasonable best efforts to cooperate with Plaintiffs to make available for trial testimony former employees",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Corteva must use reasonable best efforts to help Plaintiffs authenticate documents and negotiate in good faith to provide a declaration, affidavit or sponsoring witness for documents it produced.",
+   "category": "cooperation",
+   "who": "Corteva",
+   "quote": "Use reasonable best efforts to assist Plaintiffs in authenticating documents under the Federal Rules of Evidence",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(1)",
+   "summary": "Corteva must file a verified interim Compliance Report thirty days after the Order is issued.",
+   "category": "reporting",
+   "who": "Corteva",
+   "quote": "An interim Compliance Report thirty days after the Stipulated Order is issued;",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Plaintiff States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Text says 'issued'; recorded as entry."
+  },
+  {
+   "clause": "VI.A(2)",
+   "summary": "Corteva must file a second verified interim Compliance Report on April 15, 2027.",
+   "category": "reporting",
+   "who": "Corteva",
+   "quote": "A second interim Compliance Report on April 15, 2027;",
+   "deadline": {
+    "anchor": "fixed_date",
+    "date": "2027-04-15"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission and Plaintiff States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(3)",
+   "summary": "For the Term, Corteva must file annual verified Compliance Reports on October 15 of each year following the second interim report.",
+   "category": "reporting",
+   "who": "Corteva",
+   "quote": "For the Term of the Order, annual compliance reports, to be filed on October 15 of each year following the second interim Compliance Report.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": {
+    "anchor": "none",
+    "amount": 1,
+    "unit": "years"
+   },
+   "reports_to": "Commission and Plaintiff States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A(4)",
+   "summary": "Corteva must file additional compliance reports as Commission staff request, and up to five more during the Term as requested by the Plaintiff States collectively.",
+   "category": "reporting",
+   "who": "Corteva",
+   "quote": "Additional compliance reports as staff of the Commission may request and up to five additional compliance reports for the Term as requested by Plaintiff States collectively.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and Plaintiff States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.D",
+   "summary": "On request of any Plaintiff or Commission staff, Corteva must describe, for each conditional Retroactive Benefit, whether the Customer qualified and whether any exception or withholding applied and why.",
+   "category": "reporting",
+   "who": "Corteva",
+   "quote": "Corteva shall provide, at the request of any Plaintiff or staff of the Commission, a description for each conditional Retroactive Benefit of whether the Customer qualified",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Plaintiffs",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VI.E",
+   "summary": "For 5 years after filing each Compliance Report, Corteva must retain related third-party communications and non-privileged internal memoranda and reports, and provide copies to any Plaintiff on request.",
+   "category": "recordkeeping",
+   "who": "Corteva",
+   "quote": "For a period of 5 years after filing a Compliance Report, Corteva shall retain the following documents that are within its custody or control",
+   "deadline": null,
+   "duration": {
+    "anchor": "event",
+    "amount": 5,
+    "unit": "years",
+    "event": "filing of each Compliance Report"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Corteva must pay $35,000,000.00 to accounts designated by the Plaintiff States within 30 calendar days of entry, extended to 15 days after receipt of payment information if that information arrives late.",
+   "category": "payment",
+   "who": "Corteva",
+   "quote": "Corteva, or its subsidiary Corteva Agriscience LLC, shall pay $35,000,000.00 (Thirty-Five Million Dollars) (the \"Payment\") to accounts designated by the Plaintiff States",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 30,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Plaintiff States",
+   "amount_usd": 35000000.0,
+   "judgment_usd": 35000000.0,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Deadline is extended if Plaintiff States supply payment instructions less than 10 days before it."
+  },
+  {
+   "clause": "VII.C",
+   "summary": "Corteva remains bound by the Payment obligation despite any later transaction and may not enter a transaction that would leave it unable to make the Payment.",
+   "category": "prohibition",
+   "who": "Corteva",
+   "quote": "Corteva shall not enter any transaction that would make it unable to satisfy its obligation with respect to the Payment.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": null
+  },
+  {
+   "clause": "VIII",
+   "summary": "Corteva must notify the Commission at least 30 days before dissolution, acquisition, merger, consolidation, Separation, or any other change that might affect compliance obligations.",
+   "category": "notice",
+   "who": "Corteva",
+   "quote": "Corteva shall notify the Commission at least 30 days prior to:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "dissolution, acquisition, merger, consolidation, Separation or other change in Corteva (notice due at least this long before)"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "IX",
+   "summary": "On written request and 10 business days' notice, Corteva must give the Commission and Plaintiff States access to facilities, records and electronic information related to compliance, and permit interviews of officers, directors and Executive and Commercial Staff.",
+   "category": "cooperation",
+   "who": "Corteva",
+   "quote": "Corteva shall, without restraint or interference, permit any duly authorized representative of the Commission and any of the Plaintiff States wishing to attend:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 10,
+    "unit": "business_days",
+    "event": "written request for access"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission and Plaintiff States",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.85,
+   "notes": "10 business days is the notice period before access."
+  },
+  {
+   "clause": "XII",
+   "summary": "The Stipulated Order terminates 10 years after entry.",
+   "category": "term",
+   "who": "Corteva",
+   "quote": "this Stipulated Order shall terminate 10 years after entry.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Order binds only Corteva (Corteva, Inc., including its wholly owned subsidiary Corteva Agriscience LLC, per the preamble). Other defendants (Syngenta Crop Protection AG, Syngenta Corporation, Syngenta Crop Protection, LLC) are not covered. Judge's SO ORDERED date line is garbled by OCR (day and month unreadable); the clerk header shows Filed 11/13/26, recorded as filed; entry left null. Appendices C and D are sealed. Plaintiffs include the FTC and twelve states; payment goes to the Plaintiff States. The text states 'issued by the Court'; recorded as entry."
+ }
+}

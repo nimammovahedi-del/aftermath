@@ -1,0 +1,317 @@
+{
+ "order_id": "ftc-142-3068-mail-tree-inc--matthew-pisoni",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "Mail Tree Inc",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/dkt._135-0_-_final_order_-_matthew_pisoni.pdf",
+ "source_sha256": "5b8ce6a320410d13985dbf2ea57c2ee79222ea09ecbd1879b3c7449a1d8583d3",
+ "source_doc_id": "6247736c4d-stipulated-order-for-permanent-injunction-and-ot",
+ "text_path": "data/text/ftc/142-3068-mail-tree-inc/6247736c4d-stipulated-order-for-permanent-injunction-and-ot.txt",
+ "catalog_timeline_date": "2024-06-24",
+ "forum": "federal_court",
+ "court": "United States District Court, Southern District of Florida",
+ "docket_numbers": [
+  "15-61034-CIV-COHN/STRAUSS"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": true,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": "2024-06-21",
+  "signing": null,
+  "filed": null
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "Matthew Pisoni",
+   "role": "individual_defendant",
+   "entity_type": "individual",
+   "state": "FL",
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Stipulating Defendant is permanently barred from advertising, marketing, promoting, offering or selling any Prize Promotion, or assisting others to do so.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "is permanently restrained and enjoined from advertising, marketing, promoting, offering for sale, or selling, or assisting in the advertising, marketing, promoting, offering for sale, or selling, of any Prize Promotion.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order has no sunset clause; injunction is stated as permanent. Contains a proviso allowing official duties within an employer's incidental Prize Promotion."
+  },
+  {
+   "clause": "II",
+   "summary": "Stipulating Defendant and those in active concert are permanently barred from misrepresenting any material fact about any good or service.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "are permanently restrained and enjoined from misrepresenting or assisting others in misrepresenting, expressly or by implication, any",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Order has no sunset clause; injunction is stated as permanent."
+  },
+  {
+   "clause": "III.A",
+   "summary": "Stipulating Defendant and those in active concert may not disclose, use or benefit from customer information obtained before entry in connection with Prize Promotions.",
+   "category": "prohibition",
+   "who": "Stipulating Defendant",
+   "quote": "disclosing, using, or benefitting from customer information, including the name, address, telephone number, email address, social security number, other identifying information,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Exception where a government agency requests, or law, regulation or court order requires, disclosure."
+  },
+  {
+   "clause": "III.B",
+   "summary": "Destroy such customer information in all forms within 30 days after written direction from a Commission representative.",
+   "category": "affirmative_act",
+   "who": "Stipulating Defendant",
+   "quote": "failing to destroy such customer information in all forms in their possession, custody, or control within 30 days after receipt of written direction to do so from a representative of the Commission.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "receipt of written direction from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Drafted as a prohibition on failing to destroy; exception where a government agency requests or law requires retention."
+  },
+  {
+   "clause": "IV",
+   "summary": "Fully cooperate with the Commission, provide truthful and complete information and testimony, and appear when reasonably requested on 5 days written notice without a subpoena.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must provide truthful and complete information, evidence, and testimony.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": "Appearance on 5 days written notice, or other reasonable notice."
+  },
+  {
+   "clause": "V.A",
+   "summary": "Within 7 days of entry, submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "within 7 days of entry of this Order, must submit to the Commission an acknowledgment of receipt of this Order sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.B",
+   "summary": "For 3 years after entry, deliver the Order to principals, officers, managers, employees and agents of businesses Stipulating Defendant controls; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "For 3 years after entry of this Order, Stipulating Defendant for any business that Stipulating Defendant, individually or collectively with any other Defendants, is the majority owner or controls directly or indirectly, must deliver a copy of",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 3,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "V.C",
+   "summary": "Obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom the Order was delivered.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must obtain, within 30 days, a signed and dated acknowledgment of receipt of this Order.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.A",
+   "summary": "One year after entry, submit a sworn compliance report covering contact details, business activities and roles, and how Stipulating Defendant complies with each Section.",
+   "category": "reporting",
+   "who": "Stipulating Defendant",
+   "quote": "One year after entry of this Order, Stipulating Defendant must submit a compliance report, sworn under penalty of perjury.",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.B",
+   "summary": "For 10 years after entry, submit a sworn compliance notice within 14 days of any change in name, residence, business role, point of contact, or structure of controlled entities.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "For 10 years after entry of this Order, Stipulating Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in name, residence address, business role, designated point of contact, or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VI.C",
+   "summary": "Notify the Commission of any bankruptcy or insolvency filing by or against Stipulating Defendant within 14 days of its filing.",
+   "category": "notice",
+   "who": "Stipulating Defendant",
+   "quote": "must submit to the Commission notice of the filing of any bankruptcy petition, insolvency proceeding, or similar proceeding by or against Stipulating Defendant within 14 days of its filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VII",
+   "summary": "Create certain business records for 10 years after entry and retain each for 5 years, including accounting, personnel, complaint, compliance and advertising records.",
+   "category": "recordkeeping",
+   "who": "Stipulating Defendant",
+   "quote": "must create certain records for 10 years after entry of the Order, and retain each such record for 5 years.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 14 days of a written request, submit additional sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Within 14 days of receipt of a written request from a representative of the Commission, Stipulating Defendant must: submit additional compliance reports or other requested information,",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "Permit Commission representatives to interview any employee or affiliated person who has agreed to an interview.",
+   "category": "cooperation",
+   "who": "Stipulating Defendant",
+   "quote": "Stipulating Defendant must permit representatives of the Commission to interview any employee or other person affiliated with Stipulating Defendant who has agreed to such an interview.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.9,
+   "notes": null
+  }
+ ],
+ "xnotes": "Binds only Stipulating Defendant Matthew Pisoni (FTC v. Mail Tree Inc., et al.); other defendants are covered by separate orders. No sunset clause; no monetary relief in this order. Entry date from judge's dated signature line (DONE AND ORDERED). Docket entry 135.",
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Binds only Stipulating Defendant Matthew Pisoni (FTC v. Mail Tree Inc., et al.); other defendants are covered by separate orders. No sunset clause; no monetary relief in this order. Entry date from judge's dated signature line (DONE AND ORDERED). Docket entry 135."
+ }
+}

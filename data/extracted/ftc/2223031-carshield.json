@@ -1,0 +1,421 @@
+{
+ "order_id": "ftc-2223031-carshield",
+ "record_type": "order",
+ "agency": "FTC",
+ "title": "CarShield",
+ "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/10-NRRMdbaCarShieldOrder-signed.pdf",
+ "source_sha256": "69b42dd43603a0d67d3ad5028c1fc5161cbdb24ea2b43fdeebae3329f101bf64",
+ "source_doc_id": "3225885875-stipulated-order-for-permanent-injunction-moneta",
+ "text_path": "data/text/ftc/2223031-carshield/3225885875-stipulated-order-for-permanent-injunction-moneta.txt",
+ "catalog_timeline_date": "2024-09-20",
+ "forum": "federal_court",
+ "court": "United States District Court for the Eastern District of Missouri",
+ "docket_numbers": [
+  "4:24-cv-01055-HEA"
+ ],
+ "is_proposed_or_unsigned": false,
+ "covers_only_some_parties": false,
+ "anchor_dates": {
+  "issuance": null,
+  "entry": null,
+  "signing": null,
+  "filed": "2024-09-17"
+ },
+ "term": null,
+ "respondents": [
+  {
+   "name_as_written": "NRRM, LLC d/b/a CarShield",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  },
+  {
+   "name_as_written": "American Auto Shield, LLC",
+   "role": "defendant",
+   "entity_type": "company",
+   "state": null,
+   "address": null,
+   "identifiers": {}
+  }
+ ],
+ "obligations": [
+  {
+   "clause": "I",
+   "summary": "Defendants and those in active concert are permanently barred from misrepresenting what a Service Contract covers, repair choices, costs, claims paid, or other material facts.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "pemtanently restrained and enjoined from :rnistepresenting or assisting others in misrepresenting, expressly or br impllcation:",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. Order has no sunset clause; injunction is stated as permanent."
+  },
+  {
+   "clause": "II",
+   "summary": "Defendants and those in active concert are barred, in telemarketing, from misrepresenting goods or services, failing to disclose material restrictions before payment, or violating the Telemarketing Sales Rule.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "misrep~nting any material restriction; 1tmit,1nion;, 9r:C()nc:litjon to purchase,",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. Clause covers sub-items A through D."
+  },
+  {
+   "clause": "III",
+   "summary": "Defendants and those in active concert are permanently barred from misrepresenting that an endorser has owned or used a product or service, or an endorser's experience.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "permanently restrained and enjoined from misrepresenting, or assisting others in",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. Quote is the operative opening of the clause; sub-items A and B are damaged in the source."
+  },
+  {
+   "clause": "IV.A",
+   "summary": "American Auto Shield must give each seller or marketer of a Service Contract it administers a copy of the Order within 7 days of entry, with a written disclosure of possible disciplinary action.",
+   "category": "affirmative_act",
+   "who": "Defendant American Auto Shield, LLC (AAS)",
+   "quote": "a copy of this Order within 7 days ofits",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. Clause is phrased as a bar on failing to do this."
+  },
+  {
+   "clause": "IV.B",
+   "summary": "American Auto Shield must obtain from each seller or marketer a signed, dated statement acknowledging the Order and agreeing to comply, or suspend business with that seller.",
+   "category": "affirmative_act",
+   "who": "Defendant American Auto Shield, LLC (AAS)",
+   "quote": "obtain, within .JS days of entcyof this Ord~t •. ll. signechnd dftted s.latement froin",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 45,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. The day count reads '.JS'; read as 45 from the companion proposed copy in the same case folder ('within 45 days of entry')."
+  },
+  {
+   "clause": "IV.C",
+   "summary": "American Auto Shield must establish, implement and maintain a system to review and monitor all materially distinct advertising or marketing materials used by sellers of its Service Contracts.",
+   "category": "affirmative_act",
+   "who": "Defendant American Auto Shield, LLC (AAS)",
+   "quote": "Ct establish. implement, and thereafter maintain a-.system to r:~i~w an~ moniiCJr; all",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "V",
+   "summary": "Judgment of $10,000,000 is entered against Defendants, jointly and severally; pay it to the Commission within 7 days of entry by electronic funds transfer.",
+   "category": "payment",
+   "who": "Defendants",
+   "quote": "Such payment must b~ made within 7 days of entr)' of tliis Order by electronic",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": 10000000,
+   "judgment_usd": 10000000,
+   "suspended": false,
+   "confidence": 0.75,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. Amount read from 'Ten Million Dollars' in the text."
+  },
+  {
+   "clause": "VI.D",
+   "summary": "Defendants must submit their Employer Identification Numbers to the Commission within 7 days of entry.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "musfsubmit to the Commission widtin 7 days Qfentry of.thi~ Order, may be used for",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "VII.A",
+   "summary": "Defendants and those in active concert are permanently barred from failing to provide sufficient customer information for the Commission to administer consumer redress.",
+   "category": "prohibition",
+   "who": "Defendants",
+   "quote": "infonnatiorrto,cnable tile Comm.ission to efficiently administer consumer redress.",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "VII.B",
+   "summary": "On written request from the Commission, Defendants must provide customer redress information in the form it prescribes within 14 days.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "fo~ prescribe~ by· the Commission, within l4~days.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "VIII.A",
+   "summary": "Within 7 days of entry, each Defendant must submit a sworn acknowledgment of receipt of the Order to the Commission.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "whhfo 7 d~ys ohntryof this Order, must sublriit to.the",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "VIII.B",
+   "summary": "For a stated period after entry, each Defendant must deliver the Order to principals, officers, managers, and responsible employees and agents; within 7 days for current personnel, otherwise before they assume responsibilities.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For $~ears aftefentry. of this Order, each Pefe~ant,:m'1SI deliver:.a copy of this",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 7,
+    "unit": "days"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 5,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. The period reads '$~ears'; read as 5 years from the companion proposed copy in the same case folder ('For 5 years after entry'). The 7-day delivery language for current personnel appears on the following page."
+  },
+  {
+   "clause": "VIII.C",
+   "summary": "Each Defendant must obtain a signed and dated acknowledgment of receipt within 30 days from each person to whom it delivered the Order.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "must obteiin. within 30 days, a signed and dated aclcnowled~ent of",
+   "deadline": {
+    "anchor": "event",
+    "amount": 30,
+    "unit": "days",
+    "event": "delivery of a copy of the Order"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "IX.A",
+   "summary": "One year after entry, each Defendant must submit a sworn compliance report identifying contacts, businesses and activities, and how it complies with each Section.",
+   "category": "reporting",
+   "who": "Defendants",
+   "quote": "one year·after entcy Qfthis Order, each Jlefen4antmustsubmit a corilpliance",
+   "deadline": {
+    "anchor": "entry",
+    "amount": 1,
+    "unit": "years"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "IX.B",
+   "summary": "For 10 years after entry, each Defendant must submit a sworn compliance notice within 14 days of any change in point of contact or in structure that may affect compliance.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "For IO years after entry of this Order, each Defendant must submit a compliance notice, sworn under penalty of perjury, within 14 days of any change in the following:",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "change in designated point of contact or entity structure"
+   },
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "'IO years' read as 10 years."
+  },
+  {
+   "clause": "IX.C",
+   "summary": "Each Defendant must notify the Commission of any bankruptcy or insolvency filing by or against it within 14 days of the filing.",
+   "category": "notice",
+   "who": "Defendants",
+   "quote": "Each Defendant must submit to the Commission notice of the filing of any bankrup1cy petition, insolvency proceeding. or similar proceeding by or against such Defendant within 14 days of ilS filing.",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "filing of a bankruptcy or similar proceeding"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": "Commission",
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.8,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "X",
+   "summary": "Create listed business records for 10 years after entry and retain each for 5 years.",
+   "category": "recordkeeping",
+   "who": "Defendants",
+   "quote": "Defendants must creaJeceria,in;reoorqs f~r 10 years aftcr,cnqy q(the,Order.",
+   "deadline": null,
+   "duration": {
+    "anchor": "entry",
+    "amount": 10,
+    "unit": "years"
+   },
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears. The 5-year retention period is read from damaged text ('S)~eats')."
+  },
+  {
+   "clause": "XI.A",
+   "summary": "Within 14 days of a written request, each Defendant must submit additional sworn compliance reports, appear for depositions, and produce documents.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "Wiihiri; 14 <l~ys of'receipt ofa writtenrequest.ftom ~represent~tivp on~e",
+   "deadline": {
+    "anchor": "event",
+    "amount": 14,
+    "unit": "days",
+    "event": "receipt of a written request from a Commission representative"
+   },
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  },
+  {
+   "clause": "XI.B",
+   "summary": "Defendants must permit Commission representatives to interview any employee or affiliated person who agrees to be interviewed.",
+   "category": "cooperation",
+   "who": "Defendants",
+   "quote": "interview .any employee or other person affiliated with any Defendant who has agreed.lo such an",
+   "deadline": null,
+   "duration": null,
+   "recurring": null,
+   "reports_to": null,
+   "amount_usd": null,
+   "judgment_usd": null,
+   "suspended": false,
+   "confidence": 0.7,
+   "notes": "Source text is OCR-damaged at this spot; quote copied as it appears."
+  }
+ ],
+ "xnotes": "Source text is heavily OCR-damaged; quotes are copied as they appear, with lower confidence. Clerk header shows Doc. 10 filed 09/17/24 (earlier proposed copy stamp Doc. 2-1 filed 07/31/24); judge's dated signature not shown in text, so entry is null. No sunset clause. Section IV applies only to American Auto Shield, LLC. Day/year counts read from damaged text are flagged per obligation.",
+ "extraction": {
+  "reader": "sonnet",
+  "guide": "v2",
+  "date": "2026-11-28",
+  "notes": "Source text is heavily OCR-damaged; quotes are copied as they appear, with lower confidence. Clerk header shows Doc. 10 filed 09/17/24 (earlier proposed copy stamp Doc. 2-1 filed 07/31/24); judge's dated signature not shown in text, so entry is null. No sunset clause. Section IV applies only to American Auto Shield, LLC. Day/year counts read from damaged text are flagged per obligation."
+ }
+}
