@@ -1,0 +1,55 @@
+from datetime import date
+from pipeline import clocks, verify, schema
+
+SRC = """IT IS FURTHER ORDERED that Respondent, within sixty (60) days after the
+effective date of this Order, must delete or de-
+stroy all Covered Information “collected” from consumers.
+This Order will terminate twenty (20) years from the date of its issuance."""
+
+
+def test_quote_survives_linebreaks_hyphens_and_curly_quotes():
+    o = {"obligations": [
+        {"quote": 'must delete or destroy all Covered Information "collected" from consumers'},
+        {"quote": "within sixty (60) days [...] This Order will terminate twenty (20) years"},
+        {"quote": "must pay a civil penalty of five million dollars to the Commission"},
+    ]}
+    r = verify.verify_order(o, SRC)
+    assert [x["quote_verified"] for x in o["obligations"]] == [True, True, False]
+    assert r["verified"] == 2 and r["failed"] == 1
+
+
+def test_short_quotes_never_verify():
+    o = {"obligations": [{"quote": "this Order"}]}
+    assert verify.verify_order(o, SRC)["failed"] == 1
+
+
+def test_clock_math():
+    assert clocks.add(date(2024, 1, 31), 1, "months") == date(2024, 2, 29)
+    assert clocks.add(date(2024, 2, 29), 20, "years") == date(2044, 2, 29)
+    assert clocks.add(date(2024, 3, 1), 3, "business_days") == date(2024, 3, 6)
+    assert clocks.resolve({"anchor": "issuance", "amount": 60, "unit": "days"}, {"issuance": "2024-03-01"}) == "2024-04-30"
+    assert clocks.resolve({"anchor": "entry", "amount": 60, "unit": "days"}, {}) is None
+
+
+def test_status_is_neutral_and_never_guesses():
+    ob = {"deadline": {"anchor": "issuance", "amount": 60, "unit": "days"},
+          "duration": {"anchor": "issuance", "amount": 20, "unit": "years"}}
+    a = {"issuance": "2024-03-01"}
+    assert clocks.status(ob, a, date(2024, 3, 15)) == "not_yet_due"
+    assert clocks.status(ob, a, date(2025, 1, 1)) == "no_public_evidence"
+    assert clocks.status(ob, a, date(2025, 1, 1), has_evidence=True) == "evidence_on_record"
+    assert clocks.status(ob, a, date(2045, 1, 1)) == "expired"
+    assert clocks.status(ob, {}, date(2030, 1, 1)) == "not_yet_due"  # unknown anchor
+    assert clocks.status({**ob, "status_override": "modified"}, a, date(2025, 1, 1)) == "modified"
+
+
+def test_schema_validator():
+    good = {"order_id": "ftc-c4842", "record_type": "order", "agency": "FTC", "title": "t",
+            "source_url": "u", "source_sha256": "h", "respondents": [{"name_as_written": "X Inc."}],
+            "obligations": [{"clause": "II.A", "summary": "s", "category": "affirmative_act",
+                             "quote": "q", "who": "Respondent",
+                             "deadline": {"anchor": "issuance", "amount": 60, "unit": "days"}}]}
+    assert schema.validate(good) == []
+    bad = {**good, "obligations": [{**good["obligations"][0], "category": "nope",
+                                    "deadline": {"anchor": "issuance", "unit": "days"}}]}
+    assert len(schema.validate(bad)) == 2
