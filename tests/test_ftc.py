@@ -271,3 +271,12 @@ def test_process_doc_text_and_ocr_flag(tmp_path, monkeypatch):
     assert text.count("\f") == 1 and "IT IS ORDERED" in text
     rec2 = ftc_docs.process_doc(F(), dict(base, doc_id="bbb-scan", url="https://www.ftc.gov/scan.pdf"))
     assert rec2["status"] == "ok" and rec2["needs_ocr"] is True and rec2["text_path"] is None
+
+
+def test_primary_order_prefers_latest_final():
+    from pipeline.ftc_testset import primary_order
+    c = ftc_case.parse_case(fx("ftc_case_beretta.html"), CASES + "2610091-berettaruger")
+    po = primary_order(ftc_docs.case_documents(c))
+    assert po["label"] == "Final Decision and Order" and po["timeline_date"] == "2026-11-25"
+    c = ftc_case.parse_case(fx("ftc_case_shein.html"), CASES + "shein")
+    assert primary_order(ftc_docs.case_documents(c)) is None  # only a proposed order so far
