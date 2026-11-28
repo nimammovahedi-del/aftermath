@@ -16,6 +16,8 @@ _TRANS = str.maketrans({
 
 def normalise(s: str) -> str:
     s = unicodedata.normalize("NFKC", s).translate(_TRANS)
+    s = re.sub(r"\[\[Page \d+\]\]", " ", s)     # Federal Register page markers
+    s = s.replace("``", '"').replace("''", '"')  # GPO plain-text quotation marks
     s = re.sub(r"-\s*\n\s*", "", s)          # words hyphenated across a line break
     s = re.sub(r"\s+", " ", s)
     return s.strip().lower()

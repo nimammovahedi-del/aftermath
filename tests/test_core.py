@@ -93,3 +93,9 @@ def test_schema_v2_rules():
     errs = schema.validate(base)
     assert any("bad forum" in e for e in errs) and any("judgment_usd" in e for e in errs) and len(errs) == 2
     assert clocks.resolve({"anchor": "event", "event": "x", "until_event": True}, {"event": "2020-01-01"}) is None
+
+
+def test_federal_register_text_quirks():
+    src = "Defendants shall divest the ``Divestiture Assets'' within\n[[Page 12345]]\nninety (90) calendar days after the filing of the Complaint."
+    o = {"obligations": [{"quote": 'Defendants shall divest the "Divestiture Assets" within ninety (90) calendar days'}]}
+    assert verify.verify_order(o, src)["verified"] == 1
