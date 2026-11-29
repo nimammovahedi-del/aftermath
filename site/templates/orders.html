@@ -1,12 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Orders | Aftermath{% endblock %}
+{% set current = "orders" %}
+{% block title %}Orders | {{ labels.site.name }}{% endblock %}
 {% block main %}
-<h1>Orders</h1>
-<p>{{ counts.orders }} orders, newest first. The date is the issuance or entry date printed in the order, or the FTC case page date where the order prints none.</p>
+{% import "_macros.html" as ui %}
+<section class="S pagehead">
+{{ ui.head("Ledger", "Orders", None, 1) }}
+<p class="intro">{{ counts.orders }} orders, newest first. The date is the issuance or entry date printed in the order, or the FTC case page date where the order prints none.</p>
+</section>
+<section class="S tight">
 {% include "_order_table.html" with context %}
 {% if page_urls | length > 1 %}
-<nav><p>Pages:
-{% for u in page_urls %}{% if loop.index == page %} {{ loop.index }}{% else %} <a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
+<nav class="pager m" aria-label="Pages"><p>Pages:
+{% for u in page_urls %}{% if loop.index == page %} <span aria-current="page">{{ loop.index }}</span>{% else %} <a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
 </p></nav>
 {% endif %}
+</section>
 {% endblock %}
