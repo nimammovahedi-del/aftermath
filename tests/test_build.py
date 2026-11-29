@@ -215,7 +215,8 @@ def test_pages_and_search_index(tmp_path):
     for rel in ("index.html", "orders/index.html", "deadlines/index.html", "method/index.html", "_headers", "404.html"):
         assert (out / rel).is_file(), rel
     method = (out / "method" / "index.html").read_text()
-    assert "CONTACT_EMAIL_TBD" in method and "not legal advice" in method
+    assert "A contact address for corrections will be posted here." in method and "not legal advice" in method
+    assert "CONTACT_EMAIL_TBD" not in method
     idx = json.loads((out / "data" / "orders.json").read_text())
     assert {o["id"] for o in idx} == {"alpha", "beta", "gamma", "theta", "zeta"}
     assert set(idx[0]) == {"id", "title", "respondents", "date", "forum", "status", "obligations"}

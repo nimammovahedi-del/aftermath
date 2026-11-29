@@ -2,6 +2,7 @@
 {% import "_macros.html" as ui %}
 {% set current = "orders" %}
 {% block title %}{{ order.title }} | {{ labels.site.name }}{% endblock %}
+{% block description %}{{ order.title }}: the {{ order.obligations | length }} duties this order sets, each with its clock and the order's own words.{% endblock %}
 {% block main %}
 {% set S = labels.site %}
 {% set n = order.obligations | length %}

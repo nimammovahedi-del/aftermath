@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% set current = "orders" %}
+{% block title %}Orders by type of duty | {{ labels.site.name }}{% endblock %}
+{% block description %}The duties in the ledger by kind: bans, required actions, payments, notices, reports and more.{% endblock %}
+{% block main %}
+{% import "_macros.html" as ui %}
+{% include "_orders_head.html" with context %}
+<section class="S tight kinds">
+<p class="lede2">{{ "{:,}".format(counts.obligations) }} duties in {{ stats.kinds | length }} kinds. Each bar shows how many duties of that kind the ledger holds; the strip under it shows where they stand.</p>
+<ul class="leg sleg kleg">
+{% for r in stats.status_rows %}<li class="bar-{{ r.style }}"><span class="sw"></span>{{ r.label }}</li>{% endfor %}
+</ul>
+<div class="kgrid">
+{% for k in stats.kinds %}
+<article class="kcard obs" id="{{ k.id }}">
+<div class="kc-h"><h2>{{ k.label }}</h2><span class="m">{{ k.share }}% of duties</span></div>
+<div class="kc-n"><div><b data-count="{{ k.duties }}">{{ "{:,}".format(k.duties) }}</b><span class="m">duties</span></div><div><b data-count="{{ k.n_orders }}">{{ "{:,}".format(k.n_orders) }}</b><span class="m">orders</span></div></div>
+<span class="m kl">Duties, against the largest kind</span>
+<div class="hb-t big"><i style="width:{{ k.pct }}%"></i></div>
+<span class="m kl">Where they stand</span>
+<div class="sbar thin" role="img" aria-label="Where the {{ k.label | lower }} duties stand: {% for r in k.status_rows %}{{ r.label }} {{ r.count }}{% if not loop.last %}, {% endif %}{% endfor %}">{% for r in k.status_rows %}<i class="bar-{{ r.style }}" style="width:{{ r.share }}%" title="{{ r.label }}: {{ r.count }}"></i>{% endfor %}</div>
+<details class="kd">
+<summary class="m">The {{ k.n_orders }} order{% if k.n_orders != 1 %}s{% endif %} with this kind of duty</summary>
+<ul class="kol">
+{% for x in k.orders %}<li><a href="{{ x.o.path }}">{{ x.o.title }}</a><span class="m">{{ x.o.list_date or "date not known" }} · {{ x.n }}</span></li>{% endfor %}
+</ul>
+</details>
+</article>
+{% endfor %}
+</div>
+<p class="note">{{ labels.site.no_public_record_note }} <a href="/method/#statuses">What each status means</a>.</p>
+</section>
+{% endblock %}
