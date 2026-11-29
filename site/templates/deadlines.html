@@ -1,31 +1,41 @@
 {% extends "base.html" %}
-{% block title %}Due dates | Aftermath{% endblock %}
+{% set current = "deadlines" %}
+{% block title %}Due dates | {{ labels.site.name }}{% endblock %}
 {% block main %}
-<h1>Due dates</h1>
-<p>One-time duties whose due date can be worked out from a known start date, from {{ window_start }} to {{ window_end }} ({{ window_days }} days either side of {{ today }}). Duties counted from a date that is not public, and proposed orders, are not listed.</p>
+{% import "_macros.html" as ui %}
+<section class="S pagehead">
+{{ ui.head("Deadlines", "Due dates", None, 1) }}
+<p class="intro">One-time duties whose due date can be worked out from a known start date, from {{ window_start }} to {{ window_end }} ({{ window_days }} days either side of {{ today }}). Duties counted from a date that is not public, and proposed orders, are not listed.</p>
+</section>
 {% for heading, rows in [("Upcoming", upcoming), ("Recent", past)] %}
-<h2>{{ heading }} ({{ rows | length }})</h2>
+<section class="S tight">
+<h2 class="d sm">{{ heading }} ({{ rows | length }})</h2>
 {% if rows %}
-<table>
-<thead><tr><th>Due</th><th>Order</th><th>Clause</th><th>Duty</th><th>Status</th></tr></thead>
+<div class="tbox">
+<table class="tbl">
+<thead><tr><th class="m">Due</th><th class="m">Order</th><th class="m">Clause</th><th class="m">Duty</th><th class="m">Status</th></tr></thead>
 <tbody>
 {% for x in rows %}
 <tr>
-<td>{{ x.date }}{% if x.order.date_from_catalog %} (start date taken from the FTC case page){% endif %}</td>
-<td><a href="{{ x.order.path }}">{{ x.order.title }}</a></td>
-<td><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
-<td>{{ x.ob.summary }}</td>
-<td>{{ x.ob.status_label }}</td>
+<td data-label="Due" class="m nowrap">{{ x.date }}{% if x.order.date_from_catalog %} <small>(start date taken from the FTC case page)</small>{% endif %}</td>
+<td data-label="Order" class="ttl"><a href="{{ x.order.path }}">{{ x.order.title }}</a></td>
+<td data-label="Clause" class="m"><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
+<td data-label="Duty">{{ x.ob.summary }}</td>
+<td data-label="Status">{{ ui.chip(status_style[x.ob.status], x.ob.status_label) }}</td>
 </tr>
 {% endfor %}
 </tbody>
 </table>
+</div>
 {% else %}
 <p>None.</p>
 {% endif %}
+</section>
 {% endfor %}
-<p>What the statuses mean:</p>
-<dl>
-{% for key, s in labels.statuses.items() %}<dt>{{ s.label }}</dt><dd>{{ s.explanation }}</dd>{% endfor %}
+<section class="S tight">
+<p class="eb m">What the statuses mean:</p>
+<dl class="defs">
+{% for key, s in labels.statuses.items() %}<div><dt>{{ ui.chip(status_style[key], s.label) }}</dt><dd>{{ s.explanation }}</dd></div>{% endfor %}
 </dl>
+</section>
 {% endblock %}

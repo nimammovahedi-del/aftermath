@@ -1,0 +1,27 @@
+{% macro logo(size=26) %}<svg class="logo-mark" viewBox="-2 6 100 84" width="{{ (size * 1.15) | round | int }}" height="{{ size }}" aria-hidden="true" focusable="false"><g fill="none" stroke="#0a0a0a" stroke-width="8"><path d="M10 48C32 10 64 10 86 48"/><path d="M10 48C32 86 64 86 86 48"/><path d="M0 48H96"/></g><rect x="36" y="36" width="24" height="24" transform="rotate(45 48 48)" fill="#F40000"/></svg>{% endmacro %}
+
+{% macro mag(color="#fff") %}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="{{ color }}" stroke-width="2.2" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5.5 5.5"/></svg>{% endmacro %}
+
+{% macro chip(style, label) %}<span class="st m st-{{ style }}">{{ label }}</span>{% endmacro %}
+
+{% macro head(eyebrow, title, sub=None, level=2) %}
+<div class="hd2">
+<div><div class="eb m">{{ eyebrow }}</div><h{{ level }} class="d">{{ title }}</h{{ level }}></div>
+{% if sub %}<p class="sub">{{ sub }}</p>{% endif %}
+</div>
+{% endmacro %}
+
+{% macro status_bars(rows, cls="") %}
+<div class="st2s {{ cls }}">
+{% for r in rows %}
+<div class="st2 bar-{{ r.style }}"><span>{{ r.label }}</span><span class="track"><i style="width:{{ r.pct }}%"></i></span><b data-count="{{ r.count }}">{{ "{:,}".format(r.count) }}</b></div>
+{% endfor %}
+</div>
+{% endmacro %}
+
+{% macro legend(kinds, L, dark=False) %}
+<ul class="leg{% if dark %} dark{% endif %}">
+{% for k in kinds %}<li class="lg-{{ k }}">{{ L.site.chart.legend[k] }}</li>{% endfor %}
+<li class="lg-today">{{ L.site.chart.legend.today }}</li>
+</ul>
+{% endmacro %}
