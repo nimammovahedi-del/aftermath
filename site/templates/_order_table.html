@@ -1,15 +1,17 @@
 {% set rows = latest if latest is defined else orders %}
-<table>
-<thead><tr><th>Date</th><th>Title</th><th>Forum</th><th>Duties</th><th>Catalog status</th></tr></thead>
+<div class="tbox">
+<table class="tbl">
+<thead><tr><th class="m">Date</th><th class="m">Title</th><th class="m">Forum</th><th class="m num">Duties</th><th class="m">Catalog status</th></tr></thead>
 <tbody>
 {% for o in rows %}
 <tr>
-<td>{{ o.list_date or "not known" }}{% if o.list_date and o.list_date_from_case_page %} (FTC case page){% endif %}</td>
-<td><a href="{{ o.path }}">{{ o.title }}</a></td>
-<td>{{ labels.forums[o.forum] }}</td>
-<td>{{ o.obligations | length }}</td>
-<td>{{ o.catalog_status_label }}</td>
+<td data-label="Date" class="m nowrap">{{ o.list_date or "not known" }}{% if o.list_date and o.list_date_from_case_page %} <small>(FTC case page)</small>{% endif %}</td>
+<td data-label="Title" class="ttl"><a href="{{ o.path }}">{{ o.title }}</a></td>
+<td data-label="Forum">{{ labels.forums[o.forum] }}</td>
+<td data-label="Duties" class="num">{{ o.obligations | length }}</td>
+<td data-label="Catalog status">{{ o.catalog_status_label }}</td>
 </tr>
 {% endfor %}
 </tbody>
 </table>
+</div>

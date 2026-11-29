@@ -1,10 +1,121 @@
 {% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% set current = "" %}
 {% block main %}
-<h1>Aftermath</h1>
-<p>A public ledger of what enforcement orders require. Each order is broken into its separate duties, each duty quotes the order's own words, and each due date is worked out from the order's text.</p>
-<p>It currently covers {{ counts.orders }} Federal Trade Commission orders ({{ counts.administrative }} administrative, {{ counts.federal_court }} federal court), with {{ counts.obligations }} duties.</p>
-<p><a href="/method/">How the data is made and what the statuses mean</a>.</p>
-<h2>Latest orders</h2>
+{% set S = labels.site %}
+<section class="hero">
+<div class="l">
+<div class="eb m">Enforcement order ledger</div>
+<h1 class="d">The order was<br>only the start.</h1>
+</div>
+<div class="r">
+<div class="k">{{ S.name | upper }} _</div>
+<div>
+<p class="lead">An enforcement order sets duties that can run{% if home.typical_years %} for {{ home.typical_years_words }} years{% endif %}. {{ S.name }} lists each one and shows when it falls due.</p>
+<ol class="how3">
+<li><s>01</s><b>Look up a company or a case</b></li>
+<li><s>02</s><b>See every duty the order sets</b></li>
+<li><s>03</s><b>Check each deadline and what the record shows</b></li>
+</ol>
+</div>
+<div>
+<a class="search open-search" href="/orders/"><span>Search a company, a person or a docket number</span><b class="m">Search</b></a>
+<div class="btns"><a class="b m" href="/orders/">Browse {{ "{:,}".format(home.orders) }} orders ›</a><a class="b o m" href="/method/">How it works</a></div>
+</div>
+</div>
+</section>
+
+<section class="red obs" aria-label="The ledger in numbers">
+<div class="rn">
+<div><b data-count="{{ home.orders }}">{{ "{:,}".format(home.orders) }}</b><span class="m">Orders read{% if home.year_from %}, {{ home.year_from }}{% if home.year_to != home.year_from %}–{{ home.year_to }}{% endif %}{% endif %}</span></div>
+<div><b data-count="{{ home.duties }}">{{ "{:,}".format(home.duties) }}</b><span class="m">Duties listed</span></div>
+<div><b data-count="{{ home.in_force }}">{{ "{:,}".format(home.in_force) }}</b><span class="m">Duties {{ labels.statuses.in_force.label | lower }}</span></div>
+{% if home.longest_years %}<div><b>{{ home.longest_years }} yrs</b><span class="m">Longest clock</span></div>{% endif %}
+</div>
+</section>
+
+<section class="figS obs" id="fig1">
+<div class="hd2">
+<div><div class="eb m">Fig. 01 – how an order becomes a ledger</div><h2 class="d">From one PDF to a ledger.</h2></div>
+<span class="hint m js-only">Click any box to see what it is</span>
+</div>
+<div class="figw scrollx">{{ home.flow_svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole figure ›</p>
+<div class="chipsn js-only" role="group" aria-label="Parts of the figure">
+{% for n in home.flow_nodes %}<button type="button" data-i="{{ loop.index0 }}" aria-expanded="false" aria-controls="fn-{{ loop.index0 }}"><s>0{{ loop.index }}</s>{{ n.title }}</button>{% endfor %}
+</div>
+<div class="xpw" id="xpw">
+{% for n in home.flow_notes %}
+<div class="xp" id="fn-{{ loop.index0 }}">
+<div class="n">0{{ loop.index }}</div>
+<div><h3>{{ n.title }}</h3><span class="m acc">{{ n.sub }}</span><span class="m close-hint js-only">{{ loop.index }} of {{ home.flow_nodes | length }} · click again to close</span></div>
+<div><h4 class="m">What it is</h4><p>{{ n.what }}</p></div>
+<div><h4 class="m">Why it matters</h4><p>{{ n.why }}</p></div>
+</div>
+{% endfor %}
+</div>
+</section>
+
+{% if home.example %}
+{% set ex = home.example %}
+{% set o = ex.order %}
+{% if ex.chart_svg %}
+<section class="S k obs">
+<div class="hd2">
+<div><div class="eb m">Fig. 02 – one order{% if ex.span_years %}, {{ ex.span_years }} years{% endif %}</div>
+<h2 class="d">A press release lasts a day.<br>The order lasts {% if ex.span_years and ex.span_years >= 20 %}decades{% else %}years{% endif %}.</h2></div>
+<p class="sub"><a href="{{ o.path }}">{{ o.title }}</a>, {{ ex.verb }} {{ ex.date_long }}. {{ S.chart.home_shown.format(shown=ex.shown, total=ex.total) }}</p>
+</div>
+<div class="chartw scrollx dark">{{ ex.chart_svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+{{ ui.legend(ex.kinds, labels, dark=True) }}
+</section>
+{% endif %}
+
+{% set d = ex.duty %}
+<section class="S g obs">
+{{ ui.head("Fig. 03 – one duty", "Every duty reads the same way.") }}
+<div class="anat">
+<ol class="call">
+<li><s>01</s><span>The clause number, as printed</span></li>
+<li><s>02</s><span>What it requires, in plain words</span></li>
+<li><s>03</s><span>The order's own words, checked against the PDF</span></li>
+</ol>
+<article class="acard">
+<div class="cl"><a href="{{ o.path }}#{{ d.anchor }}">{{ d.clause }}</a><span class="m acc">{{ d.category_label }}</span></div>
+<h3>{{ d.summary }}</h3>
+<blockquote class="q" cite="{{ o.source_url }}">“{{ ex.duty_quote }}{% if ex.duty_quote_cut %}…{% endif %}”</blockquote>
+<div class="row m">{{ ui.chip(ex.duty_style, d.status_label) }}{% if d.due_date %}<span>Due {{ d.due_date }}</span>{% endif %}<a href="{{ o.source_url }}">PDF ↗</a></div>
+<p class="acap m">{{ o.title }} · <a href="{{ o.path }}#{{ d.anchor }}">clause {{ d.clause }}</a></p>
+</article>
+<ol class="call r" start="4">
+<li><span>{% if d.due_date %}A due date worked out from the order's own dates{% else %}When it is due, as the order words it{% endif %}</span><s>04</s></li>
+<li><span>One of {{ home.n_statuses }} fixed, neutral statuses</span><s>05</s></li>
+<li><span>A link to the official record</span><s>06</s></li>
+</ol>
+</div>
+</section>
+{% endif %}
+
+<section class="div2">
+<b>That is one duty. The ledger holds <span data-count="{{ home.duties }}">{{ "{:,}".format(home.duties) }}</span>.</b>
+<a class="m" href="#record">Next: where they all stand ↓</a>
+</section>
+
+<section class="S obs" id="record">
+{{ ui.head("Where things stand", "What is on the record.", S.no_public_record_note) }}
+{{ ui.status_bars(home.status_rows) }}
+<p class="note"><a href="/method/#statuses">What each status means</a></p>
+</section>
+
+<section class="S latest">
+{{ ui.head("Latest orders", "Newest in the ledger.", "It currently covers " ~ counts.orders ~ " Federal Trade Commission orders (" ~ counts.administrative ~ " administrative, " ~ counts.federal_court ~ " federal court), with " ~ counts.obligations ~ " duties.") }}
 {% include "_order_table.html" with context %}
-<p><a href="/orders/">All orders</a> | <a href="/deadlines/">Recent and upcoming due dates</a> | <a href="/exports/v1/manifest.json">Data export</a></p>
+<p class="links m"><a href="/orders/">All orders ›</a><a href="/deadlines/">Recent and upcoming due dates ›</a><a href="/exports/v1/manifest.json">Data export ›</a></p>
+</section>
+
+<section class="cta2">
+<div><div class="eb m">Start with a name</div><h2 class="d">Look up what a company<br>was ordered to do.</h2></div>
+<div class="btns"><a class="b m open-search" href="/orders/">Search orders ›</a><a class="b o m" href="/deadlines/">Browse deadlines</a></div>
+</section>
 {% endblock %}

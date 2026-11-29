@@ -1,27 +1,61 @@
+{% import "_macros.html" as ui %}
+{% set S = labels.site %}
+{% set current = current | default("") %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}Aftermath{% endblock %}</title>
-<style>
-body { font-family: system-ui, sans-serif; max-width: 60rem; margin: 0 auto; padding: 1rem; line-height: 1.5; }
-table { border-collapse: collapse; width: 100%; }
-th, td { text-align: left; vertical-align: top; padding: .25rem .5rem; border-bottom: 1px solid #ccc; }
-blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid #999; }
-.notice { border: 1px solid #999; padding: .5rem; }
-dt { font-weight: bold; }
-</style>
+<title>{% block title %}{{ S.name }}{% endblock %}</title>
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preload" href="/static/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/site.css">
+<script src="/static/site.js" defer></script>
 </head>
 <body>
-<header>
-<nav><a href="/">Aftermath</a> | <a href="/orders/">Orders</a> | <a href="/deadlines/">Deadlines</a> | <a href="/method/">Method</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top" aria-hidden="true"></div>
+<header class="nav" id="nav">
+<a class="logo" href="/" aria-label="{{ S.name }}, home">{{ ui.logo(26) }}<span>{{ S.name }}</span></a>
+<button class="menubtn m" type="button" id="menubtn" aria-expanded="false" aria-controls="tabs">Menu</button>
+<nav class="tabs" id="tabs" aria-label="Main">
+<a class="tab{% if current == 'orders' %} cur{% endif %}" href="/orders/"{% if current == 'orders' %} aria-current="page"{% endif %}>Orders</a>
+<a class="tab{% if current == 'deadlines' %} cur{% endif %}" href="/deadlines/"{% if current == 'deadlines' %} aria-current="page"{% endif %}>Deadlines</a>
+<div class="tab has-menu{% if current == 'method' %} cur{% endif %}">
+<a class="tab-a" href="/method/"{% if current == 'method' %} aria-current="page"{% endif %} aria-haspopup="true">Method <span class="caret" aria-hidden="true">▾</span></a>
+<div class="menu">
+<a href="/method/#reading">How it works<small>How an order is read and timed</small></a>
+<a href="/method/#data">Data<small>Download the whole ledger</small></a>
+<a href="/method/#corrections">Corrections<small>Report an error in an entry</small></a>
+</div>
+</div>
+</nav>
+<div class="srch" id="srch" role="search">
+{{ ui.mag("#0a0a0a") }}
+<label class="sr" for="q">Search orders</label>
+<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search a company, a person or a docket number" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list">
+<kbd>ESC</kbd>
+<ul class="q-res" id="q-res" role="listbox" aria-label="Matching orders"></ul>
+</div>
+<a class="sbtn" id="sb" href="/orders/" aria-label="Search orders" aria-controls="srch" aria-expanded="false">{{ ui.mag() }}</a>
 </header>
-<main>
+<main id="main">
 {% block main %}{% endblock %}
 </main>
-<footer>
-<p>Built {{ today }}. Every duty shown quotes the official order text. This is not legal advice. <a href="/method/">How this is made</a>.</p>
+<footer class="foot">
+<div class="w">
+<div class="fbrand">
+<a class="logo" href="/">{{ ui.logo(34) }}<span>{{ S.name }}</span></a>
+<p>{{ S.tagline }}</p>
+<span class="px" aria-hidden="true">{% for x, y in [(3,0),(0,1),(2,1),(4,1),(1,2),(2,2),(3,2),(5,2),(0,3),(2,3),(4,3),(7,3),(9,3),(1,4),(3,4),(5,4),(7,4),(9,4),(10,4)] %}<i style="left:{{ x * 14 }}px;top:{{ y * 14 }}px"></i>{% endfor %}</span>
+</div>
+<div><span class="m">Ledger</span><a href="/orders/">Orders</a><a href="/deadlines/">Deadlines</a></div>
+<div><span class="m">Data</span><a href="/exports/v1/manifest.json">Export manifest</a><a href="/method/#data">About the export</a><a href="/method/#sources">Sources</a></div>
+<div><span class="m">About</span><a href="/method/">Method</a><a href="/method/#statuses">Status wording</a><a href="/method/#corrections">Corrections</a></div>
+</div>
+<div class="big" aria-hidden="true">{{ S.name }}</div>
+<div class="bot"><span>© {{ year }} {{ S.name }}</span><span>Built {{ today }}. Every duty shown quotes the official order text. This is not legal advice. <a href="/method/">How this is made</a>.</span></div>
 </footer>
 </body>
 </html>

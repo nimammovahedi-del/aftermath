@@ -1,17 +1,26 @@
-<section id="{{ ob.anchor }}">
-<h3>{{ ob.clause }}: {{ ob.category_label }}</h3>
-<p>{{ ob.summary }}</p>
-<dl>
-<dt>Who</dt><dd>{{ ob.who }}{% if ob.reports_to %} (reports to: {{ ob.reports_to }}){% endif %}</dd>
-<dt>When</dt><dd>{{ ob.deadline_text }}</dd>
-{% if ob.duration_text %}<dt>How long</dt><dd>{{ ob.duration_text }}</dd>{% endif %}
-{% if ob.recurring_text %}<dt>Repeats</dt><dd>{{ ob.recurring_text }}</dd>{% endif %}
+{% import "_macros.html" as ui %}
+{% set sk = "proposed" if order.proposed else ob.status %}
+<section class="drow" id="{{ ob.anchor }}" data-kind="{{ ob.category }}">
+<div class="cl"><a href="#{{ ob.anchor }}" aria-label="Clause {{ ob.clause }}">{{ ob.clause }}</a><span class="m acc">{{ ob.category_label }}</span></div>
+<div class="body">
+<h3><span class="sr">{{ ob.clause }}: {{ ob.category_label }}. </span>{{ ob.summary }}</h3>
+<blockquote class="q" cite="{{ order.source_url }}">{{ ob.quote }}</blockquote>
+<p class="qsrc m">Quoted from <a href="{{ order.source_url }}">the order text (PDF)</a>, clause {{ ob.clause }}.</p>
+<dl class="dd">
+<div><dt class="m">Who</dt><dd>{{ ob.who }}{% if ob.reports_to %} (reports to: {{ ob.reports_to }}){% endif %}</dd></div>
+<div><dt class="m">When</dt><dd>{{ ob.deadline_text }}</dd></div>
+{% if ob.duration_text %}<div><dt class="m">How long</dt><dd>{{ ob.duration_text }}</dd></div>{% endif %}
+{% if ob.recurring_text %}<div><dt class="m">Repeats</dt><dd>{{ ob.recurring_text }}</dd></div>{% endif %}
 {% if ob.category == "payment" or ob.judgment or ob.payable %}
-<dt>Money</dt><dd>Judgment: {{ ob.judgment or "not stated" }}. Payable: {% if ob.payable_stated %}{{ ob.payable }}{% else %}not stated{% endif %}{% if ob.suspended %} (part or all of the judgment is suspended){% endif %}.</dd>
+<div><dt class="m">Money</dt><dd>Judgment: {{ ob.judgment or "not stated" }}. Payable: {% if ob.payable_stated %}{{ ob.payable }}{% else %}not stated{% endif %}{% if ob.suspended %} (part or all of the judgment is suspended){% endif %}.</dd></div>
 {% endif %}
-<dt>Status</dt><dd><strong>{{ ob.status_label }}</strong>. {{ ob.status_explanation }}</dd>
-{% if ob.evidence_url %}<dt>Record</dt><dd><a href="{{ ob.evidence_url }}">{{ ob.evidence_text }}</a></dd>{% endif %}
+<div><dt class="m">Status</dt><dd><strong>{{ ob.status_label }}</strong>. {{ ob.status_explanation }}</dd></div>
+{% if ob.evidence_url %}<div><dt class="m">Record</dt><dd><a href="{{ ob.evidence_url }}">{{ ob.evidence_text }}</a></dd></div>{% endif %}
 </dl>
-<blockquote cite="{{ order.source_url }}">{{ ob.quote }}</blockquote>
-<p>Quoted from <a href="{{ order.source_url }}">the order text (PDF)</a>, clause {{ ob.clause }}.</p>
+</div>
+<div class="rt">
+{{ ui.chip(status_style[sk], ob.status_label) }}
+<b>{% if ob.due_date %}Due {{ ob.due_date }}{% elif ob.term_end %}Until {{ ob.term_end }}{% else %}No fixed date{% endif %}</b>
+<a class="m" href="{{ order.source_url }}">Source PDF ↗</a>
+</div>
 </section>

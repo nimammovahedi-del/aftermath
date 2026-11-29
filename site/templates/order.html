@@ -1,28 +1,49 @@
 {% extends "base.html" %}
-{% block title %}{{ order.title }} | Aftermath{% endblock %}
+{% import "_macros.html" as ui %}
+{% set current = "orders" %}
+{% block title %}{{ order.title }} | {{ labels.site.name }}{% endblock %}
 {% block main %}
-<article>
-<h1>{{ order.title }}</h1>
-<dl>
-<dt>Forum</dt><dd>{{ order.forum_label }}{% if order.court %}, {{ order.court }}{% endif %}</dd>
-{% if order.docket_numbers %}<dt>Docket</dt><dd>{{ order.docket_numbers | join(", ") }}</dd>{% endif %}
-<dt>Order date</dt><dd>{% if order.order_date %}{{ order.order_date }} ({{ order.order_date_source_label }}){% else %}Not printed in the order{% endif %}</dd>
-<dt>Status in the FTC case catalog</dt><dd>{{ order.catalog_status_label }}{% if order.catalog_timeline_date %}, listed on the case page under {{ order.catalog_timeline_date }}{% endif %}</dd>
-{% if order.term_text %}<dt>Length of the order</dt><dd>{{ order.term_text }}</dd>{% endif %}
-<dt>Source</dt><dd><a href="{{ order.source_url }}">Order text (PDF, ftc.gov)</a>{% if order.case_url %} | <a href="{{ order.case_url }}">FTC case page</a>{% endif %}</dd>
-<dt>Source file sha256</dt><dd><code>{{ order.source_sha256 }}</code></dd>
-</dl>
+{% set S = labels.site %}
+{% set n = order.obligations | length %}
+<article class="order">
+<div class="dossier">
+<nav class="crumb m" aria-label="Breadcrumb"><a href="/orders/">Orders</a> / {{ order.agency }} / {{ (order.matter_numbers + order.docket_numbers + [order.slug]) | first }}</nav>
+<header class="oh2">
+<div class="eb m">{{ order.forum_label }}{% if order.proposed %} · {{ labels.display_states.proposed.label }}{% elif order.order_date %} · {{ S.date_verb.get(order.forum, S.date_verb.default) }} {{ long_date(order.order_date) }}{% endif %}{% if order.court %} · {{ order.court }}{% endif %}</div>
+<h1 class="d">{{ order.title }}</h1>
+</header>
+<section class="bf" aria-label="Key facts">
+<div><span class="eb m">Duties</span><b>{{ n }}</b><small>in this order</small></div>
+{% if order.main_payment %}
+{% set p = order.main_payment %}
+<div><span class="eb m">{% if p.judgment %}Judgment{% else %}Payable{% endif %}</span><b>{{ order.main_payment_short }}</b><small>{{ p.judgment or p.payable }}{% if order.proposed %}, in the proposed order{% endif %}{% if p.due_date %}, due {{ p.due_date }}{% endif %}{% if p.suspended %}, part or all suspended{% endif %}</small></div>
+{% else %}
+<div><span class="eb m">Parties bound</span><b>{{ order.respondents | length }}</b><small>as written in the order</small></div>
+{% endif %}
+<div><span class="eb m">Order date</span>{% if order.order_date %}<b>{{ order.order_date[:4] }}</b><small>{{ long_date(order.order_date)[:-5] }}, {{ order.order_date_source_label }}</small>{% else %}<b>–</b><small>{% if order.proposed %}{{ labels.display_states.proposed.label }}{% else %}Not printed in the order{% endif %}</small>{% endif %}</div>
+{% if order.last_end %}
+<div><span class="eb m">Last end date</span><b>{{ order.last_end[:4] }}</b><small>{{ long_date(order.last_end) }}, worked out from the order</small></div>
+{% else %}
+<div><span class="eb m">Catalog status</span><b class="sm">{{ order.catalog_status_label }}</b><small>in the FTC case catalog</small></div>
+{% endif %}
+</section>
+</div>
 
-<h2>Parties bound, as written in the order</h2>
-<ul>
-{% for r in order.respondents %}
-<li>{{ r.name_as_written }} ({{ r.role_label }}{% if r.state %}, {{ r.state }}{% endif %}){% if r.address %}, {{ r.address }}{% endif %}</li>
-{% endfor %}
-</ul>
+<section class="rec">
+<dl class="facts">
+<div><dt class="m">Forum</dt><dd>{{ order.forum_label }}{% if order.court %}, {{ order.court }}{% endif %}</dd></div>
+{% if order.docket_numbers %}<div><dt class="m">Docket</dt><dd>{{ order.docket_numbers | join(", ") }}</dd></div>{% endif %}
+<div><dt class="m">Order date</dt><dd>{% if order.order_date %}{{ order.order_date }} ({{ order.order_date_source_label }}){% else %}Not printed in the order{% endif %}</dd></div>
+<div><dt class="m">Status in the FTC case catalog</dt><dd>{{ order.catalog_status_label }}{% if order.catalog_timeline_date %}, listed on the case page under {{ order.catalog_timeline_date }}{% endif %}</dd></div>
+{% if order.term_text %}<div><dt class="m">Length of the order</dt><dd>{{ order.term_text }}</dd></div>{% endif %}
+<div><dt class="m">Source</dt><dd><a href="{{ order.source_url }}">Order text (PDF, ftc.gov)</a>{% if order.case_url %} | <a href="{{ order.case_url }}">FTC case page</a>{% endif %}</dd></div>
+<div class="wide"><dt class="m">Source file sha256</dt><dd><code>{{ order.source_sha256 }}</code></dd></div>
+</dl>
+</section>
 
 {% if order.proposed or order.unsigned_but_entered or order.covers_only_some_parties or order.modifications or order.petitions or order.date_from_catalog or order.no_dates %}
-<section class="notice">
-<h2>Notices</h2>
+<section class="notice" aria-labelledby="notices-h">
+<h2 id="notices-h" class="eb m">Notices</h2>
 <ul>
 {% if order.proposed %}<li>{{ labels.notices.proposed }}</li>{% endif %}
 {% if order.unsigned_but_entered %}<li>{{ labels.notices.unsigned_but_entered }}</li>{% endif %}
@@ -39,9 +60,47 @@
 </section>
 {% endif %}
 
-<h2>Duties ({{ order.obligations | length }})</h2>
+<section class="S g two obs">
+<div>
+<div class="eb m">Where the {{ n }} {{ "duty stands" if n == 1 else "duties stand" }}</div>
+<div class="sbar" aria-hidden="true">{% for r in order.status_rows %}<i class="bar-{{ r.style }}" style="width:{{ r.share }}%">{% if r.share >= 7 %}<span>{{ r.count }}</span>{% endif %}</i>{% endfor %}</div>
+<ul class="leg sleg">
+{% for r in order.status_rows %}<li class="bar-{{ r.style }}"><span class="sw"></span>{{ r.label }} <b>{{ r.count }}</b></li>{% endfor %}
+</ul>
+<p class="note">{{ S.no_public_record_note }} <a href="/method/#statuses">What each status means</a>.</p>
+</div>
+<div>
+<h2 class="eb m">Parties bound, as written in the order</h2>
+<ul class="who">
+{% for r in order.respondents %}
+<li>{{ r.name_as_written }} <span class="m">{{ r.role_label }}{% if r.state %}, {{ r.state }}{% endif %}</span>{% if r.address %}<small>{{ r.address }}</small>{% endif %}</li>
+{% endfor %}
+</ul>
+</div>
+</section>
+
+{% if order.clock_svg %}
+<section class="S clocksec obs">
+<div class="hd2"><div><div class="eb m">Fig. 01 – the clock on this order</div><h2 class="d sm">Every dated duty, on one line each.</h2></div>
+<p class="sub">{{ S.chart.shown.format(shown=order.clock_shown, total=n) }}</p></div>
+<div class="chartw scrollx">{{ order.clock_svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+{{ ui.legend(order.clock_kinds + (["set_aside"] if order.set_aside else []), labels) }}
+</section>
+{% endif %}
+
+<section class="duties" aria-labelledby="duties-h">
+<div class="dhead">
+<h2 id="duties-h" class="d sm">Duties ({{ n }})</h2>
+<div class="chips m js-only" role="group" aria-label="Show duties of one kind">
+<button type="button" class="chip on" data-kind="" aria-pressed="true">All {{ n }}</button>
+{% for k in order.kind_counts %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}
+<span class="showing" aria-live="polite"></span>
+</div>
+</div>
 {% for ob in order.obligations %}
 {% include "_obligation.html" %}
 {% endfor %}
+</section>
 </article>
 {% endblock %}
