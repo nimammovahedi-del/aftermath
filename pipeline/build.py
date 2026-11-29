@@ -44,7 +44,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
-from . import clocks, export, labels, schema, verify
+from . import charts, clocks, export, labels, schema, verify
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_FILES = 18_000
@@ -351,6 +351,15 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             raise BuildError(f"status {st!r} is outside the fixed vocabulary")
         shown = labels.display_state("proposed") if proposed else labels.status(st)
         conf = ob.get("confidence")
+        dur = ob.get("duration") or {}
+        term_start = None
+        if end:
+            if dur.get("anchor") == "fixed_date":
+                term_start = order_date
+            else:
+                term_start = anchors.get(dur.get("anchor"))
+        continuing_no_end = (not clocks.has_clock(ob.get("deadline")) and not clocks.has_clock(ob.get("duration"))
+                             and ob.get("category") in clocks.CONTINUING_CATEGORIES)
         obs.append({
             "clause": ob["clause"],
             "anchor": html_anchor(ob["clause"], used),
@@ -365,6 +374,9 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             "recurring_text": recurring_text(ob.get("recurring")),
             "due_date": due,
             "term_end": end,
+            "term_start": term_start,
+            "recurring": ob.get("recurring") if isinstance(ob.get("recurring"), dict) else None,
+            "continuing_no_end": continuing_no_end,
             "status": st,
             "status_as_of": set_aside["date"] if set_aside else today.isoformat(),
             "evidence_url": set_aside["url"] if set_aside else None,
@@ -374,6 +386,8 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             "judgment": usd(ob.get("judgment_usd")),
             "payable": usd(ob.get("amount_usd")),
             "payable_stated": ob.get("amount_usd") is not None,
+            "amount_value": max([v for v in (ob.get("judgment_usd"), ob.get("amount_usd"))
+                                 if isinstance(v, (int, float)) and not isinstance(v, bool)], default=None),
             "suspended": bool(ob.get("suspended")),
             "confidence": conf if isinstance(conf, (int, float)) and not isinstance(conf, bool) else None,
         })
@@ -405,6 +419,8 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
         "title": order["title"],
         "case_title": (case or {}).get("long_title") or (case or {}).get("title") or row.get("title"),
         "case_url": (case or {}).get("url"),
+        "matter_numbers": [m for m in (case or {}).get("matter_numbers") or [] if isinstance(m, str)],
+        "civil_action_numbers": [m for m in (case or {}).get("civil_action_numbers") or [] if isinstance(m, str)],
         "forum": order["forum"],
         "forum_label": L["forums"].get(order["forum"], order["forum"]),
         "court": order.get("court"),
@@ -434,6 +450,219 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
         "set_aside": set_aside,
         "obligations": obs,
     }
+
+
+# ----------------------------------------------------------------------------- charts, home page, search
+
+EXAMPLE_ORDER_ID = "ftc-192-3128-amazoncom-alexa-us-v"
+HOME_CHART_ROWS = 8
+STATUS_STYLE = {"in_force": "inf", "not_yet_due": "nyd", "evidence_on_record": "rec", "no_public_evidence": "npe",
+                "expired": "exp", "ended_early": "end", "modified": "mod", "due_date_unknown": "unk", "proposed": "prop"}
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+
+
+def long_date(s: str | None) -> str:
+    """2023-07-19 -> 19 July 2023."""
+    if not valid_iso(s):
+        return s or ""
+    d = date.fromisoformat(s)
+    return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
+
+
+NUMBER_WORDS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+                "sixteen seventeen eighteen nineteen twenty").split()
+TENS = {30: "thirty", 40: "forty", 50: "fifty"}
+
+
+def number_words(n: int) -> str:
+    """3 -> "three", 20 -> "twenty", 30 -> "thirty"; other numbers as digits."""
+    if 0 <= n < len(NUMBER_WORDS):
+        return NUMBER_WORDS[n]
+    return TENS.get(n, str(n))
+
+
+def money_short(x) -> str | None:
+    """25000000 -> $25M, 1250000 -> $1.25M, 40000 -> $40K."""
+    if x is None:
+        return None
+    for div, suf in ((1e9, "B"), (1e6, "M"), (1e3, "K")):
+        if abs(x) >= div:
+            v = f"{x / div:.2f}".rstrip("0").rstrip(".")
+            return f"${v}{suf}"
+    return usd(x)
+
+
+def years_between(a: str, b: str) -> int:
+    return round((date.fromisoformat(b) - date.fromisoformat(a)).days / 365.25)
+
+
+def status_key(o: dict, ob: dict) -> str:
+    return "proposed" if o["proposed"] else ob["status"]
+
+
+def status_rows(orders: list[dict]) -> list[dict]:
+    """Counts per status (plus the proposed display state), largest first, for the status bars."""
+    L = labels.load()
+    counts: dict[str, int] = {}
+    for o in orders:
+        for ob in o["obligations"]:
+            k = status_key(o, ob)
+            counts[k] = counts.get(k, 0) + 1
+    order = list(L["statuses"]) + ["proposed"]
+    keys = sorted((k for k in counts if counts[k]), key=lambda k: (-counts[k], order.index(k)))
+    top = max(counts.values(), default=0) or 1
+    rows = []
+    for k in keys:
+        lab = L["display_states"]["proposed"] if k == "proposed" else L["statuses"][k]
+        rows.append({"key": k, "style": STATUS_STYLE[k], "label": lab["label"], "count": counts[k],
+                     "pct": round(counts[k] / top * 100, 1), "share": round(counts[k] / sum(counts.values()) * 100, 2)})
+    return rows
+
+
+def add_clock(o: dict, today: date) -> None:
+    """Attach the order's clock chart (drawn when at least two duties have drawable dates)."""
+    L = labels.load()["site"]["chart"]
+    rows = charts.clock_rows(o)
+    o["clock_rows"] = rows
+    o["clock_shown"] = len(rows)
+    o["clock_svg"] = charts.clock_svg(
+        rows, today, link_base="", title=f"Clock chart for {o['title']}",
+        set_aside=date.fromisoformat(o["set_aside"]["date"]) if o["set_aside"] else None,
+        today_label=L["today"], open_label=L["open"], set_aside_label=L["set_aside"]) if len(rows) >= 2 else ""
+    o["clock_kinds"] = sorted({r["kind"] for r in rows}, key=charts.KIND_RANK.get)
+    o["status_rows"] = status_rows([o])
+    kinds: dict[str, int] = {}
+    for ob in o["obligations"]:
+        kinds[ob["category"]] = kinds.get(ob["category"], 0) + 1
+    cats = labels.load()["categories"]
+    o["kind_counts"] = [{"key": k, "label": cats.get(k, k), "count": n}
+                        for k, n in sorted(kinds.items(), key=lambda kv: (-kv[1], kv[0]))]
+    ends = [ob["term_end"] for ob in o["obligations"] if ob["term_end"]]
+    o["last_end"] = max(ends) if ends else None
+    pays = [ob for ob in o["obligations"] if ob["category"] == "payment" and (ob["judgment"] or ob["payable"])]
+    o["main_payment"] = max(pays, key=lambda ob: ob["amount_value"] or 0) if pays else None
+    o["main_payment_short"] = money_short(o["main_payment"]["amount_value"]) if o["main_payment"] else None
+
+
+def pick_example(orders: list[dict]) -> dict | None:
+    """The order shown on the home page: EXAMPLE_ORDER_ID when published and not proposed; otherwise the
+    non-proposed dated order whose last computed end date is furthest from its order date (ties: order_id)."""
+    for o in orders:
+        if o["order_id"] == EXAMPLE_ORDER_ID and not o["proposed"] and o["order_date"]:
+            return o
+    cands = [o for o in orders if not o["proposed"] and o["order_date"] and o["last_end"] and o["clock_shown"] >= 2]
+    if not cands:
+        return None
+    return max(cands, key=lambda o: ((date.fromisoformat(o["last_end"]) - date.fromisoformat(o["order_date"])).days,
+                                     o["order_id"]))
+
+
+def anatomy_duty(o: dict) -> dict:
+    """The duty shown in the anatomy card: a payment with a due date, else any duty with a due date, else the first."""
+    obs = o["obligations"]
+    for test in (lambda ob: ob["category"] == "payment" and ob["due_date"], lambda ob: ob["due_date"], lambda ob: True):
+        for ob in obs:
+            if test(ob):
+                return ob
+    return obs[0]
+
+
+def short_quote(q: str, n: int = 170) -> tuple[str, bool]:
+    q = " ".join(q.split())
+    if len(q) <= n:
+        return q, False
+    return q[:n].rsplit(" ", 1)[0], True
+
+
+def home_model(orders: list[dict], today: date) -> dict:
+    L = labels.load()
+    S = L["site"]
+    all_obs = [(o, ob) for o in orders for ob in o["obligations"]]
+    cats: dict[str, int] = {}
+    for _, ob in all_obs:
+        cats[ob["category"]] = cats.get(ob["category"], 0) + 1
+    spans = [years_between(ob["term_start"], ob["term_end"]) for o, ob in all_obs
+             if not o["proposed"] and ob["term_start"] and ob["term_end"] and ob["term_start"] <= ob["term_end"]]
+    # how long an order runs: per order, its longest computed duty; the most common value is "typical"
+    span_counts: dict[int, int] = {}
+    for o in orders:
+        ys = [years_between(ob["term_start"], ob["term_end"]) for ob in o["obligations"]
+              if not o["proposed"] and ob["term_start"] and ob["term_end"] and ob["term_start"] <= ob["term_end"]]
+        if ys and max(ys) > 0:
+            span_counts[max(ys)] = span_counts.get(max(ys), 0) + 1
+    typical = max(span_counts, key=lambda y: (span_counts[y], y)) if span_counts else None
+    years = sorted(o["list_date"][:4] for o in orders if o["list_date"])
+    m = {
+        "orders": len(orders),
+        "duties": len(all_obs),
+        "in_force": sum(1 for o, ob in all_obs if not o["proposed"] and ob["status"] == "in_force"),
+        "longest_years": max(spans) if spans else None,
+        "typical_years": typical,
+        "typical_years_words": number_words(typical) if typical else None,
+        "year_from": years[0] if years else None,
+        "year_to": years[-1] if years else None,
+        "status_rows": status_rows(orders),
+        "n_statuses": len(L["statuses"]),
+    }
+    fl = S["flow"]
+    m["flow_nodes"] = [
+        {"title": fl[0]["title"], "sub": fl[0]["sub"].format(n=f"{len(orders):,}")},
+        {"title": fl[1]["title"], "sub": fl[1]["sub"].format(n=f"{cats.get('prohibition', 0):,}")},
+        {"title": fl[2]["title"], "sub": fl[2]["sub"].format(n=f"{cats.get('affirmative_act', 0) + cats.get('notice', 0):,}")},
+        {"title": fl[3]["title"], "sub": fl[3]["sub"].format(n=f"{cats.get('payment', 0):,}")},
+        {"title": fl[4]["title"], "sub": fl[4]["sub"]},
+        {"title": fl[5]["title"], "sub": fl[5]["sub"].format(n=m["n_statuses"])},
+    ]
+    m["flow_notes"] = [{**n, "what": f["what"].format(n=m["n_statuses"]), "why": f["why"]}
+                       for n, f in zip(m["flow_nodes"], fl)]
+    m["flow_svg"] = charts.flow_svg(m["flow_nodes"])
+    ex = pick_example(orders)
+    m["example"] = None
+    if ex:
+        C = S["chart"]
+        rows = charts.pick_rows(ex["clock_rows"], HOME_CHART_ROWS)
+        svg = charts.clock_svg(rows, today, link_base=ex["path"], title=f"Clock chart for {ex['title']}",
+                               set_aside=date.fromisoformat(ex["set_aside"]["date"]) if ex["set_aside"] else None,
+                               today_label=C["today"], open_label=C["open"], set_aside_label=C["set_aside"]) \
+            if len(rows) >= 2 else ""
+        span = years_between(ex["order_date"], ex["last_end"]) if ex["last_end"] else None
+        duty = anatomy_duty(ex)
+        q, cut = short_quote(duty["quote"])
+        m["example"] = {
+            "order": ex, "chart_svg": svg, "shown": len(rows), "total": len(ex["obligations"]),
+            "kinds": sorted({r["kind"] for r in rows}, key=charts.KIND_RANK.get),
+            "span_years": span, "date_long": long_date(ex["order_date"]),
+            "verb": S["date_verb"].get(ex["forum"], S["date_verb"]["default"]),
+            "duty": duty, "duty_quote": q, "duty_quote_cut": cut,
+            "duty_style": STATUS_STYLE[status_key(ex, duty)],
+        }
+    return m
+
+
+def search_index(orders: list[dict]) -> list[dict]:
+    """Small static index for the nav search: title, names as written, matter and docket numbers, URL."""
+    out = []
+    for o in orders:
+        nums = []
+        for n in o["matter_numbers"] + o["docket_numbers"] + o["civil_action_numbers"]:
+            if n and n not in nums:
+                nums.append(n)
+        names = []
+        for r in o["respondents"]:
+            nm = r.get("name_as_written")
+            if nm and nm not in names:
+                names.append(nm)
+        out.append({"t": o["title"], "r": names, "n": nums, "u": o["path"], "d": o["list_date"]})
+    return out
+
+
+def copy_static(src: Path, dest: Path) -> int:
+    """Copy site/static/ to dist/static/. Returns the number of files copied."""
+    if not src.is_dir():
+        return 0
+    shutil.copytree(src, dest)
+    return sum(1 for p in dest.rglob("*") if p.is_file())
 
 
 # ----------------------------------------------------------------------------- output
@@ -470,7 +699,7 @@ def prepare_out(out: Path):
     out.mkdir(parents=True)
 
 
-def build(out: Path, today: date, base_url: str = "https://aftermath-ledger.pages.dev", root: Path = ROOT,
+def build(out: Path, today: date, base_url: str = "https://decretal.pages.dev", root: Path = ROOT,
           site_dir: Path | None = None, max_files: int = MAX_FILES, max_bytes: int = MAX_FILE_BYTES,
           generated_at: str | None = None) -> dict:
     site_dir = site_dir or (ROOT / "site")
@@ -500,12 +729,16 @@ def build(out: Path, today: date, base_url: str = "https://aftermath-ledger.page
         "federal_court": sum(o["forum"] == "federal_court" for o in orders),
         "proposed": sum(o["proposed"] for o in orders),
     }
-    common = {"labels": L, "today": today.isoformat(), "counts": counts}
+    for o in orders:
+        add_clock(o, today)
+    common = {"labels": L, "today": today.isoformat(), "counts": counts, "year": today.year,
+              "status_style": STATUS_STYLE, "long_date": long_date}
 
     def render(name: str, rel: str, **ctx):
         write(out / rel, e.get_template(name).render(**common, **ctx))
 
-    render("home.html", "index.html", latest=orders[:LATEST_ON_HOME])
+    report["static_files"] = copy_static(site_dir / "static", out / "static")
+    render("home.html", "index.html", latest=orders[:LATEST_ON_HOME], home=home_model(orders, today))
     pages = [orders[i:i + ORDERS_PER_PAGE] for i in range(0, len(orders), ORDERS_PER_PAGE)] or [[]]
     page_urls = ["/orders/"] + [f"/orders/page/{n}/" for n in range(2, len(pages) + 1)]
     for n, chunk in enumerate(pages, 1):
@@ -534,6 +767,9 @@ def build(out: Path, today: date, base_url: str = "https://aftermath-ledger.page
               "date": o["list_date"], "forum": o["forum"], "status": o["catalog_status"],
               "obligations": len(o["obligations"])} for o in orders]
     write(out / "data" / "orders.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n")
+    search = json.dumps(search_index(orders), ensure_ascii=False, separators=(",", ":")) + "\n"
+    write(out / "data" / "search.json", search)
+    report["search_index_bytes"] = len(search.encode("utf-8"))
 
     records = [export.record(o, ob, base_url) for o in orders for ob in o["obligations"]]
     gen = generated_at or datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -584,6 +820,7 @@ def summary(r: dict) -> str:
         f"bad anchor dates: {len(w['bad_anchor_date'])}; proposed but dated: {len(w['proposed_but_dated'])}",
         f"export statuses:         {json.dumps(r['export_statuses'], sort_keys=True)}",
         f"export records:          {r['export']['files'][0]['count']}  sha256 {r['export']['files'][0]['sha256'][:16]}...",
+        f"search index:            {r.get('search_index_bytes', 0)} bytes (data/search.json)",
         f"files in build:          {r['limits']['file_count']}  (largest {r['limits']['largest_file']['bytes']} bytes: "
         f"{r['limits']['largest_file']['path']})",
     ]
@@ -596,7 +833,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="dist")
     ap.add_argument("--today", default=None, help="YYYY-MM-DD; defaults to the current date")
-    ap.add_argument("--base-url", default="https://aftermath-ledger.pages.dev")
+    ap.add_argument("--base-url", default="https://decretal.pages.dev")
     ap.add_argument("--root", default=str(ROOT), help="repo root holding data/")
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.today) if args.today else date.today()

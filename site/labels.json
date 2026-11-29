@@ -133,5 +133,68 @@
     "administrative": "FTC administrative order",
     "federal_court": "Federal court order"
   },
-  "evidence_text": "{label}, {date}"
+  "evidence_text": "{label}, {date}",
+  "site": {
+    "name": "Decretal",
+    "tagline": "What the order required, clause by clause.",
+    "no_public_record_note": "Most compliance is reported privately and never published. No public record does not mean a duty was not met.",
+    "date_verb": {
+      "administrative": "issued",
+      "federal_court": "entered",
+      "default": "dated"
+    },
+    "chart": {
+      "today": "TODAY",
+      "open": "NO END DATE",
+      "set_aside": "SET ASIDE",
+      "legend": {
+        "due": "One-time duty, on its due date",
+        "recurring": "Repeating duty, each date it falls due",
+        "bar": "Continuing duty, from start to end",
+        "open": "Continuing duty with no end date",
+        "today": "Today",
+        "set_aside": "Date the order was set aside"
+      },
+      "shown": "{shown} of {total} duties are drawn. The others have no date that can be worked out from the public record, or no clock at all.",
+      "home_shown": "{shown} of its {total} duties are shown."
+    },
+    "flow": [
+      {
+        "title": "The order",
+        "sub": "{n} READ",
+        "what": "The signed order or decree, taken from the agency or the court that issued it.",
+        "why": "It is the only source. Every line in the ledger points back to this document and its hash."
+      },
+      {
+        "title": "Bans",
+        "sub": "{n} CLAUSES",
+        "what": "Things the company may no longer do, such as making a claim or collecting certain data.",
+        "why": "Bans usually have no end date, so they outlast every other part of the order."
+      },
+      {
+        "title": "Acts and notices",
+        "sub": "{n} CLAUSES",
+        "what": "Things the company must do, and people it must tell, such as deleting data or notifying customers.",
+        "why": "Most carry a deadline counted from the day the order starts, so each one gets a due date."
+      },
+      {
+        "title": "Payments",
+        "sub": "{n} CLAUSES",
+        "what": "Penalties, refunds and judgments, with the amount and who is paid.",
+        "why": "They have the clearest deadlines, and the order often says how much is suspended."
+      },
+      {
+        "title": "The ledger",
+        "sub": "QUOTED · TIMED · CITED",
+        "what": "One record for each duty: a plain summary, the exact words, the clock and the source.",
+        "why": "It lets a single duty be followed on its own for as long as the order runs."
+      },
+      {
+        "title": "Status",
+        "sub": "{n} FIXED WORDINGS",
+        "what": "One of {n} fixed, neutral wordings, the same for every company and every administration.",
+        "why": "It says what the public record shows. It never guesses whether a duty was met."
+      }
+    ]
+  }
 }

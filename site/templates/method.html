@@ -1,35 +1,71 @@
 {% extends "base.html" %}
-{% block title %}Method | Aftermath{% endblock %}
+{% set current = "method" %}
+{% block title %}Method | {{ labels.site.name }}{% endblock %}
 {% block main %}
-<h1>How this is made</h1>
+{% import "_macros.html" as ui %}
+<section class="S pagehead">
+{{ ui.head("Method", "How this is made", None, 1) }}
+</section>
 
-<h2>Sources</h2>
+<section class="msec" id="sources">
+<div class="mh"><s class="m">01</s><h2 class="d sm">Sources</h2></div>
+<div class="mb">
 <p>Orders are collected from the Federal Trade Commission's public case pages on ftc.gov. Each downloaded document is stored with its sha256 hash and the time it was fetched, and converted to plain text. Only free, public records are used. Scanned documents with no text layer are left out until free text recognition is added.</p>
 <p>For each case, code picks the operative order from the case page's documents and labels it entered, proposed or not determined, using signals such as a stamped issuance date, a judge's dated signature or the case page's own labels. Later modifications and petitions listed on the case page are linked from the order's page.</p>
+</div>
+</section>
 
-<h2>Reading the orders</h2>
+<section class="msec" id="reading">
+<div class="mh"><s class="m">02</s><h2 class="d sm">Reading the orders</h2></div>
+<div class="mb">
 <p>Each order's text is read by an AI model (Claude) in an offline batch, following a written reading guide. The model records each separate duty the order places on the parties: a plain-English summary, a category, who is bound, when it is due, how long it lasts, and a verbatim quote of the order's words. No AI runs on this website; it only shows the stored results.</p>
 <p>In a test of an earlier version of the reading guide on 50 orders, independent reviewers found that the readings captured 93% of the duties in their own answer key, with no invented duties and no omission rated major. Summaries can still contain errors. The quoted order text is the authority, not the summary.</p>
+</div>
+</section>
 
-<h2>Quote checking by code</h2>
+<section class="msec" id="quotes">
+<div class="mh"><s class="m">03</s><h2 class="d sm">Quote checking by code</h2></div>
+<div class="mb">
 <p>Before anything is published, code checks that every quote appears word for word in the order's text (ignoring line breaks, spacing and the style of quotation marks). A duty whose quote cannot be found is not published. A reading that does not pass the format checks is not published at all.</p>
+</div>
+</section>
 
-<h2>Dates</h2>
+<section class="msec" id="dates">
+<div class="mh"><s class="m">04</s><h2 class="d sm">Dates</h2></div>
+<div class="mb">
 <p>Due dates are worked out by code from the order's own words, such as "within 60 days after issuance", and the start date printed in the order. Where an administrative order prints no issuance date but the FTC case page lists it as issued, the case page date is used and the page says "date taken from the FTC case page"; that date can differ from the issuance date by a few days. Where a clock runs from a date that is not public, such as an effective date, a date of service or an event like a divestiture, no calendar date is shown and the page says "date not public". Dates are never guessed.</p>
+</div>
+</section>
 
-<h2>What the statuses mean</h2>
-<dl>
-{% for key, s in labels.statuses.items() %}<dt>{{ s.label }}</dt><dd>{{ s.explanation }}</dd>{% endfor %}
-{% for key, s in labels.display_states.items() %}<dt>{{ s.label }}</dt><dd>{{ s.explanation }}</dd>{% endfor %}
+<section class="msec" id="statuses">
+<div class="mh"><s class="m">05</s><h2 class="d sm">What the statuses mean</h2></div>
+<div class="mb">
+<dl class="defs">
+{% for key, s in labels.statuses.items() %}<div><dt>{{ ui.chip(status_style[key], s.label) }}</dt><dd>{{ s.explanation }}</dd></div>{% endfor %}
+{% for key, s in labels.display_states.items() %}<div><dt>{{ ui.chip(status_style[key], s.label) }}</dt><dd>{{ s.explanation }}</dd></div>{% endfor %}
 </dl>
 <p>Statuses come only from the order's dates and from what is in the public record. They do not say whether any party has or has not complied with an order. Records of completion are not yet matched to duties, so no duty is currently shown as "{{ labels.statuses.evidence_on_record.label }}". The same wording is used for every order, whichever administration issued it.</p>
+</div>
+</section>
 
-<h2>Data export</h2>
+<section class="msec" id="data">
+<div class="mh"><s class="m">06</s><h2 class="d sm">Data export</h2></div>
+<div class="mb">
 <p>The full data set is published as a snapshot each time the site is built: <a href="/exports/v1/manifest.json">/exports/v1/manifest.json</a> lists the files with their record counts and sha256 hashes.</p>
+</div>
+</section>
 
-<h2>Corrections</h2>
+<section class="msec" id="corrections">
+<div class="mh"><s class="m">07</s><h2 class="d sm">Corrections</h2></div>
+<div class="mb">
 <p>To report an error, write to CONTACT_EMAIL_TBD with the order and clause.</p>
+</div>
+</section>
 
-<h2>Not legal advice</h2>
+<section class="msec" id="legal">
+<div class="mh"><s class="m">08</s><h2 class="d sm">Not legal advice</h2></div>
+<div class="mb">
 <p>This site summarises public documents for information only. It is not legal advice, and it may be incomplete or out of date. Read the official order text, which every duty links to.</p>
+</div>
+</section>
 {% endblock %}

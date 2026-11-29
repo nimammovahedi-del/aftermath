@@ -1,7 +1,10 @@
 {% extends "base.html" %}
-{% block title %}Page not found | Aftermath{% endblock %}
+{% block title %}Page not found | {{ labels.site.name }}{% endblock %}
 {% block main %}
-<h1>Page not found</h1>
-<p>There is no page at this address. It may have moved, or the order it named may not be published.</p>
-<p><a href="/orders/">See all orders</a> or <a href="/">go to the home page</a>.</p>
+{% import "_macros.html" as ui %}
+<section class="S pagehead nf">
+{{ ui.head("404", "Page not found", None, 1) }}
+<p class="intro">There is no page at this address. It may have moved, or the order it named may not be published.</p>
+<p class="btns"><a class="b m" href="/orders/">See all orders</a> <a class="b o m" href="/">Go to the home page</a></p>
+</section>
 {% endblock %}
