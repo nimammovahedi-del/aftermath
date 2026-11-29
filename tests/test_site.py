@@ -202,3 +202,125 @@ def test_order_page_keeps_anchors_and_notices(tmp_path):
     assert labels.load()["notices"]["proposed"] in html
     assert labels.load()["display_states"]["proposed"]["label"] in html
     assert re.search(r'<section class="drow" id="c-[^"]+"', html)
+
+
+# --------------------------------------------------------------------------- orders views, deadlines, method
+
+from pipeline import views  # noqa: E402
+
+
+def test_bars_svg_links_counts_and_marker():
+    rows = [{"label": 2020, "count": 3, "href": "#y-2020"}, {"label": 2021, "count": 0}, {"label": 2022, "count": 1, "cls": "past"}]
+    svg = charts.bars_svg(rows, marker=1.5, title="t")
+    assert svg.startswith("<svg") and svg.endswith("</svg>")
+    assert 'href="#y-2020"' in svg and svg.count('class="vb') >= 2 and 'class="vb past"' in svg
+    assert 'class="ck-today"' in svg
+    assert charts.bars_svg([]) == ""
+
+
+def test_company_names_group_only_by_exact_normalised_string():
+    assert views.norm_name("Alpha Inc.") == views.norm_name("ALPHA  INC") == views.norm_name(" alpha inc,")
+    assert views.norm_name("Alpha Incorporated") != views.norm_name("Alpha Inc.")
+    def o(oid, *names):
+        return {"order_id": oid, "list_date": "2024-01-01", "obligations": [{}],
+                "respondents": [{"name_as_written": n} for n in names]}
+    g = views.company_groups([o("a", "Alpha Inc."), o("b", "ALPHA INC"), o("c", "Alpha Incorporated"), o("d", "3M Co")])
+    by = {r["key"]: r for r in g["rows"]}
+    assert len(by["alpha inc"]["orders"]) == 2 and by["alpha inc"]["variants"] == 2
+    assert by["alpha inc"]["name"] == "Alpha Inc."          # ties prefer the form not in capitals
+    assert "alpha incorporated" in by and by["3m co"]["letter"] == "#"
+    assert [L["l"] for L in g["letters"]][-1] == "#"
+
+
+def test_orders_views_are_prerendered(tmp_path):
+    out, r = run(tmp_path)
+    n = len(r["published"])
+    for rel in ("orders/index.html", "orders/year/index.html", "orders/company/index.html", "orders/duty/index.html"):
+        html = (out / rel).read_text()
+        for href in ("/orders/", "/orders/year/", "/orders/company/", "/orders/duty/"):
+            assert f'class="vtab' in html and f'href="{href}"' in html, (rel, href)
+        assert 'id="oq"' in html and 'action="/orders/"' in html
+        assert html.count('aria-current="page"') == 2, rel   # the nav tab and the view tab
+    allp = (out / "orders" / "index.html").read_text()
+    assert 'id="otbl"' in allp and 'data-sort="d"' in allp and 'class="bars mini"' in allp
+    assert allp.count('<tr>') - 1 == n                   # every order rendered without JS
+    year = (out / "orders" / "year" / "index.html").read_text()
+    assert 'href="/orders/year/#y-2024"' in year and 'id="y-2024"' in year
+    comp = (out / "orders" / "company" / "index.html").read_text()
+    assert "Alpha Inc." in comp and "shown as written in each order" in comp and 'id="l-A"' in comp
+    duty = (out / "orders" / "duty" / "index.html").read_text()
+    for k in {ob["category"] for f in ("alpha", "beta") for ob in json.loads((ROOT / "data" / "extracted" / "ftc" / f"{f}.json").read_text())["obligations"]}:
+        assert f'id="k-{k}"' in duty, k
+    for h in (allp, year, comp, duty):
+        assert "$" not in re.sub(r"<script.*?</script>", "", h, flags=re.S).split("<main")[1].split("</main>")[0]  # no money totals
+
+
+def test_orders_list_json_is_small_and_complete(tmp_path):
+    import gzip
+    out, r = run(tmp_path)
+    raw = (out / "data" / "orders-list.json").read_bytes()
+    rows = json.loads(raw)
+    assert {o["u"] for o in rows} == {f"/orders/{s}/" for s in ("alpha", "beta", "gamma", "theta", "zeta")}
+    assert all(set(o) == {"t", "r", "n", "u", "d", "c", "f", "s", "k"} for o in rows)
+    assert len(gzip.compress(raw)) < 100 * 1024 and r["orders_list_bytes"] == len(raw)
+
+
+def test_deadlines_page_has_charts_switch_and_filters(tmp_path):
+    out, _ = run(tmp_path, today="2024-04-15")
+    html = (out / "deadlines" / "index.html").read_text()
+    assert 'class="chartw scrollx mbars"' in html and 'class="ck-today"' in html
+    assert 'id="m-2024-04"' in html and 'href="#m-2024-04"' in html
+    assert 'data-panel="up"' in html and 'data-panel="past"' in html and 'id="dq"' in html
+    assert re.search(r'<tr class="drw" data-kind="\w+"', html)
+    assert "rbars" in html and "LAST COMPUTED END DATE" in html
+    assert "Duties counted from a date that is not public, and proposed orders, are not listed." in html
+    for s in labels.load()["statuses"].values():
+        assert s["explanation"].replace("'", "&#39;") in html
+
+
+def test_method_page_is_diagrams_with_folded_prose(tmp_path):
+    out, r = run(tmp_path)
+    html = (out / "method" / "index.html").read_text()
+    for a in ("sources", "reading", "quotes", "dates", "statuses", "data", "corrections", "legal"):
+        assert f'id="{a}"' in html, a
+    assert 'class="figsvg mflow"' in html and html.count('<details class="more">') >= 6
+    assert "The quoted order text is the authority, not the summary." in html
+    main = html.split("<main")[1].split("</main>")[0]
+    tail = main.split('id="corrections"')[1].split("</section>")[0]
+    assert "The quoted order text is the authority" in tail and "<details" not in tail
+    assert "Summaries are written by the program" not in html and "can still contain errors" not in html
+    assert f'data-count="{len(r["published"])}"' in html and "93" in html
+    for key, s in labels.load()["statuses"].items():
+        assert s["label"] in html
+    assert "do not say whether any party has or has not complied" in main.split('id="statuses"')[1].split("<details")[0]
+
+
+def test_no_placeholder_or_ai_wording_anywhere(tmp_path):
+    out, _ = run(tmp_path)
+    pages = list(out.rglob("*.html"))
+    assert len(pages) >= 10
+    for p in pages:
+        t = p.read_text()
+        for bad in ("CONTACT_EMAIL_TBD", "AI model", "Claude", "language model"):
+            assert bad not in t, (p, bad)
+    for src in list((SITE / "templates").glob("*.html")) + [SITE / "labels.json"]:
+        t = src.read_text()
+        assert not re.search(r"\bAI\b|\bmodels?\b|\bClaude\b|\bLLM\b", t), src
+
+
+def test_every_page_has_share_tags_and_icons(tmp_path):
+    out, _ = run(tmp_path)
+    for p in out.rglob("*.html"):
+        t = p.read_text()
+        m = re.search(r'<meta property="og:image" content="([^"]+)">', t)
+        assert m and m.group(1).startswith("https://") and m.group(1).endswith("/static/og.png"), p
+        assert re.search(r'<meta property="og:url" content="https://[^"]+">', t), p
+        assert 'name="twitter:card" content="summary_large_image"' in t and 'name="description"' in t
+        assert 'rel="apple-touch-icon"' in t and 'href="/static/site.webmanifest"' in t
+    for f in ("favicon.svg", "favicon-32.png", "favicon-48.png", "apple-touch-icon.png", "icon-192.png",
+              "icon-512.png", "og.png", "site.webmanifest"):
+        assert (out / "static" / f).is_file(), f
+    man = json.loads((out / "static" / "site.webmanifest").read_text())
+    assert man["name"] == "Decretal" and man["theme_color"] == "#F40000"
+    yr = (out / "orders" / "year" / "index.html").read_text()
+    assert '<meta property="og:url" content="https://test.example/orders/year/">' in yr
