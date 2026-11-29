@@ -106,6 +106,13 @@
     } else box.scrollLeft = box.scrollWidth;
   });
 
+  /* when a search is active, the matching rows come first: the charts move below the list */
+  var liftList = function (chart, list, active) {
+    if (!chart || !list) return;
+    var below = !!(list.compareDocumentPosition(chart) & 4);
+    if (active && !below) list.parentNode.insertBefore(chart, list.nextSibling);
+    else if (!active && below) list.parentNode.insertBefore(chart, list);
+  };
   /* ---------- orders page: find as you type, filter chips, sortable columns (over /data/orders-list.json) */
   var otbl = $("#otbl");
   if (otbl) {
@@ -142,6 +149,7 @@
         var k = th.getAttribute("data-sort");
         if (k === ost.sort) th.setAttribute("aria-sort", ost.dir < 0 ? "descending" : "ascending"); else th.removeAttribute("aria-sort");
       });
+      liftList($(".ostats"), $("#list"), !!ost.q.trim());
       if (isDefault()) {
         if (otb.innerHTML !== orig) otb.innerHTML = orig;
         if (pager) pager.hidden = false;
@@ -245,6 +253,7 @@
     };
     var applyDl = function () {
       var w = norm(dq ? dq.value : ""), words = w.split(" ").filter(Boolean);
+      liftList($(".dmonths"), $("#dlist"), words.length > 0);
       drows.forEach(function (r) {
         var on = (!dkind || r.getAttribute("data-kind") === dkind) && words.every(function (x) { return r._q.indexOf(x) >= 0; });
         r.hidden = !on;
