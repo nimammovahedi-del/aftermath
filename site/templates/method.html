@@ -1,69 +1,182 @@
 {% extends "base.html" %}
 {% set current = "method" %}
 {% block title %}Method | {{ labels.site.name }}{% endblock %}
+{% block description %}How Decretal reads each order, checks every quote against the official text and works out due dates.{% endblock %}
 {% block main %}
 {% import "_macros.html" as ui %}
+{% set M = method %}
+{% set SC = M.status_counts %}
+{% macro n(key) %}{% if SC.get(key) %}<span class="m dn">{{ "{:,}".format(SC[key]) }} duties{% if key == "no_public_evidence" %}, both routes together{% endif %}</span>{% else %}<span class="m dn">none at present</span>{% endif %}{% endmacro %}
+{% macro outc(key, cond=None) %}{% set s = labels.display_states[key] if key == "proposed" else labels.statuses[key] %}<div class="oc">{% if cond %}<span class="m ocond">{{ cond }}</span>{% endif %}{{ ui.chip(status_style[key], s.label) }}{{ n(key) }}<small>{{ s.explanation }}</small></div>{% endmacro %}
 <section class="S pagehead">
 {{ ui.head("Method", "How this is made", None, 1) }}
+<p class="intro">From a PDF on ftc.gov to one row per duty: every step below runs before the site is published, and every row links back to the official text.</p>
+</section>
+
+<section class="figS obs mfig" id="pipeline">
+<div class="hd2"><div><div class="eb m">Fig. M1 – the whole path</div><h2 class="d sm">One order, seven steps.</h2></div><span class="hint m">Click a step to read about it</span></div>
+<div class="figw scrollx mflow-w">{{ M.flow_svg | safe }}</div>
+<ol class="mflow-l">
+{% for nd in M.flow_nodes %}<li{% if loop.last %} class="led"{% endif %}><a href="{{ nd.href }}"><s class="m">{{ loop.index }}</s><b>{{ nd.title }}</b><span class="m">{{ nd.sub }}</span></a>{% if loop.index == 4 %}<span class="m side">+ {{ M.flow_guide.title }}</span>{% elif loop.index == 5 %}<span class="m side">Not found: {{ M.flow_reject.title | lower }} ({{ M.flow_reject.sub | lower }})</span>{% endif %}</li>{% endfor %}
+</ol>
 </section>
 
 <section class="msec" id="sources">
 <div class="mh"><s class="m">01</s><h2 class="d sm">Sources</h2></div>
 <div class="mb">
+<div class="dg obs chain">
+<div class="bx"><span class="m">Public case page</span><b>ftc.gov</b></div>
+<div class="bx"><span class="m">Stored with a sha256 hash</span><b>{{ "{:,}".format(M.docs) }} documents</b></div>
+<div class="bx"><span class="m">Operative order picked</span><b>{{ "{:,}".format(M.orders) }} orders</b></div>
+<ul class="bx pills">{% for c in M.catalog %}<li><span>{{ c.label }}</span><b>{{ "{:,}".format(c.count) }}</b></li>{% endfor %}</ul>
+</div>
+<p class="cap">Only free, public records. Each order is labelled entered, proposed or not determined from signals on the document and the case page.</p>
+<details class="more"><summary class="m">Read more</summary>
 <p>Orders are collected from the Federal Trade Commission's public case pages on ftc.gov. Each downloaded document is stored with its sha256 hash and the time it was fetched, and converted to plain text. Only free, public records are used. Scanned documents with no text layer are left out until free text recognition is added.</p>
 <p>For each case, code picks the operative order from the case page's documents and labels it entered, proposed or not determined, using signals such as a stamped issuance date, a judge's dated signature or the case page's own labels. Later modifications and petitions listed on the case page are linked from the order's page.</p>
+</details>
 </div>
 </section>
 
 <section class="msec" id="reading">
 <div class="mh"><s class="m">02</s><h2 class="d sm">Reading the orders</h2></div>
 <div class="mb">
+<div class="dg obs rd">
+<div class="rd-in"><div class="bx"><span class="m">Input</span><b>The order's text</b></div><div class="bx soft"><span class="m">Input</span><b>A written reading guide</b></div></div>
+<div class="rd-p"><div class="bx ink"><span class="m">Offline batch</span><b>A program reads it</b></div></div>
+<ul class="rd-out">
+<li><s class="m">01</s>Plain-English summary</li><li><s class="m">02</s>Category</li><li><s class="m">03</s>Who is bound</li>
+<li><s class="m">04</s>When it is due</li><li><s class="m">05</s>How long it lasts</li><li><s class="m">06</s>The order's own words</li>
+</ul>
+</div>
+<p class="cap">One record for each separate duty. Nothing is worked out when you open a page; the site only shows stored results.</p>
+<details class="more"><summary class="m">Read more</summary>
 <p>Each order's text is read by a program in an offline batch, following a written reading guide. The program records each separate duty the order places on the parties: a plain-English summary, a category, who is bound, when it is due, how long it lasts, and a verbatim quote of the order's words. Nothing is worked out when you open a page; the website only shows the stored results.</p>
-<p>In a test of an earlier version of the reading guide on 50 orders, independent reviewers found that the readings captured 93% of the duties in their own answer key, with no invented duties and no omission rated major. Summaries are written by the program and can still contain errors. The quoted order text is the authority, not the summary.</p>
+<p>In a test of an earlier version of the reading guide on 50 orders, independent reviewers found that the readings captured 93% of the duties in their own answer key, with no invented duties and no omission rated major. The quoted order text is the authority, not the summary.</p>
+</details>
 </div>
 </section>
 
 <section class="msec" id="quotes">
 <div class="mh"><s class="m">03</s><h2 class="d sm">Quote checking by code</h2></div>
 <div class="mb">
+<div class="dg obs qx">
+<div class="qdoc">
+<span class="m">Order text{% if M.excerpt %} · {{ M.excerpt.order.title }}, clause {{ M.excerpt.ob.clause }}{% endif %}</span>
+{% if M.excerpt %}<p>{{ M.excerpt.pre }}<mark class="qhl">{{ M.excerpt.quote }}</mark>{{ M.excerpt.post }}</p>
+{% else %}<p><mark class="qhl">The quote must appear in the order's text, word for word.</mark></p>{% endif %}
+</div>
+<div class="fork">
+<div class="fk yes"><span class="m">Found word for word</span><b>Published</b><small>{{ "{:,}".format(M.duties) }} duties in this build</small></div>
+<div class="fk no"><span class="m">Not found</span><b>Not published</b><small>{{ "{:,}".format(M.dropped_quote) }} in this build</small></div>
+</div>
+</div>
+<p class="cap">Code looks for every quote in the stored text. Line breaks, spacing and quotation-mark style are ignored; nothing else is.</p>
+<details class="more"><summary class="m">Read more</summary>
 <p>Before anything is published, code checks that every quote appears word for word in the order's text (ignoring line breaks, spacing and the style of quotation marks). A duty whose quote cannot be found is not published. A reading that does not pass the format checks is not published at all.</p>
+</details>
 </div>
 </section>
 
 <section class="msec" id="dates">
 <div class="mh"><s class="m">04</s><h2 class="d sm">Dates</h2></div>
 <div class="mb">
+<div class="dg obs tline">
+{% set K = M.clock %}
+<div class="tl-row">
+<div class="tl-pt"><i class="sq"></i><b>{{ K.start if K else "The start date" }}</b><span class="m">{{ K.anchor if K else "issuance of the order" }}, printed in the order</span></div>
+<div class="tl-mid"><span class="tl-ln"></span><span class="m tl-sp">+ {{ K.span if K else "60 days" }}</span></div>
+<div class="tl-pt end"><i class="dia"></i><b>{% if K %}{{ K.due }}{% else %}A calendar date{% endif %}</b><span class="m">Due</span></div>
+</div>
+{% if K %}<p class="tl-c">“Within {{ K.span }} after {{ K.anchor }}”. <a href="{{ K.order.path }}#{{ K.ob.anchor }}">{{ K.order.title }}, clause {{ K.ob.clause }}</a>: {{ K.ob.deadline_text }}</p>{% endif %}
+{% set U = M.clock_unknown %}
+<div class="tl-row unk">
+<div class="tl-pt"><i class="sq q">?</i><b>Not public</b><span class="m">{{ U.anchor if U else "the order's effective date" }}</span></div>
+<div class="tl-mid"><span class="tl-ln"></span><span class="m tl-sp">+ {{ U.span if U else "60 days" }}</span></div>
+<div class="tl-pt end">{{ ui.chip(status_style.due_date_unknown, labels.statuses.due_date_unknown.label) }}<span class="m">No calendar date shown</span></div>
+</div>
+{% if U %}<p class="tl-c"><a href="{{ U.order.path }}#{{ U.ob.anchor }}">{{ U.order.title }}, clause {{ U.ob.clause }}</a>: {{ U.ob.deadline_text }}</p>{% endif %}
+</div>
+<p class="cap">A due date is counted from a start date printed in the order. When the start date is not public, no date is shown. Dates are never guessed{% if SC.due_date_unknown %} ({{ "{:,}".format(SC.due_date_unknown) }} duties are in that case){% endif %}.</p>
+<details class="more"><summary class="m">Read more</summary>
 <p>Due dates are worked out by code from the order's own words, such as "within 60 days after issuance", and the start date printed in the order. Where an administrative order prints no issuance date but the FTC case page lists it as issued, the case page date is used and the page says "date taken from the FTC case page"; that date can differ from the issuance date by a few days. Where a clock runs from a date that is not public, such as an effective date, a date of service or an event like a divestiture, no calendar date is shown and the page says "date not public". Dates are never guessed.</p>
+</details>
 </div>
 </section>
 
 <section class="msec" id="statuses">
 <div class="mh"><s class="m">05</s><h2 class="d sm">What the statuses mean</h2></div>
 <div class="mb">
+<ol class="dg obs dec">
+<li><div class="dq"><s class="m">Q1</s>Is the published text a proposed or unsigned copy of the order?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("proposed") }}</div></li>
+<li><div class="dq"><s class="m">Q2</s>Has a later order set aside the whole order, or changed this duty?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("ended_early", "Set aside") }}{{ outc("modified", "Changed") }}</div></li>
+<li><div class="dq"><s class="m">Q3</s>Has the period the duty lasts for run out, by the order's own dates?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("expired") }}</div></li>
+<li><div class="dq"><s class="m">Q4</s>Has a public record about this duty been found and linked?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("evidence_on_record") }}</div></li>
+<li><div class="dq"><s class="m">Q5</s>Does the duty have a deadline?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("due_date_unknown", "Start date not public") }}{{ outc("not_yet_due", "Date is today or later") }}{{ outc("no_public_evidence", "Date has passed") }}</div></li>
+<li><div class="dq"><s class="m">Q6</s>Is it a continuing duty: a ban, the order's term, or a duty with a set duration?</div><div class="dy"><span class="m yes">Yes</span>{{ outc("in_force") }}</div></li>
+<li class="last"><div class="dq"><s class="m">Else</s>A one-time duty with no deadline and no duration</div><div class="dy"><span class="m yes">Then</span>{{ outc("no_public_evidence") }}</div></li>
+</ol>
+<p class="cap strong">Statuses come only from the order's dates and from what is in the public record. They do not say whether any party has or has not complied with an order.</p>
+<details class="more"><summary class="m">Read more</summary>
 <dl class="defs">
 {% for key, s in labels.statuses.items() %}<div><dt>{{ ui.chip(status_style[key], s.label) }}</dt><dd>{{ s.explanation }}</dd></div>{% endfor %}
 {% for key, s in labels.display_states.items() %}<div><dt>{{ ui.chip(status_style[key], s.label) }}</dt><dd>{{ s.explanation }}</dd></div>{% endfor %}
 </dl>
 <p>Statuses come only from the order's dates and from what is in the public record. They do not say whether any party has or has not complied with an order. Records of completion are not yet matched to duties, so no duty is currently shown as "{{ labels.statuses.evidence_on_record.label }}". The same wording is used for every order, whichever administration issued it.</p>
+</details>
+</div>
+</section>
+
+<section class="msec" id="coverage">
+<div class="mh"><s class="m">06</s><h2 class="d sm">What is covered</h2></div>
+<div class="mb">
+<div class="dg obs cov">
+<div class="cv in"><span class="eb m">In the ledger</span>
+<div class="cvn"><b data-count="{{ M.orders }}">{{ "{:,}".format(M.orders) }}</b><span class="m">orders</span></div>
+<div class="cvn"><b data-count="{{ M.duties }}">{{ "{:,}".format(M.duties) }}</b><span class="m">duties</span></div>
+{% if M.year_from %}<div class="cvn yr"><b>{{ M.year_from }}–{{ M.year_to }}</b><span class="m">order dates</span></div>{% endif %}
+{% for f in M.forums %}<div class="cvs"><span>{{ f.label }}</span><b>{{ "{:,}".format(f.count) }}</b></div>{% endfor %}
+</div>
+<div class="cv not"><span class="m">Not yet</span>
+<div class="cvx"><b>{{ "{:,}".format(M.no_text) }}</b><span>scanned documents with no text layer, left out until free text recognition is added</span></div>
+<div class="cvx"><b>{{ "{:,}".format(M.evidence) }}</b><span>duties shown as “{{ labels.statuses.evidence_on_record.label }}”: records of completion are not yet matched to duties</span></div>
+<div class="cvx"><b>{{ "{:,}".format(M.proposed_orders) }}</b><span>orders published only as a proposed or unsigned copy, shown without a status</span></div>
+</div>
+<div class="cv test"><span class="m">Reading test, 50 orders</span>
+<div class="pct"><b data-count="93">93</b><span>%</span></div>
+<div class="pbar" aria-hidden="true"><i style="width:93%"></i></div>
+<p>of the duties in independent reviewers' own answer key were captured. No invented duties; no omission rated major. The test used an earlier version of the reading guide.</p>
+</div>
+</div>
+<p class="cap">Counts are from this build of the site.</p>
 </div>
 </section>
 
 <section class="msec" id="data">
-<div class="mh"><s class="m">06</s><h2 class="d sm">Data export</h2></div>
+<div class="mh"><s class="m">07</s><h2 class="d sm">Data export</h2></div>
 <div class="mb">
+<div class="dg obs chain">
+<div class="bx"><span class="m">Each build</span><b>Full snapshot</b></div>
+<div class="bx"><span class="m">One record per duty</span><b>{{ "{:,}".format(M.duties) }} records</b></div>
+<a class="bx ink" href="/exports/v1/manifest.json"><span class="m">Counts and sha256 hashes</span><b>manifest.json ›</b></a>
+</div>
+<p class="cap">Download the whole ledger, starting from <a href="/exports/v1/manifest.json">/exports/v1/manifest.json</a>.</p>
+<details class="more"><summary class="m">Read more</summary>
 <p>The full data set is published as a snapshot each time the site is built: <a href="/exports/v1/manifest.json">/exports/v1/manifest.json</a> lists the files with their record counts and sha256 hashes.</p>
+</details>
 </div>
 </section>
 
 <section class="msec" id="corrections">
-<div class="mh"><s class="m">07</s><h2 class="d sm">Corrections</h2></div>
+<div class="mh"><s class="m">08</s><h2 class="d sm">Corrections</h2></div>
 <div class="mb">
-<p>To report an error, write to CONTACT_EMAIL_TBD with the order and clause.</p>
+<p>A contact address for corrections will be posted here.</p>
+<p class="cap strong">The quoted order text is the authority, not the summary.</p>
 </div>
 </section>
 
 <section class="msec" id="legal">
-<div class="mh"><s class="m">08</s><h2 class="d sm">Not legal advice</h2></div>
+<div class="mh"><s class="m">09</s><h2 class="d sm">Not legal advice</h2></div>
 <div class="mb">
 <p>This site summarises public documents for information only. It is not legal advice, and it may be incomplete or out of date. Read the official order text, which every duty links to.</p>
 </div>

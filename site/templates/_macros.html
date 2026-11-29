@@ -25,3 +25,38 @@
 <li class="lg-today">{{ L.site.chart.legend.today }}</li>
 </ul>
 {% endmacro %}
+
+{% macro order_rows(rows, labels) %}
+{% for o in rows %}
+<tr>
+<td data-label="Date" class="m nowrap">{{ o.list_date or "not known" }}{% if o.list_date and o.list_date_from_case_page %} <small>(FTC case page)</small>{% endif %}</td>
+<td data-label="Title" class="ttl"><a href="{{ o.path }}">{{ o.title }}</a></td>
+<td data-label="Forum">{{ labels.forums[o.forum] }}</td>
+<td data-label="Duties" class="num">{{ o.obligations | length }}</td>
+<td data-label="Catalog status">{{ o.catalog_status_label }}</td>
+</tr>
+{% endfor %}
+{% endmacro %}
+
+{% macro order_table(rows, labels, sortable=False) %}
+<div class="tbox">
+<table class="tbl{% if sortable %} sortable{% endif %}"{% if sortable %} id="otbl"{% endif %}>
+{% if sortable %}
+<thead><tr><th class="m" data-sort="d" aria-sort="descending"><button type="button" class="sortb m">Date</button></th><th class="m" data-sort="t"><button type="button" class="sortb m">Title</button></th><th class="m">Forum</th><th class="m num" data-sort="k"><button type="button" class="sortb m">Duties</button></th><th class="m">Catalog status</th></tr></thead>
+{% else %}
+<thead><tr><th class="m">Date</th><th class="m">Title</th><th class="m">Forum</th><th class="m num">Duties</th><th class="m">Catalog status</th></tr></thead>
+{% endif %}
+<tbody>
+{{ order_rows(rows, labels) }}
+</tbody>
+</table>
+</div>
+{% endmacro %}
+
+{% macro hbars(rows, cls="") %}
+<ul class="hb {{ cls }}">
+{% for r in rows %}
+<li><span class="hb-l">{% if r.href %}<a href="{{ r.href }}">{{ r.label }}</a>{% else %}{{ r.label }}{% endif %}</span><span class="hb-t"><i style="width:{{ r.pct }}%"></i></span><b>{{ "{:,}".format(r.count) }}</b></li>
+{% endfor %}
+</ul>
+{% endmacro %}
