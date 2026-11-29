@@ -44,7 +44,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
-from . import charts, clocks, export, labels, schema, verify
+from . import charts, clocks, export, labels, schema, verify, views
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_FILES = 18_000
@@ -52,7 +52,6 @@ MAX_FILE_BYTES = 20 * 1024 * 1024
 MAX_QUOTE_CHARS = 600
 ORDERS_PER_PAGE = 500
 DEADLINE_WINDOW_DAYS = 180
-LATEST_ON_HOME = 10
 DATE_ANCHORS = ("entry", "issuance", "effective", "service", "signing", "closing")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -372,6 +371,7 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
             "deadline_text": deadline_txt,
             "duration_text": duration_txt,
             "recurring_text": recurring_text(ob.get("recurring")),
+            "deadline_clock": ob.get("deadline") if isinstance(ob.get("deadline"), dict) else None,
             "due_date": due,
             "term_end": end,
             "term_start": term_start,
@@ -428,6 +428,7 @@ def order_model(order: dict, src: Sources, today: date, report: dict) -> dict:
         "respondents": respondents,
         "source_url": order["source_url"],
         "source_sha256": order["source_sha256"],
+        "text_path": order.get("text_path"),
         "captured_at": doc.get("captured_at"),
         "updated_at": (order.get("extraction") or {}).get("date"),
         "catalog_status": catalog_status,
@@ -734,16 +735,27 @@ def build(out: Path, today: date, base_url: str = "https://decretal.pages.dev", 
     common = {"labels": L, "today": today.isoformat(), "counts": counts, "year": today.year,
               "status_style": STATUS_STYLE, "long_date": long_date}
 
+    base = base_url.rstrip("/")
+
     def render(name: str, rel: str, **ctx):
-        write(out / rel, e.get_template(name).render(**common, **ctx))
+        path = "/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
+        write(out / rel, e.get_template(name).render(**common, base_url=base, page_path=path, **ctx))
 
     report["static_files"] = copy_static(site_dir / "static", out / "static")
-    render("home.html", "index.html", latest=orders[:LATEST_ON_HOME], home=home_model(orders, today))
+    render("home.html", "index.html", home=home_model(orders, today))
     pages = [orders[i:i + ORDERS_PER_PAGE] for i in range(0, len(orders), ORDERS_PER_PAGE)] or [[]]
     page_urls = ["/orders/"] + [f"/orders/page/{n}/" for n in range(2, len(pages) + 1)]
+    all_status = status_rows(orders)
+    ostats = views.orders_stats(orders, all_status)
+    companies = views.company_groups(orders)
+    tabs = {"all": len(orders), "year": sum(1 for y in ostats["years"] if y["count"]), "company": companies["names"], "duty": len(ostats["kinds"])}
+    oc = {"stats": ostats, "tabs": tabs}
     for n, chunk in enumerate(pages, 1):
         rel = "orders/index.html" if n == 1 else f"orders/page/{n}/index.html"
-        render("orders.html", rel, orders=chunk, page=n, page_urls=page_urls)
+        render("orders.html", rel, orders=chunk, page=n, page_urls=page_urls, view="all", **oc)
+    render("orders_year.html", "orders/year/index.html", view="year", groups=views.year_groups(orders), **oc)
+    render("orders_company.html", "orders/company/index.html", view="company", companies=companies, **oc)
+    render("orders_duty.html", "orders/duty/index.html", view="duty", **oc)
     for o in orders:
         render("order.html", f"orders/{o['slug']}/index.html", order=o)
 
@@ -756,17 +768,27 @@ def build(out: Path, today: date, base_url: str = "https://decretal.pages.dev", 
             if ob["due_date"] and lo <= date.fromisoformat(ob["due_date"]) <= hi:
                 items.append({"order": o, "ob": ob, "date": ob["due_date"]})
     items.sort(key=lambda x: (x["date"], x["order"]["order_id"], x["ob"]["clause"]))
+    for x in items:
+        x["q"] = " ".join([x["order"]["title"]] + views.order_names(x["order"]) + views.order_numbers(x["order"])).lower()
+    upcoming = [x for x in items if x["date"] >= today.isoformat()]
+    past = [x for x in items if x["date"] < today.isoformat()]
     render("deadlines.html", "deadlines/index.html",
-           upcoming=[x for x in items if x["date"] >= today.isoformat()],
-           past=[x for x in items if x["date"] < today.isoformat()],
+           upcoming=upcoming, past=past,
+           upcoming_months=views.group_by_month(upcoming), past_months=views.group_by_month(list(reversed(past))),
+           months=views.deadline_months(items, lo, hi, today), long_range=views.long_range(orders, today),
+           kinds=views.deadline_kinds(items),
            window_days=DEADLINE_WINDOW_DAYS, window_start=lo.isoformat(), window_end=hi.isoformat())
-    render("method.html", "method/index.html")
+    render("method.html", "method/index.html",
+           method=views.method_model(orders, src, report, root, all_status, pick_example(orders)))
     render("404.html", "404.html")
 
     index = [{"id": o["slug"], "title": o["title"], "respondents": [r["name_as_written"] for r in o["respondents"]],
               "date": o["list_date"], "forum": o["forum"], "status": o["catalog_status"],
               "obligations": len(o["obligations"])} for o in orders]
     write(out / "data" / "orders.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n")
+    olist = json.dumps(views.orders_list_json(orders), ensure_ascii=False, separators=(",", ":")) + "\n"
+    write(out / "data" / "orders-list.json", olist)
+    report["orders_list_bytes"] = len(olist.encode("utf-8"))
     search = json.dumps(search_index(orders), ensure_ascii=False, separators=(",", ":")) + "\n"
     write(out / "data" / "search.json", search)
     report["search_index_bytes"] = len(search.encode("utf-8"))

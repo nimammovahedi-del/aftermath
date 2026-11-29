@@ -1,0 +1,17 @@
+{% import "_macros.html" as ui %}
+<section class="S pagehead ohead">
+{{ ui.head("Ledger", "Orders", None, 1) }}
+<p class="intro">{{ counts.orders }} orders, newest first. The date is the issuance or entry date printed in the order, or the FTC case page date where the order prints none.</p>
+<form class="obig" action="/orders/" method="get" role="search" id="ofind">
+{{ ui.mag("#0a0a0a") }}
+<label class="sr" for="oq">Find orders</label>
+<input id="oq" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Company, person, docket number or year" aria-describedby="oq-help"{% if view == "all" %} aria-controls="otbl"{% endif %}>
+<button class="b m" type="submit">{% if view == "all" %}Find{% else %}Find<span class="dsk"> in all orders</span>{% endif %}</button>
+</form>
+<p class="m ohelp" id="oq-help">Matches order titles, names as written in the orders, matter and docket numbers, and years.{% if view == "all" %} <span class="js-only" id="oq-stat" aria-live="polite"></span>{% endif %}</p>
+</section>
+<nav class="vtabs" aria-label="Ways to view the orders">
+{% for key, href, label in [("all", "/orders/", "All orders"), ("year", "/orders/year/", "By year"), ("company", "/orders/company/", "By company"), ("duty", "/orders/duty/", "By type of duty")] %}
+<a class="vtab{% if view == key %} cur{% endif %}" href="{{ href }}"{% if view == key %} aria-current="page"{% endif %}>{{ label }} <span class="m">{{ "{:,}".format(tabs[key]) }}</span></a>
+{% endfor %}
+</nav>

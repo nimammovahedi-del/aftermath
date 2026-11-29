@@ -108,12 +108,6 @@
 <p class="note"><a href="/method/#statuses">What each status means</a></p>
 </section>
 
-<section class="S latest">
-{{ ui.head("Latest orders", "Newest in the ledger.", "It currently covers " ~ counts.orders ~ " Federal Trade Commission orders (" ~ counts.administrative ~ " administrative, " ~ counts.federal_court ~ " federal court), with " ~ counts.obligations ~ " duties.") }}
-{% include "_order_table.html" with context %}
-<p class="links m"><a href="/orders/">All orders ›</a><a href="/deadlines/">Recent and upcoming due dates ›</a><a href="/exports/v1/manifest.json">Data export ›</a></p>
-</section>
-
 <section class="cta2">
 <div><div class="eb m">Start with a name</div><h2 class="d">Look up what a company<br>was ordered to do.</h2></div>
 <div class="btns"><a class="b m open-search" href="/orders/">Search orders ›</a><a class="b o m" href="/deadlines/">Browse deadlines</a></div>

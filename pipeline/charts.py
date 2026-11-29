@@ -218,3 +218,140 @@ def flow_svg(nodes: list[dict]) -> str:
             f'<text class="bt" x="{x + 6}" y="{_f(y - h / 2 + 3.5)}" text-anchor="middle">{i + 1}</text></g>')
     out.append('</svg>')
     return "".join(out)
+
+
+# ----------------------------------------------------------------------------- bar charts (orders, deadlines)
+
+def _bars(rows: list[dict], x0: float, y0: float, w: float, h: float, top: int, *, counts: bool = True,
+          label_every: int = 1, bar_frac: float = 0.62) -> list[str]:
+    """Vertical bars for rows [{"label", "count", "href"?, "cls"?, "title"?}] in the box (x0, y0, w, h);
+    y0 + h is the baseline. Bars scale against top. Labels sit under the baseline."""
+    out = [f'<line class="vb-base" x1="{_f(x0)}" y1="{_f(y0 + h)}" x2="{_f(x0 + w)}" y2="{_f(y0 + h)}"/>']
+    n = max(1, len(rows))
+    slot = w / n
+    bw = max(2.0, slot * bar_frac)
+    for i, r in enumerate(rows):
+        cx = x0 + slot * i + slot / 2
+        c = int(r.get("count") or 0)
+        bh = (c / top * h) if top else 0
+        if c and bh < 2:
+            bh = 2
+        cls = " ".join(x for x in ("vb", r.get("cls")) if x)
+        title = r.get("title") or f'{r["label"]}: {c:,}'
+        inner = [f'<title>{escape(title)}</title>']
+        # a full-height hit area so short bars are easy to click
+        inner.append(f'<rect class="vb-hit" x="{_f(cx - slot / 2)}" y="{_f(y0)}" width="{_f(slot)}" height="{_f(h)}"/>')
+        low = int(r.get("lower") or 0)
+        if c and 0 < low < c:
+            lh = bh * low / c
+            inner.append(f'<rect class="vb past" x="{_f(cx - bw / 2)}" y="{_f(y0 + h - lh)}" width="{_f(bw)}" height="{_f(lh)}"/>'
+                         f'<rect class="{cls}" x="{_f(cx - bw / 2)}" y="{_f(y0 + h - bh)}" width="{_f(bw)}" height="{_f(bh - lh)}"/>')
+        elif c:
+            inner.append(f'<rect class="{cls}" x="{_f(cx - bw / 2)}" y="{_f(y0 + h - bh)}" width="{_f(bw)}" height="{_f(bh)}"/>')
+        if c:
+            if counts:
+                inner.append(f'<text class="vb-n" x="{_f(cx)}" y="{_f(y0 + h - bh - 5)}" text-anchor="middle">{c:,}</text>')
+        if label_every and (i % label_every == 0 or i == n - 1 and label_every == 1):
+            inner.append(f'<text class="vb-x" x="{_f(cx)}" y="{_f(y0 + h + 16)}" text-anchor="middle">{escape(str(r["label"]))}</text>')
+        body = "".join(inner)
+        if r.get("href"):
+            out.append(f'<a class="vb-a" href="{escape(r["href"])}">{body}</a>')
+        else:
+            out.append(f'<g class="vb-a">{body}</g>')
+    return out
+
+
+def _marker(x: float, y_top: float, y_bot: float, label: str) -> str:
+    return (f'<g class="ck-today"><line x1="{_f(x)}" y1="{_f(y_top + 8)}" x2="{_f(x)}" y2="{_f(y_bot)}"/>'
+            f'<rect x="{_f(x - 28)}" y="{_f(y_top)}" width="56" height="16"/>'
+            f'<text x="{_f(x)}" y="{_f(y_top + 11.5)}" text-anchor="middle">{escape(label)}</text></g>')
+
+
+def bars_svg(rows: list[dict], *, width: int = 1344, height: int = 260, title: str = "Bar chart",
+             cls: str = "", label_every: int = 1, counts: bool = True, marker: float | None = None,
+             marker_label: str = "TODAY") -> str:
+    """A labelled vertical bar chart. marker is a position in bar units (0 = left edge of the first
+    slot, len(rows) = right edge of the last) where a "today" line is drawn. Returns "" for no rows."""
+    if not rows:
+        return ""
+    top = max((int(r.get("count") or 0) for r in rows), default=0)
+    x0, y0, right, bottom = 4, 30 if marker is not None else 20, 4, 24
+    w, h = width - x0 - right, height - y0 - bottom
+    out = [f'<svg class="bars {cls}" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" '
+           f'aria-label="{escape(title)}" preserveAspectRatio="xMinYMin meet">']
+    out += _bars(rows, x0, y0, w, h, top, counts=counts, label_every=label_every)
+    if marker is not None:
+        out.append(_marker(x0 + w * marker / len(rows), 0, y0 + h, marker_label))
+    out.append("</svg>")
+    return "".join(out)
+
+
+def range_svg(years: list[int], series: list[dict], *, today: date, width: int = 1344, panel_h: int = 150,
+              title: str = "By year", today_label: str = "TODAY") -> str:
+    """Small multiples sharing one year axis. series: [{"label", "counts": {year: n}, "cls", "past_before"}];
+    bars for years before past_before are drawn grey."""
+    if not years or not series:
+        return ""
+    x0, right, gap, head = 4, 4, 66, 30
+    w = width - x0 - right
+    H = head + len(series) * (panel_h + gap)
+    out = [f'<svg class="bars range" viewBox="0 0 {width} {H}" width="{width}" height="{H}" role="img" '
+           f'aria-label="{escape(title)}" preserveAspectRatio="xMinYMin meet">']
+    step = 1 if len(years) <= 20 else 2 if len(years) <= 40 else 5
+    for k, s in enumerate(series):
+        y = head + k * (panel_h + gap)
+        rows = [{"label": yr, "count": s["counts"].get(yr, 0),
+                 "cls": "past" if s.get("past_before") and yr < s["past_before"] else s.get("cls"),
+                 "title": f'{yr}: {s["counts"].get(yr, 0):,} {s.get("unit", "")}'.rstrip()} for yr in years]
+        top = max((r["count"] for r in rows), default=0)
+        out.append(f'<text class="rg-t" x="{x0}" y="{y - 6}">{escape(s["label"])}</text>')
+        out += _bars(rows, x0, y + 14, w, panel_h - 14, top, counts=True, label_every=step, bar_frac=0.7)
+    pos = (frac_year(today) - years[0]) / (years[-1] + 1 - years[0])
+    out.append(_marker(x0 + w * pos, 0, H - 26, today_label))
+    out.append("</svg>")
+    return "".join(out)
+
+
+# ----------------------------------------------------------------------------- method page pipeline
+
+def method_flow_svg(nodes: list[dict], guide: dict, reject: dict) -> str:
+    """Seven linked steps in a row; a reading guide feeding step 4 from above, and the quote
+    check (step 5) branching down to "not published". nodes: [{"title", "sub", "href"}]."""
+    W, y, bw, gap = 1376, 130, 166, 34
+    xs = [6 + i * (bw + gap) for i in range(len(nodes))]
+    out = [f'<svg class="figsvg mflow" viewBox="0 0 {W} 300" width="{W}" height="300" role="group" '
+           f'aria-label="How an order becomes a row in the ledger">', '<g class="fl-lines">']
+    for i in range(len(nodes) - 1):
+        out.append(f'<path d="M{xs[i] + bw} {y}H{xs[i + 1]}"/>')
+    gx = xs[3] + bw / 2
+    out.append(f'<g class="fl-soft"><path d="M{_f(gx)} 52V{y - 24}"/></g>')
+    rx = xs[4] + bw / 2
+    out.append(f'<path class="fl-grey" d="M{_f(rx)} {y + 24}V236"/>')
+    out.append('</g>')
+    for i in range(len(nodes) - 1):
+        out.append(f'<rect class="jn" x="{_f(xs[i] + bw + gap / 2 - 5)}" y="{y - 5}" width="10" height="10" '
+                   f'transform="rotate(45 {_f(xs[i] + bw + gap / 2)} {y})"/>')
+    # reading guide (input) and the reject branch
+    out.append(f'<a class="nd aux" href="{escape(guide["href"])}" style="transition-delay:.2s">'
+               f'<rect class="box" x="{_f(gx - 95)}" y="8" width="190" height="44" rx="4"/>'
+               f'<text class="nt" x="{_f(gx)}" y="29" text-anchor="middle">{escape(guide["title"])}</text>'
+               f'<text class="ns" x="{_f(gx)}" y="43" text-anchor="middle">{escape(guide["sub"])}</text></a>')
+    out.append(f'<a class="nd rej" href="{escape(reject["href"])}" style="transition-delay:1.3s">'
+               f'<rect class="box" x="{_f(rx - 95)}" y="236" width="190" height="48" rx="9"/>'
+               f'<text class="nt" x="{_f(rx)}" y="258" text-anchor="middle">{escape(reject["title"])}</text>'
+               f'<text class="ns" x="{_f(rx)}" y="273" text-anchor="middle">{escape(reject["sub"])}</text></a>')
+    out.append(f'<text class="mf-lab" x="{_f(rx + 8)}" y="{y + 52}">NOT FOUND</text>')
+    out.append(f'<text class="mf-lab" x="{_f(xs[4] + bw + gap / 2)}" y="{y + 20}" text-anchor="middle">FOUND</text>')
+    for i, (n, x) in enumerate(zip(nodes, xs)):
+        led = i == len(nodes) - 1
+        h = 50 if led else 48
+        out.append(
+            f'<a class="nd{" led" if led else ""}" href="{escape(n["href"])}" style="transition-delay:{0.15 * i + 0.3:.2f}s">'
+            f'<title>{escape(n["title"])}: {escape(n["sub"])}</title>'
+            f'<rect class="box" x="{x}" y="{_f(y - h / 2)}" width="{bw}" height="{h}" rx="{_f(h / 2 if led else 9)}"/>'
+            f'<text class="nt" x="{_f(x + bw / 2)}" y="{y + 2}" text-anchor="middle">{escape(n["title"])}</text>'
+            f'<text class="ns" x="{_f(x + bw / 2)}" y="{y + 16}" text-anchor="middle">{escape(n["sub"])}</text>'
+            f'<circle class="bd" cx="{x + 6}" cy="{_f(y - h / 2)}" r="10"/>'
+            f'<text class="bt" x="{x + 6}" y="{_f(y - h / 2 + 3.5)}" text-anchor="middle">{i + 1}</text></a>')
+    out.append('</svg>')
+    return "".join(out)

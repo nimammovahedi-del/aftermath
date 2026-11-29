@@ -1,37 +1,80 @@
 {% extends "base.html" %}
 {% set current = "deadlines" %}
 {% block title %}Due dates | {{ labels.site.name }}{% endblock %}
+{% block description %}Duties falling due in the months around today, worked out from the dates printed in each order.{% endblock %}
 {% block main %}
 {% import "_macros.html" as ui %}
 <section class="S pagehead">
 {{ ui.head("Deadlines", "Due dates", None, 1) }}
 <p class="intro">One-time duties whose due date can be worked out from a known start date, from {{ window_start }} to {{ window_end }} ({{ window_days }} days either side of {{ today }}). Duties counted from a date that is not public, and proposed orders, are not listed.</p>
 </section>
-{% for heading, rows in [("Upcoming", upcoming), ("Recent", past)] %}
-<section class="S tight">
+
+<section class="S tight obs dmonths">
+<div class="hd3"><div class="eb m">Duties falling due each month, {{ window_start[:7] }} to {{ window_end[:7] }}</div><span class="m dkey"><i class="k-past"></i>Passed <i class="k-up"></i>Upcoming</span></div>
+<div class="chartw scrollx mbars">{{ months.svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+<p class="note">Counts the {{ upcoming | length + past | length }} duties listed below, by the month they fall due. Click a month to jump to it.</p>
+</section>
+
+<section class="S tight dlist" id="dlist">
+<div class="dctl">
+<div class="seg js-only" role="group" aria-label="Show upcoming or passed due dates">
+<button type="button" class="on" data-panel="up" aria-pressed="true">Upcoming <span class="m">{{ upcoming | length }}</span></button><button type="button" data-panel="past" aria-pressed="false">Passed <span class="m">{{ past | length }}</span></button>
+</div>
+<div class="cfind js-only">
+<label class="sr" for="dq">Filter by company or order</label>
+<input id="dq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by company, order or docket number" aria-controls="dlist">
+</div>
+</div>
+{% if kinds %}
+<div class="chips m js-only" role="group" aria-label="Show duties of one kind" id="dkinds">
+<button type="button" class="chip on" data-kind="" aria-pressed="true">All kinds</button>
+{% for k in kinds %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}
+<span class="showing" id="dshow" aria-live="polite"></span>
+</div>
+{% endif %}
+{% for key, heading, rows, groups in [("up", "Upcoming", upcoming, upcoming_months), ("past", "Passed", past, past_months)] %}
+<div class="dpanel" id="p-{{ key }}" data-panel="{{ key }}">
 <h2 class="d sm">{{ heading }} ({{ rows | length }})</h2>
+{% if key == "past" and rows %}<p class="note pnote">Most recent first. {{ labels.site.no_public_record_note }}</p>{% endif %}
 {% if rows %}
 <div class="tbox">
-<table class="tbl">
+<table class="tbl dtbl">
 <thead><tr><th class="m">Due</th><th class="m">Order</th><th class="m">Clause</th><th class="m">Duty</th><th class="m">Status</th></tr></thead>
-<tbody>
-{% for x in rows %}
-<tr>
+{% for g in groups %}
+<tbody class="mgrp" id="m-{{ g.key }}" data-m="{{ g.key }}">
+<tr class="mrow"><th colspan="5" scope="colgroup" class="m">{{ g.label }} <span>{{ g.rows | length }}</span></th></tr>
+{% for x in g.rows %}
+<tr class="drw" data-kind="{{ x.ob.category }}" data-q="{{ x.q }}">
 <td data-label="Due" class="m nowrap">{{ x.date }}{% if x.order.date_from_catalog %} <small>(start date taken from the FTC case page)</small>{% endif %}</td>
 <td data-label="Order" class="ttl"><a href="{{ x.order.path }}">{{ x.order.title }}</a></td>
 <td data-label="Clause" class="m"><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
-<td data-label="Duty">{{ x.ob.summary }}</td>
+<td data-label="Duty">{{ x.ob.summary }} <small class="kindl">{{ x.ob.category_label }}</small></td>
 <td data-label="Status">{{ ui.chip(status_style[x.ob.status], x.ob.status_label) }}</td>
 </tr>
 {% endfor %}
 </tbody>
+{% endfor %}
 </table>
 </div>
+<p class="q-none dnone" hidden>No duty matches the filter.</p>
 {% else %}
 <p>None.</p>
 {% endif %}
-</section>
+</div>
 {% endfor %}
+</section>
+
+{% if long_range %}
+<section class="S tight obs drange">
+<div class="eb m">The long view, {{ long_range.first }} to {{ long_range.last }}</div>
+<h2 class="d sm">When computed dates fall, by year.</h2>
+<div class="chartw scrollx rbars">{{ long_range.svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+<p class="note">Top: the {{ "{:,}".format(long_range.due_total) }} duties in orders that are not proposed whose due date can be worked out, counted in the year they fall due (for a repeating duty, its first due date); years before this one are grey. Bottom: {{ "{:,}".format(long_range.end_total) }} orders, counted in the year of the latest end date worked out for any of their duties. Dates that are not public are not counted. Both come from the same clock code as every order page.</p>
+</section>
+{% endif %}
+
 <section class="S tight">
 <p class="eb m">What the statuses mean:</p>
 <dl class="defs">
