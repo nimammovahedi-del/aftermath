@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% set current = "orders" %}
+{% block title %}Orders by year | {{ labels.site.name }}{% endblock %}
+{% block description %}Federal Trade Commission orders in the ledger, grouped by year.{% endblock %}
+{% block main %}
+{% import "_macros.html" as ui %}
+{% include "_orders_head.html" with context %}
+<section class="S tight obs">
+<div class="eb m">Orders per year, by the date shown in the list</div>
+<div class="chartw scrollx ybars">{{ stats.year_svg | safe }}</div>
+<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+<p class="note">Click a bar or a year to jump to its orders.</p>
+<nav class="yjump m" aria-label="Jump to a year">
+{% for g in groups %}<a href="#{{ g.id }}">{% if g.year == "not-known" %}No date{% else %}{{ g.year }}{% endif %} <span>{{ g.orders | length }}</span></a>{% endfor %}
+</nav>
+</section>
+{% for g in groups %}
+<section class="S tight ygroup" id="{{ g.id }}">
+<div class="yh"><h2 class="d sm">{% if g.year == "not-known" %}Date not known{% else %}{{ g.year }}{% endif %}</h2><span class="m">{{ g.orders | length }} order{% if g.orders | length != 1 %}s{% endif %} · {{ "{:,}".format(g.duties) }} duties · <a href="#main">Top ↑</a></span></div>
+{{ ui.order_table(g.orders, labels) }}
+</section>
+{% endfor %}
+{% endblock %}

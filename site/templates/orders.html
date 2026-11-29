@@ -1,16 +1,59 @@
 {% extends "base.html" %}
 {% set current = "orders" %}
-{% block title %}Orders | {{ labels.site.name }}{% endblock %}
+{% block title %}Orders{% if page > 1 %}, page {{ page }}{% endif %} | {{ labels.site.name }}{% endblock %}
+{% block description %}Find any order in the ledger by company, person, docket number or year, with statistics on the orders and their duties.{% endblock %}
 {% block main %}
 {% import "_macros.html" as ui %}
-<section class="S pagehead">
-{{ ui.head("Ledger", "Orders", None, 1) }}
-<p class="intro">{{ counts.orders }} orders, newest first. The date is the issuance or entry date printed in the order, or the FTC case page date where the order prints none.</p>
+{% include "_orders_head.html" with context %}
+{% set st = stats %}
+<section class="S tight ostats obs" aria-label="The orders in numbers">
+<div class="sgrid">
+<div class="sbox">
+<div class="eb m">Orders per year</div>
+<div class="sfig">{{ st.year_svg_small | safe }}</div>
+<p class="note">{% if st.years %}{{ st.years[0].label }} to {{ st.years[-1].label }}. {% endif %}{% if st.no_date %}{{ st.no_date }} with no known date. {% endif %}<a href="/orders/year/">By year</a></p>
+</div>
+<div class="sbox">
+<div class="eb m">Duties by kind</div>
+<ul class="hb sm">
+{% for k in st.kinds %}<li><span class="hb-l"><a href="/orders/duty/#{{ k.id }}">{{ k.label }}</a></span><span class="hb-t"><i style="width:{{ k.pct }}%"></i></span><b>{{ "{:,}".format(k.duties) }}</b></li>{% endfor %}
+</ul>
+</div>
+<div class="sbox">
+<div class="eb m">Court or administrative</div>
+<div class="fsplit">
+{% for f in st.forums %}<div><b data-count="{{ f.count }}">{{ "{:,}".format(f.count) }}</b><span class="m">{{ f.label }}</span></div>{% endfor %}
+</div>
+<div class="sbar2" aria-hidden="true">{% for f in st.forums %}<i class="fs-{{ loop.index }}" style="width:{{ f.share }}%"></i>{% endfor %}</div>
+<div class="eb m sp">Catalog status</div>
+<ul class="hb sm">
+{% for c in st.catalog %}<li><span class="hb-l">{{ c.label }}</span><span class="hb-t"><i class="g" style="width:{{ c.share }}%"></i></span><b>{{ "{:,}".format(c.count) }}</b></li>{% endfor %}
+</ul>
+</div>
+<div class="sbox wide">
+<div class="eb m">Where the {{ "{:,}".format(counts.obligations) }} duties stand</div>
+{{ ui.status_bars(st.status_rows, "compact") }}
+<p class="note">{{ labels.site.no_public_record_note }} <a href="/method/#statuses">What each status means</a>.</p>
+</div>
+</div>
 </section>
-<section class="S tight">
-{% include "_order_table.html" with context %}
+<section class="S tight olist" id="list">
+<div class="chips m js-only ofilt" role="group" aria-label="Filter orders">
+<span class="cg">Forum</span>
+<button type="button" class="chip on" data-f="" aria-pressed="true">All</button>
+{% for k, lab in labels.forums.items() %}<button type="button" class="chip" data-f="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}
+<span class="cg">Catalog status</span>
+<button type="button" class="chip on" data-s="" aria-pressed="true">All</button>
+{% for k, lab in labels.catalog_status.items() %}<button type="button" class="chip" data-s="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}
+<span class="cg msort">Sort</span>
+{% for k, d, lab in [("d", -1, "Newest"), ("d", 1, "Oldest"), ("t", 1, "Title A to Z"), ("k", -1, "Most duties")] %}<button type="button" class="chip msort{% if loop.first %} on{% endif %}" data-sortk="{{ k }}" data-dir="{{ d }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ lab }}</button>{% endfor %}
+<span class="showing" id="oshow"></span>
+</div>
+<script type="application/json" id="olabels">{{ {"forums": labels.forums, "catalog": labels.catalog_status} | tojson }}</script>
+{{ ui.order_table(orders, labels, sortable=True) }}
+<p class="q-none ono" id="ono" hidden>No order matches. <button type="button" class="chip m" id="oreset">Clear the search and filters</button></p>
 {% if page_urls | length > 1 %}
-<nav class="pager m" aria-label="Pages"><p>Pages:
+<nav class="pager m" id="pager" aria-label="Pages"><p>Pages:
 {% for u in page_urls %}{% if loop.index == page %} <span aria-current="page">{{ loop.index }}</span>{% else %} <a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
 </p></nav>
 {% endif %}

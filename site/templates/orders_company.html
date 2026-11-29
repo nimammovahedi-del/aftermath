@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% set current = "orders" %}
+{% block title %}Orders by company | {{ labels.site.name }}{% endblock %}
+{% block description %}Every name in the ledger, A to Z, as written in each order, with links to the orders.{% endblock %}
+{% block main %}
+{% import "_macros.html" as ui %}
+{% include "_orders_head.html" with context %}
+{% set C = companies %}
+<section class="S tight cohead">
+<p class="lede2">{{ "{:,}".format(C.names) }} names, A to Z. Names are shown as written in each order; different spellings of one company are not merged.</p>
+<div class="cfind js-only">
+<label class="sr" for="cq">Filter names</label>
+<input id="cq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter names" aria-controls="clist">
+<span class="m" id="cshow" aria-live="polite">{{ "{:,}".format(C.names) }} names</span>
+</div>
+</section>
+<section class="S tight clist" id="clist">
+<nav class="ljump m" aria-label="Jump to a letter">
+{% for L1 in C.letters %}{% if L1.rows %}<a href="#{{ L1.id }}" data-l="{{ L1.id }}">{{ L1.l }}</a>{% else %}<span aria-hidden="true">{{ L1.l }}</span>{% endif %}{% endfor %}
+</nav>
+{% for L1 in C.letters if L1.rows %}
+<div class="lgrp" id="{{ L1.id }}">
+<h2 class="d sm">{{ L1.l }}</h2>
+<ul class="names">
+{% for r in L1.rows %}
+<li data-n="{{ r.key }}"><div class="nm"><b>{{ r.name }}</b><span class="m">{{ r.orders | length }} order{% if r.orders | length != 1 %}s{% endif %} · {{ "{:,}".format(r.duties) }} dut{% if r.duties == 1 %}y{% else %}ies{% endif %}</span></div>
+<ul class="nos">{% for o in r.orders %}<li><a href="{{ o.path }}">{{ o.title }}</a> <span class="m">{{ o.list_date or "date not known" }}</span></li>{% endfor %}</ul></li>
+{% endfor %}
+</ul>
+</div>
+{% endfor %}
+<p class="q-none" id="cnone" hidden>No name matches.</p>
+</section>
+{% endblock %}
