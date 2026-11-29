@@ -52,7 +52,6 @@ MAX_FILE_BYTES = 20 * 1024 * 1024
 MAX_QUOTE_CHARS = 600
 ORDERS_PER_PAGE = 500
 DEADLINE_WINDOW_DAYS = 180
-LATEST_ON_HOME = 10
 DATE_ANCHORS = ("entry", "issuance", "effective", "service", "signing", "closing")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -738,7 +737,7 @@ def build(out: Path, today: date, base_url: str = "https://decretal.pages.dev", 
         write(out / rel, e.get_template(name).render(**common, **ctx))
 
     report["static_files"] = copy_static(site_dir / "static", out / "static")
-    render("home.html", "index.html", latest=orders[:LATEST_ON_HOME], home=home_model(orders, today))
+    render("home.html", "index.html", home=home_model(orders, today))
     pages = [orders[i:i + ORDERS_PER_PAGE] for i in range(0, len(orders), ORDERS_PER_PAGE)] or [[]]
     page_urls = ["/orders/"] + [f"/orders/page/{n}/" for n in range(2, len(pages) + 1)]
     for n, chunk in enumerate(pages, 1):
