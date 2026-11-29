@@ -25,6 +25,12 @@
 ## Prosecution agreements (Corporate Prosecution Registry)
 - The Registry's database is licensed CC BY-NC 4.0 (`data/sources/cpr/licence.json` keeps the text). Until the owner decides otherwise, `data/sources/cpr/agreements.jsonl` (`collect` stage `cpr`, `pipeline/cpr.py`) is an index of links only: company as written, date, DPA or NPA, Registry and agreement URLs. The agreements themselves are U.S. government works; `data/text/cpr/` holds the text of a sample.
 
+## Site (Decretal)
+The product is named Decretal (repo, package, IDs and file paths keep `aftermath`). `pipeline/build.py` renders `site/templates/` (Jinja) into `dist/`; all wording comes from `site/labels.json`, including the `site` block (brand, chart legends, Fig. 01 text, neutral note). Default base URL: `https://decretal.pages.dev`.
+- **Static assets.** `site/static/` (site.css, site.js, favicon, self-hosted Inter and JetBrains Mono woff2 under `fonts/` with their OFL licences) is copied to `dist/static/` and counted by the file-limit check. No third-party requests. The JS only enhances: every page reads fully with JS off; hidden start states for animations sit under `html.js`, and `prefers-reduced-motion` turns them off.
+- **Search index.** `dist/data/search.json` (one row per published order: title `t`, respondent names as written `r`, matter, docket and civil action numbers `n`, page URL `u`, list date `d`). The nav search fetches it once, on first open, and matches in the browser. About 150 KB raw for 613 orders; served as a static asset, no server calls.
+- **Clock charts.** `pipeline/charts.py` draws SVG at build time from each order's computed dates: one-time duties with a due date as diamonds, repeating duties with a computed first date and end as one square per occurrence (all drawn alike, past or future), continuing duties with a start and end as bars, prohibitions and term clauses with no deadline and no duration as an arrow from the order date ("no end date"), a line at the build date, and a dashed line at a set-aside date. Duties with no computable date are not drawn; the page says how many are shown out of the total. Order pages show the chart when at least two duties are drawable. The home page uses `ftc-192-3128-amazoncom-alexa-us-v` when published (not proposed), otherwise the non-proposed order whose last computed end date is furthest from its order date, and shows up to 8 rows; sections without suitable data are left out.
+
 ## Objects
 `order`, `obligation`, `event`, `evidence`, plus respondents carried as written. Company matching belongs to the Priors lane.
 
@@ -39,7 +45,7 @@ Merger remedy outcomes: `operating_under_buyer`, `resold`, `closed`, `buyer_bank
 Agreements: `active`, `extended`, `breach_declared`, `dismissed_on_time`, `ended_early`, `converted_to_plea`.
 
 ## Cloudflare read budget (free tier, account capytime)
-| Resource | Free limit | Aftermath use |
+| Resource | Free limit | Decretal use |
 |---|---|---|
 | Static asset requests | Unlimited, free | All page views, search index, exports |
 | Worker invocations | 100,000 a day | 0 for page views (static assets are served without invoking a Worker) |
