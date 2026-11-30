@@ -10,7 +10,7 @@
 <div class="sgrid">
 <div class="sbox">
 <div class="eb m">Orders per year</div>
-<div class="sfig">{{ st.year_svg_small | safe }}</div>
+<div class="sfig">{{ st.year_svg_small | safe }}<a class="sfig-go" href="/orders/year/" aria-label="Orders by year, full chart"></a></div>
 <p class="note">{% if st.years %}{{ st.years[0].label }} to {{ st.years[-1].label }}. {% endif %}{% if st.no_date %}{{ st.no_date }} with no known date. {% endif %}<a href="/orders/year/">By year</a></p>
 </div>
 <div class="sbox">

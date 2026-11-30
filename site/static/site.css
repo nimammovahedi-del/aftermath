@@ -1008,3 +1008,7 @@ a.bx.ink:hover{background:#333;color:#fff}
   .bf small{display:block;font-size:12.5px;line-height:1.35}
   .xp .n{font-size:44px}
 }
+
+/* small charts: the bars are too thin to tap one by one on a phone, so the whole figure opens the full chart */
+.sfig{position:relative}.sfig-go{display:none}
+@media (max-width:959.98px){.sfig-go{display:block;position:absolute;inset:0}.sfig .vb-a{pointer-events:none}}
