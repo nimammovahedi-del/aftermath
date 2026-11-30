@@ -527,10 +527,11 @@ def add_clock(o: dict, today: date) -> None:
     rows = charts.clock_rows(o)
     o["clock_rows"] = rows
     o["clock_shown"] = len(rows)
-    o["clock_svg"] = charts.clock_svg(
-        rows, today, link_base="", title=f"Clock chart for {o['title']}",
-        set_aside=date.fromisoformat(o["set_aside"]["date"]) if o["set_aside"] else None,
-        today_label=L["today"], open_label=L["open"], set_aside_label=L["set_aside"]) if len(rows) >= 2 else ""
+    ck = dict(link_base="", title=f"Clock chart for {o['title']}",
+              set_aside=date.fromisoformat(o["set_aside"]["date"]) if o["set_aside"] else None,
+              today_label=L["today"], open_label=L["open"], set_aside_label=L["set_aside"])
+    o["clock_svg"] = charts.clock_svg(rows, today, **ck) if len(rows) >= 2 else ""
+    o["clock_html"] = charts.clock_html(rows, today, **ck) if len(rows) >= 2 else ""
     o["clock_kinds"] = sorted({r["kind"] for r in rows}, key=charts.KIND_RANK.get)
     o["status_rows"] = status_rows([o])
     kinds: dict[str, int] = {}
@@ -623,15 +624,16 @@ def home_model(orders: list[dict], today: date) -> dict:
     if ex:
         C = S["chart"]
         rows = charts.pick_rows(ex["clock_rows"], HOME_CHART_ROWS)
-        svg = charts.clock_svg(rows, today, link_base=ex["path"], title=f"Clock chart for {ex['title']}",
-                               set_aside=date.fromisoformat(ex["set_aside"]["date"]) if ex["set_aside"] else None,
-                               today_label=C["today"], open_label=C["open"], set_aside_label=C["set_aside"]) \
-            if len(rows) >= 2 else ""
+        ck = dict(link_base=ex["path"], title=f"Clock chart for {ex['title']}",
+                  set_aside=date.fromisoformat(ex["set_aside"]["date"]) if ex["set_aside"] else None,
+                  today_label=C["today"], open_label=C["open"], set_aside_label=C["set_aside"])
+        svg = charts.clock_svg(rows, today, **ck) if len(rows) >= 2 else ""
+        ck_html = charts.clock_html(rows, today, **ck) if len(rows) >= 2 else ""
         span = years_between(ex["order_date"], ex["last_end"]) if ex["last_end"] else None
         duty = anatomy_duty(ex)
         q, cut = short_quote(duty["quote"])
         m["example"] = {
-            "order": ex, "chart_svg": svg, "shown": len(rows), "total": len(ex["obligations"]),
+            "order": ex, "chart_svg": svg, "chart_html": ck_html, "shown": len(rows), "total": len(ex["obligations"]),
             "kinds": sorted({r["kind"] for r in rows}, key=charts.KIND_RANK.get),
             "span_years": span, "date_long": long_date(ex["order_date"]),
             "verb": S["date_verb"].get(ex["forum"], S["date_verb"]["default"]),
