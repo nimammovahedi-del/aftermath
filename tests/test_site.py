@@ -344,3 +344,45 @@ def test_clock_html_keeps_rows_links_and_today_inside_the_track():
     assert 2 <= len(years) <= 6   # few enough labels to read on a phone
     assert charts.clock_html([], date(2026, 1, 1)) == ""
 
+
+def test_pages_carry_the_phone_variants_and_list_markup(tmp_path):
+    out, _ = run(tmp_path)
+    for slug in ("alpha", "beta", "theta"):
+        html = (out / "orders" / slug / "index.html").read_text()
+        assert '<div class="ckmw"><div class="ckm"' in html and 'class="chartw scrollx ckd"' in html
+        assert '<div class="chipr"><button type="button" class="chip on" data-kind=""' in html
+    home = (out / "index.html").read_text()
+    assert 'class="ckmw dark"' in home and re.search(r'<button type="button" data-i="0" data-sub="[^"]+"', home)
+    allp = (out / "orders" / "index.html").read_text()
+    for m in re.finditer(r'class="num">(\d+)<span class="u"> (\w+)</span>', allp):
+        assert m.group(2) == ("duty" if m.group(1) == "1" else "duties")
+    assert allp.count('<span class="u">') == allp.count('<tr>') - 1
+    assert allp.count('<div class="chipr') == 3 and 'data-ph-short="' in allp
+    assert 'data-ph-short="' in (out / "deadlines" / "index.html").read_text()
+
+
+def test_narrow_screen_rules_never_reach_wide_screens():
+    css = re.sub(r"/\*.*?\*/", "", (SITE / "static" / "site.css").read_text(), flags=re.S)
+    js = (SITE / "static" / "site.js").read_text()
+    # everything that folds or hides rows is inside a media query below 960px
+    blocks, depth, start, top = [], 0, 0, []
+    for i, c in enumerate(css):
+        if c == "{":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                head = css[css.rfind("}", 0, start) + 1:start].strip()
+                (blocks if head.startswith("@media") else top).append((head, css[start:i]))
+    for sel in (".js .cut", ".js .lgrp.away", ".js .ygroup.shut .tbox", ".js .drow:not(.full) .dd", ".ckd{display:none"):
+        found = [h for h, body in blocks if sel in body]
+        assert found and all("max-width:959.98px" in h or "max-width:760px" in h for h in found), sel
+        assert not any(sel in h + body for h, body in top), sel
+    assert ".morebtn,.dmore,.ytog,.ckmw,.phint,.tbl .u{display:none}" in css
+    assert ".chipr{display:contents}" in css
+    assert '"(max-width: 959.98px)"' in js
+    for word in ("Show ", "Full quote and details", "Show less"):
+        assert word in js
+    assert not re.search(r"\b(AI|model|Claude)\b", js.split("})();")[0].replace("prefers-reduced-motion", ""))
