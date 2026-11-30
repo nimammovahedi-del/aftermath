@@ -85,7 +85,7 @@
     if (!isFinite(n) || reduce) return;
     var t0 = performance.now();
     (function f(t) {
-      var p = Math.min(1, (t - t0) / 1400), v = Math.round(n * (1 - Math.pow(1 - p, 3)));
+      var p = Math.min(1, (t - t0) / 700), v = Math.round(n * (1 - Math.pow(1 - p, 3)));
       el.textContent = v.toLocaleString("en-US");
       if (p < 1) requestAnimationFrame(f);
     })(t0);
