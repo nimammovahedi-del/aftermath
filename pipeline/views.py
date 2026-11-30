@@ -187,6 +187,8 @@ def orders_stats(orders: list[dict], status_rows: list[dict]) -> dict:
         "kinds": kinds,
         "forums": forums,
         "catalog": cat,
+        "proposed_unsigned": sum(o["proposed"] and o["catalog_status"] != "proposed" for o in orders),
+        "proposed_orders": sum(o["proposed"] for o in orders),
         "status_rows": status_rows,
         "no_date": sum(1 for o in orders if not o["list_date"]),
     }
@@ -368,6 +370,8 @@ def method_model(orders: list[dict], src, report: dict, root, status_rows: list[
         "forums": [{"key": k, "label": lab, "count": sum(o["forum"] == k for o in orders)} for k, lab in L["forums"].items()],
         "status_counts": st, "dropped_quote": dropped_quote, "evidence": st.get("evidence_on_record", 0),
         "proposed_orders": sum(o["proposed"] for o in orders),
+        "proposed_catalog": sum(o["proposed"] and o["catalog_status"] == "proposed" for o in orders),
+        "proposed_unsigned": sum(o["proposed"] and o["catalog_status"] != "proposed" for o in orders),
     }
     m["flow_nodes"] = [{"title": "PDF on ftc.gov", "sub": f"{len(docs):,} DOCUMENTS", "href": "#sources"},
          {"title": "Hashed, stored", "sub": "SHA-256 · TIME FETCHED", "href": "#sources"},
