@@ -84,8 +84,9 @@
 <section class="S clocksec obs">
 <div class="hd2"><div><div class="eb m">Fig. 01 – the clock on this order</div><h2 class="d sm">Every dated duty, on one line each.</h2></div>
 <p class="sub">{{ S.chart.shown.format(shown=order.clock_shown, total=n) }}</p></div>
-<div class="chartw scrollx">{{ order.clock_svg | safe }}</div>
-<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+<div class="chartw scrollx ckd">{{ order.clock_svg | safe }}</div>
+<p class="swipe m ckd">Scroll sideways to see the whole chart ›</p>
+<div class="ckmw">{{ order.clock_html | safe }}</div>
 {{ ui.legend(order.clock_kinds + (["set_aside"] if order.set_aside else []), labels) }}
 </section>
 {% endif %}
@@ -94,8 +95,8 @@
 <div class="dhead">
 <h2 id="duties-h" class="d sm">Duties ({{ n }})</h2>
 <div class="chips m js-only" role="group" aria-label="Show duties of one kind">
-<button type="button" class="chip on" data-kind="" aria-pressed="true">All {{ n }}</button>
-{% for k in order.kind_counts %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}
+<div class="chipr"><button type="button" class="chip on" data-kind="" aria-pressed="true">All {{ n }}</button>
+{% for k in order.kind_counts %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}</div>
 <span class="showing" aria-live="polite"></span>
 </div>
 </div>
