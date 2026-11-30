@@ -23,13 +23,13 @@
 </div>
 <div class="cfind js-only">
 <label class="sr" for="dq">Filter by company or order</label>
-<input id="dq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by company, order or docket number" aria-controls="dlist">
+<input id="dq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by company, order or docket number" data-ph-short="Filter by company or docket" aria-controls="dlist">
 </div>
 </div>
 {% if kinds %}
 <div class="chips m js-only" role="group" aria-label="Show duties of one kind" id="dkinds">
-<button type="button" class="chip on" data-kind="" aria-pressed="true">All kinds</button>
-{% for k in kinds %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}
+<div class="chipr"><button type="button" class="chip on" data-kind="" aria-pressed="true">All kinds</button>
+{% for k in kinds %}<button type="button" class="chip" data-kind="{{ k.key }}" aria-pressed="false">{{ k.label }} {{ k.count }}</button>{% endfor %}</div>
 <span class="showing" id="dshow" aria-live="polite"></span>
 </div>
 {% endif %}

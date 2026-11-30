@@ -39,14 +39,14 @@
 </section>
 <section class="S tight olist" id="list">
 <div class="chips m js-only ofilt" role="group" aria-label="Filter orders">
-<span class="cg">Forum</span>
+<div class="chipr"><span class="cg">Forum</span>
 <button type="button" class="chip on" data-f="" aria-pressed="true">All</button>
-{% for k, lab in labels.forums.items() %}<button type="button" class="chip" data-f="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}
-<span class="cg">Catalog status</span>
+{% for k, lab in labels.forums.items() %}<button type="button" class="chip" data-f="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}</div>
+<div class="chipr"><span class="cg">Catalog status</span>
 <button type="button" class="chip on" data-s="" aria-pressed="true">All</button>
-{% for k, lab in labels.catalog_status.items() %}<button type="button" class="chip" data-s="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}
-<span class="cg msort">Sort</span>
-{% for k, d, lab in [("d", -1, "Newest"), ("d", 1, "Oldest"), ("t", 1, "Title A to Z"), ("k", -1, "Most duties")] %}<button type="button" class="chip msort{% if loop.first %} on{% endif %}" data-sortk="{{ k }}" data-dir="{{ d }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ lab }}</button>{% endfor %}
+{% for k, lab in labels.catalog_status.items() %}<button type="button" class="chip" data-s="{{ k }}" aria-pressed="false">{{ lab }}</button>{% endfor %}</div>
+<div class="chipr msortr"><span class="cg msort">Sort</span>
+{% for k, d, lab in [("d", -1, "Newest"), ("d", 1, "Oldest"), ("t", 1, "Title A to Z"), ("k", -1, "Most duties")] %}<button type="button" class="chip msort{% if loop.first %} on{% endif %}" data-sortk="{{ k }}" data-dir="{{ d }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ lab }}</button>{% endfor %}</div>
 <span class="showing" id="oshow"></span>
 </div>
 <script type="application/json" id="olabels">{{ {"forums": labels.forums, "catalog": labels.catalog_status} | tojson }}</script>
