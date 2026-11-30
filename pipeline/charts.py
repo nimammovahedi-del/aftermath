@@ -188,6 +188,73 @@ def clock_svg(rows: list[dict], today: date, *, width: int = 1344, link_base: st
     return "".join(out)
 
 
+def _pct(v: float) -> str:
+    return f"{max(0.0, min(100.0, v)):.2f}".rstrip("0").rstrip(".") + "%"
+
+
+def clock_html(rows: list[dict], today: date, *, link_base: str = "", set_aside: date | None = None,
+               title: str = "Clock chart", today_label: str = "TODAY", open_label: str = "NO END DATE",
+               set_aside_label: str = "SET ASIDE") -> str:
+    """The same rows as clock_svg, laid out in HTML for narrow screens: one row per duty, its label on
+    one line and its marks on a full-width track under it. Positions are percentages, so text keeps
+    its size at any width. Returns "" when rows is empty."""
+    if not rows:
+        return ""
+    dates = [today] + [r["start"] for r in rows] + [r["end"] for r in rows if r["end"]] + \
+        [m for r in rows for m in r["marks"]] + ([set_aside] if set_aside else [])
+    y0, y1 = min(dates).year, max(dates).year + 1
+    span = y1 - y0
+    step = next(s for s in (1, 2, 5, 10, 20, 50) if span / s <= 5)
+
+    def P(d: date | float) -> float:
+        v = frac_year(d) if isinstance(d, date) else d
+        return (v - y0) / span * 100
+
+    def tag(x: float, cls: str, text: str) -> str:
+        side = " l" if x < 10 else " r" if x > 90 else ""
+        return f'<span class="ckm-tag {cls}{side}" style="left:{_pct(x)}">{escape(text)}</span>'
+
+    tx = P(today)
+    out = [f'<div class="ckm" role="group" aria-label="{escape(title)}">',
+           '<div class="ckm-head" aria-hidden="true">', tag(tx, "ckm-now", today_label)]
+    if set_aside:
+        out.append(tag(P(set_aside), "ckm-sa", set_aside_label))
+    out.append('</div><div class="ckm-ax" aria-hidden="true">')
+    for y in range(y0, y1 + 1, step):
+        x = P(float(y))
+        out.append(f'<i style="left:{_pct(x)}"></i>' + (f'<span style="left:{_pct(x)}">{y}</span>' if x <= 86 else ""))
+    out.append('</div>')
+    out.append(f'<span class="ckm-line ckm-now" style="left:{_pct(tx)}" aria-hidden="true"></span>')
+    if set_aside:
+        out.append(f'<span class="ckm-line ckm-sa" style="left:{_pct(P(set_aside))}" aria-hidden="true"></span>')
+    out.append('<ol class="ckm-rows">')
+    for r in rows:
+        when = (f'due {r["start"].isoformat()}' if r["kind"] == "due" else
+                f'{r["start"].isoformat()} to {r["end"].isoformat()}' if r["end"] else
+                f'from {r["start"].isoformat()}, no end date')
+        xs = P(r["start"])
+        track = []
+        if r["kind"] == "due":
+            track.append(f'<i class="ck-dia" style="left:{_pct(xs)}"></i>')
+        elif r["kind"] == "recurring":
+            xe = P(r["end"])
+            track.append(f'<i class="ck-dash" style="left:{_pct(xs)};width:{_pct(xe - xs)}"></i>')
+            track += [f'<i class="ck-mark" style="left:{_pct(P(m))}"></i>' for m in r["marks"]]
+        elif r["kind"] == "bar":
+            xe = P(r["end"])
+            track.append(f'<i class="ck-bar" style="left:{_pct(xs)};width:{_pct(max(0.6, xe - xs))}"></i>')
+        else:
+            w = 100 - xs
+            track.append(f'<i class="ck-bar ck-open" style="left:{_pct(xs)};width:{_pct(w)}">'
+                         + (f'<span>{escape(open_label)}</span>' if w >= 45 else "") + '</i>')
+        out.append(f'<li><a class="ckm-r ck-{r["kind"]}" href="{escape(link_base)}#{escape(r["anchor"])}">'
+                   f'<span class="ckm-t"><b>{escape(r["clause"])}</b> {escape(r["summary"])}</span>'
+                   f'<span class="sr"> ({when})</span>'
+                   f'<span class="ckm-tr" aria-hidden="true">{"".join(track)}</span></a></li>')
+    out.append('</ol></div>')
+    return "".join(out)
+
+
 # ----------------------------------------------------------------------------- Fig. 01 on the landing page
 
 FLOW_EDGES = ('<g class="fl-lines"><path d="M190 125H520"/><path d="M270 125C320 125 330 45 380 45H520"/>'
