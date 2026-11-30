@@ -29,6 +29,7 @@
 <ul class="hb sm">
 {% for c in st.catalog %}<li><span class="hb-l">{{ c.label }}</span><span class="hb-t"><i class="g" style="width:{{ c.share }}%"></i></span><b>{{ "{:,}".format(c.count) }}</b></li>{% endfor %}
 </ul>
+{% if st.proposed_unsigned %}<p class="note">Catalog status is worked out from the FTC case page and the document's own dates and signatures. {{ st.proposed_unsigned }} of the orders left not determined are published only as unsigned text, so {{ st.proposed_orders }} orders in all are shown as proposed. <a href="/method/#coverage">How this is counted</a></p>{% endif %}
 </div>
 <div class="sbox wide">
 <div class="eb m">Where the {{ "{:,}".format(counts.obligations) }} duties stand</div>

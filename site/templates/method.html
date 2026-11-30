@@ -140,7 +140,7 @@
 <div class="cv not"><span class="m">Not yet</span>
 <div class="cvx"><b>{{ "{:,}".format(M.no_text) }}</b><span>scanned documents with no text layer, left out until free text recognition is added</span></div>
 <div class="cvx"><b>{{ "{:,}".format(M.evidence) }}</b><span>duties shown as “{{ labels.statuses.evidence_on_record.label }}”: records of completion are not yet matched to duties</span></div>
-<div class="cvx"><b>{{ "{:,}".format(M.proposed_orders) }}</b><span>orders published only as a proposed or unsigned copy, shown without a status</span></div>
+<div class="cvx"><b>{{ "{:,}".format(M.proposed_orders) }}</b><span>orders published only as a proposed or unsigned copy, shown without a status{% if M.proposed_unsigned %}: {{ "{:,}".format(M.proposed_catalog) }} with the catalog status proposed, and {{ "{:,}".format(M.proposed_unsigned) }} whose catalog status is not determined and whose only published text is unsigned{% endif %}</span></div>
 </div>
 <div class="cv test"><span class="m">Reading test, 50 orders</span>
 <div class="pct"><b data-count="93">93</b><span>%</span></div>
