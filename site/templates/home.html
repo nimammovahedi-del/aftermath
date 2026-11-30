@@ -39,10 +39,11 @@
 <div><div class="eb m">Fig. 01 – how an order becomes a ledger</div><h2 class="d">From one PDF to a ledger.</h2></div>
 <span class="hint m js-only">Click any box to see what it is</span>
 </div>
-<div class="figw scrollx">{{ home.flow_svg | safe }}</div>
-<p class="swipe m">Scroll sideways to see the whole figure ›</p>
+<div class="figw scrollx ckd">{{ home.flow_svg | safe }}</div>
+<p class="swipe m ckd">Scroll sideways to see the whole figure ›</p>
+<p class="m phint js-only">Tap a step to see what it is</p>
 <div class="chipsn js-only" role="group" aria-label="Parts of the figure">
-{% for n in home.flow_nodes %}<button type="button" data-i="{{ loop.index0 }}" aria-expanded="false" aria-controls="fn-{{ loop.index0 }}"><s>0{{ loop.index }}</s>{{ n.title }}</button>{% endfor %}
+{% for n in home.flow_nodes %}<button type="button" data-i="{{ loop.index0 }}" data-sub="{{ n.sub }}" aria-expanded="false" aria-controls="fn-{{ loop.index0 }}"><s>0{{ loop.index }}</s>{{ n.title }}</button>{% endfor %}
 </div>
 <div class="xpw" id="xpw">
 {% for n in home.flow_notes %}
@@ -66,8 +67,9 @@
 <h2 class="d">A press release lasts a day.<br>The order lasts {% if ex.span_years and ex.span_years >= 20 %}decades{% else %}years{% endif %}.</h2></div>
 <p class="sub"><a href="{{ o.path }}">{{ o.title }}</a>, {{ ex.verb }} {{ ex.date_long }}. {{ S.chart.home_shown.format(shown=ex.shown, total=ex.total) }}</p>
 </div>
-<div class="chartw scrollx dark">{{ ex.chart_svg | safe }}</div>
-<p class="swipe m">Scroll sideways to see the whole chart ›</p>
+<div class="chartw scrollx dark ckd">{{ ex.chart_svg | safe }}</div>
+<p class="swipe m ckd">Scroll sideways to see the whole chart ›</p>
+<div class="ckmw dark">{{ ex.chart_html | safe }}</div>
 {{ ui.legend(ex.kinds, labels, dark=True) }}
 </section>
 {% endif %}

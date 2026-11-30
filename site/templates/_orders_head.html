@@ -5,7 +5,7 @@
 <form class="obig" action="/orders/" method="get" role="search" id="ofind">
 {{ ui.mag("#0a0a0a") }}
 <label class="sr" for="oq">Find orders</label>
-<input id="oq" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Company, person, docket number or year" aria-describedby="oq-help"{% if view == "all" %} aria-controls="otbl"{% endif %}>
+<input id="oq" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Company, person, docket number or year" data-ph-short="Company, person or docket no." aria-describedby="oq-help"{% if view == "all" %} aria-controls="otbl"{% endif %}>
 <button class="b m" type="submit">{% if view == "all" %}Find{% else %}Find<span class="dsk"> in all orders</span>{% endif %}</button>
 </form>
 <p class="m ohelp" id="oq-help">Matches order titles, names as written in the orders, matter and docket numbers, and years.{% if view == "all" %} <span class="js-only" id="oq-stat" aria-live="polite"></span>{% endif %}</p>

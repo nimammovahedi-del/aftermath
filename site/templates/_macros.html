@@ -32,7 +32,7 @@
 <td data-label="Date" class="m nowrap">{{ o.list_date or "not known" }}{% if o.list_date and o.list_date_from_case_page %} <small>(FTC case page)</small>{% endif %}</td>
 <td data-label="Title" class="ttl"><a href="{{ o.path }}">{{ o.title }}</a></td>
 <td data-label="Forum">{{ labels.forums[o.forum] }}</td>
-<td data-label="Duties" class="num">{{ o.obligations | length }}</td>
+<td data-label="Duties" class="num">{{ o.obligations | length }}<span class="u"> dut{{ "y" if o.obligations | length == 1 else "ies" }}</span></td>
 <td data-label="Catalog status">{{ o.catalog_status_label }}</td>
 </tr>
 {% endfor %}
