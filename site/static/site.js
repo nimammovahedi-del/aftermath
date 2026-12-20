@@ -494,7 +494,9 @@
     if (!index) return;
     var text = q.value, hits = search(text);
     active = -1;
-    if (!text.trim()) { res.innerHTML = ""; q.setAttribute("aria-expanded", "false"); return; }
+    var live = $("#q-live");
+    if (!text.trim()) { res.innerHTML = ""; q.setAttribute("aria-expanded", "false"); if (live) live.textContent = ""; return; }
+    if (live) live.textContent = hits.length ? hits.length + (hits.length === 1 ? " order matches." : " orders match.") : "No order matches.";
     if (!hits.length) {
       res.innerHTML = '<li class="q-none" role="option" aria-disabled="true">No order matches. Search covers order titles, names as written in the orders, and matter and docket numbers.</li>';
     } else {

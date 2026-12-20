@@ -13,7 +13,7 @@
   src:url(/static/fonts/jetbrains-mono-latin-ext-wght-normal.woff2) format("woff2");
   unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
-:root{--acc:#F40000;--soft:#FFB3A6;--ink:#0a0a0a;--line:#e3e3e0;--line2:#d6d6d2;--mut:#777;--bg2:#f8f8f6;
+:root{--acc:#F40000;--soft:#FFB3A6;--ink:#0a0a0a;--line:#e3e3e0;--line2:#d6d6d2;--mut:#6e6e6e;--bg2:#f8f8f6;
   --sans:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--pad:48px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -1012,3 +1012,11 @@ a.bx.ink:hover{background:#333;color:#fff}
 /* small charts: the bars are too thin to tap one by one on a phone, so the whole figure opens the full chart */
 .sfig{position:relative}.sfig-go{display:none}
 @media (max-width:959.98px){.sfig-go{display:block;position:absolute;inset:0}.sfig .vb-a{pointer-events:none}}
+
+/* ---- quality pass: numbers line up, headings wrap evenly, long lists render lazily ---- */
+:root{color-scheme:light}
+body{font-variant-numeric:tabular-nums}
+h1,h2,h3{text-wrap:balance}
+p,dd,blockquote,li{text-wrap:pretty}
+.sbar i.bar-npe span,.sbar i.bar-exp span,.sbar i.bar-end span,.sbar i.bar-mod span{color:var(--ink)}
+.lgrp,.ygroup,.kd[open]>*:not(summary){content-visibility:auto;contain-intrinsic-size:auto 900px}

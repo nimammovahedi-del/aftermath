@@ -1,7 +1,7 @@
 {% import "_macros.html" as ui %}
 {% set sk = "proposed" if order.proposed else ob.status %}
 <section class="drow" id="{{ ob.anchor }}" data-kind="{{ ob.category }}">
-<div class="cl"><a href="#{{ ob.anchor }}" aria-label="Clause {{ ob.clause }}">{{ ob.clause }}</a><span class="m acc">{{ ob.category_label }}</span></div>
+<div class="cl"><a href="#{{ ob.anchor }}" aria-label="Clause {{ ob.clause }}" translate="no">{{ ob.clause }}</a><span class="m acc">{{ ob.category_label }}</span></div>
 <div class="body">
 <h3><span class="sr">{{ ob.clause }}: {{ ob.category_label }}. </span>{{ ob.summary }}</h3>
 <blockquote class="q" cite="{{ order.source_url }}">{{ ob.quote }}</blockquote>

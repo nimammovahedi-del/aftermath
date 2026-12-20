@@ -84,7 +84,7 @@
 <li><s>03</s><span>The order's own words, checked against the PDF</span></li>
 </ol>
 <article class="acard">
-<div class="cl"><a href="{{ o.path }}#{{ d.anchor }}">{{ d.clause }}</a><span class="m acc">{{ d.category_label }}</span></div>
+<div class="cl"><a href="{{ o.path }}#{{ d.anchor }}" translate="no">{{ d.clause }}</a><span class="m acc">{{ d.category_label }}</span></div>
 <h3>{{ d.summary }}</h3>
 <blockquote class="q" cite="{{ o.source_url }}">“{{ ex.duty_quote }}{% if ex.duty_quote_cut %}…{% endif %}”</blockquote>
 <div class="row m">{{ ui.chip(ex.duty_style, d.status_label) }}{% if d.due_date %}<span>Due {{ d.due_date }}</span>{% endif %}<a href="{{ o.source_url }}">PDF ↗</a></div>

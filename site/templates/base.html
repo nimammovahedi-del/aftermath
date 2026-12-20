@@ -5,6 +5,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ S.name }}{% endblock %}</title>
 <script>document.documentElement.classList.add("js");</script>
@@ -52,9 +53,10 @@
 <div class="srch" id="srch" role="search">
 {{ ui.mag("#0a0a0a") }}
 <label class="sr" for="q">Search orders</label>
-<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search a company, a person or a docket number" data-ph-short="Company, person or docket" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list">
+<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search a company, a person or a docket number…" data-ph-short="Company, person or docket…" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list">
 <kbd>ESC</kbd>
 <ul class="q-res" id="q-res" role="listbox" aria-label="Matching orders"></ul>
+<span class="sr" id="q-live" aria-live="polite"></span>
 </div>
 <a class="sbtn" id="sb" href="/orders/" aria-label="Search orders" aria-controls="srch" aria-expanded="false">{{ ui.mag() }}</a>
 </header>
