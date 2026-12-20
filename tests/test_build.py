@@ -124,7 +124,7 @@ def test_status_labels_are_one_place_and_neutral():
     assert "says nothing about whether it is being followed" in labels.status("in_force")["explanation"]
     assert labels.status("due_date_unknown")["label"] == "Due date not public"
     assert "does not mean the duty was not met" in npe["explanation"]
-    banned = re.compile(r"breach|violat|fail|overdue|missed|non-?complian|delinquent|late\b", re.I)
+    banned = re.compile(r"breach|violat|fail|overdue|missed|non-?complian|delinquent|\blate\b", re.I)
     assert not banned.search(json.dumps(data))
     for t in (Path(build.ROOT) / "site" / "templates").glob("*.html"):
         assert not banned.search(t.read_text()), t.name

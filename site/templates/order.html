@@ -8,7 +8,7 @@
 {% set n = order.obligations | length %}
 <article class="order">
 <div class="dossier">
-<nav class="crumb m" aria-label="Breadcrumb"><a href="/orders/">Orders</a> / {{ order.agency }} / {{ (order.matter_numbers + order.docket_numbers + [order.slug]) | first }}</nav>
+<nav class="crumb m" aria-label="Breadcrumb"><a href="/orders/">Orders</a> / {{ order.agency }} / <span translate="no">{{ (order.matter_numbers + order.docket_numbers + [order.slug]) | first }}</nav>
 <header class="oh2">
 <div class="eb m">{{ order.forum_label }}{% if order.proposed %} · {{ labels.display_states.proposed.label }}{% elif order.order_date %} · {{ S.date_verb.get(order.forum, S.date_verb.default) }} {{ long_date(order.order_date) }}{% endif %}{% if order.court %} · {{ order.court }}{% endif %}</div>
 <h1 class="d">{{ order.title }}</h1>
@@ -33,7 +33,7 @@
 <section class="rec">
 <dl class="facts">
 <div><dt class="m">Forum</dt><dd>{{ order.forum_label }}{% if order.court %}, {{ order.court }}{% endif %}</dd></div>
-{% if order.docket_numbers %}<div><dt class="m">Docket</dt><dd>{{ order.docket_numbers | join(", ") }}</dd></div>{% endif %}
+{% if order.docket_numbers %}<div><dt class="m">Docket</dt><dd translate="no">{{ order.docket_numbers | join(", ") }}</dd></div>{% endif %}
 <div><dt class="m">Order date</dt><dd>{% if order.order_date %}{{ order.order_date }} ({{ order.order_date_source_label }}){% else %}Not printed in the order{% endif %}</dd></div>
 <div><dt class="m">Status in the FTC case catalog</dt><dd>{{ order.catalog_status_label }}{% if order.catalog_timeline_date %}, listed on the case page under {{ order.catalog_timeline_date }}{% endif %}</dd></div>
 {% if order.term_text %}<div><dt class="m">Length of the order</dt><dd>{{ order.term_text }}</dd></div>{% endif %}

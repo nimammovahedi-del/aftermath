@@ -386,3 +386,14 @@ def test_narrow_screen_rules_never_reach_wide_screens():
     for word in ("Show ", "Full quote and details", "Show less"):
         assert word in js
     assert not re.search(r"\b(AI|model|Claude)\b", js.split("})();")[0].replace("prefers-reduced-motion", ""))
+
+
+def test_quality_pass_markup(tmp_path):
+    out, _ = run(tmp_path)
+    base = (out / "index.html").read_text()
+    assert '<meta name="color-scheme" content="light">' in base
+    assert 'id="q-live" aria-live="polite"' in base
+    order = next(p for p in (out / "orders").glob("*/index.html") if 'class="cl"' in p.read_text())
+    assert 'translate="no"' in order.read_text()
+    css = (out / "static" / "site.css").read_text()
+    assert "--mut:#6e6e6e" in css and "tabular-nums" in css and "text-wrap:balance" in css

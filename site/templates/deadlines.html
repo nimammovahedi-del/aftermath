@@ -23,7 +23,7 @@
 </div>
 <div class="cfind js-only">
 <label class="sr" for="dq">Filter by company or order</label>
-<input id="dq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by company, order or docket number" data-ph-short="Filter by company or docket" aria-controls="dlist">
+<input id="dq" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by company, order or docket number…" data-ph-short="Filter by company or docket…" aria-controls="dlist">
 </div>
 </div>
 {% if kinds %}
@@ -48,7 +48,7 @@
 <tr class="drw" data-kind="{{ x.ob.category }}" data-q="{{ x.q }}">
 <td data-label="Due" class="m nowrap">{{ x.date }}{% if x.order.date_from_catalog %} <small>(start date taken from the FTC case page)</small>{% endif %}</td>
 <td data-label="Order" class="ttl"><a href="{{ x.order.path }}">{{ x.order.title }}</a></td>
-<td data-label="Clause" class="m"><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
+<td data-label="Clause" class="m" translate="no"><a href="{{ x.order.path }}#{{ x.ob.anchor }}">{{ x.ob.clause }}</a></td>
 <td data-label="Duty">{{ x.ob.summary }} <small class="kindl">{{ x.ob.category_label }}</small></td>
 <td data-label="Status">{{ ui.chip(status_style[x.ob.status], x.ob.status_label) }}</td>
 </tr>
